@@ -1,0 +1,66 @@
+{
+  "id": "google/elephant-goldfish-model",
+  "url": "https://github.com/google/elephant-goldfish-model",
+  "owner": "google",
+  "name": "elephant-goldfish-model",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/1342004?v=4",
+  "title": "Elephant-Goldfish Model",
+  "description": "Open-source plugin for designing and reviewing software with agents",
+  "summary": "An open-source plugin for coding agents that structures software design drafting and independent reviews.",
+  "why_trending": "It sets out to improve software specifications by using an elephant persona to hold context and draft designs, and goldfish reviewers to examine drafts without prior conversation.",
+  "highlights": [
+    "Drafts software specifications using project context",
+    "Reviews designs with fresh eyes to expose blind spots",
+    "Checks for drift between documentation and source code"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "ai-agents",
+    "claude-code",
+    "developer-tools",
+    "llm",
+    "prompt-engineering"
+  ],
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "antigravity",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-skills",
+    "codex",
+    "codex-plugin",
+    "coding-agents",
+    "context-engineering",
+    "developer-tools",
+    "gemini",
+    "llm",
+    "multi-agent",
+    "prompt-engineering",
+    "spec-driven-development"
+  ],
+  "homepage": "https://egm.dev",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 27642,
+  "stars_7d": 0,
+  "forks": 2058,
+  "created_at": "2026-09-13T16:31:06Z",
+  "pushed_at": "2026-12-19T01:41:07Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 31.0,
+  "first_seen": "2026-12-19",
+  "last_updated": "2026-12-19",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-09",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

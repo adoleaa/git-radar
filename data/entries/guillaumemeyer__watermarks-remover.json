@@ -1,0 +1,65 @@
+{
+  "id": "guillaumemeyer/watermarks-remover",
+  "url": "https://github.com/guillaumemeyer/watermarks-remover",
+  "owner": "guillaumemeyer",
+  "name": "watermarks-remover",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/1385518?v=4",
+  "title": "Watermarks Remover",
+  "description": "A privacy-first app that strips AI watermarks from content you own.",
+  "summary": "A privacy-first app and agent skill that strips multi-vendor AI provenance marks from text and files you own.",
+  "why_trending": "It sets out to remove invisible provenance marks, statistical text watermarks, and metadata from various file types to maintain privacy for user-owned content.",
+  "highlights": [
+    "Removes invisible Unicode, exotic spaces, and tag characters",
+    "Strips C2PA, EXIF, XMP, and document properties from multiple file formats",
+    "Provides agent skills and HTTP service integrations for automated workflows"
+  ],
+  "category": "security",
+  "tags": [
+    "watermark",
+    "provenance",
+    "privacy",
+    "ai",
+    "c2pa"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "agent-skill",
+    "ai",
+    "anthropic",
+    "c2pa",
+    "chatgpt",
+    "claude",
+    "gemini",
+    "openai",
+    "provenance",
+    "synthid",
+    "watermark",
+    "watermark-detection",
+    "watermark-tools",
+    "watermarking",
+    "watermarks"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 30841,
+  "stars_7d": 0,
+  "forks": 3417,
+  "created_at": "2026-08-11T16:32:38Z",
+  "pushed_at": "2026-12-17T21:14:47Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 31.0,
+  "first_seen": "2026-12-19",
+  "last_updated": "2026-12-19",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-08",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

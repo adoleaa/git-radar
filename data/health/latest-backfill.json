@@ -2,56 +2,53 @@
   "date": "2026-12-19",
   "added": [
     {
-      "id": "walidboulanouar/freefall",
-      "stars": 33420
+      "id": "heydamir/unslop",
+      "stars": 31886
     },
     {
-      "id": "wrong-nebula/sculta",
-      "stars": 33038
+      "id": "lemomo-ai/lemo-opuscar",
+      "stars": 31071
     },
     {
-      "id": "milind-soni/OpenMausBot",
-      "stars": 32870
+      "id": "guillaumemeyer/watermarks-remover",
+      "stars": 30841
     },
     {
-      "id": "wheresryan22/anatomy",
-      "stars": 31922
+      "id": "google-research/harness2",
+      "stars": 30388
+    },
+    {
+      "id": "xai-org/grok-build",
+      "stars": 28328
+    },
+    {
+      "id": "deepseek-ai/DeepInfer",
+      "stars": 28157
+    },
+    {
+      "id": "google/elephant-goldfish-model",
+      "stars": 27642
     }
   ],
   "rejected": [
     {
-      "id": "yetone/magpie",
+      "id": "jub0t/Concat",
       "by": "fact-checker",
-      "reason": "The entry's \"why_trending\" claim that the project \"gaining a large following since launch\" is not supported by the README or metadata."
+      "reason": "The entry claims the project is a \"CapCut alternative (with MCP)\" which is not supported by the README or metadata; the README describes it as a free, open‑source video editor but does not mention being an alternative to CapCut."
     },
     {
-      "id": "BaaRai/ARTEX",
-      "by": "fact-checker",
-      "reason": "The entry’s “why_trending” claim that ARTEX “gaining its large following by offering structured multi-agent goal decomposition with graph-based asset tracking since its launch” is not supported by the README or metadata and appears to be an exaggerated, unverified statement."
-    },
-    {
-      "id": "anywhere-labs/dsh-desktop",
-      "by": "fact-checker",
-      "reason": "The claim that the project \"quickly gathering a massive following\" is not supported by the README or repository metadata and appears to be exaggerated."
-    },
-    {
-      "id": "KnifeLemon/Filee",
+      "id": "Vincentwei1021/video-shotcraft",
       "by": "checks",
       "reason": "text states a number that the data does not support"
     },
     {
-      "id": "NandhaKishorM/laya",
+      "id": "xerj-org/xerj",
       "by": "checks",
       "reason": "text states a number that the data does not support"
-    },
-    {
-      "id": "hypit-ai/hypit",
-      "by": "fact-checker",
-      "reason": "The entry's why_trending claim that Hypit \"gained its following by providing a structured language and command-line system for AI agents to automatically generate and clone viral video workflows\" is not supported by the README or repository metadata."
     }
   ],
   "errors": [],
   "stopped": null,
-  "directory_total": 13,
-  "remaining": 588
+  "directory_total": 20,
+  "remaining": 578
 }

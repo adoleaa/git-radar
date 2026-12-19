@@ -1,0 +1,48 @@
+{
+  "id": "google-research/harness2",
+  "url": "https://github.com/google-research/harness2",
+  "owner": "google-research",
+  "name": "harness2",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/43830688?v=4",
+  "title": "Harness2",
+  "description": "",
+  "summary": "A plug-and-play framework for recursive agent harnessing in an open world.",
+  "why_trending": "Harness2 provides a recursive framework for refining agent execution harnesses through contrastive propose, probe, and compose steps.",
+  "highlights": [
+    "Supports parallel and sequential recursion modes",
+    "Integrates with JobBench, LAB, and WorkBuddy-Bench",
+    "Manages eight editable harness components around models"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "llm",
+    "python",
+    "framework"
+  ],
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [],
+  "homepage": "",
+  "install_command": "uv pip install -e '.[render]'",
+  "alternatives": [],
+  "stars": 30388,
+  "stars_7d": 0,
+  "forks": 3033,
+  "created_at": "2026-10-06T21:48:11Z",
+  "pushed_at": "2026-11-02T02:17:27Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 22.0,
+  "first_seen": "2026-12-19",
+  "last_updated": "2026-12-19",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

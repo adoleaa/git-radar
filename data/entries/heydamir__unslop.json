@@ -1,0 +1,49 @@
+{
+  "id": "heydamir/unslop",
+  "url": "https://github.com/heydamir/unslop",
+  "owner": "heydamir",
+  "name": "unslop",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/97800728?v=4",
+  "title": "unslop",
+  "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+  "summary": "An AI agent skill that transforms generic, AI-generated user interfaces into custom-designed web pages and applications.",
+  "why_trending": "It sets out to audit and redesign boilerplate interfaces using a structured redline review process across frameworks like React, Vue, and Tailwind.",
+  "highlights": [
+    "Audits interfaces for common AI design patterns and fixes them pass by pass",
+    "Works with Claude Code, Codex, and Google Antigravity",
+    "Can generate progress story videos using Playwright and ffmpeg"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "ui-design",
+    "claude-code",
+    "tailwind",
+    "frontend"
+  ],
+  "language": "JavaScript",
+  "license": "CC-BY-4.0",
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 31886,
+  "stars_7d": 0,
+  "forks": 2153,
+  "created_at": "2026-10-29T15:41:21Z",
+  "pushed_at": "2026-12-18T15:01:16Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-19",
+  "last_updated": "2026-12-19",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "deepseek-ai/DeepInfer",
+  "url": "https://github.com/deepseek-ai/DeepInfer",
+  "owner": "deepseek-ai",
+  "name": "DeepInfer",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/148330874?v=4",
+  "title": "DeepInfer",
+  "description": "DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
+  "summary": "High-performance inference framework designed to power large-scale production services for DeepSeek models.",
+  "why_trending": "DeepInfer was built to provide offline inference and serving support for DeepSeek-V4.1-Flash with optimized kernels and asynchronous scheduling.",
+  "highlights": [
+    "Optimized kernels including FlashMLA and DeepGEMM",
+    "Support for attention DP, balanced CP, and MoE EP + EPLB",
+    "Deterministic sampling and structured outputs"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "deepseek",
+    "inference",
+    "llm",
+    "gpu",
+    "machine-learning"
+  ],
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [
+    "vllm-project/vllm",
+    "sgl-project/sglang",
+    "NVIDIA/TensorRT-LLM"
+  ],
+  "stars": 28157,
+  "stars_7d": 0,
+  "forks": 3527,
+  "created_at": "2026-10-16T07:47:23Z",
+  "pushed_at": "2026-12-16T04:18:04Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-19",
+  "last_updated": "2026-12-19",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}
