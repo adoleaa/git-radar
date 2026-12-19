@@ -3,7 +3,9 @@
 from __future__ import annotations
 
 import datetime as dt
+import json
 import math
+import os
 import re
 from typing import Dict, List, Optional
 
@@ -55,10 +57,37 @@ def growth_7d(rid: str, repo: dict, sigs: List[dict], base: str) -> int:
     return 0
 
 
+# Public defaults. The live values come from the RADAR_FILTERS repository secret (JSON),
+# so people selling fake stars cannot read the exact thresholds. See SETUP.md.
+DEFAULT_FILTERS = {
+    "ratio_min_stars": 150,          # fork ratio check applies from this many stars
+    "min_fork_ratio": 0.005,         # forks / stars below this looks bought
+    "filler_topics_min": 2,          # this many filler topics marks a download lure
+    "spike_stars_7d": 800,           # weekly gain that triggers the spike check
+    "spike_fork_ratio": 0.008,
+    "new_owner_min_stars": 200,
+    "new_owner_max_repo_age": 14,    # days
+    "new_owner_max_account_age": 30, # days
+    "new_owner_max_repos": 3,
+    "extra_spam_terms": [],          # extra words or phrases, case-insensitive
+}
+
+
+def filters() -> dict:
+    f = dict(DEFAULT_FILTERS)
+    raw = os.environ.get("RADAR_FILTERS", "").strip()
+    if raw:
+        try:
+            f.update({k: v for k, v in json.loads(raw).items() if k in DEFAULT_FILTERS})
+        except (ValueError, AttributeError):
+            log("RADAR_FILTERS is not valid JSON; using public defaults")
+    return f
+
+
 FILLER_TOPIC_RE = re.compile(r"^(beginner|advanced|tutorial|free|download|crack|full|latest)-|-(tutorial|download|free|crack)$")
 
 
-def owner_is_new(repo: dict, base: str) -> bool:
+def owner_is_new(repo: dict, base: str, f: Optional[dict] = None) -> bool:
     """True when the owner is a personal account under 30 days old with few repos (lure pattern)."""
     login = repo.get("owner_login")
     if not login or repo.get("owner_type") == "Organization":
@@ -68,24 +97,27 @@ def owner_is_new(repo: dict, base: str) -> bool:
         u = http_json(f"https://api.github.com/users/{login}", headers=github_headers())
     except Exception:
         return False  # unknown, do not punish
-    return age_days(u.get("created_at"), base) < 30 and (u.get("public_repos") or 0) <= 3
+    f = f or filters()
+    return age_days(u.get("created_at"), base) < f["new_owner_max_account_age"] and (u.get("public_repos") or 0) <= f["new_owner_max_repos"]
 
 
 def is_suspicious(repo: dict, sigs: List[dict], g7: int, base: Optional[str] = None) -> Optional[str]:
+    f = filters()
     text = " ".join(filter(None, [repo.get("full_name"), repo.get("description")]))
-    if SPAM_RE.search(text):
+    if SPAM_RE.search(text) or any(t.lower() in text.lower() for t in f["extra_spam_terms"] if t):
         return "spam keywords"
     stars = repo.get("stargazers_count") or 0
     forks = repo.get("forks_count") or 0
     social = {s["source"] for s in sigs} & {"hackernews", "reddit"}
-    if stars >= 150 and forks / stars < 0.005 and not social:
+    if stars >= f["ratio_min_stars"] and forks / stars < f["min_fork_ratio"] and not social:
         return "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     filler = [t for t in repo.get("topics") or [] if FILLER_TOPIC_RE.search(t)]
-    if len(filler) >= 2:
+    if len(filler) >= f["filler_topics_min"]:
         return f"filler topics typical of download lures: {', '.join(filler[:3])}"
-    if g7 > 800 and stars and forks / stars < 0.008 and not social and (repo.get("open_issues_count") or 0) == 0:
+    if g7 > f["spike_stars_7d"] and stars and forks / stars < f["spike_fork_ratio"] and not social and (repo.get("open_issues_count") or 0) == 0:
         return "possible fake stars (fast growth, almost no forks or issues, no discussion anywhere)"
-    if base and stars >= 200 and age_days(repo.get("created_at"), base) <= 14 and owner_is_new(repo, base):
+    if (base and stars >= f["new_owner_min_stars"] and age_days(repo.get("created_at"), base) <= f["new_owner_max_repo_age"]
+            and owner_is_new(repo, base, f)):
         return "brand-new owner account with a sudden star spike"
     return None
 

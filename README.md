@@ -49,8 +49,13 @@ GitHub Actions and Cloudflare Pages are free at this scale. Claude usage is capp
 
 Setup steps are in [SETUP.md](SETUP.md).
 
+## Spam filter settings
+
+The fake-star and lure filters in `radar/score.py` ship with public default thresholds. The live site reads its real values from the private `RADAR_FILTERS` repository secret, so the exact limits are not published. Leave the secret unset to use the defaults.
+
 Git Radar is not affiliated with GitHub, Inc.
 
 ## License
 
-MIT
+- **Code:** [MIT](LICENSE).
+- **Written content** (entry summaries and newsletter issues): [CC BY 4.0](CONTENT_LICENSE.md). Reuse it freely, with credit and a link back to Git Radar.

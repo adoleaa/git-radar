@@ -148,7 +148,8 @@ export default async function RepoPage({ params }: P) {
       </section>
 
       <p className="mt-8 rounded-lg border border-line bg-card px-3 py-2 text-xs text-muted">
-        This entry was written by Claude from the project&apos;s README and GitHub data, then checked by a second model and automated checks. Stars and other numbers come straight from the GitHub API.
+        This entry was written by Claude from the project&apos;s README and GitHub data, then checked by a second model and automated checks. Stars and other numbers come straight from the GitHub API. Reuse this text under{" "}
+        <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank" className="underline">CC BY 4.0</a> with a link back to this page.
       </p>
 
       {related.length > 0 && (

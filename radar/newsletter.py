@@ -57,7 +57,7 @@ def render(kind: str, picks: List[dict], day: str) -> dict:
             lines += [f"**Why now:** {e['why_trending']}", ""]
         if e.get("install_command"):
             lines += ["```", e["install_command"], "```", ""]
-    lines += ["---", f"Browse everything at [{cfg['name']}]({cfg['url']}). Summaries are written by Claude and checked against each project's README and GitHub data."]
+    lines += ["---", f"Browse everything at [{cfg['name']}]({cfg['url']}). Summaries are written by Claude and checked against each project's README and GitHub data. Share them freely under CC BY 4.0 with a link back."]
     return {"date": day, "kind": kind, "subject": subject, "body": "\n".join(lines), "ids": [e["id"] for e in picks]}
 
 

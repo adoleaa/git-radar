@@ -84,6 +84,17 @@ def test_lure_repos_are_flagged():
     assert score.is_suspicious(repo(stargazers_count=360, forks_count=0), [{"source": "hackernews"}], 360) is None
 
 
+def test_private_filters_override_public_defaults(monkeypatch):
+    monkeypatch.setenv("RADAR_FILTERS", '{"min_fork_ratio": 0.2, "extra_spam_terms": ["Rocket Engine"], "unknown": 1}')
+    f = score.filters()
+    assert f["min_fork_ratio"] == 0.2 and "unknown" not in f
+    assert score.is_suspicious(repo(), [], 10) == "spam keywords"
+    monkeypatch.setenv("RADAR_FILTERS", '{"extra_spam_terms": []}')
+    assert score.is_suspicious(repo(stargazers_count=500, forks_count=40), [], 10) is None
+    monkeypatch.setenv("RADAR_FILTERS", "not json")
+    assert score.filters()["min_fork_ratio"] == 0.005
+
+
 def test_numbers_must_come_from_data():
     assert factcheck.numbers_supported("Gained 1,234 stars this week", [1234])
     assert not factcheck.numbers_supported("Used by 50,000 companies", [1234])

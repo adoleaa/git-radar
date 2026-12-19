@@ -123,6 +123,7 @@ export function Footer() {
           <li><a href="/feed.xml" className="hover:text-ink">RSS feed</a></li>
           <li><Link href="/status/" className="hover:text-ink">Status</Link></li>
           <li><Link href="/privacy/" className="hover:text-ink">Privacy</Link></li>
+          <li>Entries <a href="https://creativecommons.org/licenses/by/4.0/" className="underline hover:text-ink" rel="license noopener" target="_blank">CC BY 4.0</a>, code MIT</li>
           <li>Not affiliated with GitHub, Inc.</li>
         </ul>
       </div>
