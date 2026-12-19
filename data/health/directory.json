@@ -1,11 +1,12 @@
 {
   "last_run": "2026-12-19",
-  "total": 10,
+  "total": 9,
   "target": 200,
   "remaining_candidates": 588,
   "window_from": "2026-06-19",
   "complete": false,
   "rejected": [
+    "Ebony-Vinyl/dsh-our-free-model",
     "eternity4719/HowToLiveBetter"
   ]
 }

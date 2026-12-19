@@ -1,13 +1,13 @@
 {
   "date": "2026-12-19",
-  "entries_total": 14,
+  "entries_total": 13,
   "published_today": 5,
   "rejected_today": 7,
   "errors_today": 4,
   "stopped": "3 failures in a row, stopping: gemini/gemini-3-flash-preview: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
   "spend_usd_today": 0.0,
   "budget_usd": 3.0,
-  "directory_total": 10,
+  "directory_total": 9,
   "directory_target": 200,
   "directory_complete": false,
   "directory_window_from": "2026-06-19"
