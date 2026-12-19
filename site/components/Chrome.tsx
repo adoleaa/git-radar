@@ -7,9 +7,8 @@ export function Header() {
   return (
     <header className="sticky top-0 z-30 border-b border-line bg-paper/90 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center gap-4 px-4 py-3">
-        <Link href="/" className="flex items-center gap-2 font-semibold tracking-tight">
-          <RadarMark />
-          <span>{site.name}</span>
+        <Link href="/" className="flex shrink-0 items-center" aria-label={`${site.name} home`}>
+          <Logo className="h-8 w-auto" />
         </Link>
         <nav className="ml-2 hidden items-center gap-4 text-sm text-muted md:flex">
           <Link href="/new/" className="hover:text-ink">New</Link>
@@ -29,14 +28,13 @@ export function Header() {
   );
 }
 
-export function RadarMark({ size = 22 }: { size?: number }) {
+/** The wordmark, in whichever version suits the current theme. */
+export function Logo({ className = "h-7 w-auto" }: { className?: string }) {
   return (
-    <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden className="text-accent">
-      <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" strokeWidth="1.6" opacity=".35" />
-      <circle cx="12" cy="12" r="5.5" fill="none" stroke="currentColor" strokeWidth="1.6" opacity=".6" />
-      <path d="M12 12 L19.5 6.5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-      <circle cx="12" cy="12" r="1.8" fill="currentColor" />
-    </svg>
+    <>
+      <img src="/logo-on-light.png" alt={site.name} width={800} height={240} className={`${className} dark:hidden`} />
+      <img src="/logo-on-dark.png" alt="" aria-hidden width={800} height={240} className={`${className} hidden dark:block`} />
+    </>
   );
 }
 
@@ -114,7 +112,7 @@ export function Footer() {
     <footer className="mt-16 border-t border-line">
       <div className="mx-auto grid max-w-6xl gap-6 px-4 py-10 text-sm text-muted md:grid-cols-3">
         <div>
-          <div className="flex items-center gap-2 font-semibold text-ink"><RadarMark size={18} />{site.name}</div>
+          <Logo className="h-6 w-auto" />
           <p className="mt-2 max-w-xs">{site.tagline} Entries are written by AI models, checked against each project&apos;s README and GitHub data, and published automatically.</p>
         </div>
         <ul className="space-y-1">
