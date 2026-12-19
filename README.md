@@ -28,7 +28,8 @@ radar/            the pipeline (standard library Python, no dependencies)
   agents/         editor, fact-checker, multi-provider LLM client (Anthropic, Gemini, Groq, OpenRouter, Ollama, custom) with a daily cost cap
 config/radar.json site name, sources, scoring, models, budget, categories, sponsors
 data/             snapshots, candidates, published entries, newsletter issues, health
-site/             Next.js static site (feed, repo pages, search, RSS, sitemap)
+site/             Next.js static site (feed, repo pages, directory, search, RSS, sitemap)
+site/lib/explore.ts  Outbound links: GitIngest, GitDiagram, star history, OpenSSF Scorecard, package page
 .github/workflows collect, daily, newsletter, deploy, tests
 ```
 
