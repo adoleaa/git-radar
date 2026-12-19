@@ -29,6 +29,7 @@ jobs:
         env:
           BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
           NEWSLETTER_STATUS: ${{ vars.NEWSLETTER_STATUS || 'about_to_send' }}
+          NEWSLETTER_LIVE: ${{ vars.NEWSLETTER_LIVE }}
         run: python -m radar newsletter "${{ inputs.kind || 'auto' }}"
       - name: Save the issue to the archive
         if: always()  # an issue that failed to send is still worth archiving

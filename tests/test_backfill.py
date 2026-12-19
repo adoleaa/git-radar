@@ -143,6 +143,7 @@ def test_directory_entries_stay_out_of_the_daily_newsletter():
 def test_a_failed_send_is_reported_not_raised(monkeypatch):
     from radar.common import HttpError
     monkeypatch.setenv("BUTTONDOWN_API_KEY", "k")
+    monkeypatch.setenv("NEWSLETTER_STATUS", "draft")
 
     def boom(url, **kw):
         raise HttpError(400, url, '{"detail": "subject is required", "code": "invalid"}')
@@ -156,3 +157,33 @@ def test_send_is_skipped_without_a_key(monkeypatch):
     monkeypatch.delenv("BUTTONDOWN_API_KEY", raising=False)
     monkeypatch.setattr(newsletter, "http", lambda *a, **k: pytest.fail("must not call Buttondown without a key"))
     assert newsletter.send({"subject": "s", "body": "b"}) == "not sent: BUTTONDOWN_API_KEY not set"
+
+
+def test_live_sending_needs_the_owners_confirmation(monkeypatch):
+    monkeypatch.setenv("BUTTONDOWN_API_KEY", "k")
+    monkeypatch.delenv("NEWSLETTER_STATUS", raising=False)
+    monkeypatch.delenv("NEWSLETTER_LIVE", raising=False)
+    monkeypatch.setattr(newsletter, "http", lambda *a, **k: pytest.fail("must not email subscribers unconfirmed"))
+    out = newsletter.send({"subject": "s", "body": "b"})
+    assert out.startswith("not sent") and "NEWSLETTER_LIVE" in out and "draft" in out
+
+
+def test_draft_status_needs_no_confirmation_and_no_danger_header(monkeypatch):
+    monkeypatch.setenv("BUTTONDOWN_API_KEY", "k")
+    monkeypatch.setenv("NEWSLETTER_STATUS", "draft")
+    seen = {}
+    monkeypatch.setattr(newsletter, "http", lambda url, **kw: seen.update(kw) or b"{}")
+    assert newsletter.send({"subject": "s", "body": "b"}) == "sent to Buttondown with status draft"
+    assert "X-Buttondown-Live-Dangerously" not in seen["headers"]
+    assert json.loads(seen["body"])["status"] == "draft"
+
+
+def test_confirmed_live_send_carries_the_header(monkeypatch):
+    monkeypatch.setenv("BUTTONDOWN_API_KEY", "k")
+    monkeypatch.delenv("NEWSLETTER_STATUS", raising=False)
+    monkeypatch.setenv("NEWSLETTER_LIVE", "true")
+    seen = {}
+    monkeypatch.setattr(newsletter, "http", lambda url, **kw: seen.update(kw) or b"{}")
+    assert "sent" in newsletter.send({"subject": "s", "body": "b"})
+    assert seen["headers"]["X-Buttondown-Live-Dangerously"] == "true"
+    assert json.loads(seen["body"])["status"] == "about_to_send"

@@ -68,10 +68,20 @@ def send(issue: dict) -> str:
     if not key:
         return "not sent: BUTTONDOWN_API_KEY not set"
     status = os.environ.get("NEWSLETTER_STATUS", "about_to_send")  # use "draft" to review in Buttondown first
+    live = os.environ.get("NEWSLETTER_LIVE", "").strip().lower() in ("1", "true", "yes")
+    headers = {"Authorization": f"Token {key}", "Content-Type": "application/json"}
+    if status != "draft":
+        # Buttondown asks once per API key before it will send real email to real people.
+        # That confirmation is the newsletter owner's to give, so it comes from a repository
+        # variable rather than being baked in here.
+        if not live:
+            return ("not sent: this would email your subscribers immediately. Set the repository variable "
+                    "NEWSLETTER_LIVE to true to confirm, or NEWSLETTER_STATUS to draft to review each issue "
+                    "in Buttondown first")
+        headers["X-Buttondown-Live-Dangerously"] = "true"
     body = json.dumps({"subject": issue["subject"], "body": issue["body"], "status": status}).encode()
     try:
-        http("https://api.buttondown.com/v1/emails", method="POST", body=body,
-             headers={"Authorization": f"Token {key}", "Content-Type": "application/json"})
+        http("https://api.buttondown.com/v1/emails", method="POST", body=body, headers=headers)
     except (HttpError, OSError) as e:
         # Never raise: the issue is already archived, and the reason must reach the log.
         return f"not sent: {e}" + (f" said: {e.body[:400]}" if isinstance(e, HttpError) and e.body else "")
