@@ -138,3 +138,21 @@ def test_directory_entries_stay_out_of_the_daily_newsletter():
     direct = {"id": "c/d", "first_seen": today, "score": 95, "title": "D", "kind": "directory"}
     picks = newsletter.pick_daily([daily, direct], today, sent=[], n=5)
     assert [p["id"] for p in picks] == ["a/b"]
+
+
+def test_a_failed_send_is_reported_not_raised(monkeypatch):
+    from radar.common import HttpError
+    monkeypatch.setenv("BUTTONDOWN_API_KEY", "k")
+
+    def boom(url, **kw):
+        raise HttpError(400, url, '{"detail": "subject is required", "code": "invalid"}')
+
+    monkeypatch.setattr(newsletter, "http", boom)
+    out = newsletter.send({"subject": "s", "body": "b"})
+    assert out.startswith("not sent") and "subject is required" in out
+
+
+def test_send_is_skipped_without_a_key(monkeypatch):
+    monkeypatch.delenv("BUTTONDOWN_API_KEY", raising=False)
+    monkeypatch.setattr(newsletter, "http", lambda *a, **k: pytest.fail("must not call Buttondown without a key"))
+    assert newsletter.send({"subject": "s", "body": "b"}) == "not sent: BUTTONDOWN_API_KEY not set"

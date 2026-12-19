@@ -12,7 +12,7 @@ import os
 import sys
 from typing import List
 
-from radar.common import DATA, config, days_ago, http, log, read_json, today, write_json
+from radar.common import DATA, HttpError, config, days_ago, http, log, read_json, today, write_json
 
 NL = DATA / "newsletter"
 
@@ -69,8 +69,12 @@ def send(issue: dict) -> str:
         return "not sent: BUTTONDOWN_API_KEY not set"
     status = os.environ.get("NEWSLETTER_STATUS", "about_to_send")  # use "draft" to review in Buttondown first
     body = json.dumps({"subject": issue["subject"], "body": issue["body"], "status": status}).encode()
-    http("https://api.buttondown.com/v1/emails", method="POST", body=body,
-         headers={"Authorization": f"Token {key}", "Content-Type": "application/json"})
+    try:
+        http("https://api.buttondown.com/v1/emails", method="POST", body=body,
+             headers={"Authorization": f"Token {key}", "Content-Type": "application/json"})
+    except (HttpError, OSError) as e:
+        # Never raise: the issue is already archived, and the reason must reach the log.
+        return f"not sent: {e}" + (f" said: {e.body[:400]}" if isinstance(e, HttpError) and e.body else "")
     return f"sent to Buttondown with status {status}"
 
 

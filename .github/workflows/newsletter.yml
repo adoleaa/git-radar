@@ -31,6 +31,7 @@ jobs:
           NEWSLETTER_STATUS: ${{ vars.NEWSLETTER_STATUS || 'about_to_send' }}
         run: python -m radar newsletter "${{ inputs.kind || 'auto' }}"
       - name: Save the issue to the archive
+        if: always()  # an issue that failed to send is still worth archiving
         run: |
           git config user.name "git-radar-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

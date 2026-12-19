@@ -70,7 +70,9 @@ def main(argv):
         publish.run()
         health()
     elif cmd == "newsletter":
-        newsletter.run(argv[2] if len(argv) > 2 else "auto")
+        issue = newsletter.run(argv[2] if len(argv) > 2 else "auto")
+        if str(issue.get("result", "")).startswith("not sent"):
+            return 1  # the archive is saved either way; a non-zero exit is how GitHub tells you
     elif cmd == "health":
         health()
     elif cmd == "providers":
