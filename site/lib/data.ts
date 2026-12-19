@@ -161,6 +161,7 @@ export const SOURCE_LABEL: Record<string, string> = {
   hackernews: "Hacker News",
   reddit: "Reddit",
   suggestion: "Reader suggestion",
+  "github-backfill": "Directory scan of the last 6 months",
 };
 
 /** Small card payload for client components (sorting, search, saved). */

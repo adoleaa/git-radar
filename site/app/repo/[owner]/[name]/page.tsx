@@ -6,6 +6,7 @@ import { NewsletterBlock } from "@/components/Chrome";
 import LangBadge from "@/components/LangBadge";
 import RepoCard from "@/components/RepoCard";
 import { SOURCE_LABEL, cardData, categories, entries, entry, slug } from "@/lib/data";
+import { exploreLinks } from "@/lib/explore";
 import { fmt, prettyDate } from "@/lib/format";
 
 type P = { params: Promise<{ owner: string; name: string }> };
@@ -115,8 +116,31 @@ export default async function RepoPage({ params }: P) {
       )}
 
       <section className="mt-8">
+        <h2 className="font-mono text-xs uppercase tracking-wider text-muted">Explore this repo</h2>
+        <p className="mt-1 text-sm text-muted">
+          Ways to size it up without cloning it. Each one opens a third-party service, named below the link.
+        </p>
+        <ul className="mt-3 grid gap-2 sm:grid-cols-2">
+          {exploreLinks(e.id, e.install_command).map((l) => (
+            <li key={l.href}>
+              <a
+                href={l.href}
+                target="_blank"
+                rel="noopener noreferrer nofollow"
+                className="block rounded-lg border border-line bg-card px-3 py-2 transition hover:border-accent"
+              >
+                <span className="text-sm font-semibold">{l.label}</span>
+                <span className="mt-0.5 block text-xs text-muted">{l.note}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="mt-8">
         <h2 className="font-mono text-xs uppercase tracking-wider text-muted">Star history</h2>
         <div className="mt-2 rounded-lg border border-line bg-card p-2"><StarChart points={e.stars_history} /></div>
+        <p className="mt-1 text-xs text-muted">Measured by Git Radar since it first saw this project. For the full history since launch, see the star history link above.</p>
       </section>
 
       <section className="mt-8 grid gap-6 sm:grid-cols-2">

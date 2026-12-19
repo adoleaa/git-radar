@@ -4,6 +4,7 @@ import { fmt, monthLabel } from "@/lib/format";
 import LangBadge from "./LangBadge";
 import Sparkline from "./Sparkline";
 import { CopyButton, SaveButton, ShareButton } from "./Actions";
+import { AI_LINK } from "@/lib/explore";
 
 const SOURCE_SHORT: Record<string, string> = {
   "github-trending": "Trending",
@@ -11,6 +12,7 @@ const SOURCE_SHORT: Record<string, string> = {
   hackernews: "HN",
   reddit: "Reddit",
   suggestion: "Suggested",
+  "github-backfill": "Directory",
 };
 
 export default function RepoCard({ e }: { e: CardData }) {
@@ -47,6 +49,15 @@ export default function RepoCard({ e }: { e: CardData }) {
               View repo
             </a>
             {e.install_command && <CopyButton text={e.install_command} />}
+            <a
+              className="inline-flex items-center rounded-md border border-line px-2 py-1 text-xs font-medium text-muted hover:border-accent hover:text-ink"
+              href={AI_LINK(e.id)}
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Open the whole repo as prompt-ready text on gitingest.com"
+            >
+              For AI
+            </a>
             <ShareButton path={href} title={e.title} />
             <SaveButton id={e.id} />
           </span>

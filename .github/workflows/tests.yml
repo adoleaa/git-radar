@@ -20,3 +20,9 @@ jobs:
           python-version: "3.12"
       - run: pip install pytest
       - run: python -m pytest -q
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Site unit tests
+        working-directory: site
+        run: node --experimental-strip-types --test "lib/*.test.ts"
