@@ -48,7 +48,10 @@ def render(kind: str, picks: List[dict], day: str) -> dict:
     else:
         lead = picks[0]["title"] if picks else ""
         subject = f"The Daily 5: {lead} and {len(picks) - 1} more" if picks else "The Daily 5"
-        intro = f"Five open-source projects developers started paying attention to this week. {pretty}."
+        n = len(picks)
+        word = {1: "One", 2: "Two", 3: "Three", 4: "Four", 5: "Five"}.get(n, str(n))
+        noun = "project" if n == 1 else "projects"
+        intro = f"{word} open-source {noun} developers started paying attention to this week. {pretty}."
     lines = [intro, ""]
     for i, e in enumerate(picks, 1):
         page = f"{cfg['url']}/repo/{e['owner']}/{e['name']}"

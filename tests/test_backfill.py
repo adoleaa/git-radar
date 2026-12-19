@@ -187,3 +187,13 @@ def test_confirmed_live_send_carries_the_header(monkeypatch):
     assert "sent" in newsletter.send({"subject": "s", "body": "b"})
     assert seen["headers"]["X-Buttondown-Live-Dangerously"] == "true"
     assert json.loads(seen["body"])["status"] == "about_to_send"
+
+
+def test_intro_counts_the_actual_picks(monkeypatch):
+    picks = [{"title": f"P{i}", "id": f"a/p{i}", "owner": "a", "name": f"p{i}", "summary": "s",
+              "stars": 10, "stars_7d": 1, "language": "Python", "why_trending": "", "install_command": ""}
+             for i in range(4)]
+    issue = newsletter.render("daily", picks, "2026-12-19")
+    assert issue["body"].startswith("Four open-source projects")
+    assert "and 3 more" in issue["subject"]
+    assert newsletter.render("daily", picks[:1], "2026-12-19")["body"].startswith("One open-source project ")
