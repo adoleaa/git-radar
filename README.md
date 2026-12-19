@@ -1,6 +1,11 @@
-# Git Radar
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://git-radar.com/logo-on-dark.png">
+  <img alt="Git Radar" src="https://git-radar.com/logo-on-light.png" width="340">
+</picture>
 
 **The open-source projects the world is starting to use, scanned every day.**
+
+[git-radar.com](https://git-radar.com)
 
 Git Radar is a self-running website and newsletter. Every few hours it scans GitHub and developer communities for open-source projects that are taking off, has an AI model (Claude, Gemini, Llama and others, configurable) write a short, checked entry for each one, and publishes them to the site and to a daily email. Nobody picks entries by hand.
 
