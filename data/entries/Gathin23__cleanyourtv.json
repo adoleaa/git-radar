@@ -1,0 +1,67 @@
+{
+  "id": "Gathin23/cleanyourtv",
+  "url": "https://github.com/Gathin23/cleanyourtv",
+  "owner": "Gathin23",
+  "name": "cleanyourtv",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/94786511?v=4",
+  "title": "CleanYourTV",
+  "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
+  "summary": "Debloat Android and Google TVs over Wi-Fi and replace the ad-filled home screen with a clean launcher.",
+  "why_trending": "It set out to remove preloaded junk and ads from smart TVs without rooting, and gained a massive following since launch for its lightweight alternative home screen.",
+  "highlights": [
+    "Removes manufacturer telemetry and ads over Wi-Fi",
+    "Replaces default interface with an Apple TV-style home",
+    "Preserves original software with a one-line restore script"
+  ],
+  "category": "other",
+  "tags": [
+    "android-tv",
+    "google-tv",
+    "debloat",
+    "privacy",
+    "launcher"
+  ],
+  "language": "Python",
+  "license": "NOASSERTION",
+  "topics": [
+    "adb",
+    "adblock",
+    "android-tv",
+    "android-tv-launcher",
+    "apple-tv",
+    "bloatware-removal",
+    "claude-code",
+    "debloat",
+    "fire-tv",
+    "google-tv",
+    "launcher",
+    "privacy",
+    "smart-tv",
+    "sony-bravia",
+    "tcl",
+    "vibe-coding",
+    "xiaomi"
+  ],
+  "homepage": "https://cleanyour.tv",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 65492,
+  "stars_7d": 0,
+  "forks": 8727,
+  "created_at": "2026-10-17T08:12:35Z",
+  "pushed_at": "2026-12-17T04:47:53Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 32.0,
+  "first_seen": "2026-12-19",
+  "last_updated": "2026-12-19",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "Niko1221/Strata",
+  "url": "https://github.com/Niko1221/Strata",
+  "owner": "Niko1221",
+  "name": "Strata",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/86886444?v=4",
+  "title": "Strata",
+  "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+  "summary": "An open-source inference engine and desktop app to run large AI models locally on consumer Windows, Linux, and Mac hardware.",
+  "why_trending": "Strata gained significant attention following its launch by providing a straightforward way to run large language models locally across various consumer graphics cards and system architectures.",
+  "highlights": [
+    "Supports Intel, AMD, Nvidia, and Apple hardware",
+    "Available as a desktop application and terminal interface",
+    "Includes tailored memory packs for popular models"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "ai",
+    "llm",
+    "inference",
+    "local",
+    "c-plus-plus"
+  ],
+  "language": "C++",
+  "license": "MIT",
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [
+    "ollama/ollama",
+    "ggml-org/llama.cpp",
+    "lm-sys/FastChat"
+  ],
+  "stars": 66302,
+  "stars_7d": 0,
+  "forks": 7384,
+  "created_at": "2026-09-24T16:40:20Z",
+  "pushed_at": "2026-12-19T12:55:29Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-19",
+  "last_updated": "2026-12-19",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 66292
+    }
+  ],
+  "kind": "directory",
+  "launch_month": "2026-09",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

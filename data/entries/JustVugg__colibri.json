@@ -1,0 +1,54 @@
+{
+  "id": "JustVugg/colibri",
+  "url": "https://github.com/JustVugg/colibri",
+  "owner": "JustVugg",
+  "name": "colibri",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/13022503?v=4",
+  "title": "Colibri",
+  "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
+  "summary": "A hierarchical inference engine for running frontier mixture-of-experts models on consumer hardware using CPU, CUDA, and Vulkan.",
+  "why_trending": "It gained popularity by enabling developers to run large-scale MoE models locally by streaming inactive experts from NVMe storage and keeping hot experts in RAM and GPU memory.",
+  "highlights": [
+    "Runs large mixture-of-experts models using standard CPU, RAM, and consumer GPUs",
+    "Supports CUDA, Vulkan, and CPU backends with GGUF file compatibility",
+    "Streams cold experts from disk dynamically based on token demand"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "llm",
+    "inference",
+    "moe",
+    "cuda",
+    "vulkan",
+    "c"
+  ],
+  "language": "C",
+  "license": "Apache-2.0",
+  "topics": [],
+  "homepage": "https://justvugg.github.io/colibri",
+  "install_command": "",
+  "alternatives": [
+    "ggml-org/llama.cpp",
+    "vllm-project/vllm",
+    "ollama/ollama"
+  ],
+  "stars": 57202,
+  "stars_7d": 0,
+  "forks": 6910,
+  "created_at": "2026-07-01T12:27:49Z",
+  "pushed_at": "2026-12-19T01:00:01Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 31.0,
+  "first_seen": "2026-12-19",
+  "last_updated": "2026-12-19",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-07",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

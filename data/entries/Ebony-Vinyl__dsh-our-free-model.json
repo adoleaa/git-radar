@@ -1,0 +1,70 @@
+{
+  "id": "Ebony-Vinyl/dsh-our-free-model",
+  "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+  "owner": "Ebony-Vinyl",
+  "name": "dsh-our-free-model",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/245557608?v=4",
+  "title": "Our Free Model",
+  "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
+  "summary": "A local AI gateway and agent client that manages multiple model accounts, routes requests, and provides access to free AI models.",
+  "why_trending": "The project gained its following by providing a local gateway to route and manage multiple model providers, open-source models, and login sessions without requiring individual API keys.",
+  "highlights": [
+    "Supports multiple account channels and local model routing",
+    "Provides token heatmaps, usage curves, and request reporting",
+    "Compatible with OpenAI, Anthropic, and other protocols"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-gateway",
+    "llm",
+    "local-ai",
+    "desktop-app",
+    "ai-agents"
+  ],
+  "language": "JavaScript",
+  "license": "NOASSERTION",
+  "topics": [
+    "ai-agents",
+    "ai-gateway",
+    "deepseek",
+    "deepseek-harness",
+    "desktop-app",
+    "dsh",
+    "dsh-plugin",
+    "extension-marketplace",
+    "llm",
+    "llm-gateway",
+    "local-ai",
+    "local-studio",
+    "macos",
+    "model-provider",
+    "model-router",
+    "openai-compatible",
+    "self-hosted",
+    "self-update",
+    "trae",
+    "windows-desktop"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 99932,
+  "stars_7d": 0,
+  "forks": 2903,
+  "created_at": "2026-09-24T16:17:19Z",
+  "pushed_at": "2026-12-19T16:56:10Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 32.0,
+  "first_seen": "2026-12-19",
+  "last_updated": "2026-12-19",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-09",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

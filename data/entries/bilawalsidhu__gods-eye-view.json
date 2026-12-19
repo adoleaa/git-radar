@@ -1,0 +1,63 @@
+{
+  "id": "bilawalsidhu/gods-eye-view",
+  "url": "https://github.com/bilawalsidhu/gods-eye-view",
+  "owner": "bilawalsidhu",
+  "name": "gods-eye-view",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/106619546?v=4",
+  "title": "God's Eye View",
+  "description": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
+  "summary": "An open source browser-based spatial intelligence simulator that displays real-time public data on a 3D globe.",
+  "why_trending": "It gained widespread attention for integrating flights, ship beacons, satellite tracking, and weather layers into a photorealistic 3D interface.",
+  "highlights": [
+    "Track live flights, vessels, satellites, and transit feeds",
+    "View historical weather, cloud imagery, and storm tracks",
+    "Query geospatial data using natural language voice inputs"
+  ],
+  "category": "web-frontend",
+  "tags": [
+    "3d-globe",
+    "cesium",
+    "geospatial",
+    "osint",
+    "satellite-tracking",
+    "webgl"
+  ],
+  "language": "JavaScript",
+  "license": "NOASSERTION",
+  "topics": [
+    "3d-globe",
+    "cesium",
+    "flight-tracking",
+    "geospatial",
+    "geospatial-intelligence",
+    "gis",
+    "osint",
+    "photogrammetry",
+    "satellite-tracking",
+    "spatial-intelligence",
+    "webgl",
+    "worldview"
+  ],
+  "homepage": "https://godseyeview.ai/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 69742,
+  "stars_7d": 0,
+  "forks": 13907,
+  "created_at": "2026-06-22T23:37:22Z",
+  "pushed_at": "2026-12-19T18:05:26Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 26.0,
+  "first_seen": "2026-12-19",
+  "last_updated": "2026-12-19",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-06",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

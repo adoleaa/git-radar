@@ -2,26 +2,51 @@
   "date": "2026-12-19",
   "added": [
     {
-      "id": "deepseek-ai/deepseek-harness",
-      "stars": 297556
-    }
-  ],
-  "rejected": [],
-  "errors": [
-    {
       "id": "Ebony-Vinyl/dsh-our-free-model",
-      "error": "gemini/gemini-3-flash-preview: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+      "stars": 99932
     },
     {
       "id": "storytold/photocraft",
-      "error": "gemini/gemini-3-flash-preview: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+      "stars": 85193
     },
     {
-      "id": "eternity4719/HowToLiveBetter",
-      "error": "gemini/gemini-3-flash-preview: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+      "id": "bilawalsidhu/gods-eye-view",
+      "stars": 69742
+    },
+    {
+      "id": "Niko1221/Strata",
+      "stars": 66302
+    },
+    {
+      "id": "Gathin23/cleanyourtv",
+      "stars": 65492
+    },
+    {
+      "id": "ccch1mneyyy/dsh-Go",
+      "stars": 65366
+    },
+    {
+      "id": "boykopovar/AnyPS5",
+      "stars": 63975
+    },
+    {
+      "id": "JustVugg/colibri",
+      "stars": 57202
+    },
+    {
+      "id": "storytold/craft-anything",
+      "stars": 54122
     }
   ],
-  "stopped": "3 failures in a row, stopping: gemini/gemini-3-flash-preview: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
-  "directory_total": 1,
-  "remaining": 599
+  "rejected": [
+    {
+      "id": "eternity4719/HowToLiveBetter",
+      "by": "checks",
+      "reason": "text states a number that the data does not support"
+    }
+  ],
+  "errors": [],
+  "stopped": null,
+  "directory_total": 10,
+  "remaining": 598
 }

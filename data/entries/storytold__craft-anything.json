@@ -1,0 +1,48 @@
+{
+  "id": "storytold/craft-anything",
+  "url": "https://github.com/storytold/craft-anything",
+  "owner": "storytold",
+  "name": "craft-anything",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/76897702?v=4",
+  "title": "Craft Anything",
+  "description": "Craft Anything: understand how any software works, and craft your own.",
+  "summary": "An open-source engine in Rust to inspect any website, app, or game, and have an AI coding agent build a clean-room version.",
+  "why_trending": "It set out to provide an automated pipeline for studying existing software and recreating it, gaining significant attention for its comprehensive inspection tools and agent-driven workflow.",
+  "highlights": [
+    "Inspect websites, desktop apps, mobile apps, and games with real tooling",
+    "Coding agent builds new projects based on target analysis",
+    "Compares builds against originals and refines them automatically"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "rust",
+    "ai-agents",
+    "reverse-engineering",
+    "coding-assistant"
+  ],
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 54122,
+  "stars_7d": 0,
+  "forks": 10642,
+  "created_at": "2026-10-31T14:50:00Z",
+  "pushed_at": "2026-12-19T08:32:01Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-19",
+  "last_updated": "2026-12-19",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

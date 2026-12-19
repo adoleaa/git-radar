@@ -1,0 +1,62 @@
+{
+  "id": "ccch1mneyyy/dsh-Go",
+  "url": "https://github.com/ccch1mneyyy/dsh-Go",
+  "owner": "ccch1mneyyy",
+  "name": "dsh-Go",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/268149062?v=4",
+  "title": "dsh-Go",
+  "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+  "summary": "A community client for DeepSeek Harness and other coding agents, designed for Android, iOS, HarmonyOS, and Windows.",
+  "why_trending": "It set out to provide a unified mobile and desktop client for DeepSeek Harness and other coding agents, gaining attention for its cross-device agent hive and companion room features.",
+  "highlights": [
+    "Chat with DeepSeek Harness and other coding agents in a unified interface",
+    "Connect agents across phones, PCs, and servers onto a shared honeycomb map",
+    "Includes a Live2D companion room and customizable themes"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agent",
+    "deepseek",
+    "flutter",
+    "coding-agent",
+    "android",
+    "ios"
+  ],
+  "language": "Dart",
+  "license": "AGPL-3.0",
+  "topics": [
+    "ai-agent",
+    "android",
+    "android-app",
+    "coding-agent",
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-tui",
+    "flutter",
+    "llm"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 65366,
+  "stars_7d": 0,
+  "forks": 2501,
+  "created_at": "2026-10-25T08:09:52Z",
+  "pushed_at": "2026-12-19T17:51:12Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-19",
+  "last_updated": "2026-12-19",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}
