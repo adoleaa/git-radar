@@ -58,11 +58,13 @@ def run() -> dict:
 
     cands: List[dict] = (read_json(DATA / "candidates" / "latest.json", {}) or {}).get("candidates", [])
     limit = cfg["agents"]["max_new_entries_per_day"]
+    streak = 0
     for c in cands:
         if len(report["published"]) >= limit:
             break
         try:
             d = editor.draft(c)
+            streak = 0
             if d.get("decision") != "publish":
                 report["rejected"].append({"id": c["id"], "by": "editor", "reason": d.get("reject_reason", "no reason given")})
                 continue
@@ -81,9 +83,14 @@ def run() -> dict:
             report["published"].append({"id": c["id"], "score": c["score"]})
             log(f"published {c['id']}")
         except llm.LLMUnavailable as e:
-            report["stopped"] = str(e)[:400]
-            log(report["stopped"])
-            break
+            # One bad answer must not end the day, but repeated failures mean the providers are down or out of quota.
+            report["errors"].append({"id": c["id"], "error": str(e)[:300]})
+            log(f"no provider could answer for {c['id']}: {str(e)[:200]}")
+            streak += 1
+            if streak >= 3:
+                report["stopped"] = f"3 failures in a row, stopping: {str(e)[:300]}"
+                break
+            continue
         except llm.BudgetExceeded as e:
             report["stopped"] = str(e)
             log(str(e))

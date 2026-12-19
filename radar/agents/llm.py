@@ -37,7 +37,11 @@ class LLMUnavailable(Exception):
 
 
 class BadOutput(Exception):
-    pass
+    """The model answered but not usefully. May carry token usage so the spend is still counted."""
+
+    def __init__(self, msg: str, usage: Optional[dict] = None):
+        super().__init__(msg)
+        self.usage = usage or {}
 
 
 # ---------------------------------------------------------------- spend
@@ -209,9 +213,12 @@ def _openai(p: dict, model: str, system: str, user: str, tool: dict, max_tokens:
     payload: Dict[str, Any] = {
         "model": model,
         "messages": [{"role": "system", "content": system}, {"role": "user", "content": user + _json_instructions(tool)}],
-        "max_tokens": max_tokens,
+        # Reasoning models spend part of this budget on hidden thinking, so allow a floor.
+        "max_tokens": max(max_tokens, p.get("min_max_tokens", 0)),
         "temperature": 0.2,
     }
+    if p.get("reasoning_effort"):
+        payload["reasoning_effort"] = p["reasoning_effort"]
     if not p.get("no_response_format"):
         payload["response_format"] = {"type": "json_object"}
     headers = {"content-type": "application/json", **p.get("extra_headers", {})}
@@ -220,11 +227,18 @@ def _openai(p: dict, model: str, system: str, user: str, tool: dict, max_tokens:
     resp = json.loads(http(_base_url(p) + "/chat/completions", method="POST", body=json.dumps(payload).encode(),
                            timeout=180, headers=headers))
     try:
-        text = resp["choices"][0]["message"]["content"]
+        choice = resp["choices"][0]
+        text = choice["message"]["content"]
     except (KeyError, IndexError, TypeError):
         raise BadOutput("response had no message content")
     u = resp.get("usage", {})
-    return parse_json(text), {"input_tokens": u.get("prompt_tokens", 0), "output_tokens": u.get("completion_tokens", 0)}
+    usage = {"input_tokens": u.get("prompt_tokens", 0), "output_tokens": u.get("completion_tokens", 0)}
+    if choice.get("finish_reason") == "length":
+        raise BadOutput("answer was cut off (raise min_max_tokens or lower reasoning_effort)", usage)
+    try:
+        return parse_json(text), usage
+    except ValueError as e:
+        raise BadOutput(f"not valid JSON: {str(e)[:80]}", usage)
 
 
 def _ollama(p: dict, model: str, system: str, user: str, tool: dict, max_tokens: int) -> Tuple[dict, dict]:
@@ -239,7 +253,11 @@ def _ollama(p: dict, model: str, system: str, user: str, tool: dict, max_tokens:
     resp = json.loads(http(base + "/api/chat", method="POST", body=json.dumps(payload).encode(), timeout=600,
                            headers={"content-type": "application/json"}))
     text = (resp.get("message") or {}).get("content", "")
-    return parse_json(text), {"input_tokens": resp.get("prompt_eval_count", 0), "output_tokens": resp.get("eval_count", 0)}
+    usage = {"input_tokens": resp.get("prompt_eval_count", 0), "output_tokens": resp.get("eval_count", 0)}
+    try:
+        return parse_json(text), usage
+    except ValueError as e:
+        raise BadOutput(f"not valid JSON: {str(e)[:80]}", usage)
 
 
 ADAPTERS = {"anthropic": _anthropic, "openai": _openai, "ollama": _ollama}
@@ -271,9 +289,16 @@ def _try(entry: dict, system: str, user: str, tool: dict, max_tokens: int) -> di
     msg = user
     for attempt in (0, 1):
         _throttle(name, p)
-        out, usage = adapter(p, model, system, msg, tool, max_tokens)
-        _record(name, model, usage, paid)
-        errs = validate(out, tool["input_schema"]) if isinstance(out, dict) else ["output is not a JSON object"]
+        try:
+            out, usage = adapter(p, model, system, msg, tool, max_tokens)
+            errs = validate(out, tool["input_schema"]) if isinstance(out, dict) else ["output is not a JSON object"]
+        except BadOutput as e:
+            _record(name, model, e.usage, paid)
+            out, errs = None, [str(e)]
+            if attempt == 1:
+                raise
+        else:
+            _record(name, model, usage, paid)
         if not errs:
             return out
         log(f"{name}/{model}: invalid output ({'; '.join(errs[:3])})")

@@ -169,3 +169,37 @@ def test_checker_avoids_the_editor_model(monkeypatch):
     monkeypatch.setattr(llm, "http", lambda url, **kw: chat('{"verdict": "pass", "problems": []}'))
     llm.call_tool("checker", "s", "u", TOOL, avoid="gemini/gemini-3-flash-preview")
     assert llm.last_used["checker"].startswith("gemini/")
+
+
+def test_truncated_answer_is_retried_then_succeeds(monkeypatch):
+    monkeypatch.setenv("GEMINI_API_KEY", "k")
+    n = {"i": 0}
+
+    def fake_http(url, **kw):
+        n["i"] += 1
+        if n["i"] == 1:
+            return json.dumps({"choices": [{"message": {"content": '{"verdict": "pa'}, "finish_reason": "length"}], "usage": {"prompt_tokens": 5, "completion_tokens": 4096}}).encode()
+        return chat('{"verdict": "pass", "problems": []}')
+
+    monkeypatch.setattr(llm, "http", fake_http)
+    assert llm.call_tool("checker", "s", "u", TOOL)["verdict"] == "pass" and n["i"] == 2
+
+
+def test_unparseable_json_is_retried_and_then_falls_back(monkeypatch):
+    monkeypatch.setenv("GEMINI_API_KEY", "k")
+    monkeypatch.setenv("GROQ_API_KEY", "k")
+
+    def fake_http(url, **kw):
+        return chat("sorry, I cannot do that") if "generativelanguage" in url else chat('{"verdict": "pass", "problems": []}')
+
+    monkeypatch.setattr(llm, "http", fake_http)
+    assert llm.call_tool("checker", "s", "u", TOOL)["verdict"] == "pass"
+    assert llm.last_used["checker"].startswith("groq/")
+
+
+def test_reasoning_effort_and_token_floor_are_sent(monkeypatch):
+    monkeypatch.setenv("GEMINI_API_KEY", "k")
+    seen = {}
+    monkeypatch.setattr(llm, "http", lambda url, **kw: (seen.update(body=json.loads(kw["body"])), chat('{"verdict": "pass", "problems": []}'))[1])
+    llm.call_tool("checker", "s", "u", TOOL, max_tokens=500)
+    assert seen["body"]["reasoning_effort"] == "low" and seen["body"]["max_tokens"] >= 4096
