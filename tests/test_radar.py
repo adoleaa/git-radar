@@ -153,6 +153,7 @@ def test_publish_writes_entry_with_api_numbers(data_dir):
     e = json.loads((data_dir / "entries" / "acme__rocket.json").read_text())
     assert e["stars"] == 500 and e["stars_7d"] == 420  # from the API, not the model
     assert e["install_command"] == "pip install rocket"
+    assert set(e["written_by"]) == {"editor", "checker"} and "/" in e["written_by"]["editor"]
     assert json.loads((data_dir / "days" / "2026-12-19.json").read_text()) == ["acme/rocket"]
 
 
@@ -169,7 +170,8 @@ def test_editor_rejection_is_logged(data_dir):
 
 
 def test_no_api_key_means_no_writes(data_dir, monkeypatch):
-    monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
+    for k in ("ANTHROPIC_API_KEY", "GEMINI_API_KEY", "GROQ_API_KEY", "OPENROUTER_API_KEY", "OLLAMA_BASE_URL"):
+        monkeypatch.delenv(k, raising=False)
     llm.set_fake(None)
     rep = publish.run()
     assert rep["stopped"] and rep["published"] == []

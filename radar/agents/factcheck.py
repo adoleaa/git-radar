@@ -6,6 +6,7 @@ import re
 import urllib.parse
 from typing import List, Optional, Tuple
 
+from radar.agents import llm
 from radar.agents.llm import call_tool
 from radar.common import config, github_headers, http_json
 
@@ -125,5 +126,5 @@ category: {d['category']}
 <UNTRUSTED_README>
 {d.get('_readme') or '(no README)'}
 </UNTRUSTED_README>"""
-    v = call_tool(cfg["agents"]["checker_model"], SYSTEM, user, CHECK_TOOL, max_tokens=500)
+    v = call_tool("checker", SYSTEM, user, CHECK_TOOL, max_tokens=500, avoid=llm.last_used.get("editor"))
     return v.get("verdict") == "pass", v.get("problems", [])

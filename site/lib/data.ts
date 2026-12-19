@@ -33,6 +33,7 @@ export type Entry = {
   score: number;
   first_seen: string;
   last_updated: string;
+  written_by?: { editor: string; checker: string };
   stars_history: { date: string; stars: number }[];
 };
 

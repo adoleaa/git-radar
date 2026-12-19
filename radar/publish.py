@@ -51,7 +51,7 @@ def run() -> dict:
     day = today()
     report = {"date": day, "published": [], "rejected": [], "errors": [], "stopped": None}
     if not llm.available():
-        report["stopped"] = "ANTHROPIC_API_KEY not set; nothing written today"
+        report["stopped"] = llm.missing_message()
         log(report["stopped"])
         write_json(DATA / "health" / "latest-publish.json", report)
         return report
@@ -75,9 +75,15 @@ def run() -> dict:
             if not ok:
                 report["rejected"].append({"id": c["id"], "by": "fact-checker", "reason": "; ".join(problems)[:400]})
                 continue
-            write_json(entry_path(c["id"]), build_entry(c, d, day))
+            entry = build_entry(c, d, day)
+            entry["written_by"] = {"editor": llm.last_used.get("editor", ""), "checker": llm.last_used.get("checker", "")}
+            write_json(entry_path(c["id"]), entry)
             report["published"].append({"id": c["id"], "score": c["score"]})
             log(f"published {c['id']}")
+        except llm.LLMUnavailable as e:
+            report["stopped"] = str(e)[:400]
+            log(report["stopped"])
+            break
         except llm.BudgetExceeded as e:
             report["stopped"] = str(e)
             log(str(e))

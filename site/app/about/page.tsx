@@ -5,8 +5,8 @@ export const metadata = { title: "How it works" };
 const steps = [
   ["Collect, every 6 hours", "Git Radar reads GitHub Trending in several languages, searches GitHub for young repositories gaining stars fast, and picks up GitHub links that are being discussed on Hacker News and Reddit. It records every project's star count each day."],
   ["Score, no AI involved", "Projects are ranked by star growth relative to their size, how many places they are being talked about, recent activity and how new they are. Repositories that look like fake-star or download-lure schemes are filtered out before anything else happens."],
-  ["Write, with Claude", "For the top candidates, a Claude editor reads the README and writes a short original summary, why it is trending, a category and tags. It rejects spam, scams, malware and placeholder projects. READMEs are treated as untrusted text, so instructions hidden in them are ignored."],
-  ["Check, twice", "Automated checks make sure every number comes from the GitHub API, that install commands appear in the README, and that suggested alternatives really exist. Then a second, independent Claude model compares the entry with the README and rejects anything it cannot confirm."],
+  ["Write, with AI", "For the top candidates, an AI editor (Claude or an open or free model, named on every entry) reads the README and writes a short original summary, why it is trending, a category and tags. It rejects spam, scams, malware and placeholder projects. READMEs are treated as untrusted text, so instructions hidden in them are ignored."],
+  ["Check, twice", "Automated checks make sure every number comes from the GitHub API, that install commands appear in the README, and that suggested alternatives really exist. Then a second, independent model compares the entry with the README and rejects anything it cannot confirm."],
   ["Publish", "Entries that pass go live on this site and in the RSS feed straight away. The newsletter is built from the same entries every morning, so the site and the emails always match."],
 ];
 

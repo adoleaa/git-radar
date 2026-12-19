@@ -89,7 +89,7 @@ Allowed categories (pick exactly one slug): {cats}
 {readme or '(no README)'}
 </UNTRUSTED_README>
 
-Write the entry with the write_entry tool."""
-    out = call_tool(cfg["agents"]["editor_model"], SYSTEM, user, EDIT_TOOL)
+Write the entry with the write_entry tool (a JSON object matching its schema)."""
+    out = call_tool("editor", SYSTEM, user, EDIT_TOOL)
     out["_readme"] = readme or ""
     return out

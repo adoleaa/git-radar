@@ -8,17 +8,61 @@
     "newsletter_signup_url": "https://buttondown.com/api/emails/embed-subscribe/git-radar",
     "suggest_repo_url": "https://github.com/adoleaa/git-radar/issues/new?template=suggest-repo.yml",
     "sponsors": [
-      {"name": "Your logo here", "blurb": "Reach developers who track what is next in open source.", "url": "/sponsor", "house": true}
+      {
+        "name": "Your logo here",
+        "blurb": "Reach developers who track what is next in open source.",
+        "url": "/sponsor",
+        "house": true
+      }
     ]
   },
   "collect": {
-    "trending_languages": ["", "python", "typescript", "rust", "go", "javascript", "c++", "java", "jupyter-notebook"],
-    "trending_periods": ["daily", "weekly"],
+    "trending_languages": [
+      "",
+      "python",
+      "typescript",
+      "rust",
+      "go",
+      "javascript",
+      "c++",
+      "java",
+      "jupyter-notebook"
+    ],
+    "trending_periods": [
+      "daily",
+      "weekly"
+    ],
     "search_created_within_days": 30,
     "search_min_stars": 80,
-    "search_topics": ["llm", "ai-agents", "mcp", "rag", "machine-learning", "deep-learning", "self-hosted", "developer-tools", "cli", "database", "security", "robotics", "time-series", "computer-vision", "local-llm"],
+    "search_topics": [
+      "llm",
+      "ai-agents",
+      "mcp",
+      "rag",
+      "machine-learning",
+      "deep-learning",
+      "self-hosted",
+      "developer-tools",
+      "cli",
+      "database",
+      "security",
+      "robotics",
+      "time-series",
+      "computer-vision",
+      "local-llm"
+    ],
     "hackernews_min_points": 40,
-    "reddit_subreddits": ["opensource", "selfhosted", "programming", "MachineLearning", "LocalLLaMA", "rust", "Python", "golang", "webdev"],
+    "reddit_subreddits": [
+      "opensource",
+      "selfhosted",
+      "programming",
+      "MachineLearning",
+      "LocalLLaMA",
+      "rust",
+      "Python",
+      "golang",
+      "webdev"
+    ],
     "reddit_min_score": 50
   },
   "score": {
@@ -27,36 +71,216 @@
     "max_age_days_for_new": 90
   },
   "agents": {
-    "editor_model": "claude-sonnet-5-5",
-    "checker_model": "claude-haiku-5-5",
     "max_new_entries_per_day": 25,
     "max_daily_usd": 3.0,
     "readme_chars": 7000,
     "price_per_mtok": {
-      "claude-sonnet-5-5": {"input": 3.0, "output": 15.0},
-      "claude-haiku-5-5": {"input": 1.0, "output": 5.0}
+      "claude-sonnet-5-5": {
+        "input": 3.0,
+        "output": 15.0
+      },
+      "claude-haiku-5-5": {
+        "input": 1.0,
+        "output": 5.0
+      }
+    },
+    "providers": {
+      "anthropic": {
+        "type": "anthropic",
+        "key_env": "ANTHROPIC_API_KEY",
+        "label": "Anthropic (paid)"
+      },
+      "gemini": {
+        "type": "openai",
+        "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+        "key_env": "GEMINI_API_KEY",
+        "free": true,
+        "rpm": 8,
+        "label": "Google Gemini (free tier)"
+      },
+      "groq": {
+        "type": "openai",
+        "base_url": "https://api.groq.com/openai/v1",
+        "key_env": "GROQ_API_KEY",
+        "free": true,
+        "rpm": 20,
+        "label": "Groq (free tier)"
+      },
+      "openrouter": {
+        "type": "openai",
+        "base_url": "https://openrouter.ai/api/v1",
+        "key_env": "OPENROUTER_API_KEY",
+        "free": true,
+        "rpm": 10,
+        "label": "OpenRouter (free models)"
+      },
+      "github-models": {
+        "type": "openai",
+        "base_url": "https://models.github.ai/inference",
+        "key_env": "GITHUB_MODELS_TOKEN",
+        "free": true,
+        "rpm": 10,
+        "label": "GitHub Models (free tier)"
+      },
+      "ollama": {
+        "type": "ollama",
+        "base_url_env": "OLLAMA_BASE_URL",
+        "free": true,
+        "num_ctx": 8192,
+        "label": "Ollama (local or self-hosted)"
+      },
+      "custom": {
+        "type": "openai",
+        "base_url_env": "CUSTOM_LLM_BASE_URL",
+        "key_env": "CUSTOM_LLM_API_KEY",
+        "free": true,
+        "label": "Custom OpenAI-compatible endpoint"
+      }
+    },
+    "editor": {
+      "chain": [
+        {
+          "provider": "ollama",
+          "model": "qwen3:14b"
+        },
+        {
+          "provider": "gemini",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b"
+        },
+        {
+          "provider": "openrouter",
+          "model": "openai/gpt-oss-120b:free"
+        },
+        {
+          "provider": "anthropic",
+          "model": "claude-sonnet-5-5"
+        }
+      ]
+    },
+    "checker": {
+      "chain": [
+        {
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5"
+        },
+        {
+          "provider": "gemini",
+          "model": "gemini-3-flash-preview"
+        },
+        {
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b"
+        },
+        {
+          "provider": "ollama",
+          "model": "qwen3:14b"
+        }
+      ]
     }
   },
   "categories": [
-    {"slug": "ai-agents", "name": "AI Agents", "blurb": "Agents, agent frameworks and the tools they use."},
-    {"slug": "llm-infra", "name": "LLM Infrastructure", "blurb": "Serving, fine-tuning, inference engines and model tooling."},
-    {"slug": "ai-apps", "name": "AI Apps", "blurb": "End-user apps built on models: chat, voice, image, video."},
-    {"slug": "ml-data", "name": "ML & Data", "blurb": "Machine learning libraries, data pipelines, notebooks and analytics."},
-    {"slug": "dev-tools", "name": "Developer Tools", "blurb": "Editors, CLIs, build tools, testing and debugging."},
-    {"slug": "web-frontend", "name": "Web & Frontend", "blurb": "Frameworks, UI kits and everything that runs in the browser."},
-    {"slug": "backend-databases", "name": "Backend & Databases", "blurb": "Servers, APIs, databases, queues and storage."},
-    {"slug": "self-hosted", "name": "Self-Hosted", "blurb": "Software you can run yourself instead of a SaaS."},
-    {"slug": "security", "name": "Security & Privacy", "blurb": "Security tools, scanners, privacy and cryptography."},
-    {"slug": "devops-cloud", "name": "DevOps & Cloud", "blurb": "Infrastructure, containers, observability and deployment."},
-    {"slug": "systems", "name": "Systems & Languages", "blurb": "Languages, compilers, runtimes, OS and low-level work."},
-    {"slug": "science-robotics", "name": "Science & Robotics", "blurb": "Research code, robotics, hardware and scientific computing."},
-    {"slug": "learning", "name": "Learning Resources", "blurb": "Courses, guides, curated lists and books."},
-    {"slug": "other", "name": "Everything Else", "blurb": "Games, media, productivity and the delightfully odd."}
+    {
+      "slug": "ai-agents",
+      "name": "AI Agents",
+      "blurb": "Agents, agent frameworks and the tools they use."
+    },
+    {
+      "slug": "llm-infra",
+      "name": "LLM Infrastructure",
+      "blurb": "Serving, fine-tuning, inference engines and model tooling."
+    },
+    {
+      "slug": "ai-apps",
+      "name": "AI Apps",
+      "blurb": "End-user apps built on models: chat, voice, image, video."
+    },
+    {
+      "slug": "ml-data",
+      "name": "ML & Data",
+      "blurb": "Machine learning libraries, data pipelines, notebooks and analytics."
+    },
+    {
+      "slug": "dev-tools",
+      "name": "Developer Tools",
+      "blurb": "Editors, CLIs, build tools, testing and debugging."
+    },
+    {
+      "slug": "web-frontend",
+      "name": "Web & Frontend",
+      "blurb": "Frameworks, UI kits and everything that runs in the browser."
+    },
+    {
+      "slug": "backend-databases",
+      "name": "Backend & Databases",
+      "blurb": "Servers, APIs, databases, queues and storage."
+    },
+    {
+      "slug": "self-hosted",
+      "name": "Self-Hosted",
+      "blurb": "Software you can run yourself instead of a SaaS."
+    },
+    {
+      "slug": "security",
+      "name": "Security & Privacy",
+      "blurb": "Security tools, scanners, privacy and cryptography."
+    },
+    {
+      "slug": "devops-cloud",
+      "name": "DevOps & Cloud",
+      "blurb": "Infrastructure, containers, observability and deployment."
+    },
+    {
+      "slug": "systems",
+      "name": "Systems & Languages",
+      "blurb": "Languages, compilers, runtimes, OS and low-level work."
+    },
+    {
+      "slug": "science-robotics",
+      "name": "Science & Robotics",
+      "blurb": "Research code, robotics, hardware and scientific computing."
+    },
+    {
+      "slug": "learning",
+      "name": "Learning Resources",
+      "blurb": "Courses, guides, curated lists and books."
+    },
+    {
+      "slug": "other",
+      "name": "Everything Else",
+      "blurb": "Games, media, productivity and the delightfully odd."
+    }
   ],
   "collections": [
-    {"slug": "mcp-servers", "name": "MCP servers", "match_tags": ["mcp"]},
-    {"slug": "local-llms", "name": "Local LLMs", "match_tags": ["local-llm", "on-device"]},
-    {"slug": "rust-rewrites", "name": "Written in Rust", "match_languages": ["Rust"]},
-    {"slug": "brand-new", "name": "Under 30 days old", "max_age_days": 30}
+    {
+      "slug": "mcp-servers",
+      "name": "MCP servers",
+      "match_tags": [
+        "mcp"
+      ]
+    },
+    {
+      "slug": "local-llms",
+      "name": "Local LLMs",
+      "match_tags": [
+        "local-llm",
+        "on-device"
+      ]
+    },
+    {
+      "slug": "rust-rewrites",
+      "name": "Written in Rust",
+      "match_languages": [
+        "Rust"
+      ]
+    },
+    {
+      "slug": "brand-new",
+      "name": "Under 30 days old",
+      "max_age_days": 30
+    }
   ]
 }

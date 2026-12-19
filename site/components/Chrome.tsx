@@ -111,7 +111,7 @@ export function Footer() {
       <div className="mx-auto grid max-w-6xl gap-6 px-4 py-10 text-sm text-muted md:grid-cols-3">
         <div>
           <div className="flex items-center gap-2 font-semibold text-ink"><RadarMark size={18} />{site.name}</div>
-          <p className="mt-2 max-w-xs">{site.tagline} Entries are written by Claude, checked against each project&apos;s README and GitHub data, and published automatically.</p>
+          <p className="mt-2 max-w-xs">{site.tagline} Entries are written by AI models, checked against each project&apos;s README and GitHub data, and published automatically.</p>
         </div>
         <ul className="space-y-1">
           <li><Link href="/about/" className="hover:text-ink">How it works</Link></li>

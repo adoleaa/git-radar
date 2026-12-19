@@ -1,14 +1,31 @@
-"""Minimal Anthropic Messages API client with forced tool output and a daily cost cap."""
+"""Provider-agnostic LLM client with forced structured output, fallbacks and a daily cost cap.
+
+Each agent role (editor, checker) has an ordered chain of {provider, model} entries in
+config/radar.json. Providers without credentials are skipped, so the same config works
+on a laptop (Ollama), on GitHub Actions (free hosted tiers) and with a paid Anthropic key.
+
+Adapters:
+  anthropic  Messages API with forced tool use.
+  openai     Any OpenAI-compatible /chat/completions endpoint (Gemini, Groq, OpenRouter,
+             GitHub Models, Mistral, LM Studio, vLLM, a custom URL). JSON output is requested,
+             then parsed and validated here, because free models vary in schema support.
+  ollama     Ollama /api/chat with the JSON schema passed in `format`.
+
+Whatever the provider, the result is validated against the tool's schema and retried once
+with the validation errors before the chain moves to the next provider.
+"""
 
 from __future__ import annotations
 
 import json
 import os
-from typing import Any, Callable, Optional
+import re
+import time
+from typing import Any, Callable, Dict, List, Optional, Tuple
 
-from radar.common import DATA, config, http, log, read_json, today, write_json
+from radar.common import DATA, HttpError, config, http, log, read_json, today, write_json
 
-API_URL = "https://api.anthropic.com/v1/messages"
+ANTHROPIC_URL = "https://api.anthropic.com/v1/messages"
 
 
 class BudgetExceeded(Exception):
@@ -19,6 +36,12 @@ class LLMUnavailable(Exception):
     pass
 
 
+class BadOutput(Exception):
+    pass
+
+
+# ---------------------------------------------------------------- spend
+
 def _spend_path():
     return DATA / "health" / f"spend-{today()}.json"
 
@@ -27,41 +50,145 @@ def spent_today() -> float:
     return (read_json(_spend_path(), {}) or {}).get("usd", 0.0)
 
 
-def _record(model: str, usage: dict) -> float:
-    prices = config()["agents"]["price_per_mtok"].get(model, {"input": 3.0, "output": 15.0})
-    usd = usage.get("input_tokens", 0) / 1e6 * prices["input"] + usage.get("output_tokens", 0) / 1e6 * prices["output"]
-    s = read_json(_spend_path(), {"usd": 0.0, "calls": 0, "input_tokens": 0, "output_tokens": 0}) or {}
+def _record(provider: str, model: str, usage: dict, paid: bool) -> float:
+    usd = 0.0
+    if paid:
+        prices = config()["agents"].get("price_per_mtok", {}).get(model, {"input": 3.0, "output": 15.0})
+        usd = usage.get("input_tokens", 0) / 1e6 * prices["input"] + usage.get("output_tokens", 0) / 1e6 * prices["output"]
+    s = read_json(_spend_path(), {}) or {}
     s["usd"] = round(s.get("usd", 0.0) + usd, 4)
     s["calls"] = s.get("calls", 0) + 1
     s["input_tokens"] = s.get("input_tokens", 0) + usage.get("input_tokens", 0)
     s["output_tokens"] = s.get("output_tokens", 0) + usage.get("output_tokens", 0)
+    by = s.setdefault("by_provider", {})
+    key = f"{provider}/{model}"
+    by[key] = by.get(key, 0) + 1
     write_json(_spend_path(), s)
     return usd
 
 
+# ---------------------------------------------------------------- test hook
+
 # Tests swap this for a fake: fn(model, system, user, tool) -> dict
 _fake: Optional[Callable[..., dict]] = None
+# What answered the last call of each role: {"editor": "gemini/xyz"}
+last_used: Dict[str, str] = {}
 
 
 def set_fake(fn: Optional[Callable[..., dict]]) -> None:
     global _fake
     _fake = fn
+    last_used.clear()
 
 
-def available() -> bool:
-    return _fake is not None or bool(os.environ.get("ANTHROPIC_API_KEY"))
+# ---------------------------------------------------------------- provider config
+
+def _providers() -> dict:
+    return config()["agents"]["providers"]
 
 
-def call_tool(model: str, system: str, user: str, tool: dict, max_tokens: int = 1200) -> dict:
-    """Call Claude and force it to answer through `tool`. Returns the tool input dict."""
+def _key(p: dict) -> str:
+    return os.environ.get(p.get("key_env", ""), "") if p.get("key_env") else ""
+
+
+def _base_url(p: dict) -> str:
+    return (os.environ.get(p.get("base_url_env", ""), "") or p.get("base_url", "")).rstrip("/")
+
+
+def configured(name: str) -> bool:
+    """True when this provider has what it needs to be called."""
+    p = _providers().get(name)
+    if not p:
+        return False
+    t = p["type"]
+    if t == "anthropic":
+        return bool(_key(p))
+    if t == "ollama":
+        # Never assume localhost: on GitHub Actions there is no Ollama unless the user points to one.
+        return bool(os.environ.get(p.get("base_url_env", "OLLAMA_BASE_URL"), ""))
+    if t == "openai":
+        if not _base_url(p):
+            return False
+        return bool(_key(p)) or bool(p.get("no_key"))
+    return False
+
+
+def chain_for(role: str) -> List[dict]:
+    chain = config()["agents"][role]["chain"]
+    return [c for c in chain if configured(c["provider"])]
+
+
+def available(role: Optional[str] = None) -> bool:
     if _fake is not None:
-        return _fake(model, system, user, tool)
-    key = os.environ.get("ANTHROPIC_API_KEY")
-    if not key:
-        raise LLMUnavailable("ANTHROPIC_API_KEY is not set")
-    cap = config()["agents"]["max_daily_usd"]
-    if spent_today() >= cap:
-        raise BudgetExceeded(f"daily budget of ${cap} reached")
+        return True
+    roles = [role] if role else ["editor", "checker"]
+    return all(bool(chain_for(r)) for r in roles)
+
+
+def missing_message() -> str:
+    names = sorted({c["provider"] for r in ("editor", "checker") for c in config()["agents"][r]["chain"]})
+    envs = []
+    for n in names:
+        p = _providers().get(n, {})
+        envs.append(p.get("key_env") or p.get("base_url_env") or n)
+    return "no LLM provider configured; set one of: " + ", ".join(dict.fromkeys(envs)) + "; nothing written today"
+
+
+# ---------------------------------------------------------------- schema validation
+
+_TYPES = {"string": str, "array": list, "object": dict, "boolean": bool, "integer": int, "number": (int, float)}
+
+
+def validate(value: Any, schema: dict, path: str = "$") -> List[str]:
+    """Small JSON-schema subset: type, enum, required, properties, items, maxItems."""
+    errs: List[str] = []
+    t = schema.get("type")
+    if t and not isinstance(value, _TYPES[t]) or (t in ("integer", "number") and isinstance(value, bool)):
+        return [f"{path}: expected {t}"]
+    if "enum" in schema and value not in schema["enum"]:
+        errs.append(f"{path}: must be one of {schema['enum']}")
+    if t == "object":
+        for r in schema.get("required", []):
+            if r not in value:
+                errs.append(f"{path}.{r}: missing")
+        for k, sub in schema.get("properties", {}).items():
+            if k in value:
+                errs += validate(value[k], sub, f"{path}.{k}")
+    if t == "array":
+        if "maxItems" in schema and len(value) > schema["maxItems"]:
+            errs.append(f"{path}: at most {schema['maxItems']} items")
+        for i, v in enumerate(value):
+            if "items" in schema:
+                errs += validate(v, schema["items"], f"{path}[{i}]")
+    return errs
+
+
+_FENCE = re.compile(r"^```(?:json)?\s*|\s*```$", re.I)
+
+
+def parse_json(text: str) -> Any:
+    """Parse model text as JSON, tolerating code fences and surrounding prose."""
+    text = _FENCE.sub("", (text or "").strip())
+    try:
+        return json.loads(text)
+    except ValueError:
+        a, b = text.find("{"), text.rfind("}")
+        if a >= 0 and b > a:
+            return json.loads(text[a : b + 1])
+        raise
+
+
+def _json_instructions(tool: dict) -> str:
+    return (
+        f"\n\nReply with ONE JSON object only, no prose and no code fences. It must match this JSON Schema "
+        f"(it is the input of the `{tool['name']}` tool):\n{json.dumps(tool['input_schema'])}"
+    )
+
+
+# ---------------------------------------------------------------- adapters
+# Each returns (parsed_dict, usage) where usage has input_tokens / output_tokens.
+
+def _anthropic(p: dict, model: str, system: str, user: str, tool: dict, max_tokens: int) -> Tuple[dict, dict]:
     body = json.dumps({
         "model": model,
         "max_tokens": max_tokens,
@@ -70,15 +197,119 @@ def call_tool(model: str, system: str, user: str, tool: dict, max_tokens: int = 
         "tools": [tool],
         "tool_choice": {"type": "tool", "name": tool["name"]},
     }).encode()
-    raw = http(API_URL, method="POST", body=body, timeout=120, headers={
-        "x-api-key": key,
-        "anthropic-version": "2023-06-01",
-        "content-type": "application/json",
-    })
-    resp: Any = json.loads(raw)
-    _record(model, resp.get("usage", {}))
+    resp = json.loads(http(ANTHROPIC_URL, method="POST", body=body, timeout=120, headers={
+        "x-api-key": _key(p), "anthropic-version": "2023-06-01", "content-type": "application/json"}))
     for block in resp.get("content", []):
         if block.get("type") == "tool_use" and block.get("name") == tool["name"]:
-            return block.get("input", {})
-    log(f"model returned no tool call (stop_reason={resp.get('stop_reason')})")
-    return {}
+            return block.get("input", {}), resp.get("usage", {})
+    raise BadOutput(f"no tool call (stop_reason={resp.get('stop_reason')})")
+
+
+def _openai(p: dict, model: str, system: str, user: str, tool: dict, max_tokens: int) -> Tuple[dict, dict]:
+    payload: Dict[str, Any] = {
+        "model": model,
+        "messages": [{"role": "system", "content": system}, {"role": "user", "content": user + _json_instructions(tool)}],
+        "max_tokens": max_tokens,
+        "temperature": 0.2,
+    }
+    if not p.get("no_response_format"):
+        payload["response_format"] = {"type": "json_object"}
+    headers = {"content-type": "application/json", **p.get("extra_headers", {})}
+    if _key(p):
+        headers["authorization"] = f"Bearer {_key(p)}"
+    resp = json.loads(http(_base_url(p) + "/chat/completions", method="POST", body=json.dumps(payload).encode(),
+                           timeout=180, headers=headers))
+    try:
+        text = resp["choices"][0]["message"]["content"]
+    except (KeyError, IndexError, TypeError):
+        raise BadOutput("response had no message content")
+    u = resp.get("usage", {})
+    return parse_json(text), {"input_tokens": u.get("prompt_tokens", 0), "output_tokens": u.get("completion_tokens", 0)}
+
+
+def _ollama(p: dict, model: str, system: str, user: str, tool: dict, max_tokens: int) -> Tuple[dict, dict]:
+    base = os.environ.get(p.get("base_url_env", "OLLAMA_BASE_URL"), "").rstrip("/")
+    payload = {
+        "model": model,
+        "messages": [{"role": "system", "content": system}, {"role": "user", "content": user + _json_instructions(tool)}],
+        "format": tool["input_schema"],
+        "stream": False,
+        "options": {"temperature": 0.2, "num_predict": max_tokens, "num_ctx": p.get("num_ctx", 8192)},
+    }
+    resp = json.loads(http(base + "/api/chat", method="POST", body=json.dumps(payload).encode(), timeout=600,
+                           headers={"content-type": "application/json"}))
+    text = (resp.get("message") or {}).get("content", "")
+    return parse_json(text), {"input_tokens": resp.get("prompt_eval_count", 0), "output_tokens": resp.get("eval_count", 0)}
+
+
+ADAPTERS = {"anthropic": _anthropic, "openai": _openai, "ollama": _ollama}
+
+_last_call: Dict[str, float] = {}
+
+
+def _throttle(name: str, p: dict) -> None:
+    rpm = p.get("rpm")
+    if not rpm:
+        return
+    gap = 60.0 / rpm
+    wait = _last_call.get(name, 0) + gap - time.time()
+    if wait > 0:
+        time.sleep(wait)
+    _last_call[name] = time.time()
+
+
+# ---------------------------------------------------------------- public API
+
+def _try(entry: dict, system: str, user: str, tool: dict, max_tokens: int) -> dict:
+    """Call one provider; validate; retry once with the validation errors."""
+    name, model = entry["provider"], entry["model"]
+    p = _providers()[name]
+    paid = not p.get("free", False)
+    if paid and spent_today() >= config()["agents"]["max_daily_usd"]:
+        raise BudgetExceeded(f"daily budget of ${config()['agents']['max_daily_usd']} reached")
+    adapter = ADAPTERS[p["type"]]
+    msg = user
+    for attempt in (0, 1):
+        _throttle(name, p)
+        out, usage = adapter(p, model, system, msg, tool, max_tokens)
+        _record(name, model, usage, paid)
+        errs = validate(out, tool["input_schema"]) if isinstance(out, dict) else ["output is not a JSON object"]
+        if not errs:
+            return out
+        log(f"{name}/{model}: invalid output ({'; '.join(errs[:3])})")
+        msg = user + "\n\nYour previous answer was invalid: " + "; ".join(errs[:5]) + ". Answer again."
+    raise BadOutput("invalid output after retry")
+
+
+def call_tool(role: str, system: str, user: str, tool: dict, max_tokens: int = 1200, avoid: Optional[str] = None) -> dict:
+    """Run `role` ("editor" or "checker") and return the tool-input dict.
+
+    `avoid` is a "provider/model" string to skip when another option exists, so the checker
+    is not the same model that wrote the entry.
+    """
+    if _fake is not None:
+        chain = config()["agents"][role]["chain"]
+        first = chain[0] if chain else {"provider": "fake", "model": "fake"}
+        last_used[role] = f"{first['provider']}/{first['model']}"
+        return _fake(first["model"], system, user, tool)
+    chain = chain_for(role)
+    if not chain:
+        raise LLMUnavailable(missing_message())
+    if avoid and any(f"{c['provider']}/{c['model']}" != avoid for c in chain):
+        chain = [c for c in chain if f"{c['provider']}/{c['model']}" != avoid] + [c for c in chain if f"{c['provider']}/{c['model']}" == avoid]
+    errors: List[str] = []
+    for entry in chain:
+        label = f"{entry['provider']}/{entry['model']}"
+        try:
+            out = _try(entry, system, user, tool, max_tokens)
+            last_used[role] = label
+            return out
+        except BudgetExceeded as e:
+            errors.append(f"{label}: {e}")
+            budget = e
+        except (HttpError, BadOutput, OSError, ValueError, KeyError) as e:
+            errors.append(f"{label}: {str(e)[:160]}")
+            log(f"{label} failed, trying next: {str(e)[:160]}")
+    if errors and all("daily budget" in e for e in errors):
+        raise budget  # type: ignore[name-defined]
+    raise LLMUnavailable("; ".join(errors))

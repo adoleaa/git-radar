@@ -1,8 +1,9 @@
-"""Command line: python -m radar <collect|score|publish|newsletter [daily|weekly]|health|all>."""
+"""Command line: python -m radar <collect|score|publish|newsletter [daily|weekly]|health|providers [--ping]|all>."""
 
 import sys
 
 from radar import collect, newsletter, publish, score
+from radar.agents import llm
 from radar.common import DATA, config, log, read_json, today, write_json
 
 
@@ -25,6 +26,35 @@ def health() -> dict:
     return h
 
 
+def providers(ping: bool) -> int:
+    """Show which providers each role will use, and optionally test each with one tiny call."""
+    cfg = config()["agents"]
+    ok = True
+    probe = {"name": "ping", "description": "Reply with ok=true.", "input_schema": {
+        "type": "object", "properties": {"ok": {"type": "boolean"}}, "required": ["ok"]}}
+    for role in ("editor", "checker"):
+        print(f"{role}:")
+        for c in cfg[role]["chain"]:
+            name = c["provider"]
+            label = cfg["providers"].get(name, {}).get("label", name)
+            if not llm.configured(name):
+                print(f"  - {label} / {c['model']}: not configured (skipped)")
+                continue
+            if not ping:
+                print(f"  - {label} / {c['model']}: configured")
+                continue
+            try:
+                llm._try(c, "You answer with the tool only.", "Call the ping tool with ok=true.", probe, 50)
+                print(f"  - {label} / {c['model']}: OK")
+            except Exception as e:  # report and keep testing the rest
+                ok = False
+                print(f"  - {label} / {c['model']}: FAILED ({str(e)[:140]})")
+        if not llm.chain_for(role):
+            ok = False
+            print("  no provider configured for this role")
+    return 0 if ok else 1
+
+
 def main(argv):
     cmd = argv[1] if len(argv) > 1 else "all"
     if cmd == "collect":
@@ -38,6 +68,8 @@ def main(argv):
         newsletter.run(argv[2] if len(argv) > 2 else "auto")
     elif cmd == "health":
         health()
+    elif cmd == "providers":
+        return providers("--ping" in argv)
     elif cmd == "all":
         collect.run()
         score.run()

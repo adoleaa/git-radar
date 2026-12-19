@@ -21,7 +21,7 @@ export default function Home() {
         <p className="font-mono text-xs uppercase tracking-wider text-accent">Updated {prettyDate(latest)} · {all.length} projects tracked</p>
         <h1 className="mt-2 text-3xl font-bold leading-tight tracking-tight sm:text-4xl">The open-source projects the world is starting to use.</h1>
         <p className="mt-3 text-muted">
-          Scanned every day from GitHub Trending, new fast-rising repos, Hacker News and Reddit. Each entry is written by Claude and checked against the
+          Scanned every day from GitHub Trending, new fast-rising repos, Hacker News and Reddit. Each entry is written by an AI model, named on the entry, and checked against the
           project&apos;s README and live GitHub data.
         </p>
         <div className="mt-5 flex flex-wrap gap-3">

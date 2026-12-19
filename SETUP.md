@@ -8,13 +8,35 @@ In the GitHub repo: **Settings > Secrets and variables > Actions > New repositor
 
 | Secret | Required | Where to get it |
 |---|---|---|
-| `ANTHROPIC_API_KEY` | Yes, for entries | console.anthropic.com > API Keys. Set a monthly spend limit there too. |
+| An AI provider key (see "AI providers" below) | Yes, at least one | `GEMINI_API_KEY`, `GROQ_API_KEY`, `OPENROUTER_API_KEY`, `ANTHROPIC_API_KEY`, or a custom endpoint. |
 | `CLOUDFLARE_API_TOKEN` | Yes, for the live site | dash.cloudflare.com > My Profile > API Tokens > Create Token > "Edit Cloudflare Workers" template, or a custom token with *Account > Cloudflare Pages > Edit*. |
 | `CLOUDFLARE_ACCOUNT_ID` | Yes, for the live site | Cloudflare dashboard, right sidebar of Workers & Pages. |
 | `BUTTONDOWN_API_KEY` | For the newsletter | buttondown.com > Settings > API. |
 | `REDDIT_CLIENT_ID`, `REDDIT_CLIENT_SECRET` | Optional | reddit.com/prefs/apps > create a "script" app. Without them Reddit is skipped. |
 
 | `RADAR_FILTERS` | Recommended | Private spam-filter thresholds as JSON (see below). |
+
+### AI providers
+
+Git Radar is not tied to one model. `agents.editor` (writes entries) and `agents.checker` (verifies them) in `config/radar.json` each list a `chain` of `{provider, model}`. The first provider that has credentials is used; if it errors, hits a rate limit or returns invalid JSON twice, the next one is tried. Providers without credentials are skipped.
+
+| Provider | Cost | Secret / variable | Notes |
+|---|---|---|---|
+| Google Gemini | Free tier | `GEMINI_API_KEY` | Key from aistudio.google.com. Used through its OpenAI-compatible endpoint. |
+| Groq | Free tier | `GROQ_API_KEY` | Key from console.groq.com. |
+| OpenRouter | Free models | `OPENROUTER_API_KEY` | Use model ids ending in `:free`. |
+| GitHub Models | Free tier | `GITHUB_MODELS_TOKEN` | Add it to a chain to use it. |
+| Anthropic | Paid | `ANTHROPIC_API_KEY` | Counts against `max_daily_usd`. Set a spend limit in the console too. |
+| Ollama | Free | variable `OLLAMA_BASE_URL` | Needs a reachable Ollama server. See below. |
+| Custom | Varies | `CUSTOM_LLM_BASE_URL`, `CUSTOM_LLM_API_KEY` | Any OpenAI-compatible server (LM Studio, vLLM, Together, Mistral...). Add `{"provider": "custom", "model": "..."}` to a chain. |
+
+Free tiers have rate limits and change often. Check each provider's current limits and model names, and edit the `model` values in `config/radar.json` when they change. Run `python -m radar providers --ping` with your keys set to test every configured provider with one tiny call.
+
+**Quality and honesty.** Smaller or free models follow instructions less reliably. Every output is validated against a schema (one retry with the errors), then passes the same deterministic checks and an independent fact-check. The checker avoids the model that wrote the entry whenever another one is configured, and each published entry names the exact models that wrote and checked it.
+
+**A good default.** A free hosted model as editor (Gemini or Groq) and Claude Haiku as checker keeps quality control strong at near-zero cost. With only free keys set, the checker falls back to a free model.
+
+**Ollama.** GitHub's hosted runners cannot reach a model on your laptop, so Ollama is skipped on Actions unless you point `OLLAMA_BASE_URL` at a server GitHub can reach, or run the workflow on a self-hosted runner that has Ollama installed (then set `OLLAMA_BASE_URL=http://localhost:11434` as a repository variable and `runs-on: self-hosted` in `daily.yml`). Locally it is simplest: `ollama pull qwen3:14b`, then `OLLAMA_BASE_URL=http://localhost:11434 python -m radar publish`. Ollama's hosted cloud does not support structured outputs, so use a local or self-hosted server.
 
 `GITHUB_TOKEN` is provided automatically by GitHub Actions.
 

@@ -1,0 +1,171 @@
+"""Offline tests for the provider layer: adapters, validation retry, fallbacks, budget and checker independence."""
+
+import json
+
+import pytest
+
+import radar.agents.llm as llm
+from radar.common import HttpError
+
+TOOL = {"name": "verdict", "description": "d", "input_schema": {
+    "type": "object",
+    "properties": {"verdict": {"type": "string", "enum": ["pass", "fail"]}, "problems": {"type": "array", "items": {"type": "string"}, "maxItems": 2}},
+    "required": ["verdict", "problems"]}}
+
+ENV_KEYS = ["ANTHROPIC_API_KEY", "GEMINI_API_KEY", "GROQ_API_KEY", "OPENROUTER_API_KEY", "GITHUB_MODELS_TOKEN",
+            "OLLAMA_BASE_URL", "CUSTOM_LLM_BASE_URL", "CUSTOM_LLM_API_KEY"]
+
+
+@pytest.fixture(autouse=True)
+def clean(monkeypatch, tmp_path):
+    for k in ENV_KEYS:
+        monkeypatch.delenv(k, raising=False)
+    monkeypatch.setattr(llm, "DATA", tmp_path)
+    (tmp_path / "health").mkdir()
+    monkeypatch.setattr(llm, "_fake", None)
+    monkeypatch.setattr(llm, "_last_call", {})
+    monkeypatch.setattr(llm.time, "sleep", lambda s: None)
+    llm.last_used.clear()
+
+
+def chat(content, usage=None):
+    return json.dumps({"choices": [{"message": {"content": content}}], "usage": usage or {"prompt_tokens": 10, "completion_tokens": 5}}).encode()
+
+
+def test_validate_subset():
+    assert llm.validate({"verdict": "pass", "problems": []}, TOOL["input_schema"]) == []
+    errs = llm.validate({"verdict": "maybe", "problems": ["a", "b", "c"]}, TOOL["input_schema"])
+    assert any("one of" in e for e in errs) and any("at most" in e for e in errs)
+    assert llm.validate({"verdict": "pass"}, TOOL["input_schema"]) == ["$.problems: missing"]
+    assert llm.validate(True, {"type": "integer"})
+
+
+def test_parse_json_tolerates_fences_and_prose():
+    assert llm.parse_json('```json\n{"a": 1}\n```') == {"a": 1}
+    assert llm.parse_json('Sure! {"a": 1} hope that helps') == {"a": 1}
+
+
+def test_unconfigured_providers_are_skipped(monkeypatch):
+    assert not llm.available()
+    assert "set one of" in llm.missing_message()
+    monkeypatch.setenv("GEMINI_API_KEY", "k")
+    assert llm.available()
+    assert [c["provider"] for c in llm.chain_for("editor")] == ["gemini"]
+    monkeypatch.setenv("OLLAMA_BASE_URL", "http://localhost:11434")
+    assert [c["provider"] for c in llm.chain_for("editor")][0] == "ollama"
+
+
+def test_openai_adapter_sends_schema_and_auth(monkeypatch):
+    monkeypatch.setenv("GEMINI_API_KEY", "secret")
+    seen = {}
+
+    def fake_http(url, **kw):
+        seen.update(url=url, headers=kw["headers"], body=json.loads(kw["body"]))
+        return chat('```json\n{"verdict": "pass", "problems": []}\n```')
+
+    monkeypatch.setattr(llm, "http", fake_http)
+    out = llm.call_tool("checker", "sys", "user", TOOL)
+    assert out == {"verdict": "pass", "problems": []}
+    assert seen["url"] == "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+    assert seen["headers"]["authorization"] == "Bearer secret"
+    assert "JSON Schema" in seen["body"]["messages"][1]["content"]
+    assert seen["body"]["response_format"] == {"type": "json_object"}
+
+
+def test_invalid_output_is_retried_with_feedback(monkeypatch):
+    monkeypatch.setenv("GROQ_API_KEY", "k")
+    calls = []
+
+    def fake_http(url, **kw):
+        calls.append(json.loads(kw["body"])["messages"][1]["content"])
+        return chat('{"verdict": "maybe", "problems": []}' if len(calls) == 1 else '{"verdict": "fail", "problems": ["x"]}')
+
+    monkeypatch.setattr(llm, "http", fake_http)
+    assert llm.call_tool("checker", "s", "u", TOOL)["verdict"] == "fail"
+    assert len(calls) == 2 and "previous answer was invalid" in calls[1]
+
+
+def test_falls_back_when_provider_errors(monkeypatch):
+    monkeypatch.setenv("GEMINI_API_KEY", "k")
+    monkeypatch.setenv("GROQ_API_KEY", "k")
+    hosts = []
+
+    def fake_http(url, **kw):
+        hosts.append(url)
+        if "generativelanguage" in url:
+            raise HttpError(429, url, "quota")
+        return chat('{"verdict": "pass", "problems": []}')
+
+    monkeypatch.setattr(llm, "http", fake_http)
+    assert llm.call_tool("checker", "s", "u", TOOL)["verdict"] == "pass"
+    assert llm.last_used["checker"].startswith("groq/")
+    assert any("groq" in h for h in hosts)
+
+
+def test_all_providers_failing_raises_unavailable(monkeypatch):
+    monkeypatch.setenv("GEMINI_API_KEY", "k")
+    monkeypatch.setattr(llm, "http", lambda url, **kw: (_ for _ in ()).throw(HttpError(500, url, "boom")))
+    with pytest.raises(llm.LLMUnavailable):
+        llm.call_tool("editor", "s", "u", TOOL)
+
+
+def test_ollama_passes_schema_in_format(monkeypatch):
+    monkeypatch.setenv("OLLAMA_BASE_URL", "http://box:11434/")
+    seen = {}
+
+    def fake_http(url, **kw):
+        seen.update(url=url, body=json.loads(kw["body"]))
+        return json.dumps({"message": {"content": '{"verdict": "pass", "problems": []}'}, "prompt_eval_count": 7, "eval_count": 3}).encode()
+
+    monkeypatch.setattr(llm, "http", fake_http)
+    assert llm.call_tool("editor", "s", "u", TOOL)["verdict"] == "pass"
+    assert seen["url"] == "http://box:11434/api/chat"
+    assert seen["body"]["format"] == TOOL["input_schema"] and seen["body"]["stream"] is False
+    assert llm.last_used["editor"].startswith("ollama/")
+
+
+def test_anthropic_uses_forced_tool_and_is_paid(monkeypatch):
+    monkeypatch.setenv("ANTHROPIC_API_KEY", "k")
+    seen = {}
+
+    def fake_http(url, **kw):
+        seen["body"] = json.loads(kw["body"])
+        return json.dumps({"content": [{"type": "tool_use", "name": "verdict", "input": {"verdict": "pass", "problems": []}}],
+                           "usage": {"input_tokens": 1_000_000, "output_tokens": 0}}).encode()
+
+    monkeypatch.setattr(llm, "http", fake_http)
+    assert llm.call_tool("checker", "s", "u", TOOL)["verdict"] == "pass"
+    assert seen["body"]["tool_choice"] == {"type": "tool", "name": "verdict"}
+    assert llm.spent_today() == 1.0  # claude-haiku-5-5 input price from config
+
+
+def test_free_providers_cost_nothing_and_ignore_budget(monkeypatch):
+    monkeypatch.setenv("GROQ_API_KEY", "k")
+    monkeypatch.setattr(llm, "http", lambda url, **kw: chat('{"verdict": "pass", "problems": []}', {"prompt_tokens": 9_000_000, "completion_tokens": 9_000_000}))
+    for _ in range(3):
+        llm.call_tool("checker", "s", "u", TOOL)
+    assert llm.spent_today() == 0.0
+
+
+def test_paid_budget_cap_stops_calls(monkeypatch):
+    monkeypatch.setenv("ANTHROPIC_API_KEY", "k")
+    llm.write_json(llm._spend_path(), {"usd": 999.0})
+    monkeypatch.setattr(llm, "http", lambda *a, **k: pytest.fail("must not call the API over budget"))
+    with pytest.raises(llm.BudgetExceeded):
+        llm.call_tool("checker", "s", "u", TOOL)
+
+
+def test_checker_avoids_the_editor_model(monkeypatch):
+    monkeypatch.setenv("GEMINI_API_KEY", "k")
+    monkeypatch.setenv("GROQ_API_KEY", "k")
+    urls = []
+    monkeypatch.setattr(llm, "http", lambda url, **kw: (urls.append(url), chat('{"verdict": "pass", "problems": []}'))[1])
+    editor_model = llm.chain_for("checker")[0]
+    avoid = f"{editor_model['provider']}/{editor_model['model']}"
+    llm.call_tool("checker", "s", "u", TOOL, avoid=avoid)
+    assert llm.last_used["checker"] != avoid
+    # When it is the only option, it is still used rather than failing.
+    monkeypatch.delenv("GROQ_API_KEY")
+    monkeypatch.setattr(llm, "http", lambda url, **kw: chat('{"verdict": "pass", "problems": []}'))
+    llm.call_tool("checker", "s", "u", TOOL, avoid="gemini/gemini-3-flash-preview")
+    assert llm.last_used["checker"].startswith("gemini/")
