@@ -13,7 +13,10 @@ Git Radar is a self-running website and newsletter. Every few hours it scans Git
 | Write | Daily 05:07 UTC | AI model (editor) | Reads each README and writes the summary, why it is trending, highlights, category and tags. Rejects spam, scams, malware and placeholders. |
 | Check | Right after | Code + AI model (fact-checker) | Numbers must come from the GitHub API, install commands must appear in the README, alternatives must exist, and a second model compares the entry with the README. Anything that fails is dropped. |
 | Publish | Right after | GitHub Actions | Saves entries to `data/`, rebuilds the static site and deploys it to Cloudflare Pages. |
+| Directory | Every 6 hours, until full | AI model + code | Fills the back catalogue: repositories *created* in the last 6 months, ranked by the stars they have gained since launch, written and checked the same way. A batch at a time, so a free quota is never spent in one go. |
 | Newsletter | Daily 06:30 UTC | Python | "The Daily 5" (Mondays: the week's Top 10), built from the same entries and sent through Buttondown. Issues are archived on the site. |
+
+**What "top of the last 6 months" means.** GitHub can sort by total stars, never by stars gained in a period, and Git Radar's own star snapshots only go back to the day it was switched on. So the directory is built from repositories created inside the window, which is a claim the API can verify. An older project that surged recently belongs to the daily radar, not the directory. The site says so on the page rather than implying a growth ranking it cannot compute.
 
 READMEs are treated as untrusted input: they are wrapped as data, the agents never run repository code, and the AI step only has its API key.
 
@@ -21,7 +24,7 @@ READMEs are treated as untrusted input: they are wrapped as data, the agents nev
 
 ```
 radar/            the pipeline (standard library Python, no dependencies)
-  sources/        GitHub Trending, GitHub Search, Hacker News, Reddit, reader suggestions
+  sources/        GitHub Trending, GitHub Search, Hacker News, Reddit, reader suggestions, 6-month backfill
   agents/         editor, fact-checker, multi-provider LLM client (Anthropic, Gemini, Groq, OpenRouter, Ollama, custom) with a daily cost cap
 config/radar.json site name, sources, scoring, models, budget, categories, sponsors
 data/             snapshots, candidates, published entries, newsletter issues, health
@@ -36,6 +39,7 @@ python -m radar collect      # gather signals and today's star snapshot
 python -m radar score        # rank candidates, refresh numbers on published entries
 GEMINI_API_KEY=... python -m radar publish      # write, check and publish (any provider key works)
 python -m radar providers --ping                # test which providers are configured and reachable
+python -m radar backfill                        # write the next directory batch (--rebuild to search again)
 python -m radar newsletter daily                # build (and send, if BUTTONDOWN_API_KEY is set)
 python -m pytest -q                             # offline tests
 

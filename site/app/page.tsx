@@ -2,16 +2,18 @@ import Link from "next/link";
 import { NewsletterBlock, Sidebar } from "@/components/Chrome";
 import Feed from "@/components/Feed";
 import RepoCard from "@/components/RepoCard";
-import { cardData, categories, days, entries, latestDate, site } from "@/lib/data";
+import { cardData, categories, dailyEntries, days, directoryEntries, entries, latestDate, site } from "@/lib/data";
 import { prettyDate } from "@/lib/format";
 
 export default function Home() {
   const all = entries();
+  const daily = dailyEntries();
+  const directory = directoryEntries();
   const latest = latestDate();
   const todayIds = new Set(days()[0]?.ids || []);
   const fresh = all.filter((e) => todayIds.has(e.id)).slice(0, 6);
   const byCat = categories
-    .map((c) => ({ ...c, items: all.filter((e) => e.category === c.slug) }))
+    .map((c) => ({ ...c, items: daily.filter((e) => e.category === c.slug) }))
     .filter((c) => c.items.length >= 2)
     .sort((a, b) => b.items.length - a.items.length);
 
@@ -26,6 +28,7 @@ export default function Home() {
         </p>
         <div className="mt-5 flex flex-wrap gap-3">
           <Link href="/newsletter/" className="rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-paper hover:opacity-90">Get the daily 5</Link>
+          <Link href="/directory/" className="rounded-lg border border-line px-4 py-2 text-sm font-semibold hover:border-accent">Browse the directory</Link>
           <a href={site.suggest_repo_url} target="_blank" rel="noopener noreferrer" className="rounded-lg border border-line px-4 py-2 text-sm font-semibold hover:border-accent">Suggest a repo</a>
         </div>
       </section>
@@ -43,7 +46,20 @@ export default function Home() {
             </section>
           )}
 
-          <Feed items={all.map(cardData)} title="All projects" updated={prettyDate(latest)} sources="GitHub, Hacker News, Reddit" pageSize={15} />
+          <Feed items={daily.map(cardData)} title="On the radar" updated={prettyDate(latest)} sources="GitHub, Hacker News, Reddit" pageSize={15} />
+
+          {directory.length > 0 && (
+            <section>
+              <div className="mb-3 flex items-baseline justify-between gap-3">
+                <div>
+                  <h2 className="text-lg font-semibold">Launched in the last 6 months <span className="font-mono text-sm font-normal text-muted">{directory.length}</span></h2>
+                  <p className="text-sm text-muted">The back catalogue, ranked by the stars each project has gained since it launched.</p>
+                </div>
+                <Link href="/directory/" className="shrink-0 text-sm text-accent hover:underline">Browse the directory</Link>
+              </div>
+              <div className="grid gap-3">{directory.slice(0, 3).map((e) => <RepoCard key={e.id} e={cardData(e)} />)}</div>
+            </section>
+          )}
 
           <NewsletterBlock />
 

@@ -287,5 +287,25 @@
       "name": "Under 30 days old",
       "max_age_days": 30
     }
-  ]
+  ],
+  "directory": {
+    "months": 6,
+    "target_entries": 200,
+    "per_run": 10,
+    "min_stars": 400,
+    "lang_min_stars": 150,
+    "per_query": 100,
+    "rebuild_after_days": 7,
+    "languages": [
+      "Python",
+      "TypeScript",
+      "Rust",
+      "Go",
+      "C++",
+      "JavaScript",
+      "Swift",
+      "Zig"
+    ],
+    "keep_candidates": 600
+  }
 }

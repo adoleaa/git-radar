@@ -185,9 +185,11 @@ def test_install_command_allow_list():
     assert not ok("sudo pip install x") and not ok("git clone https://github.com/a/b.git") and not ok("npm run dev") and not ok("")
 
 
-def test_quota_error_puts_provider_on_cooldown(monkeypatch):
+def test_quota_error_puts_provider_on_cooldown(monkeypatch, tmp_path):
     import json as _j
     from radar.common import HttpError
+    monkeypatch.setattr(llm, "DATA", tmp_path)  # never write spend to the real data directory
+    (tmp_path / "health").mkdir()
     monkeypatch.setenv("GEMINI_API_KEY", "k")
     monkeypatch.setenv("GROQ_API_KEY", "k")
     llm.set_fake(None)
@@ -200,7 +202,6 @@ def test_quota_error_puts_provider_on_cooldown(monkeypatch):
         return _j.dumps({"choices": [{"message": {"content": '{"verdict": "pass", "problems": []}'}}], "usage": {}}).encode()
 
     monkeypatch.setattr(llm, "http", fake_http)
-    monkeypatch.setattr(llm, "DATA", llm.DATA)
     tool = {"name": "verdict", "input_schema": {"type": "object", "properties": {"verdict": {"type": "string"}, "problems": {"type": "array", "items": {"type": "string"}}}, "required": ["verdict", "problems"]}}
     llm.call_tool("checker", "s", "u", tool)
     llm.call_tool("checker", "s", "u", tool)

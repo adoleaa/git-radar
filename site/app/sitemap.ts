@@ -5,7 +5,7 @@ export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const used = new Set(entries().map((e) => e.category));
-  const pages = ["", "/new/", "/categories/", "/languages/", "/newsletter/", "/about/", "/sponsor/"];
+  const pages = ["", "/directory/", "/new/", "/categories/", "/languages/", "/newsletter/", "/about/", "/sponsor/"];
   return [
     ...pages.map((p) => ({ url: `${site.url}${p || "/"}`, changeFrequency: "daily" as const })),
     ...categories.filter((c) => used.has(c.slug)).map((c) => ({ url: `${site.url}/category/${c.slug}/` })),

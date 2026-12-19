@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { categories, entries, languages, site } from "@/lib/data";
+import { categories, dailyEntries, directoryEntries, entries, languages, site } from "@/lib/data";
 import SearchDialog from "./SearchDialog";
 import ThemeToggle from "./ThemeToggle";
 
@@ -13,6 +13,7 @@ export function Header() {
         </Link>
         <nav className="ml-2 hidden items-center gap-4 text-sm text-muted md:flex">
           <Link href="/new/" className="hover:text-ink">New</Link>
+          <Link href="/directory/" className="hover:text-ink">Directory</Link>
           <Link href="/categories/" className="hover:text-ink">Categories</Link>
           <Link href="/languages/" className="hover:text-ink">Languages</Link>
           <Link href="/newsletter/" className="hover:text-ink">Newsletter</Link>
@@ -58,6 +59,8 @@ export function SponsorBar() {
 
 export function Sidebar({ active }: { active?: string }) {
   const all = entries();
+  const daily = dailyEntries();
+  const directory = directoryEntries();
   const counts = new Map<string, number>();
   for (const e of all) counts.set(e.category, (counts.get(e.category) || 0) + 1);
   const langs = languages().slice(0, 10);
@@ -74,8 +77,9 @@ export function Sidebar({ active }: { active?: string }) {
       <div>
         <h2 className="mb-1 px-2 font-mono text-[11px] uppercase tracking-wider text-muted">Browse</h2>
         <ul>
-          {item("/", "All projects", all.length, "all")}
-          {item("/new/", "New by day", all.length, "new")}
+          {item("/", "On the radar", daily.length, "all")}
+          {item("/new/", "New by day", daily.length, "new")}
+          {directory.length > 0 && item("/directory/", "Directory", directory.length, "directory")}
         </ul>
       </div>
       <div>
@@ -114,6 +118,7 @@ export function Footer() {
           <p className="mt-2 max-w-xs">{site.tagline} Entries are written by AI models, checked against each project&apos;s README and GitHub data, and published automatically.</p>
         </div>
         <ul className="space-y-1">
+          <li><Link href="/directory/" className="hover:text-ink">6-month directory</Link></li>
           <li><Link href="/about/" className="hover:text-ink">How it works</Link></li>
           <li><Link href="/newsletter/" className="hover:text-ink">Newsletter archive</Link></li>
           <li><Link href="/sponsor/" className="hover:text-ink">Sponsor</Link></li>

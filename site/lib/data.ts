@@ -34,6 +34,8 @@ export type Entry = {
   first_seen: string;
   last_updated: string;
   written_by?: { editor: string; checker: string };
+  kind?: "daily" | "directory";
+  launch_month?: string;
   stars_history: { date: string; stars: number }[];
 };
 
@@ -77,6 +79,24 @@ export function entries(): Entry[] {
   cache = files.map((f) => readJson<Entry>(path.join(dir, f), null as unknown as Entry)).filter(Boolean);
   cache.sort((a, b) => b.score - a.score);
   return cache;
+}
+
+/** What the daily radar found. The directory back catalogue is kept separate. */
+export function dailyEntries(): Entry[] {
+  return entries().filter((e) => e.kind !== "directory");
+}
+
+/** The directory of projects launched inside the window, ranked by stars gained since launch. */
+export function directoryEntries(): Entry[] {
+  return entries()
+    .filter((e) => e.kind === "directory")
+    .sort((a, b) => b.stars - a.stars);
+}
+
+export function launchMonths(): { month: string; count: number }[] {
+  const m = new Map<string, number>();
+  for (const e of directoryEntries()) if (e.launch_month) m.set(e.launch_month, (m.get(e.launch_month) || 0) + 1);
+  return [...m.entries()].map(([month, count]) => ({ month, count })).sort((a, b) => b.month.localeCompare(a.month));
 }
 
 export function entry(owner: string, name: string): Entry | undefined {
@@ -164,6 +184,8 @@ export function cardData(e: Entry) {
     url: e.url,
     spark: e.stars_history.map((h) => h.stars),
     tags: e.tags,
+    kind: e.kind ?? "daily",
+    launch_month: e.launch_month ?? "",
   };
 }
 export type CardData = ReturnType<typeof cardData>;

@@ -1,8 +1,8 @@
-"""Command line: python -m radar <collect|score|publish|newsletter [daily|weekly]|health|providers [--ping]|all>."""
+"""Command line: python -m radar <collect|score|publish|newsletter [daily|weekly]|health|providers [--ping]|backfill [--rebuild]|all>."""
 
 import sys
 
-from radar import collect, newsletter, publish, score
+from radar import backfill, collect, newsletter, publish, score
 from radar.agents import llm
 from radar.common import DATA, config, log, read_json, today, write_json
 
@@ -11,6 +11,7 @@ def health() -> dict:
     entries = list((DATA / "entries").glob("*.json"))
     pub = read_json(DATA / "health" / "latest-publish.json", {}) or {}
     spend = read_json(DATA / "health" / f"spend-{today()}.json", {}) or {}
+    directory = read_json(DATA / "health" / "directory.json", {}) or {}
     h = {
         "date": today(),
         "entries_total": len(entries),
@@ -20,6 +21,10 @@ def health() -> dict:
         "stopped": pub.get("stopped"),
         "spend_usd_today": spend.get("usd", 0.0),
         "budget_usd": config()["agents"]["max_daily_usd"],
+        "directory_total": directory.get("total", 0),
+        "directory_target": config()["directory"]["target_entries"],
+        "directory_complete": bool(directory.get("complete")),
+        "directory_window_from": directory.get("window_from"),
     }
     write_json(DATA / "health" / "latest.json", h)
     log(f"health: {h}")
@@ -70,6 +75,9 @@ def main(argv):
         health()
     elif cmd == "providers":
         return providers("--ping" in argv)
+    elif cmd == "backfill":
+        backfill.run("--rebuild" in argv)
+        health()
     elif cmd == "all":
         collect.run()
         score.run()

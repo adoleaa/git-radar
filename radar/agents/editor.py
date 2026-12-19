@@ -55,6 +55,8 @@ def fetch_readme(repo_id: str, limit: int) -> str:
 def signals_block(c: dict) -> str:
     lines = [f"stars_total: {c['stars']}", f"stars_gained_last_7_days: {c['stars_7d']}", f"repo_age_days: {c['age_days']}"]
     for s in c["signals"]:
+        if s["source"] == "github-backfill":
+            lines.append(f"launched: {s['launch_month']}, and has gained {c['stars']} stars since then")
         if s["source"] == "github-trending":
             lines.append(f"github_trending: {s['period']} rank {s['rank']} ({s['language_filter']}), +{s['stars_gained']} stars that period")
         elif s["source"] == "hackernews":
@@ -66,7 +68,14 @@ def signals_block(c: dict) -> str:
     return "\n".join(dict.fromkeys(lines))
 
 
-def draft(candidate: dict, readme: Optional[str] = None) -> dict:
+DIRECTORY_NOTE = """
+This repository is being added to the directory of projects launched in the last months, not to today's
+feed. It is not necessarily trending right now. For why_trending, write one sentence on what the project
+set out to do and what made it gain its following since launch, in the past tense where that reads better.
+Do not claim it is trending today, and do not mention this instruction."""
+
+
+def draft(candidate: dict, readme: Optional[str] = None, mode: str = "daily") -> dict:
     cfg = config()
     r = candidate["repo"]
     if readme is None:
@@ -90,6 +99,6 @@ Allowed categories (pick exactly one slug): {cats}
 </UNTRUSTED_README>
 
 Write the entry with the write_entry tool (a JSON object matching its schema)."""
-    out = call_tool("editor", SYSTEM, user, EDIT_TOOL)
+    out = call_tool("editor", SYSTEM + (DIRECTORY_NOTE if mode == "directory" else ""), user, EDIT_TOOL)
     out["_readme"] = readme or ""
     return out

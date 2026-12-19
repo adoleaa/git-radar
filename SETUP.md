@@ -50,27 +50,38 @@ Free tiers have rate limits and change often. Check each provider's current limi
 
 Never put your real values in the repo, an issue or a commit message.
 
-## 2. Cloudflare Pages project
+## 2. The 6-month directory
+
+`python -m radar backfill` fills `/directory/` with projects launched in the last months. The **Directory backfill** workflow runs it every 6 hours and stops by itself once `directory.target_entries` in `config/radar.json` is reached (200 by default, 10 per run).
+
+The candidate list is cached in `data/candidates/directory.json` and searched again every `rebuild_after_days`. To search again now, run the workflow by hand with **Search GitHub again for candidates** ticked.
+
+Settings live under `directory` in `config/radar.json`: `months` (window length), `target_entries`, `per_run` (repos per batch, so twice that many model calls), `min_stars` and `lang_min_stars` (the bar to be considered), and `languages` (extra per-language searches so smaller ecosystems get a look in).
+
+Only repositories *created* inside the window are listed, because GitHub cannot report stars gained in a period. Raising `months` widens the window but never turns it into a growth ranking.
+
+## 3. Cloudflare Pages project
 
 Cloudflare dashboard > Workers & Pages > Create > Pages > **Direct Upload**, name it `git-radar`. The first deploy from GitHub Actions fills it. Your site is then at `https://git-radar.pages.dev`. To use your own domain, add it under the project's Custom domains and update `site.url` in `config/radar.json`.
 
-## 3. Newsletter
+## 4. Newsletter
 
 Create a Buttondown newsletter called `git-radar` (or change `newsletter_signup_url` in `config/radar.json` to your newsletter's subscribe URL).
 
 To review each issue in Buttondown before it goes out, add a repository **variable** (not a secret) `NEWSLETTER_STATUS` = `draft`. Remove it to send automatically.
 
-## 4. Switch it on
+## 5. Switch it on
 
 Actions tab > enable workflows if asked > run **Daily edition** once with "Run workflow". After about ten minutes the first entries are on the site. From then on:
 
 - Collect runs every 6 hours.
 - The daily edition runs at 05:07 UTC.
 - The newsletter goes out at 06:30 UTC (weekly Top 10 on Mondays).
+- The directory backfill runs every 6 hours until it is full, then stops.
 
-## 5. Check on it
+## 6. Check on it
 
-- `/status/` on the site shows the last run, rejections, errors and AI spend.
+- `/status/` on the site shows the last run, rejections, errors, AI spend and how far the directory has filled.
 - GitHub emails you when a workflow fails.
 - Everything is tunable in `config/radar.json`: sources, topics, how many entries a day, models, the daily budget, categories and sponsors.
 

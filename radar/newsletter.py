@@ -26,7 +26,9 @@ def fmt_num(n: int) -> str:
 
 
 def pick_daily(entries: List[dict], day: str, sent: List[str], n: int = 5) -> List[dict]:
-    recent = [e for e in entries if e["first_seen"] >= days_ago(3, day) and e["id"] not in sent]
+    # Directory entries are back catalogue, not news, so they never go in the Daily 5.
+    recent = [e for e in entries if e["first_seen"] >= days_ago(3, day) and e["id"] not in sent
+              and e.get("kind") != "directory"]
     recent.sort(key=lambda e: (e["first_seen"] == day, e["score"]), reverse=True)
     return recent[:n]
 

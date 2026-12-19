@@ -12,6 +12,7 @@ export default function Status() {
     ["Rejected in the last run", String(h.rejected_today ?? "n/a")],
     ["Errors in the last run", String(h.errors_today ?? "n/a")],
     ["AI spend that day", h.spend_usd_today != null ? `$${Number(h.spend_usd_today).toFixed(2)} of $${h.budget_usd} cap` : "n/a"],
+    ["Directory filled", h.directory_target ? `${h.directory_total || 0} of ${h.directory_target}${h.directory_complete ? " (complete)" : ""}` : "not started"],
   ];
   return (
     <div className="mx-auto max-w-xl">

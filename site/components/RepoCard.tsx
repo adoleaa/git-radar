@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { CardData } from "@/lib/data";
-import { fmt } from "@/lib/format";
+import { fmt, monthLabel } from "@/lib/format";
 import LangBadge from "./LangBadge";
 import Sparkline from "./Sparkline";
 import { CopyButton, SaveButton, ShareButton } from "./Actions";
@@ -35,7 +35,12 @@ export default function RepoCard({ e }: { e: CardData }) {
         <p className="mt-1 text-sm leading-relaxed text-ink/85">{e.summary}</p>
         <div className="mt-3 flex flex-wrap items-center gap-2">
           <span className="font-mono text-[11px] text-muted">
-            {[e.language, e.license && e.license !== "NOASSERTION" ? e.license : null, ...e.sources.map((s) => SOURCE_SHORT[s] || s)].filter(Boolean).join(" · ")}
+            {[
+              e.language,
+              e.license && e.license !== "NOASSERTION" ? e.license : null,
+              e.kind === "directory" && e.launch_month ? `Launched ${monthLabel(e.launch_month)}` : null,
+              ...(e.kind === "directory" ? [] : e.sources.map((s) => SOURCE_SHORT[s] || s)),
+            ].filter(Boolean).join(" · ")}
           </span>
           <span className="ml-auto flex flex-wrap gap-1.5">
             <a className="inline-flex items-center rounded-md border border-line px-2 py-1 text-xs font-medium text-muted hover:border-accent hover:text-ink" href={e.url} target="_blank" rel="noopener noreferrer">

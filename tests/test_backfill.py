@@ -1,0 +1,138 @@
+"""Offline tests for the 6-month directory: search windows, batching, labelling and newsletter separation."""
+
+import json
+
+import pytest
+
+import radar.agents.llm as llm
+import radar.backfill as backfill
+import radar.newsletter as newsletter
+from radar.agents import editor
+from radar.sources import backfill as source
+
+
+def test_months_back_clamps_short_months():
+    assert source.months_back("2026-12-19", 6) == "2026-06-19"
+    assert source.months_back("2026-03-31", 6) == "2025-09-30"  # September has 30 days
+    assert source.months_back("2027-01-15", 6) == "2026-07-15"
+
+
+def test_windows_cover_the_whole_period_without_gaps():
+    w = source.windows("2026-12-19", 6)
+    assert w[0][1] == "2026-06-19" and w[-1][2] == "2026-12-19"
+    assert [label for label, _, _ in w] == ["2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11", "2026-12"]
+    for (_, _, end), (_, nxt_start, _) in zip(w, w[1:]):
+        assert (int(nxt_start[8:]) == 1) and end < nxt_start  # months meet, never overlap
+
+
+def test_search_queries_are_bounded_by_the_window(monkeypatch):
+    seen = []
+    monkeypatch.setattr(source.time, "sleep", lambda s: None)
+    monkeypatch.setattr(source, "_search", lambda q, n: seen.append(q) or [])
+    cfg = {"directory": {"months": 6, "min_stars": 400, "lang_min_stars": 150, "per_query": 100, "languages": ["Rust"]}}
+    source.collect(cfg, "2026-12-19")
+    assert len(seen) == 14  # 7 windows, each on its own and once per language
+    assert all("fork:false archived:false" in q and q.startswith("created:") for q in seen)
+    assert any('language:"Rust"' in q for q in seen)
+
+
+@pytest.fixture
+def repo():
+    return {"full_name": "acme/rocket", "description": "A rocket engine for agents", "stargazers_count": 9000,
+            "forks_count": 400, "open_issues_count": 20, "created_at": "2026-08-02T00:00:00Z",
+            "pushed_at": "2026-12-18T00:00:00Z", "language": "Python", "license": {"spdx_id": "MIT"},
+            "topics": ["agents"], "html_url": "https://github.com/acme/rocket", "homepage": "",
+            "owner": {"login": "acme", "type": "Organization", "avatar_url": "a.png"},
+            "fork": False, "archived": False, "disabled": False}
+
+
+def draft_out():
+    return {"decision": "publish", "title": "Rocket", "summary": "A rocket engine for AI agents.",
+            "why_trending": "It drew a large following after launch for running agents in parallel.",
+            "highlights": ["Runs agents in parallel"], "category": "ai-agents", "tags": ["agents"],
+            "install_command": "pip install rocket", "alternatives": []}
+
+
+@pytest.fixture
+def wired(tmp_path, monkeypatch, repo):
+    import radar.collect as collect
+    import radar.common as common
+    import radar.publish as publish
+    import radar.score as score
+    for mod in (backfill, common, publish, score, llm, newsletter):
+        monkeypatch.setattr(mod, "DATA", tmp_path, raising=False)
+    for sub in ("entries", "days", "health", "candidates", "snapshots", "rejected", "newsletter"):
+        (tmp_path / sub).mkdir(parents=True, exist_ok=True)
+    monkeypatch.setattr(backfill, "POOL", tmp_path / "candidates" / "directory.json")
+    monkeypatch.setattr(backfill, "STATE", tmp_path / "health" / "directory.json")
+    monkeypatch.setenv("RADAR_TODAY", "2026-12-19")
+    monkeypatch.setattr(source, "collect", lambda cfg, base="": [
+        {"id": "acme/rocket", "source": "github-backfill", "launch_month": "2026-08", "query": "created 2026-08", "repo": repo}])
+    monkeypatch.setattr(backfill, "fetch_repo", lambda rid: collect.slim_repo(repo))
+    monkeypatch.setattr(editor, "fetch_readme", lambda rid, limit: "Install with `pip install rocket`")
+    monkeypatch.setattr(backfill.factcheck, "verify_alternatives", lambda alts, rid: [])
+    monkeypatch.setattr(backfill, "is_suspicious", lambda *a, **kw: None)
+    return tmp_path
+
+
+def run_with(fake, tmp_path):
+    llm.set_fake(fake)
+    try:
+        return backfill.run()
+    finally:
+        llm.set_fake(None)
+
+
+def test_backfill_writes_a_directory_entry(wired):
+    seen = {}
+
+    def fake(model, system, user, tool):
+        seen[tool["name"]] = system
+        return {"verdict": "pass", "problems": []} if tool["name"] == "verdict" else dict(draft_out())
+
+    rep = run_with(fake, wired)
+    assert [a["id"] for a in rep["added"]] == ["acme/rocket"]
+    e = json.loads((wired / "entries" / "acme__rocket.json").read_text())
+    assert e["kind"] == "directory" and e["launch_month"] == "2026-08"
+    assert e["stars"] == 9000  # from the API, not the model
+    assert "directory of projects launched" in seen["write_entry"]  # editor was told not to claim it is trending
+    assert "directory of projects launched" not in seen["verdict"]
+    state = json.loads((wired / "health" / "directory.json").read_text())
+    assert state["total"] == 1 and state["complete"] is False
+    assert not (wired / "days" / "2026-12-19.json").exists()  # never shown as published today
+
+
+def test_rejected_repos_are_not_retried(wired):
+    rep = run_with(lambda m, s, u, t: {"decision": "reject", "reject_reason": "piracy tool", "title": "", "summary": "",
+                                       "why_trending": "", "category": "other", "tags": [], "install_command": ""}, wired)
+    assert rep["added"] == [] and rep["rejected"][0]["by"] == "editor"
+    state = json.loads((wired / "health" / "directory.json").read_text())
+    assert state["rejected"] == ["acme/rocket"]
+    rep2 = run_with(lambda m, s, u, t: pytest.fail("must not ask the model about a rejected repo again"), wired)
+    assert rep2["added"] == [] and rep2.get("remaining") == 0
+
+
+def test_batch_size_and_target_are_respected(wired, monkeypatch, repo):
+    many = [{"id": f"acme/r{i}", "source": "github-backfill", "launch_month": "2026-08", "query": "q",
+             "repo": {**repo, "full_name": f"acme/r{i}", "stargazers_count": 9000 - i}} for i in range(9)]
+    monkeypatch.setattr(source, "collect", lambda cfg, base="": many)
+    monkeypatch.setattr(backfill, "fetch_repo", lambda rid: {**__import__("radar.collect", fromlist=["x"]).slim_repo(repo), "full_name": rid})
+    cfg = backfill.config()
+    cfg["directory"] = {**cfg["directory"], "per_run": 3, "target_entries": 5}
+    monkeypatch.setattr(backfill, "config", lambda: cfg)
+
+    def fake(model, system, user, tool):
+        return {"verdict": "pass", "problems": []} if tool["name"] == "verdict" else dict(draft_out())
+
+    assert len(run_with(fake, wired)["added"]) == 3
+    assert len(run_with(fake, wired)["added"]) == 2  # stops at the target, not at the batch size
+    rep = run_with(fake, wired)
+    assert rep["added"] == [] and "full" in rep["stopped"]
+
+
+def test_directory_entries_stay_out_of_the_daily_newsletter():
+    today = "2026-12-19"
+    daily = {"id": "a/b", "first_seen": today, "score": 90, "title": "B"}
+    direct = {"id": "c/d", "first_seen": today, "score": 95, "title": "D", "kind": "directory"}
+    picks = newsletter.pick_daily([daily, direct], today, sent=[], n=5)
+    assert [p["id"] for p in picks] == ["a/b"]

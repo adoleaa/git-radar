@@ -1,0 +1,52 @@
+name: Directory backfill (last 6 months)
+
+# Fills the directory of projects launched in the window, a batch at a time, so a free
+# model quota is never spent in one go. It stops by itself once the target is reached.
+# Cloudflare Pages rebuilds the site on every push, so there is no deploy step here.
+
+on:
+  schedule:
+    - cron: "47 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      rebuild_pool:
+        description: "Search GitHub again for candidates before writing"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radar-data
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Write and check the next batch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RADAR_FILTERS: ${{ secrets.RADAR_FILTERS }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          GITHUB_MODELS_TOKEN: ${{ secrets.GITHUB_MODELS_TOKEN }}
+          CUSTOM_LLM_API_KEY: ${{ secrets.CUSTOM_LLM_API_KEY }}
+          CUSTOM_LLM_BASE_URL: ${{ vars.CUSTOM_LLM_BASE_URL }}
+          OLLAMA_BASE_URL: ${{ vars.OLLAMA_BASE_URL }}
+        run: python -m radar backfill ${{ inputs.rebuild_pool && '--rebuild' || '' }}
+      - name: Save data
+        run: |
+          git config user.name "git-radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "data: directory backfill $(date -u +%Y-%m-%dT%H:%M)"
+          git pull --rebase --autostash
+          git push
