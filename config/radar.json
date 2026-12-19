@@ -105,7 +105,7 @@
         "base_url": "https://api.groq.com/openai/v1",
         "key_env": "GROQ_API_KEY",
         "free": true,
-        "rpm": 20,
+        "rpm": 6,
         "label": "Groq (free tier)",
         "reasoning_effort": "low",
         "min_max_tokens": 4096

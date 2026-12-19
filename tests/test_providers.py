@@ -213,6 +213,14 @@ def test_daily_quota_cools_down_until_reset_not_an_hour(monkeypatch):
     assert llm.seconds_to_quota_reset(0) == 22 * 3600
     assert llm._cooldown_for('{"quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier"}') == 22 * 3600
     assert llm._cooldown_for("too many requests, slow down") == llm.COOLDOWN_S
+    assert llm.COOLDOWN_S <= 120  # a per-minute limit must not sideline a provider for the whole run
+
+
+def test_retry_after_hint_is_honoured():
+    assert llm._cooldown_for("Rate limit reached. Please try again in 20.5s.") == pytest.approx(22.5)
+    assert llm._cooldown_for("try again in 500ms") == pytest.approx(2.5)
+    assert llm._cooldown_for("try again in 3m") == pytest.approx(182)
+    assert llm._cooldown_for("try again in 999m") == 900  # never longer than a quarter of an hour
 
 
 def test_one_exhausted_model_does_not_sideline_the_providers_others(monkeypatch):

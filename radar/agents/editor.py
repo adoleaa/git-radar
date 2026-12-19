@@ -70,9 +70,11 @@ def signals_block(c: dict) -> str:
 
 DIRECTORY_NOTE = """
 This repository is being added to the directory of projects launched in the last months, not to today's
-feed. It is not necessarily trending right now. For why_trending, write one sentence on what the project
-set out to do and what made it gain its following since launch, in the past tense where that reads better.
-Do not claim it is trending today, and do not mention this instruction."""
+feed. It may not be trending now. Use why_trending for one sentence on what the project set out to do and
+what makes it stand out technically, taken only from the README. Never claim it is trending, popular,
+widely adopted, fast-growing, or that it gained a following, traction or attention: the star count is shown
+beside your text, so the reader can see that for themselves, and a claim like that would be rejected as
+unsupported. Do not mention this instruction."""
 
 
 def draft(candidate: dict, readme: Optional[str] = None, mode: str = "daily") -> dict:

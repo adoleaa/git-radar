@@ -275,7 +275,7 @@ _last_call: Dict[str, float] = {}
 # "provider/model" -> time until which it is skipped after a quota error (HTTP 429).
 # Quotas are per model, so one exhausted model never sidelines the provider's others.
 _cooldown: Dict[str, float] = {}
-COOLDOWN_S = 3600
+COOLDOWN_S = 90  # a per-minute request or token limit recovers quickly
 # Daily free-tier quotas commonly reset at midnight US Pacific, which is 08:00 UTC.
 QUOTA_RESET_UTC_HOUR = 8
 
@@ -288,9 +288,18 @@ def seconds_to_quota_reset(now: Optional[float] = None) -> float:
     return (target - secs_today) % 86400 or 86400
 
 
+RETRY_HINT = re.compile(r"try again in ([0-9.]+)\s*(ms|s|m)\b", re.I)
+
+
 def _cooldown_for(body: str) -> float:
-    """A per-day quota is spent until it resets; anything else is worth retrying sooner."""
-    return seconds_to_quota_reset() if "PerDay" in body or "per day" in body.lower() else COOLDOWN_S
+    """A per-day quota is spent until it resets. A per-minute limit recovers in seconds."""
+    if "PerDay" in body or "per day" in body.lower():
+        return seconds_to_quota_reset()
+    m = RETRY_HINT.search(body or "")
+    if m:  # many providers say exactly how long to wait
+        n = float(m.group(1))
+        return min(900.0, n * {"ms": 0.001, "s": 1.0, "m": 60.0}[m.group(2).lower()] + 2)
+    return COOLDOWN_S
 
 
 def _throttle(name: str, p: dict) -> None:
@@ -362,9 +371,10 @@ def call_tool(role: str, system: str, user: str, tool: dict, max_tokens: int = 1
             budget = e
         except (HttpError, BadOutput, OSError, ValueError, KeyError) as e:
             if isinstance(e, HttpError) and e.status == 429:
-                wait = _cooldown_for(getattr(e, "body", "") or "")
+                body = getattr(e, "body", "") or ""
+                wait = _cooldown_for(body)
                 _cooldown[label] = time.time() + wait
-                log(f"{label} hit its quota; skipping it for the next {int(wait // 60)} minutes")
+                log(f"{label} hit a rate limit, waiting {int(wait)}s: {body[:160]}")
             errors.append(f"{label}: {str(e)[:160]}")
             log(f"{label} failed, trying next: {str(e)[:160]}")
     if errors and all("daily budget" in e for e in errors):

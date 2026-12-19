@@ -95,7 +95,9 @@ def test_backfill_writes_a_directory_entry(wired):
     e = json.loads((wired / "entries" / "acme__rocket.json").read_text())
     assert e["kind"] == "directory" and e["launch_month"] == "2026-08"
     assert e["stars"] == 9000  # from the API, not the model
-    assert "directory of projects launched" in seen["write_entry"]  # editor was told not to claim it is trending
+    note = seen["write_entry"]
+    assert "directory of projects launched" in note  # editor was told this is back catalogue
+    assert "Never claim it is trending" in note and "gained a following" in note
     assert "directory of projects launched" not in seen["verdict"]
     state = json.loads((wired / "health" / "directory.json").read_text())
     assert state["total"] == 1 and state["complete"] is False
