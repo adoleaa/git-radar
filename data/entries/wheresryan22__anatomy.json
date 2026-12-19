@@ -1,0 +1,54 @@
+{
+  "id": "wheresryan22/anatomy",
+  "url": "https://github.com/wheresryan22/anatomy",
+  "owner": "wheresryan22",
+  "name": "anatomy",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/96392276?v=4",
+  "title": "Anatomy",
+  "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
+  "summary": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems using SVG and WebGL.",
+  "why_trending": "It gained widespread developer attention for enabling AI agents to generate polished, interactive technical illustrations and working physical metaphors.",
+  "highlights": [
+    "Generates solid isometric parts with four-tone shading in standalone HTML or SVG",
+    "Integrates WebGL shaders for effects like fire, water, and lighting",
+    "Supports multiple coding assistants including Claude Code and OpenCode"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "agent-skill",
+    "svg",
+    "webgl",
+    "visualization",
+    "isometric"
+  ],
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "agent-skill",
+    "open-source",
+    "svg",
+    "vizualization"
+  ],
+  "homepage": "https://skills.wheresryan.sh/anatomy",
+  "install_command": "npx skills add wheresryan22/anatomy -g",
+  "alternatives": [],
+  "stars": 31922,
+  "stars_7d": 0,
+  "forks": 2751,
+  "created_at": "2026-10-08T10:12:49Z",
+  "pushed_at": "2026-10-18T20:20:24Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 27.0,
+  "first_seen": "2026-12-19",
+  "last_updated": "2026-12-19",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

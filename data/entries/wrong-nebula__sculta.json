@@ -1,0 +1,64 @@
+{
+  "id": "wrong-nebula/sculta",
+  "url": "https://github.com/wrong-nebula/sculta",
+  "owner": "wrong-nebula",
+  "name": "sculta",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/263823322?v=4",
+  "title": "Sculta",
+  "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+  "summary": "A lightweight pure-Rust 3D modeling engine designed for AI agents, offering a declarative pipe language, CLI, and MCP server.",
+  "why_trending": "Sculta gained attention as an independent, headless alternative to Blender for AI agents that builds quickly and requires minimal resources.",
+  "highlights": [
+    "Declarative Sculta-Pipe language for chaining primitives and operations",
+    "Built-in zero-GPU studio renderer and vector SVG technical blueprints",
+    "Compact binary with support for CLI, WASM, and an MCP server"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "3d",
+    "cad",
+    "rust",
+    "mcp",
+    "ai-agents",
+    "gltf"
+  ],
+  "language": "Rust",
+  "license": "GPL-3.0",
+  "topics": [
+    "3d",
+    "3mf",
+    "ai-agents",
+    "cad",
+    "gltf",
+    "mcp",
+    "rust",
+    "step"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 33038,
+  "stars_7d": 0,
+  "forks": 2525,
+  "created_at": "2026-12-02T18:09:07Z",
+  "pushed_at": "2026-12-14T15:15:39Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 42.0,
+  "first_seen": "2026-12-19",
+  "last_updated": "2026-12-19",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 33010
+    }
+  ],
+  "kind": "directory",
+  "launch_month": "2026-12",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

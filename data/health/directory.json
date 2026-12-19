@@ -1,12 +1,18 @@
 {
   "last_run": "2026-12-19",
-  "total": 9,
+  "total": 13,
   "target": 200,
-  "remaining_candidates": 588,
+  "remaining_candidates": 578,
   "window_from": "2026-06-19",
   "complete": false,
   "rejected": [
+    "BaaRai/ARTEX",
     "Ebony-Vinyl/dsh-our-free-model",
-    "eternity4719/HowToLiveBetter"
+    "KnifeLemon/Filee",
+    "NandhaKishorM/laya",
+    "anywhere-labs/dsh-desktop",
+    "eternity4719/HowToLiveBetter",
+    "hypit-ai/hypit",
+    "yetone/magpie"
   ]
 }

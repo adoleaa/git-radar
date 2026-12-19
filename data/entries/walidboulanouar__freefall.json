@@ -1,0 +1,73 @@
+{
+  "id": "walidboulanouar/freefall",
+  "url": "https://github.com/walidboulanouar/freefall",
+  "owner": "walidboulanouar",
+  "name": "freefall",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/72222865?v=4",
+  "title": "Freefall",
+  "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+  "summary": "An open-source voice and screen agent for macOS, Windows, and Linux that works with multiple LLM providers.",
+  "why_trending": "It gained traction as an open-source alternative to proprietary desktop screen agents by supporting local and cloud models for voice and visual interaction.",
+  "highlights": [
+    "Supports OpenAI, Anthropic, Gemini, OpenRouter, and local models",
+    "Streams screen and voice input for real-time actions",
+    "Provides offline demo mode with simulated screen"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agent",
+    "voice-assistant",
+    "desktop-agent",
+    "macos",
+    "open-source"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "ai-agent",
+    "claude",
+    "computer-use",
+    "desktop-agent",
+    "gemini",
+    "linux",
+    "llm",
+    "macos",
+    "mcp",
+    "open-source",
+    "openai",
+    "screen-agent",
+    "skydive-alternative",
+    "swift",
+    "swiftui",
+    "voice-assistant",
+    "voice-control",
+    "windows"
+  ],
+  "homepage": "freefall.run",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 33420,
+  "stars_7d": 33420,
+  "forks": 5713,
+  "created_at": "2026-12-15T00:03:35Z",
+  "pushed_at": "2026-12-18T07:10:27Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 82.0,
+  "first_seen": "2026-12-19",
+  "last_updated": "2026-12-19",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 33310
+    }
+  ],
+  "kind": "directory",
+  "launch_month": "2026-12",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

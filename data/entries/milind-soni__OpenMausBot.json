@@ -1,0 +1,61 @@
+{
+  "id": "milind-soni/OpenMausBot",
+  "url": "https://github.com/milind-soni/OpenMausBot",
+  "owner": "milind-soni",
+  "name": "OpenMausBot",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/46266943?v=4",
+  "title": "OpenMausBot",
+  "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+  "summary": "An open-source chat interface for AI agents, allowing you to interact with local and cloud-based models as contacts.",
+  "why_trending": "It was created to provide an open-source, local-first alternative to Grok Bot where users can bring their own AI agents and run them inside a messaging app interface.",
+  "highlights": [
+    "Chat interface where every contact is a real AI agent",
+    "Local-first architecture storing transcripts and keys on your machine",
+    "Supports running local Claude and Codex CLI instances"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "typescript",
+    "electron",
+    "react",
+    "self-hosted"
+  ],
+  "language": "TypeScript",
+  "license": "Apache-2.0",
+  "topics": [
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "computer-use",
+    "docker",
+    "electron",
+    "grok",
+    "grok-bot",
+    "grok-bot-alternative",
+    "self-hosted",
+    "typescript"
+  ],
+  "homepage": "https://www.mausbot.com/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 32870,
+  "stars_7d": 0,
+  "forks": 4765,
+  "created_at": "2026-08-11T18:58:55Z",
+  "pushed_at": "2026-12-19T19:22:10Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 31.0,
+  "first_seen": "2026-12-19",
+  "last_updated": "2026-12-19",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-08",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}
