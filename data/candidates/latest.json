@@ -2,58 +2,52 @@
   "date": "2026-12-19",
   "candidates": [
     {
-      "id": "anthropics/rattle",
-      "score": 92.0,
-      "stars": 19264,
-      "stars_7d": 19264,
-      "age_days": 2,
+      "id": "the-shop/mitnc",
+      "score": 85.0,
+      "stars": 1109,
+      "stars_7d": 1109,
+      "age_days": 0,
       "sources": [
-        "github-search",
         "hackernews"
       ],
       "signals": [
         {
-          "id": "anthropics/rattle",
-          "source": "github-search",
-          "query": "new"
-        },
-        {
-          "id": "anthropics/rattle",
+          "id": "the-shop/mitnc",
           "source": "hackernews",
-          "points": 769,
-          "comments": 429,
-          "title": "Anthropic's Rattle Language",
-          "link": "https://news.ycombinator.com/item?id=50953345"
+          "points": 1371,
+          "comments": 363,
+          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+          "link": "https://news.ycombinator.com/item?id=50966598"
         }
       ],
       "repo": {
-        "full_name": "anthropics/rattle",
-        "html_url": "https://github.com/anthropics/rattle",
-        "description": null,
-        "language": "Rust",
-        "stargazers_count": 19264,
-        "forks_count": 1294,
-        "open_issues_count": 219,
-        "subscribers_count": null,
-        "created_at": "2026-12-17T15:10:54Z",
-        "pushed_at": "2026-12-17T18:59:46Z",
+        "full_name": "the-shop/mitnc",
+        "html_url": "https://github.com/the-shop/mitnc",
+        "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+        "language": null,
+        "stargazers_count": 1109,
+        "forks_count": 27,
+        "open_issues_count": 9,
+        "subscribers_count": 6,
+        "created_at": "2026-12-19T13:24:49Z",
+        "pushed_at": "2026-12-19T13:25:03Z",
         "homepage": null,
         "topics": [],
         "fork": false,
         "archived": false,
         "disabled": false,
         "default_branch": "main",
-        "license": "Apache-2.0",
-        "owner_login": "anthropics",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
+        "license": "NOASSERTION",
+        "owner_login": "the-shop",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/15170113?v=4",
         "owner_type": "Organization"
       }
     },
     {
       "id": "emberian/swarmholler",
-      "score": 82.7,
-      "stars": 748,
-      "stars_7d": 748,
+      "score": 83.8,
+      "stars": 887,
+      "stars_7d": 887,
       "age_days": 3,
       "sources": [
         "hackernews"
@@ -62,7 +56,7 @@
         {
           "id": "emberian/swarmholler",
           "source": "hackernews",
-          "points": 340,
+          "points": 349,
           "comments": 27,
           "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
           "link": "https://news.ycombinator.com/item?id=50954980"
@@ -73,10 +67,10 @@
         "html_url": "https://github.com/emberian/swarmholler",
         "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
         "language": "Python",
-        "stargazers_count": 748,
-        "forks_count": 84,
+        "stargazers_count": 887,
+        "forks_count": 100,
         "open_issues_count": 1,
-        "subscribers_count": 1,
+        "subscribers_count": 4,
         "created_at": "2026-12-16T21:24:57Z",
         "pushed_at": "2026-12-17T01:41:57Z",
         "homepage": null,
@@ -92,395 +86,10 @@
       }
     },
     {
-      "id": "walidboulanouar/freefall",
-      "score": 82.0,
-      "stars": 33310,
-      "stars_7d": 33310,
-      "age_days": 4,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "walidboulanouar/freefall",
-          "source": "github-search",
-          "query": "new"
-        },
-        {
-          "id": "walidboulanouar/freefall",
-          "source": "github-search",
-          "query": "topic:llm"
-        },
-        {
-          "id": "walidboulanouar/freefall",
-          "source": "github-search",
-          "query": "topic:mcp"
-        }
-      ],
-      "repo": {
-        "full_name": "walidboulanouar/freefall",
-        "html_url": "https://github.com/walidboulanouar/freefall",
-        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-        "language": "Python",
-        "stargazers_count": 33310,
-        "forks_count": 5697,
-        "open_issues_count": 2019,
-        "subscribers_count": null,
-        "created_at": "2026-12-15T00:03:35Z",
-        "pushed_at": "2026-12-18T07:10:27Z",
-        "homepage": "freefall.run",
-        "topics": [
-          "ai-agent",
-          "claude",
-          "computer-use",
-          "desktop-agent",
-          "gemini",
-          "linux",
-          "llm",
-          "macos",
-          "mcp",
-          "open-source",
-          "openai",
-          "screen-agent",
-          "skydive-alternative",
-          "swift",
-          "swiftui",
-          "voice-assistant",
-          "voice-control",
-          "windows"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "walidboulanouar",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/72222865?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "saadkamal/opensky",
-      "score": 82.0,
-      "stars": 6110,
-      "stars_7d": 6110,
-      "age_days": 5,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "saadkamal/opensky",
-          "source": "github-search",
-          "query": "new"
-        }
-      ],
-      "repo": {
-        "full_name": "saadkamal/opensky",
-        "html_url": "https://github.com/saadkamal/opensky",
-        "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-        "language": "JavaScript",
-        "stargazers_count": 6110,
-        "forks_count": 866,
-        "open_issues_count": 262,
-        "subscribers_count": null,
-        "created_at": "2026-12-14T22:23:08Z",
-        "pushed_at": "2026-12-19T17:57:21Z",
-        "homepage": "https://saadkamal.github.io/opensky/",
-        "topics": [
-          "ai-agent",
-          "chatgpt",
-          "codex",
-          "computer-use",
-          "desktop-agent",
-          "desktop-automation",
-          "electron",
-          "gemini-live",
-          "hyprland",
-          "linux",
-          "macos",
-          "ollama",
-          "omarchy",
-          "openai-skydive",
-          "openrouter",
-          "skydive",
-          "skydive-alternative",
-          "voice-assistant",
-          "voice-control",
-          "windows"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "saadkamal",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/4406511?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "jonathanmuller/NoModem",
-      "score": 82.0,
-      "stars": 4691,
-      "stars_7d": 4691,
-      "age_days": 2,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "jonathanmuller/NoModem",
-          "source": "github-search",
-          "query": "new"
-        }
-      ],
-      "repo": {
-        "full_name": "jonathanmuller/NoModem",
-        "html_url": "https://github.com/jonathanmuller/NoModem",
-        "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-        "language": "C",
-        "stargazers_count": 4691,
-        "forks_count": 485,
-        "open_issues_count": 17,
-        "subscribers_count": null,
-        "created_at": "2026-12-17T08:51:46Z",
-        "pushed_at": "2026-12-17T09:39:45Z",
-        "homepage": null,
-        "topics": [],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "AGPL-3.0",
-        "owner_login": "jonathanmuller",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/2054002?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "azakhary/humanoit",
-      "score": 82.0,
-      "stars": 3899,
-      "stars_7d": 3899,
-      "age_days": 4,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "azakhary/humanoit",
-          "source": "github-search",
-          "query": "new"
-        }
-      ],
-      "repo": {
-        "full_name": "azakhary/humanoit",
-        "html_url": "https://github.com/azakhary/humanoit",
-        "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-        "language": "JavaScript",
-        "stargazers_count": 3899,
-        "forks_count": 593,
-        "open_issues_count": 21,
-        "subscribers_count": null,
-        "created_at": "2026-12-15T16:09:30Z",
-        "pushed_at": "2026-12-18T23:24:22Z",
-        "homepage": "https://humanoit.dev",
-        "topics": [],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "azakhary",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/2115888?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "lymvista/DeskDive",
-      "score": 82.0,
-      "stars": 3895,
-      "stars_7d": 3895,
-      "age_days": 4,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "lymvista/DeskDive",
-          "source": "github-search",
-          "query": "new"
-        },
-        {
-          "id": "lymvista/DeskDive",
-          "source": "github-search",
-          "query": "topic:mcp"
-        }
-      ],
-      "repo": {
-        "full_name": "lymvista/DeskDive",
-        "html_url": "https://github.com/lymvista/DeskDive",
-        "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-        "language": "Rust",
-        "stargazers_count": 3895,
-        "forks_count": 423,
-        "open_issues_count": 68,
-        "subscribers_count": null,
-        "created_at": "2026-12-15T09:45:49Z",
-        "pushed_at": "2026-12-19T18:09:03Z",
-        "homepage": "https://lymvista.github.io/DeskDive/",
-        "topics": [
-          "codex",
-          "computer-use",
-          "computer-use-agent",
-          "deepseek",
-          "desktop-agent",
-          "desktop-automation",
-          "gemini-live",
-          "gui-agent",
-          "linux",
-          "macos",
-          "mcp",
-          "ollama",
-          "openai-skydive",
-          "rust",
-          "skydive",
-          "skydive-alternative",
-          "voice-control",
-          "windows"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "Apache-2.0",
-        "owner_login": "lymvista",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/198450792?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "nexu-io/opentv",
-      "score": 82.0,
-      "stars": 1597,
-      "stars_7d": 1597,
-      "age_days": 5,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "nexu-io/opentv",
-          "source": "github-search",
-          "query": "topic:ai-agents"
-        },
-        {
-          "id": "nexu-io/opentv",
-          "source": "github-search",
-          "query": "topic:mcp"
-        }
-      ],
-      "repo": {
-        "full_name": "nexu-io/opentv",
-        "html_url": "https://github.com/nexu-io/opentv",
-        "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
-        "language": "TypeScript",
-        "stargazers_count": 1597,
-        "forks_count": 339,
-        "open_issues_count": 38,
-        "subscribers_count": null,
-        "created_at": "2026-12-14T16:35:31Z",
-        "pushed_at": "2026-12-19T17:11:57Z",
-        "homepage": "",
-        "topics": [
-          "agent-skills",
-          "ai-agents",
-          "ai-video",
-          "claude-code",
-          "codex",
-          "deepseek",
-          "deepseek-harness",
-          "dramabox",
-          "dsh",
-          "dsh-plugin",
-          "ffmpeg",
-          "higgsfield-alternative",
-          "libtv-alternative",
-          "local-first",
-          "mcp",
-          "minimax",
-          "motion-comic",
-          "reelshort",
-          "short-drama",
-          "video-generation"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "Apache-2.0",
-        "owner_login": "nexu-io",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/263625318?v=4",
-        "owner_type": "Organization"
-      }
-    },
-    {
-      "id": "hejingzhouai/geminidock",
-      "score": 82.0,
-      "stars": 925,
-      "stars_7d": 925,
-      "age_days": 7,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "hejingzhouai/geminidock",
-          "source": "github-search",
-          "query": "topic:mcp"
-        }
-      ],
-      "repo": {
-        "full_name": "hejingzhouai/geminidock",
-        "html_url": "https://github.com/hejingzhouai/geminidock",
-        "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
-        "language": "Python",
-        "stargazers_count": 925,
-        "forks_count": 120,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-12T03:51:51Z",
-        "pushed_at": "2026-12-18T12:39:22Z",
-        "homepage": null,
-        "topics": [
-          "ai-coding",
-          "antigravity",
-          "claude-code",
-          "codex",
-          "cursor",
-          "gemini",
-          "geminidock",
-          "macos",
-          "mcp",
-          "subagent",
-          "swift"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "hejingzhouai",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/3816997?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
       "id": "anomalyco/blood",
       "score": 82.0,
-      "stars": 2549,
-      "stars_7d": 2549,
+      "stars": 2565,
+      "stars_7d": 2565,
       "age_days": 7,
       "sources": [
         "github-search"
@@ -497,7 +106,7 @@
         "html_url": "https://github.com/anomalyco/blood",
         "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
         "language": null,
-        "stargazers_count": 2549,
+        "stargazers_count": 2565,
         "forks_count": 33,
         "open_issues_count": 17,
         "subscribers_count": null,
@@ -524,175 +133,10 @@
       }
     },
     {
-      "id": "Bndrwe/bob",
-      "score": 81.7,
-      "stars": 861,
-      "stars_7d": 861,
-      "age_days": 1,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "Bndrwe/bob",
-          "source": "github-search",
-          "query": "topic:ai-agents"
-        },
-        {
-          "id": "Bndrwe/bob",
-          "source": "github-search",
-          "query": "topic:mcp"
-        }
-      ],
-      "repo": {
-        "full_name": "Bndrwe/bob",
-        "html_url": "https://github.com/Bndrwe/bob",
-        "description": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.",
-        "language": "Python",
-        "stargazers_count": 861,
-        "forks_count": 77,
-        "open_issues_count": 12,
-        "subscribers_count": null,
-        "created_at": "2026-12-18T20:56:48Z",
-        "pushed_at": "2026-12-19T18:33:03Z",
-        "homepage": "",
-        "topics": [
-          "3d",
-          "agents",
-          "ai-agents",
-          "cad",
-          "llm-tools",
-          "mcp",
-          "path-tracing",
-          "rattle",
-          "render",
-          "rendering"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "Bndrwe",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/208378793?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "Exploit-Garbage/Plumb",
-      "score": 81.7,
-      "stars": 868,
-      "stars_7d": 868,
-      "age_days": 7,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "Exploit-Garbage/Plumb",
-          "source": "github-search",
-          "query": "topic:security"
-        }
-      ],
-      "repo": {
-        "full_name": "Exploit-Garbage/Plumb",
-        "html_url": "https://github.com/Exploit-Garbage/Plumb",
-        "description": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
-        "language": "Python",
-        "stargazers_count": 868,
-        "forks_count": 291,
-        "open_issues_count": 2,
-        "subscribers_count": null,
-        "created_at": "2026-12-12T12:06:44Z",
-        "pushed_at": "2026-12-17T16:19:05Z",
-        "homepage": "https://0day-rubbish.com/blog",
-        "topics": [
-          "0day",
-          "ai-penetration-testing",
-          "ai-security",
-          "appsec",
-          "autonomous-agents",
-          "codex",
-          "cybersecurity",
-          "exploit-development",
-          "llm-agents",
-          "multi-agent",
-          "offensive-security",
-          "pentesting",
-          "rce",
-          "red-team",
-          "reverse-engineering",
-          "security",
-          "security-research",
-          "security-tools",
-          "vulnerability-research",
-          "zero-day"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "Apache-2.0",
-        "owner_login": "Exploit-Garbage",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/298631731?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "huizhi-ai/AI-IAM",
-      "score": 81.4,
-      "stars": 819,
-      "stars_7d": 819,
-      "age_days": 3,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "huizhi-ai/AI-IAM",
-          "source": "github-search",
-          "query": "topic:mcp"
-        }
-      ],
-      "repo": {
-        "full_name": "huizhi-ai/AI-IAM",
-        "html_url": "https://github.com/huizhi-ai/AI-IAM",
-        "description": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
-        "language": "Java",
-        "stargazers_count": 819,
-        "forks_count": 38,
-        "open_issues_count": 13,
-        "subscribers_count": null,
-        "created_at": "2026-12-16T08:59:17Z",
-        "pushed_at": "2026-12-17T09:27:18Z",
-        "homepage": null,
-        "topics": [
-          "ai-agent",
-          "apisix",
-          "iam",
-          "litellm",
-          "mcp",
-          "oauth2",
-          "oidc",
-          "rbac",
-          "spring-boot",
-          "vue3"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "huizhi-ai",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/369330504?v=4",
-        "owner_type": "Organization"
-      }
-    },
-    {
       "id": "V3sr/chonk.cpp",
-      "score": 81.3,
-      "stars": 211,
-      "stars_7d": 211,
+      "score": 81.7,
+      "stars": 220,
+      "stars_7d": 220,
       "age_days": 1,
       "sources": [
         "hackernews"
@@ -701,16 +145,16 @@
         {
           "id": "V3sr/chonk.cpp",
           "source": "hackernews",
-          "points": 395,
-          "comments": 114,
+          "points": 407,
+          "comments": 116,
           "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
           "link": "https://news.ycombinator.com/item?id=50956530"
         },
         {
           "id": "V3sr/chonk.cpp",
           "source": "hackernews",
-          "points": 395,
-          "comments": 114,
+          "points": 407,
+          "comments": 116,
           "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
           "link": "https://news.ycombinator.com/item?id=50956530"
         }
@@ -720,12 +164,12 @@
         "html_url": "https://github.com/V3sr/chonk.cpp",
         "description": "CUDA extensions for llama.cpp that cache MoE experts in VRAM and overlap PCIe transfers with inference.",
         "language": "Python",
-        "stargazers_count": 211,
-        "forks_count": 14,
+        "stargazers_count": 220,
+        "forks_count": 15,
         "open_issues_count": 2,
-        "subscribers_count": 2,
+        "subscribers_count": 3,
         "created_at": "2026-12-18T10:16:36Z",
-        "pushed_at": "2026-12-19T07:55:25Z",
+        "pushed_at": "2026-12-19T20:26:26Z",
         "homepage": null,
         "topics": [],
         "fork": false,
@@ -741,8 +185,8 @@
     {
       "id": "xsser/agx",
       "score": 81.0,
-      "stars": 766,
-      "stars_7d": 766,
+      "stars": 768,
+      "stars_7d": 768,
       "age_days": 7,
       "sources": [
         "github-search"
@@ -759,7 +203,7 @@
         "html_url": "https://github.com/xsser/agx",
         "description": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
         "language": "Python",
-        "stargazers_count": 766,
+        "stargazers_count": 768,
         "forks_count": 85,
         "open_issues_count": 2,
         "subscribers_count": null,
@@ -789,8 +233,8 @@
     {
       "id": "ds-kimi/keytremor",
       "score": 80.9,
-      "stars": 750,
-      "stars_7d": 750,
+      "stars": 753,
+      "stars_7d": 753,
       "age_days": 5,
       "sources": [
         "github-search"
@@ -807,8 +251,8 @@
         "html_url": "https://github.com/ds-kimi/keytremor",
         "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
         "language": "Python",
-        "stargazers_count": 750,
-        "forks_count": 66,
+        "stargazers_count": 753,
+        "forks_count": 67,
         "open_issues_count": 3,
         "subscribers_count": null,
         "created_at": "2026-12-14T05:09:41Z",
@@ -839,52 +283,10 @@
       }
     },
     {
-      "id": "the-shop/mitnc",
-      "score": 80.2,
-      "stars": 403,
-      "stars_7d": 403,
-      "age_days": 0,
-      "sources": [
-        "hackernews"
-      ],
-      "signals": [
-        {
-          "id": "the-shop/mitnc",
-          "source": "hackernews",
-          "points": 666,
-          "comments": 201,
-          "title": "Mitnc – MIT for everyone except Anthropic license",
-          "link": "https://news.ycombinator.com/item?id=50966598"
-        }
-      ],
-      "repo": {
-        "full_name": "the-shop/mitnc",
-        "html_url": "https://github.com/the-shop/mitnc",
-        "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-        "language": null,
-        "stargazers_count": 403,
-        "forks_count": 3,
-        "open_issues_count": 2,
-        "subscribers_count": 2,
-        "created_at": "2026-12-19T13:24:49Z",
-        "pushed_at": "2026-12-19T13:25:03Z",
-        "homepage": null,
-        "topics": [],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "NOASSERTION",
-        "owner_login": "the-shop",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/15170113?v=4",
-        "owner_type": "Organization"
-      }
-    },
-    {
       "id": "A7s-AI/a7s-builder",
       "score": 80.1,
-      "stars": 656,
-      "stars_7d": 656,
+      "stars": 657,
+      "stars_7d": 657,
       "age_days": 5,
       "sources": [
         "github-search"
@@ -906,7 +308,7 @@
         "html_url": "https://github.com/A7s-AI/a7s-builder",
         "description": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
         "language": "TypeScript",
-        "stargazers_count": 656,
+        "stargazers_count": 657,
         "forks_count": 306,
         "open_issues_count": 4,
         "subscribers_count": null,
@@ -937,9 +339,9 @@
     },
     {
       "id": "rustyardorg/rustyard",
-      "score": 79.5,
-      "stars": 591,
-      "stars_7d": 591,
+      "score": 79.8,
+      "stars": 629,
+      "stars_7d": 629,
       "age_days": 5,
       "sources": [
         "github-search"
@@ -971,12 +373,12 @@
         "html_url": "https://github.com/rustyardorg/rustyard",
         "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
         "language": "Rust",
-        "stargazers_count": 591,
-        "forks_count": 51,
-        "open_issues_count": 11,
+        "stargazers_count": 629,
+        "forks_count": 53,
+        "open_issues_count": 17,
         "subscribers_count": null,
         "created_at": "2026-12-14T13:17:13Z",
-        "pushed_at": "2026-12-19T18:34:32Z",
+        "pushed_at": "2026-12-19T21:18:25Z",
         "homepage": "https://rustyard.store/",
         "topics": [
           "ai-agents",
@@ -1012,9 +414,9 @@
     },
     {
       "id": "EschatiaLabs/localdive",
-      "score": 77.7,
-      "stars": 440,
-      "stars_7d": 440,
+      "score": 78.1,
+      "stars": 467,
+      "stars_7d": 467,
       "age_days": 4,
       "sources": [
         "github-search"
@@ -1036,12 +438,12 @@
         "html_url": "https://github.com/EschatiaLabs/localdive",
         "description": "The #1 fully local, free and open source alternative to OpenAI Skydive. Talk to your computer and it does the task: localdive listens, answers, points and clicks with local models on macOS, Windows and Linux. Install with npx localdive, Homebrew or Scoop.",
         "language": "Python",
-        "stargazers_count": 440,
-        "forks_count": 89,
-        "open_issues_count": 63,
+        "stargazers_count": 467,
+        "forks_count": 94,
+        "open_issues_count": 55,
         "subscribers_count": null,
         "created_at": "2026-12-15T01:30:06Z",
-        "pushed_at": "2026-12-19T18:26:07Z",
+        "pushed_at": "2026-12-19T21:29:29Z",
         "homepage": "https://localdive.mertkayacs.com",
         "topics": [
           "ai-agent",
@@ -1078,7 +480,7 @@
     {
       "id": "twobirdsfly/Hentai-Park",
       "score": 77.0,
-      "stars": 20386,
+      "stars": 20414,
       "stars_7d": 12361,
       "age_days": 69,
       "sources": [
@@ -1107,8 +509,8 @@
         "html_url": "https://github.com/twobirdsfly/Hentai-Park",
         "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
         "language": "TypeScript",
-        "stargazers_count": 20386,
-        "forks_count": 2065,
+        "stargazers_count": 20414,
+        "forks_count": 2068,
         "open_issues_count": 40,
         "subscribers_count": 46,
         "created_at": "2026-10-11T04:00:54Z",
@@ -1128,8 +530,8 @@
     {
       "id": "web-casa/divemakeup",
       "score": 77.0,
-      "stars": 989,
-      "stars_7d": 989,
+      "stars": 1008,
+      "stars_7d": 1008,
       "age_days": 2,
       "sources": [
         "github-search"
@@ -1146,12 +548,12 @@
         "html_url": "https://github.com/web-casa/divemakeup",
         "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
         "language": "Go",
-        "stargazers_count": 989,
-        "forks_count": 62,
+        "stargazers_count": 1008,
+        "forks_count": 64,
         "open_issues_count": 1,
         "subscribers_count": null,
         "created_at": "2026-12-17T04:27:51Z",
-        "pushed_at": "2026-12-19T17:20:27Z",
+        "pushed_at": "2026-12-19T21:28:36Z",
         "homepage": "https://dive.makeup",
         "topics": [
           "ai-agent",
@@ -1188,8 +590,8 @@
     {
       "id": "inspatio/InSpatio-R2S2R",
       "score": 76.3,
-      "stars": 345,
-      "stars_7d": 345,
+      "stars": 346,
+      "stars_7d": 346,
       "age_days": 5,
       "sources": [
         "github-search"
@@ -1206,7 +608,7 @@
         "html_url": "https://github.com/inspatio/InSpatio-R2S2R",
         "description": "An open-source Real-to-Sim-to-Real system for robot manipulation, from workcell reconstruction and simulated demonstrations to real-robot deployment.",
         "language": "Python",
-        "stargazers_count": 345,
+        "stargazers_count": 346,
         "forks_count": 5,
         "open_issues_count": 0,
         "subscribers_count": null,
@@ -1299,7 +701,7 @@
     {
       "id": "Ray-lea/Argus",
       "score": 75.4,
-      "stars": 27409,
+      "stars": 27538,
       "stars_7d": 11510,
       "age_days": 68,
       "sources": [
@@ -1328,8 +730,8 @@
         "html_url": "https://github.com/Ray-lea/Argus",
         "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
         "language": "Rust",
-        "stargazers_count": 27409,
-        "forks_count": 921,
+        "stargazers_count": 27538,
+        "forks_count": 924,
         "open_issues_count": 202,
         "subscribers_count": 40,
         "created_at": "2026-10-12T12:11:07Z",
@@ -1415,10 +817,66 @@
       }
     },
     {
+      "id": "xiaoguo123456/qc-meteo",
+      "score": 72.4,
+      "stars": 177,
+      "stars_7d": 177,
+      "age_days": 5,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "xiaoguo123456/qc-meteo",
+          "source": "github-search",
+          "query": "topic:cli"
+        }
+      ],
+      "repo": {
+        "full_name": "xiaoguo123456/qc-meteo",
+        "html_url": "https://github.com/xiaoguo123456/qc-meteo",
+        "description": "免费中国城市天气(3577城)、全国中央气象台实时预警、ECMWF/GFS/GRAPES数值预报与ERA5历史API · 零依赖CLI(qc-meteo) / AI Skill / Remote MCP Server",
+        "language": "Python",
+        "stargazers_count": 177,
+        "forks_count": 4,
+        "open_issues_count": 1,
+        "subscribers_count": null,
+        "created_at": "2026-12-14T13:09:45Z",
+        "pushed_at": "2026-12-15T04:39:53Z",
+        "homepage": "https://meteo.weishenai.cn/weather-api/",
+        "topics": [
+          "agent-skills",
+          "ai-agent",
+          "china-weather",
+          "claude-code",
+          "cli",
+          "cursor",
+          "ecmwf",
+          "era5",
+          "mcp",
+          "mcp-server",
+          "meteorology",
+          "nwp",
+          "open-meteo",
+          "python",
+          "weather-api",
+          "weather-warnings"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "xiaoguo123456",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/61319504?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
       "id": "ZSeven-W/craft-flow",
       "score": 72.3,
-      "stars": 407,
-      "stars_7d": 407,
+      "stars": 408,
+      "stars_7d": 408,
       "age_days": 5,
       "sources": [
         "github-search"
@@ -1435,7 +893,7 @@
         "html_url": "https://github.com/ZSeven-W/craft-flow",
         "description": "AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in preview.",
         "language": "JavaScript",
-        "stargazers_count": 407,
+        "stargazers_count": 408,
         "forks_count": 33,
         "open_issues_count": 6,
         "subscribers_count": null,
@@ -1473,66 +931,10 @@
       }
     },
     {
-      "id": "xiaoguo123456/qc-meteo",
-      "score": 72.3,
-      "stars": 174,
-      "stars_7d": 174,
-      "age_days": 5,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "xiaoguo123456/qc-meteo",
-          "source": "github-search",
-          "query": "topic:cli"
-        }
-      ],
-      "repo": {
-        "full_name": "xiaoguo123456/qc-meteo",
-        "html_url": "https://github.com/xiaoguo123456/qc-meteo",
-        "description": "免费中国城市天气(3577城)、全国中央气象台实时预警、ECMWF/GFS/GRAPES数值预报与ERA5历史API · 零依赖CLI(qc-meteo) / AI Skill / Remote MCP Server",
-        "language": "Python",
-        "stargazers_count": 174,
-        "forks_count": 4,
-        "open_issues_count": 1,
-        "subscribers_count": null,
-        "created_at": "2026-12-14T13:09:45Z",
-        "pushed_at": "2026-12-15T04:39:53Z",
-        "homepage": "https://meteo.weishenai.cn/weather-api/",
-        "topics": [
-          "agent-skills",
-          "ai-agent",
-          "china-weather",
-          "claude-code",
-          "cli",
-          "cursor",
-          "ecmwf",
-          "era5",
-          "mcp",
-          "mcp-server",
-          "meteorology",
-          "nwp",
-          "open-meteo",
-          "python",
-          "weather-api",
-          "weather-warnings"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "xiaoguo123456",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/61319504?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
       "id": "agentrail-co/agentrail",
-      "score": 71.8,
-      "stars": 160,
-      "stars_7d": 160,
+      "score": 72.1,
+      "stars": 169,
+      "stars_7d": 169,
       "age_days": 6,
       "sources": [
         "github-search"
@@ -1554,8 +956,8 @@
         "html_url": "https://github.com/agentrail-co/agentrail",
         "description": "Open-source Agent Experience (AX) platform. See how AI agents discover, choose, and use your product and fix where they get stuck.",
         "language": "TypeScript",
-        "stargazers_count": 160,
-        "forks_count": 18,
+        "stargazers_count": 169,
+        "forks_count": 19,
         "open_issues_count": 28,
         "subscribers_count": null,
         "created_at": "2026-12-13T20:41:24Z",
@@ -1646,8 +1048,8 @@
     {
       "id": "TianyuCodings/NanoSkydive",
       "score": 71.6,
-      "stars": 153,
-      "stars_7d": 153,
+      "stars": 155,
+      "stars_7d": 155,
       "age_days": 4,
       "sources": [
         "github-search"
@@ -1664,7 +1066,7 @@
         "html_url": "https://github.com/TianyuCodings/NanoSkydive",
         "description": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
         "language": "Python",
-        "stargazers_count": 153,
+        "stargazers_count": 155,
         "forks_count": 8,
         "open_issues_count": 0,
         "subscribers_count": null,
@@ -1751,109 +1153,10 @@
       }
     },
     {
-      "id": "latrixlabs/obs-splat",
-      "score": 71.1,
-      "stars": 140,
-      "stars_7d": 140,
-      "age_days": 3,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "latrixlabs/obs-splat",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "latrixlabs/obs-splat",
-        "html_url": "https://github.com/latrixlabs/obs-splat",
-        "description": "Continuous space-time video super-resolution by observation splatting, for real-world footage.",
-        "language": "Python",
-        "stargazers_count": 140,
-        "forks_count": 9,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-16T06:22:25Z",
-        "pushed_at": "2026-12-17T17:48:53Z",
-        "homepage": "https://docs.latrixlabs.com/obssplat/",
-        "topics": [
-          "computer-vision",
-          "frame-interpolation",
-          "pytorch",
-          "space-time-video-super-resolution",
-          "super-resolution",
-          "video-restoration",
-          "video-super-resolution",
-          "video-upscaling"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "Apache-2.0",
-        "owner_login": "latrixlabs",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/212811054?v=4",
-        "owner_type": "Organization"
-      }
-    },
-    {
-      "id": "crateosai/warehouse-twin",
-      "score": 71.0,
-      "stars": 139,
-      "stars_7d": 139,
-      "age_days": 3,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "crateosai/warehouse-twin",
-          "source": "github-search",
-          "query": "topic:robotics"
-        }
-      ],
-      "repo": {
-        "full_name": "crateosai/warehouse-twin",
-        "html_url": "https://github.com/crateosai/warehouse-twin",
-        "description": "Open-source framework for building warehouse digital twins, replaying operational data and simulating warehouse processes in 3D.",
-        "language": "Python",
-        "stargazers_count": 139,
-        "forks_count": 34,
-        "open_issues_count": 1,
-        "subscribers_count": null,
-        "created_at": "2026-12-16T00:18:45Z",
-        "pushed_at": "2026-12-18T13:20:04Z",
-        "homepage": "https://crateos.ai",
-        "topics": [
-          "3d-visualization",
-          "digital-twin",
-          "epcis",
-          "intralogistics",
-          "logistics",
-          "robotics",
-          "simulation",
-          "supply-chain",
-          "warehouse",
-          "warehouse-automation",
-          "warehouse-management"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "Apache-2.0",
-        "owner_login": "crateosai",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/268916348?v=4",
-        "owner_type": "Organization"
-      }
-    },
-    {
       "id": "Audrey-cn/agent-dispatch",
-      "score": 70.9,
-      "stars": 137,
-      "stars_7d": 137,
+      "score": 71.2,
+      "stars": 143,
+      "stars_7d": 143,
       "age_days": 7,
       "sources": [
         "github-search"
@@ -1870,7 +1173,7 @@
         "html_url": "https://github.com/Audrey-cn/agent-dispatch",
         "description": "Mirage 桌面端与 Agent Dispatch CLI。本地多模型网关，支持 OpenAI、Anthropic 和 Gemini 协议。按任务调度模型和本机工具，核对交付结果，断线后可继续。",
         "language": "TypeScript",
-        "stargazers_count": 137,
+        "stargazers_count": 143,
         "forks_count": 2,
         "open_issues_count": 6,
         "subscribers_count": null,
@@ -1903,9 +1206,108 @@
       }
     },
     {
+      "id": "crateosai/warehouse-twin",
+      "score": 71.1,
+      "stars": 140,
+      "stars_7d": 140,
+      "age_days": 3,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "crateosai/warehouse-twin",
+          "source": "github-search",
+          "query": "topic:robotics"
+        }
+      ],
+      "repo": {
+        "full_name": "crateosai/warehouse-twin",
+        "html_url": "https://github.com/crateosai/warehouse-twin",
+        "description": "Open-source framework for building warehouse digital twins, replaying operational data and simulating warehouse processes in 3D.",
+        "language": "Python",
+        "stargazers_count": 140,
+        "forks_count": 34,
+        "open_issues_count": 1,
+        "subscribers_count": null,
+        "created_at": "2026-12-16T00:18:45Z",
+        "pushed_at": "2026-12-18T13:20:04Z",
+        "homepage": "https://crateos.ai",
+        "topics": [
+          "3d-visualization",
+          "digital-twin",
+          "epcis",
+          "intralogistics",
+          "logistics",
+          "robotics",
+          "simulation",
+          "supply-chain",
+          "warehouse",
+          "warehouse-automation",
+          "warehouse-management"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "owner_login": "crateosai",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/268916348?v=4",
+        "owner_type": "Organization"
+      }
+    },
+    {
+      "id": "latrixlabs/obs-splat",
+      "score": 71.1,
+      "stars": 141,
+      "stars_7d": 141,
+      "age_days": 3,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "latrixlabs/obs-splat",
+          "source": "github-search",
+          "query": "topic:computer-vision"
+        }
+      ],
+      "repo": {
+        "full_name": "latrixlabs/obs-splat",
+        "html_url": "https://github.com/latrixlabs/obs-splat",
+        "description": "Continuous space-time video super-resolution by observation splatting, for real-world footage.",
+        "language": "Python",
+        "stargazers_count": 141,
+        "forks_count": 9,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-16T06:22:25Z",
+        "pushed_at": "2026-12-17T17:48:53Z",
+        "homepage": "https://docs.latrixlabs.com/obssplat/",
+        "topics": [
+          "computer-vision",
+          "frame-interpolation",
+          "pytorch",
+          "space-time-video-super-resolution",
+          "super-resolution",
+          "video-restoration",
+          "video-super-resolution",
+          "video-upscaling"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "owner_login": "latrixlabs",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/212811054?v=4",
+        "owner_type": "Organization"
+      }
+    },
+    {
       "id": "BaaRai/ARTEX",
       "score": 70.5,
-      "stars": 46687,
+      "stars": 46778,
       "stars_7d": 8242,
       "age_days": 72,
       "sources": [
@@ -1926,12 +1328,12 @@
         "html_url": "https://github.com/BaaRai/ARTEX",
         "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
         "language": "Go",
-        "stargazers_count": 46687,
-        "forks_count": 16819,
-        "open_issues_count": 308,
-        "subscribers_count": 281,
+        "stargazers_count": 46778,
+        "forks_count": 16850,
+        "open_issues_count": 313,
+        "subscribers_count": 282,
         "created_at": "2026-10-08T21:14:39Z",
-        "pushed_at": "2026-12-19T14:52:39Z",
+        "pushed_at": "2026-12-19T21:13:59Z",
         "homepage": "",
         "topics": [
           "ai",
@@ -1988,10 +1390,10 @@
         "language": "TypeScript",
         "stargazers_count": 266,
         "forks_count": 29,
-        "open_issues_count": 34,
+        "open_issues_count": 35,
         "subscribers_count": null,
         "created_at": "2026-12-14T07:22:55Z",
-        "pushed_at": "2026-12-19T17:30:00Z",
+        "pushed_at": "2026-12-19T19:19:00Z",
         "homepage": "https://go.openwaka.com/github",
         "topics": [
           "ai-agent",
@@ -2127,7 +1529,7 @@
     {
       "id": "jesdga95/basalt",
       "score": 69.1,
-      "stars": 8563,
+      "stars": 8604,
       "stars_7d": 2300,
       "age_days": 74,
       "sources": [
@@ -2156,12 +1558,12 @@
         "html_url": "https://github.com/jesdga95/basalt",
         "description": "Local inference engine optimized for NVIDIA Blackwell",
         "language": "C++",
-        "stargazers_count": 8563,
-        "forks_count": 1398,
-        "open_issues_count": 548,
-        "subscribers_count": 34,
+        "stargazers_count": 8604,
+        "forks_count": 1412,
+        "open_issues_count": 566,
+        "subscribers_count": 35,
         "created_at": "2026-10-06T22:17:02Z",
-        "pushed_at": "2026-12-19T18:26:03Z",
+        "pushed_at": "2026-12-19T21:08:12Z",
         "homepage": "https://basaltllm.com",
         "topics": [
           "blackwell",
@@ -2178,6 +1580,607 @@
         "license": "MIT",
         "owner_login": "jesdga95",
         "owner_avatar": "https://avatars.githubusercontent.com/u/778141?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "qzhou711/robodaily",
+      "score": 69.1,
+      "stars": 100,
+      "stars_7d": 100,
+      "age_days": 7,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "qzhou711/robodaily",
+          "source": "github-search",
+          "query": "topic:robotics"
+        }
+      ],
+      "repo": {
+        "full_name": "qzhou711/robodaily",
+        "html_url": "https://github.com/qzhou711/robodaily",
+        "description": "Every morning RoboDaily reads the new arXiv announcement (all of cs.RO, plus cs.CV / cs.LG / cs.AI papers matching embodied keywords) and Hugging Face Daily Papers. A local LLM screens about 170 candidates, reads the first pages of the top 36, and publishes a static page with the 10 best.",
+        "language": "Python",
+        "stargazers_count": 100,
+        "forks_count": 1,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-12T03:52:30Z",
+        "pushed_at": "2026-12-17T07:39:59Z",
+        "homepage": "https://daily.leanrobo.com/",
+        "topics": [
+          "agentic-ai",
+          "embodied-ai",
+          "robot",
+          "robotics"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "qzhou711",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/23361079?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "zach0028/oxil",
+      "score": 68.5,
+      "stars": 90,
+      "stars_7d": 90,
+      "age_days": 7,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "zach0028/oxil",
+          "source": "github-search",
+          "query": "topic:local-llm"
+        }
+      ],
+      "repo": {
+        "full_name": "zach0028/oxil",
+        "html_url": "https://github.com/zach0028/oxil",
+        "description": "Pure Rust + Direct Metal 4 LLM/VLM inference engine for Apple Silicon (Qwen4 & Mistral 5 95B). https://oxil.dev",
+        "language": "Rust",
+        "stargazers_count": 90,
+        "forks_count": 3,
+        "open_issues_count": 2,
+        "subscribers_count": null,
+        "created_at": "2026-12-12T19:01:30Z",
+        "pushed_at": "2026-12-19T14:57:34Z",
+        "homepage": "https://oxil.dev",
+        "topics": [
+          "apple-silicon",
+          "inference-engine",
+          "llm",
+          "local-llm",
+          "metal",
+          "mlx",
+          "rust",
+          "vlm"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "owner_login": "zach0028",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/214644276?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "Leonxlnx/cinetic",
+      "score": 68.3,
+      "stars": 5167,
+      "stars_7d": 1599,
+      "age_days": 82,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "Leonxlnx/cinetic",
+          "source": "github-trending",
+          "period": "daily",
+          "language_filter": "all",
+          "rank": 2,
+          "stars_gained": 1319
+        },
+        {
+          "id": "Leonxlnx/cinetic",
+          "source": "github-trending",
+          "period": "daily",
+          "language_filter": "typescript",
+          "rank": 1,
+          "stars_gained": 1319
+        },
+        {
+          "id": "Leonxlnx/cinetic",
+          "source": "github-trending",
+          "period": "weekly",
+          "language_filter": "typescript",
+          "rank": 14,
+          "stars_gained": 1599
+        }
+      ],
+      "repo": {
+        "full_name": "Leonxlnx/cinetic",
+        "html_url": "https://github.com/Leonxlnx/cinetic",
+        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "language": "TypeScript",
+        "stargazers_count": 5167,
+        "forks_count": 331,
+        "open_issues_count": 14,
+        "subscribers_count": 7,
+        "created_at": "2026-09-28T22:57:22Z",
+        "pushed_at": "2026-12-16T16:54:37Z",
+        "homepage": "",
+        "topics": [
+          "agent-skills",
+          "claude-code",
+          "claude-skills",
+          "launch-video",
+          "motion-design",
+          "remotion"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "Leonxlnx",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/219127460?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "manifold-security/chicane",
+      "score": 67.9,
+      "stars": 81,
+      "stars_7d": 81,
+      "age_days": 2,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "manifold-security/chicane",
+          "source": "github-search",
+          "query": "topic:security"
+        }
+      ],
+      "repo": {
+        "full_name": "manifold-security/chicane",
+        "html_url": "https://github.com/manifold-security/chicane",
+        "description": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
+        "language": "Go",
+        "stargazers_count": 81,
+        "forks_count": 2,
+        "open_issues_count": 5,
+        "subscribers_count": null,
+        "created_at": "2026-12-17T10:51:39Z",
+        "pushed_at": "2026-12-19T21:05:41Z",
+        "homepage": "https://manifold.security",
+        "topics": [
+          "agents",
+          "deception",
+          "envoy",
+          "ext-proc",
+          "honeypot",
+          "proxy",
+          "security"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "owner_login": "manifold-security",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/247119705?v=4",
+        "owner_type": "Organization"
+      }
+    },
+    {
+      "id": "google/GNM",
+      "score": 67.2,
+      "stars": 2823,
+      "stars_7d": 1645,
+      "age_days": 271,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "google/GNM",
+          "source": "github-trending",
+          "period": "daily",
+          "language_filter": "all",
+          "rank": 1,
+          "stars_gained": 329
+        },
+        {
+          "id": "google/GNM",
+          "source": "github-trending",
+          "period": "daily",
+          "language_filter": "python",
+          "rank": 1,
+          "stars_gained": 329
+        }
+      ],
+      "repo": {
+        "full_name": "google/GNM",
+        "html_url": "https://github.com/google/GNM",
+        "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "language": "Python",
+        "stargazers_count": 2823,
+        "forks_count": 278,
+        "open_issues_count": 42,
+        "subscribers_count": 47,
+        "created_at": "2026-03-23T14:54:38Z",
+        "pushed_at": "2026-12-19T21:27:33Z",
+        "homepage": "https://google.github.io/GNM/",
+        "topics": [
+          "3dmm",
+          "digital-human",
+          "gnm",
+          "parametric-model"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "owner_login": "google",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/1342004?v=4",
+        "owner_type": "Organization"
+      }
+    },
+    {
+      "id": "midudev/brechas.es",
+      "score": 66.9,
+      "stars": 69,
+      "stars_7d": 69,
+      "age_days": 4,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "midudev/brechas.es",
+          "source": "github-search",
+          "query": "topic:security"
+        }
+      ],
+      "repo": {
+        "full_name": "midudev/brechas.es",
+        "html_url": "https://github.com/midudev/brechas.es",
+        "description": "Registro ciudadano de brechas de seguridad y datos personales en España. Historial de empresas, fuentes y manifiesto.",
+        "language": "TypeScript",
+        "stargazers_count": 69,
+        "forks_count": 12,
+        "open_issues_count": 2,
+        "subscribers_count": null,
+        "created_at": "2026-12-15T10:02:53Z",
+        "pushed_at": "2026-12-19T15:44:41Z",
+        "homepage": "https://brechas.es",
+        "topics": [
+          "aepd",
+          "brechas-de-seguridad",
+          "ciberseguridad",
+          "civic-tech",
+          "cybersecurity",
+          "data-breach",
+          "data-breaches",
+          "data-protection",
+          "datos-abiertos",
+          "datos-personales",
+          "gdpr",
+          "infosec",
+          "open-data",
+          "privacidad",
+          "privacy",
+          "proteccion-de-datos",
+          "rgpd",
+          "security",
+          "spain",
+          "transparencia"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "midudev",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/1561955?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "UllrAI/OpenSkydive",
+      "score": 66.4,
+      "stars": 63,
+      "stars_7d": 63,
+      "age_days": 4,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "UllrAI/OpenSkydive",
+          "source": "github-search",
+          "query": "topic:local-llm"
+        }
+      ],
+      "repo": {
+        "full_name": "UllrAI/OpenSkydive",
+        "html_url": "https://github.com/UllrAI/OpenSkydive",
+        "description": "🔥 An open-source alternative to OpenAI Skydive for macOS, built with SwiftUI and AppKit. Use on-device speech or text for screen guidance and interruptible actions with OpenRouter.",
+        "language": "Swift",
+        "stargazers_count": 63,
+        "forks_count": 10,
+        "open_issues_count": 1,
+        "subscribers_count": null,
+        "created_at": "2026-12-15T07:05:11Z",
+        "pushed_at": "2026-12-16T14:05:44Z",
+        "homepage": "https://openskydive.run/",
+        "topics": [
+          "accessibility",
+          "ai-agent",
+          "computer-use",
+          "computer-use-agent",
+          "desktop-agent",
+          "desktop-automation",
+          "local-llm",
+          "macos",
+          "macos-automation",
+          "open-source",
+          "openai-skydive",
+          "openskydive",
+          "saykuku",
+          "skydive",
+          "skydive-alternative",
+          "swiftui",
+          "voice-assistant",
+          "voice-control"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "owner_login": "UllrAI",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/135237937?v=4",
+        "owner_type": "Organization"
+      }
+    },
+    {
+      "id": "chang416/Qwen4-Max-Astra",
+      "score": 66.3,
+      "stars": 147,
+      "stars_7d": 147,
+      "age_days": 5,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "chang416/Qwen4-Max-Astra",
+          "source": "github-search",
+          "query": "topic:local-llm"
+        }
+      ],
+      "repo": {
+        "full_name": "chang416/Qwen4-Max-Astra",
+        "html_url": "https://github.com/chang416/Qwen4-Max-Astra",
+        "description": "🚀 Qwen4-Max-Astra (Formosa Edition) 🇹🇼 — Traditional Chinese Uncensored Qwen4-35B-A3B for 8 GB GPUs | 4.5×–6.1× Faster Decode (17.7→147 tok/s), 9.2× Prefill (435→4,005 tok/s), 0% Refusal, 0 Simplified/EN Leak & Cognition 3.0",
+        "language": "Python",
+        "stargazers_count": 147,
+        "forks_count": 17,
+        "open_issues_count": 1,
+        "subscribers_count": null,
+        "created_at": "2026-12-14T11:19:48Z",
+        "pushed_at": "2026-12-16T13:48:48Z",
+        "homepage": null,
+        "topics": [
+          "8gb-vram",
+          "agentic-ai",
+          "basalt",
+          "heretic",
+          "llm-inference",
+          "local-llm",
+          "lora-merge",
+          "moe",
+          "nvfp4",
+          "qwen",
+          "qwen4",
+          "qwen4-astra",
+          "qwen4-max",
+          "rtx-5060",
+          "swift-qwen4",
+          "taiwan",
+          "test-time-compute",
+          "traditional-chinese",
+          "uncensored",
+          "zh-tw"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "NOASSERTION",
+        "owner_login": "chang416",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/316575027?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "nostrface/nostrface",
+      "score": 66.1,
+      "stars": 60,
+      "stars_7d": 60,
+      "age_days": 7,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "nostrface/nostrface",
+          "source": "github-search",
+          "query": "topic:machine-learning"
+        }
+      ],
+      "repo": {
+        "full_name": "nostrface/nostrface",
+        "html_url": "https://github.com/nostrface/nostrface",
+        "description": "Uncensorable open-weight AI model & dataset archive on Nostr + BitTorrent v1+v2",
+        "language": "TypeScript",
+        "stargazers_count": 60,
+        "forks_count": 12,
+        "open_issues_count": 1,
+        "subscribers_count": null,
+        "created_at": "2026-12-12T07:44:44Z",
+        "pushed_at": "2026-12-19T17:41:17Z",
+        "homepage": "https://nostrface.co",
+        "topics": [
+          "ai",
+          "bep-52",
+          "bittorrent",
+          "censorship-resistant",
+          "datasets",
+          "decentralized",
+          "llm",
+          "machine-learning",
+          "nip-35",
+          "nostr",
+          "oap",
+          "open-archive-protocol",
+          "open-weights",
+          "p2p"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "nostrface",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/368143552?v=4",
+        "owner_type": "Organization"
+      }
+    },
+    {
+      "id": "bhqanhuit/unsplat",
+      "score": 66.1,
+      "stars": 60,
+      "stars_7d": 60,
+      "age_days": 7,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "bhqanhuit/unsplat",
+          "source": "github-search",
+          "query": "topic:robotics"
+        }
+      ],
+      "repo": {
+        "full_name": "bhqanhuit/unsplat",
+        "html_url": "https://github.com/bhqanhuit/unsplat",
+        "description": "From a 3DGS capture to a scene you control: an AI agent rebuilds it in Blender with per-object physics for Isaac Sim.",
+        "language": "Python",
+        "stargazers_count": 60,
+        "forks_count": 8,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-12T17:33:05Z",
+        "pushed_at": "2026-12-13T05:53:00Z",
+        "homepage": null,
+        "topics": [
+          "3dgs",
+          "ai-agents",
+          "blender",
+          "gaussian-splatting",
+          "isaac-sim",
+          "real2sim",
+          "robotics",
+          "sim2real",
+          "simulation",
+          "usd"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "bhqanhuit",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/117139949?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "yigitkucuk/zerogrep",
+      "score": 66.0,
+      "stars": 59,
+      "stars_7d": 59,
+      "age_days": 4,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "yigitkucuk/zerogrep",
+          "source": "github-search",
+          "query": "topic:rag"
+        }
+      ],
+      "repo": {
+        "full_name": "yigitkucuk/zerogrep",
+        "html_url": "https://github.com/yigitkucuk/zerogrep",
+        "description": "Grep was a workaround for small windows. ZeroGrep ranks #1 in GitHub ReviewBench, Snyk VulnBench, CodeReview50, PatchlessBench, etc.",
+        "language": "Python",
+        "stargazers_count": 59,
+        "forks_count": 3,
+        "open_issues_count": 3,
+        "subscribers_count": null,
+        "created_at": "2026-12-15T09:16:57Z",
+        "pushed_at": "2026-12-19T11:36:18Z",
+        "homepage": "https://yigitkucuk.com/zerogrep/",
+        "topics": [
+          "ai-agents",
+          "claude-code",
+          "code-review",
+          "code-search",
+          "codex",
+          "coding-agent",
+          "context-engineering",
+          "cursor",
+          "long-context",
+          "mcp",
+          "mcp-server",
+          "model-context-protocol",
+          "opencode",
+          "prompt-caching",
+          "rag",
+          "security-audit",
+          "subq",
+          "subq-savant",
+          "swe-bench",
+          "vulnerability-detection"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "yigitkucuk",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/91060732?v=4",
         "owner_type": "User"
       }
     }
@@ -2232,6 +2235,10 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
+      "id": "slow-app07/presonus-notion-7",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
       "id": "daniel-barnes2005/toontrack-metal-machine-ezx",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
@@ -2240,15 +2247,11 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "greenowlpatch63/epic-games-unreal-engine-5-5",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "slow-app07/presonus-notion-7",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
       "id": "forgewindtrue49/construct-3-personal",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "greenowlpatch63/epic-games-unreal-engine-5-5",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2280,11 +2283,7 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "sigittech/movavi-video-editor-2025-business",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "brooksrekha/movavi-video-editor-2025-plus",
+      "id": "codebearnet984/newbluefx-totalfx",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2292,11 +2291,23 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
+      "id": "sigittech/movavi-video-editor-2025-business",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "Chetanm51/prodad-mercalli-v6",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "brooksrekha/movavi-video-editor-2025-plus",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
       "id": "Davidmittal/genarts-sapphire",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "codebearnet984/newbluefx-totalfx",
+      "id": "High-repo-hub/movavi-slideshow-maker-2025",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2305,14 +2316,6 @@
     },
     {
       "id": "mehmetdong/prodad-adorage-3",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "Chetanm51/prodad-mercalli-v6",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "High-repo-hub/movavi-slideshow-maker-2025",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2352,6 +2355,10 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
+      "id": "Ramesh1Bafna/quant-trading-bot",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
       "id": "solarlifesolarservices-web/topaz-video-ai-pipeline",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
@@ -2365,10 +2372,6 @@
     },
     {
       "id": "hoangnamtran8980-dotcom/adaway-deployment-pipeline",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "Ramesh1Bafna/quant-trading-bot",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2392,11 +2395,11 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "gotransbpermana-ai/steamrip-desktop-utility",
+      "id": "AmalAljadani/streamlabs-desktop-software",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "AmalAljadani/streamlabs-desktop-software",
+      "id": "gotransbpermana-ai/steamrip-desktop-utility",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2560,11 +2563,11 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "Open-git45/image-line-fl-studio-21-producer-edition",
+      "id": "Jain-naledi/world-machine-basic",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "Jain-naledi/world-machine-basic",
+      "id": "Open-git45/image-line-fl-studio-21-producer-edition",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
