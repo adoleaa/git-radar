@@ -29,13 +29,14 @@ def pick_daily(entries: List[dict], day: str, sent: List[str], n: int = 5) -> Li
     # Directory entries are back catalogue, not news, so they never go in the Daily 5.
     recent = [e for e in entries if e["first_seen"] >= days_ago(3, day) and e["id"] not in sent
               and e.get("kind") != "directory"]
-    recent.sort(key=lambda e: (e["first_seen"] == day, e["score"]), reverse=True)
+    # Stars then id break score ties, so the same day always produces the same issue.
+    recent.sort(key=lambda e: (e["first_seen"] == day, e["score"], e.get("stars", 0), e["id"]), reverse=True)
     return recent[:n]
 
 
 def pick_weekly(entries: List[dict], day: str, n: int = 10) -> List[dict]:
     pool = [e for e in entries if e.get("last_updated", "") >= days_ago(2, day)]
-    pool.sort(key=lambda e: e.get("stars_7d", 0), reverse=True)
+    pool.sort(key=lambda e: (e.get("stars_7d", 0), e.get("stars", 0), e["id"]), reverse=True)
     return pool[:n]
 
 

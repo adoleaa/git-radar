@@ -220,3 +220,11 @@ def test_an_issue_that_never_sent_leaves_its_repos_eligible(tmp_path, monkeypatc
     out2 = newsletter.run("daily")
     assert out2["result"].startswith("sent")
     assert len(json.loads((tmp_path / "sent.json").read_text())["ids"]) == 4
+
+
+def test_equal_scores_break_on_stars_so_issues_are_reproducible():
+    base = {"first_seen": "2026-12-19", "score": 82.0, "kind": "daily"}
+    a = {**base, "id": "a/small", "stars": 925}
+    b = {**base, "id": "b/big", "stars": 3899}
+    assert [e["id"] for e in newsletter.pick_daily([a, b], "2026-12-19", [], 2)] == ["b/big", "a/small"]
+    assert [e["id"] for e in newsletter.pick_daily([b, a], "2026-12-19", [], 2)] == ["b/big", "a/small"]
