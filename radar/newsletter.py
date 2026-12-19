@@ -105,7 +105,9 @@ def run(kind: str = "auto") -> dict:
     write_json(NL / "issues" / f"{day}-{kind}.json", issue)
     result = send(issue)
     issue["result"] = result
-    if kind == "daily":
+    # Only remember what actually reached Buttondown. A repo in an issue that never went out
+    # must stay eligible for the next one, or nobody ever hears about it.
+    if kind == "daily" and not result.startswith("not sent"):
         state["ids"] = (state["ids"] + issue["ids"])[-500:]
         write_json(NL / "sent.json", state)
     log(f"{kind} issue '{issue['subject']}': {result}")

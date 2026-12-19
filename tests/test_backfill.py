@@ -197,3 +197,26 @@ def test_intro_counts_the_actual_picks(monkeypatch):
     assert issue["body"].startswith("Four open-source projects")
     assert "and 3 more" in issue["subject"]
     assert newsletter.render("daily", picks[:1], "2026-12-19")["body"].startswith("One open-source project ")
+
+
+def test_an_issue_that_never_sent_leaves_its_repos_eligible(tmp_path, monkeypatch):
+    monkeypatch.setattr(newsletter, "NL", tmp_path)
+    monkeypatch.setattr(newsletter, "DATA", tmp_path)
+    (tmp_path / "entries").mkdir()
+    for i in range(4):
+        (tmp_path / "entries" / f"a__p{i}.json").write_text(json.dumps(
+            {"id": f"a/p{i}", "owner": "a", "name": f"p{i}", "title": f"P{i}", "summary": "s", "stars": 10,
+             "stars_7d": 1, "language": "Python", "why_trending": "", "install_command": "",
+             "first_seen": "2026-12-19", "last_updated": "2026-12-19", "score": 50 - i}))
+    monkeypatch.setenv("RADAR_TODAY", "2026-12-19")
+    monkeypatch.delenv("BUTTONDOWN_API_KEY", raising=False)
+    out = newsletter.run("daily")
+    assert out["result"].startswith("not sent")
+    assert not (tmp_path / "sent.json").exists()  # nothing recorded, so they go in the next issue
+
+    monkeypatch.setenv("BUTTONDOWN_API_KEY", "k")
+    monkeypatch.setenv("NEWSLETTER_STATUS", "draft")
+    monkeypatch.setattr(newsletter, "http", lambda url, **kw: b"{}")
+    out2 = newsletter.run("daily")
+    assert out2["result"].startswith("sent")
+    assert len(json.loads((tmp_path / "sent.json").read_text())["ids"]) == 4
