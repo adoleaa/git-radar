@@ -27,7 +27,6 @@
   "homepage": "",
   "install_command": "cargo install dotslash",
   "alternatives": [
-    "Aider-AI/aider",
     "Aider-AI/aider"
   ],
   "stars": 28329,

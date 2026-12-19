@@ -183,3 +183,18 @@ def test_install_command_allow_list():
     assert not ok("curl -fsSL https://x.sh/install.sh | sh")
     assert not ok("wget -qO- https://x | bash") and not ok("npm i x && curl x | sh")
     assert not ok("sudo pip install x") and not ok("git clone https://github.com/a/b.git") and not ok("npm run dev") and not ok("")
+
+
+def test_alternatives_are_deduped_by_what_github_returns(monkeypatch):
+    calls = []
+
+    def fake(url, headers=None):
+        name = url.rsplit("/repos/", 1)[1].replace("%2F", "/")
+        calls.append(name)
+        return {"full_name": "Aider-AI/aider", "stargazers_count": 40000, "archived": False}
+
+    monkeypatch.setattr(factcheck, "http_json", fake)
+    # Two spellings of one repo, plus the entry's own id.
+    out = factcheck.verify_alternatives(["aider-ai/aider", "Aider-AI/aider", "acme/rocket"], "acme/rocket")
+    assert out == ["Aider-AI/aider"]
+    assert "acme/rocket" not in calls  # never asks GitHub about itself

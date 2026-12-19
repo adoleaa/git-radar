@@ -79,17 +79,25 @@ def numbers_supported(text: str, allowed: List[int]) -> bool:
 
 
 def verify_alternatives(alts: List[str], self_id: str) -> List[str]:
-    ok = []
+    """Keep only real, live repos. Two spellings of one repo resolve to the same name, so
+    dedupe on what GitHub returns rather than on what the model wrote."""
+    ok: List[str] = []
+    seen = {self_id.lower()}
     for a in alts or []:
         a = a.strip().strip("/").replace("https://github.com/", "")
-        if a.count("/") != 1 or a.lower() == self_id.lower():
+        if a.count("/") != 1 or a.lower() in seen:
             continue
+        seen.add(a.lower())
         try:
             r = http_json(f"https://api.github.com/repos/{urllib.parse.quote(a)}", headers=github_headers())
         except Exception:
             continue
+        full = r.get("full_name", "")
+        if full.lower() in seen and full.lower() != a.lower():
+            continue  # a rename or a different spelling of one already kept
+        seen.add(full.lower())
         if (r.get("stargazers_count") or 0) >= 300 and not r.get("archived"):
-            ok.append(r["full_name"])
+            ok.append(full)
     return ok[:3]
 
 
