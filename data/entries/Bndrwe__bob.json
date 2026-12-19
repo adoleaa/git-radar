@@ -37,7 +37,7 @@
     "rendering"
   ],
   "homepage": "",
-  "install_command": "curl -fsSL https://raw.githubusercontent.com/bndrwe/bob/main/tools/install.sh | sh",
+  "install_command": "",
   "alternatives": [
     "openscad/openscad",
     "blender/blender"

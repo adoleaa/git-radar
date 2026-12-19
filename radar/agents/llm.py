@@ -83,6 +83,7 @@ def set_fake(fn: Optional[Callable[..., dict]]) -> None:
     global _fake
     _fake = fn
     last_used.clear()
+    _cooldown.clear()
 
 
 # ---------------------------------------------------------------- provider config
@@ -120,6 +121,14 @@ def configured(name: str) -> bool:
 def chain_for(role: str) -> List[dict]:
     chain = config()["agents"][role]["chain"]
     return [c for c in chain if configured(c["provider"])]
+
+
+def _usable(role: str) -> List[dict]:
+    """Configured providers that are not cooling down after a quota error (unless nothing else is left)."""
+    chain = chain_for(role)
+    now = time.time()
+    live = [c for c in chain if _cooldown.get(c["provider"], 0) <= now]
+    return live or chain
 
 
 def available(role: Optional[str] = None) -> bool:
@@ -263,6 +272,9 @@ def _ollama(p: dict, model: str, system: str, user: str, tool: dict, max_tokens:
 ADAPTERS = {"anthropic": _anthropic, "openai": _openai, "ollama": _ollama}
 
 _last_call: Dict[str, float] = {}
+# provider name -> time until which it is skipped after a quota error (HTTP 429)
+_cooldown: Dict[str, float] = {}
+COOLDOWN_S = 3600
 
 
 def _throttle(name: str, p: dict) -> None:
@@ -317,7 +329,7 @@ def call_tool(role: str, system: str, user: str, tool: dict, max_tokens: int = 1
         first = chain[0] if chain else {"provider": "fake", "model": "fake"}
         last_used[role] = f"{first['provider']}/{first['model']}"
         return _fake(first["model"], system, user, tool)
-    chain = chain_for(role)
+    chain = _usable(role)
     if not chain:
         raise LLMUnavailable(missing_message())
     if avoid and any(f"{c['provider']}/{c['model']}" != avoid for c in chain):
@@ -333,6 +345,9 @@ def call_tool(role: str, system: str, user: str, tool: dict, max_tokens: int = 1
             errors.append(f"{label}: {e}")
             budget = e
         except (HttpError, BadOutput, OSError, ValueError, KeyError) as e:
+            if isinstance(e, HttpError) and e.status == 429:
+                _cooldown[entry["provider"]] = time.time() + COOLDOWN_S
+                log(f"{entry['provider']} hit its quota; skipping it for the next {COOLDOWN_S // 60} minutes")
             errors.append(f"{label}: {str(e)[:160]}")
             log(f"{label} failed, trying next: {str(e)[:160]}")
     if errors and all("daily budget" in e for e in errors):

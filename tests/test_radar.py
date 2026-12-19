@@ -175,3 +175,34 @@ def test_no_api_key_means_no_writes(data_dir, monkeypatch):
     llm.set_fake(None)
     rep = publish.run()
     assert rep["stopped"] and rep["published"] == []
+
+
+def test_install_command_allow_list():
+    ok = factcheck.install_command_ok
+    assert ok("pip install rocket") and ok("npx create-thing@latest") and ok("docker run -p 80:80 acme/x") and ok("brew install x")
+    assert not ok("curl -fsSL https://x.sh/install.sh | sh")
+    assert not ok("wget -qO- https://x | bash") and not ok("npm i x && curl x | sh")
+    assert not ok("sudo pip install x") and not ok("git clone https://github.com/a/b.git") and not ok("npm run dev") and not ok("")
+
+
+def test_quota_error_puts_provider_on_cooldown(monkeypatch):
+    import json as _j
+    from radar.common import HttpError
+    monkeypatch.setenv("GEMINI_API_KEY", "k")
+    monkeypatch.setenv("GROQ_API_KEY", "k")
+    llm.set_fake(None)
+    calls = []
+
+    def fake_http(url, **kw):
+        calls.append(url)
+        if "generativelanguage" in url:
+            raise HttpError(429, url, "quota")
+        return _j.dumps({"choices": [{"message": {"content": '{"verdict": "pass", "problems": []}'}}], "usage": {}}).encode()
+
+    monkeypatch.setattr(llm, "http", fake_http)
+    monkeypatch.setattr(llm, "DATA", llm.DATA)
+    tool = {"name": "verdict", "input_schema": {"type": "object", "properties": {"verdict": {"type": "string"}, "problems": {"type": "array", "items": {"type": "string"}}}, "required": ["verdict", "problems"]}}
+    llm.call_tool("checker", "s", "u", tool)
+    llm.call_tool("checker", "s", "u", tool)
+    assert sum("generativelanguage" in c for c in calls) == 1  # second call skipped the exhausted provider
+    llm._cooldown.clear()

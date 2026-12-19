@@ -25,7 +25,7 @@
   "license": "MIT",
   "topics": [],
   "homepage": "https://humanoit.dev",
-  "install_command": "npm run dev",
+  "install_command": "",
   "alternatives": [
     "makehumancommunity/makehuman",
     "KhronosGroup/glTF"

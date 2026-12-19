@@ -5,7 +5,7 @@
   "name": "geminidock",
   "owner_avatar": "https://avatars.githubusercontent.com/u/3816997?v=4",
   "title": "GeminiDock",
-  "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+  "description": "GeminiDock\uff1a\u628a macOS \u672c\u673a Gemini.app\uff08\u4efb\u52a1\u6a21\u5f0f\uff09\u53d8\u6210\u7eaf\u540e\u53f0\u3001\u96f6\u5f39\u7a97\u7684 CLI \u4e0e MCP \u5b50\u4ee3\u7406\uff0c\u4f9b Antigravity / Codex / Claude Code / Cursor \u76f4\u63a5\u8c03\u7528 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
   "summary": "A bridge tool for macOS that turns the native Gemini app into a background CLI and Model Context Protocol (MCP) subagent for use with AI coding tools like Cursor, Claude Code, and Antigravity.",
   "why_trending": "It gained over 900 stars in its first week as developers seek ways to integrate the native macOS Gemini application into their existing AI-assisted development workflows.",
   "highlights": [
@@ -38,7 +38,7 @@
     "swift"
   ],
   "homepage": "",
-  "install_command": "bash install.sh --add-path",
+  "install_command": "",
   "alternatives": [
     "DicSeek/gemlatch"
   ],

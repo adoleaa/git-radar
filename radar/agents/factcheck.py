@@ -47,8 +47,22 @@ def clean_tags(tags: List[str]) -> List[str]:
     return out[:6]
 
 
+INSTALL_OK = re.compile(
+    r"^(pip3? install|pipx install|uv (tool install|pip install)|uvx |npm (i|install|add) |pnpm (add|install) |yarn add |npx |bunx? |"
+    r"brew install |cargo (install|add) |go install |docker (run|pull) |gem install |dotnet (add|tool install) |composer require |"
+    r"conda install |winget install |apt(-get)? install |snap install |flatpak install |ollama (run|pull) )"
+)
+PIPE_TO_SHELL = re.compile(r"\|\s*(sudo\s+)?(ba|z|da)?sh\b|\|\s*python|\bsudo\b|\beval\b|[;&]{1,2}\s*rm\s", re.I)
+
+
+def install_command_ok(cmd: str) -> bool:
+    """Only plain package-manager or container commands; never pipe-to-shell or anything with sudo."""
+    c = _norm(cmd)
+    return bool(c) and len(c) <= 160 and bool(INSTALL_OK.match(c)) and not PIPE_TO_SHELL.search(c)
+
+
 def install_in_readme(cmd: str, readme: str) -> bool:
-    return bool(cmd) and _norm(cmd) in _norm(readme)
+    return install_command_ok(cmd) and _norm(cmd) in _norm(readme)
 
 
 def numbers_supported(text: str, allowed: List[int]) -> bool:
