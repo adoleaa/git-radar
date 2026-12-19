@@ -124,10 +124,10 @@ def chain_for(role: str) -> List[dict]:
 
 
 def _usable(role: str) -> List[dict]:
-    """Configured providers that are not cooling down after a quota error (unless nothing else is left)."""
+    """Configured entries that are not cooling down after a quota error (unless nothing else is left)."""
     chain = chain_for(role)
     now = time.time()
-    live = [c for c in chain if _cooldown.get(c["provider"], 0) <= now]
+    live = [c for c in chain if _cooldown.get(f"{c['provider']}/{c['model']}", 0) <= now]
     return live or chain
 
 
@@ -272,9 +272,25 @@ def _ollama(p: dict, model: str, system: str, user: str, tool: dict, max_tokens:
 ADAPTERS = {"anthropic": _anthropic, "openai": _openai, "ollama": _ollama}
 
 _last_call: Dict[str, float] = {}
-# provider name -> time until which it is skipped after a quota error (HTTP 429)
+# "provider/model" -> time until which it is skipped after a quota error (HTTP 429).
+# Quotas are per model, so one exhausted model never sidelines the provider's others.
 _cooldown: Dict[str, float] = {}
 COOLDOWN_S = 3600
+# Daily free-tier quotas commonly reset at midnight US Pacific, which is 08:00 UTC.
+QUOTA_RESET_UTC_HOUR = 8
+
+
+def seconds_to_quota_reset(now: Optional[float] = None) -> float:
+    now = now if now is not None else time.time()
+    t = time.gmtime(now)
+    secs_today = t.tm_hour * 3600 + t.tm_min * 60 + t.tm_sec
+    target = QUOTA_RESET_UTC_HOUR * 3600
+    return (target - secs_today) % 86400 or 86400
+
+
+def _cooldown_for(body: str) -> float:
+    """A per-day quota is spent until it resets; anything else is worth retrying sooner."""
+    return seconds_to_quota_reset() if "PerDay" in body or "per day" in body.lower() else COOLDOWN_S
 
 
 def _throttle(name: str, p: dict) -> None:
@@ -346,8 +362,9 @@ def call_tool(role: str, system: str, user: str, tool: dict, max_tokens: int = 1
             budget = e
         except (HttpError, BadOutput, OSError, ValueError, KeyError) as e:
             if isinstance(e, HttpError) and e.status == 429:
-                _cooldown[entry["provider"]] = time.time() + COOLDOWN_S
-                log(f"{entry['provider']} hit its quota; skipping it for the next {COOLDOWN_S // 60} minutes")
+                wait = _cooldown_for(getattr(e, "body", "") or "")
+                _cooldown[label] = time.time() + wait
+                log(f"{label} hit its quota; skipping it for the next {int(wait // 60)} minutes")
             errors.append(f"{label}: {str(e)[:160]}")
             log(f"{label} failed, trying next: {str(e)[:160]}")
     if errors and all("daily budget" in e for e in errors):

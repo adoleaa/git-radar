@@ -50,7 +50,8 @@ def test_unconfigured_providers_are_skipped(monkeypatch):
     assert "set one of" in llm.missing_message()
     monkeypatch.setenv("GEMINI_API_KEY", "k")
     assert llm.available()
-    assert [c["provider"] for c in llm.chain_for("editor")] == ["gemini"]
+    chain = llm.chain_for("editor")
+    assert chain and {c["provider"] for c in chain} == {"gemini"}
     monkeypatch.setenv("OLLAMA_BASE_URL", "http://localhost:11434")
     assert [c["provider"] for c in llm.chain_for("editor")][0] == "ollama"
 
@@ -203,3 +204,30 @@ def test_reasoning_effort_and_token_floor_are_sent(monkeypatch):
     monkeypatch.setattr(llm, "http", lambda url, **kw: (seen.update(body=json.loads(kw["body"])), chat('{"verdict": "pass", "problems": []}'))[1])
     llm.call_tool("checker", "s", "u", TOOL, max_tokens=500)
     assert seen["body"]["reasoning_effort"] == "low" and seen["body"]["max_tokens"] >= 4096
+
+
+def test_daily_quota_cools_down_until_reset_not_an_hour(monkeypatch):
+    import time as _t
+    # 10:00 UTC, so the next 08:00 UTC reset is 22 hours away.
+    monkeypatch.setattr(llm.time, "gmtime", lambda *a: _t.struct_time((2026, 12, 19, 10, 0, 0, 5, 353, 0)))
+    assert llm.seconds_to_quota_reset(0) == 22 * 3600
+    assert llm._cooldown_for('{"quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier"}') == 22 * 3600
+    assert llm._cooldown_for("too many requests, slow down") == llm.COOLDOWN_S
+
+
+def test_one_exhausted_model_does_not_sideline_the_providers_others(monkeypatch):
+    monkeypatch.setenv("GEMINI_API_KEY", "k")
+    used = []
+
+    def fake_http(url, **kw):
+        model = json.loads(kw["body"])["model"]
+        used.append(model)
+        if model == "gemini-3.5-flash-lite":
+            raise HttpError(429, url, '{"quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier"}')
+        return chat('{"verdict": "pass", "problems": []}')
+
+    monkeypatch.setattr(llm, "http", fake_http)
+    assert llm.call_tool("checker", "s", "u", TOOL)["verdict"] == "pass"
+    assert llm.last_used["checker"] == "gemini/gemini-3.1-flash-lite"
+    llm.call_tool("checker", "s", "u", TOOL)
+    assert used.count("gemini-3.5-flash-lite") == 1  # the spent model is skipped, its sibling still runs

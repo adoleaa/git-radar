@@ -30,6 +30,8 @@ Git Radar is not tied to one model. `agents.editor` (writes entries) and `agents
 | Ollama | Free | variable `OLLAMA_BASE_URL` | Needs a reachable Ollama server. See below. |
 | Custom | Varies | `CUSTOM_LLM_BASE_URL`, `CUSTOM_LLM_API_KEY` | Any OpenAI-compatible server (LM Studio, vLLM, Together, Mistral...). Add `{"provider": "custom", "model": "..."}` to a chain. |
 
+Free tiers are small and change often. Gemini's free Flash models were measured at about 20 requests a day in late 2026, while Flash-Lite models get about 500, which is why the chain reaches for Flash-Lite first. A provider that answers 429 with a per-day quota is skipped until the quota resets (08:00 UTC, midnight US Pacific) instead of being retried all day. Each repo costs 2 requests, one to write and one to check.
+
 Free tiers have rate limits and change often. Check each provider's current limits and model names, and edit the `model` values in `config/radar.json` when they change. Run `python -m radar providers --ping` with your keys set to test every configured provider with one tiny call.
 
 **Quality and honesty.** Smaller or free models follow instructions less reliably. Every output is validated against a schema (one retry with the errors), then passes the same deterministic checks and an independent fact-check. The checker avoids the model that wrote the entry whenever another one is configured, and each published entry names the exact models that wrote and checked it.
