@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-19",
+  "added": [
+    {
+      "id": "deepseek-ai/deepseek-harness",
+      "stars": 297556
+    }
+  ],
+  "rejected": [],
+  "errors": [
+    {
+      "id": "Ebony-Vinyl/dsh-our-free-model",
+      "error": "gemini/gemini-3-flash-preview: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+    },
+    {
+      "id": "storytold/photocraft",
+      "error": "gemini/gemini-3-flash-preview: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+    },
+    {
+      "id": "eternity4719/HowToLiveBetter",
+      "error": "gemini/gemini-3-flash-preview: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+    }
+  ],
+  "stopped": "3 failures in a row, stopping: gemini/gemini-3-flash-preview: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+  "directory_total": 1,
+  "remaining": 599
+}

@@ -1,9 +1,9 @@
 {
   "usd": 0.0,
-  "calls": 21,
-  "input_tokens": 60807,
-  "output_tokens": 4238,
+  "calls": 23,
+  "input_tokens": 63715,
+  "output_tokens": 4515,
   "by_provider": {
-    "gemini/gemini-3-flash-preview": 21
+    "gemini/gemini-3-flash-preview": 23
   }
 }

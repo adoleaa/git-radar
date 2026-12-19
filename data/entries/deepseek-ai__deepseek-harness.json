@@ -1,0 +1,57 @@
+{
+  "id": "deepseek-ai/deepseek-harness",
+  "url": "https://github.com/deepseek-ai/deepseek-harness",
+  "owner": "deepseek-ai",
+  "name": "deepseek-harness",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/148330874?v=4",
+  "title": "DeepSeek Harness",
+  "description": "DeepSeek Harness: Everything is a Plugin.",
+  "summary": "An open-source agent harness built on a modular plugin architecture for creating and managing AI agents with spatiotemporal composability.",
+  "why_trending": "The project launched as a core framework from DeepSeek AI to standardize agent development through a plugin-first paradigm, quickly attracting a massive developer following.",
+  "highlights": [
+    "Built on the Cordis framework for high modularity and extensibility",
+    "Everything-is-a-plugin architecture for flexible agent capabilities",
+    "Includes a built-in Web UI for local agent management and interaction"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "plugin-system",
+    "typescript",
+    "deepseek",
+    "agent-framework"
+  ],
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "ai-agents",
+    "cordis",
+    "dsh",
+    "dsh-plugin"
+  ],
+  "homepage": "https://deepseek.com/harness",
+  "install_command": "npx @deepseek-ai/dsh web",
+  "alternatives": [
+    "langchain-ai/langgraph",
+    "yoheinakajima/babyagi"
+  ],
+  "stars": 297556,
+  "stars_7d": 0,
+  "forks": 37463,
+  "created_at": "2026-08-13T11:56:32Z",
+  "pushed_at": "2026-12-17T11:51:47Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 31.0,
+  "first_seen": "2026-12-19",
+  "last_updated": "2026-12-19",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-08",
+  "written_by": {
+    "editor": "gemini/gemini-3-flash-preview",
+    "checker": "gemini/gemini-3-flash-preview"
+  }
+}
