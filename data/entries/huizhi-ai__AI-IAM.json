@@ -1,0 +1,68 @@
+{
+  "id": "huizhi-ai/AI-IAM",
+  "url": "https://github.com/huizhi-ai/AI-IAM",
+  "owner": "huizhi-ai",
+  "name": "AI-IAM",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/369330504?v=4",
+  "title": "AI IAM",
+  "description": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+  "summary": "An enterprise-grade identity and access management platform designed for both human users and AI agents, featuring multi-tenant RBAC, OIDC support, and an auditable MCP gateway.",
+  "why_trending": "It is gaining rapid traction as a specialized security solution for the Model Context Protocol (MCP) ecosystem, addressing the unique identity needs of autonomous agents.",
+  "highlights": [
+    "Strict audience isolation between human portal sessions and AI agent tool calls",
+    "Built-in MCP gateway with tool-call auditing and scope-filtered tool discovery",
+    "Machine credentials via hashed sk_live keys locked to specific AI or MCP audiences"
+  ],
+  "category": "security",
+  "tags": [
+    "iam",
+    "mcp",
+    "rbac",
+    "ai-agents",
+    "oauth2",
+    "zero-trust"
+  ],
+  "language": "Java",
+  "license": "MIT",
+  "topics": [
+    "ai-agent",
+    "apisix",
+    "iam",
+    "litellm",
+    "mcp",
+    "oauth2",
+    "oidc",
+    "rbac",
+    "spring-boot",
+    "vue3"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [
+    "casdoor/casdoor",
+    "keycloak/keycloak",
+    "zitadel/zitadel"
+  ],
+  "stars": 819,
+  "stars_7d": 819,
+  "forks": 38,
+  "created_at": "2026-12-16T08:59:17Z",
+  "pushed_at": "2026-12-17T09:27:18Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 81.4,
+  "first_seen": "2026-12-19",
+  "last_updated": "2026-12-19",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 819
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3-flash-preview",
+    "checker": "gemini/gemini-3-flash-preview"
+  }
+}

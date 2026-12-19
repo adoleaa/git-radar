@@ -1,0 +1,67 @@
+{
+  "id": "hejingzhouai/geminidock",
+  "url": "https://github.com/hejingzhouai/geminidock",
+  "owner": "hejingzhouai",
+  "name": "geminidock",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/3816997?v=4",
+  "title": "GeminiDock",
+  "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+  "summary": "A bridge tool for macOS that turns the native Gemini app into a background CLI and Model Context Protocol (MCP) subagent for use with AI coding tools like Cursor, Claude Code, and Antigravity.",
+  "why_trending": "It gained over 900 stars in its first week as developers seek ways to integrate the native macOS Gemini application into their existing AI-assisted development workflows.",
+  "highlights": [
+    "Uses macOS Accessibility APIs to automate the Gemini app without popups or UI focus theft",
+    "Provides a standard MCP server for seamless integration with Cursor and Claude Code",
+    "Supports concurrent non-blocking tasks and session pooling for background execution"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "mcp",
+    "macos",
+    "gemini",
+    "ai-agents",
+    "automation",
+    "swift"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "ai-coding",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "cursor",
+    "gemini",
+    "geminidock",
+    "macos",
+    "mcp",
+    "subagent",
+    "swift"
+  ],
+  "homepage": "",
+  "install_command": "bash install.sh --add-path",
+  "alternatives": [
+    "DicSeek/gemlatch"
+  ],
+  "stars": 925,
+  "stars_7d": 925,
+  "forks": 120,
+  "created_at": "2026-12-12T03:51:51Z",
+  "pushed_at": "2026-12-18T12:39:22Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 82.0,
+  "first_seen": "2026-12-19",
+  "last_updated": "2026-12-19",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 925
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3-flash-preview",
+    "checker": "gemini/gemini-3-flash-preview"
+  }
+}

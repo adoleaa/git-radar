@@ -1,0 +1,37 @@
+[
+  {
+    "id": "anthropics/rattle",
+    "by": "checks",
+    "reason": "text states a number that the data does not support"
+  },
+  {
+    "id": "walidboulanouar/freefall",
+    "by": "fact-checker",
+    "reason": "The claim that the project gained over 33,000 stars in four days is not supported by the repository metadata or README.; The summary claims support for Windows and Linux, but the README states these are only in 'preview' and the repository description specifically mentions macOS.; The highlight regarding support for the Model Context Protocol (MCP) is not mentioned or supported by the provided REA"
+  },
+  {
+    "id": "saadkamal/opensky",
+    "by": "fact-checker",
+    "reason": "The claim that the project gained over 6,000 stars within five days of its release is not supported by the provided metadata or README.; The entry mentions integration with 'Gemini Live' and 'OpenRouter', but the README only mentions 'ChatGPT', 'Ollama', 'Whisper', and 'own API key' without explicitly naming Gemini Live or OpenRouter as supported integrations."
+  },
+  {
+    "id": "jonathanmuller/NoModem",
+    "by": "checks",
+    "reason": "text states a number that the data does not support"
+  },
+  {
+    "id": "lymvista/DeskDive",
+    "by": "checks",
+    "reason": "text states a number that the data does not support"
+  },
+  {
+    "id": "nexu-io/opentv",
+    "by": "checks",
+    "reason": "text states a number that the data does not support"
+  },
+  {
+    "id": "Exploit-Garbage/Plumb",
+    "by": "checks",
+    "reason": "text states a number that the data does not support"
+  }
+]

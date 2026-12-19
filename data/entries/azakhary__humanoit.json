@@ -1,0 +1,55 @@
+{
+  "id": "azakhary/humanoit",
+  "url": "https://github.com/azakhary/humanoit",
+  "owner": "azakhary",
+  "name": "humanoit",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/2115888?v=4",
+  "title": "Humanoit",
+  "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+  "summary": "An open-source 3D character editor for the browser that combines face and body sculpting, strand-based hair grooming, and pattern-based garment design in a single workflow.",
+  "why_trending": "The project has gained nearly 4,000 stars within four days of its release, drawing significant interest for its integrated approach to character creation using Three.js.",
+  "highlights": [
+    "Integrated garment design with 2D pattern editing and cloth simulation",
+    "Advanced hair grooming tools for strand-based styling and tinting",
+    "Export support for rigged GLB models, OBJ geometry, and measurement data"
+  ],
+  "category": "web-frontend",
+  "tags": [
+    "3d-modeling",
+    "character-creator",
+    "threejs",
+    "computer-graphics",
+    "gamedev"
+  ],
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [],
+  "homepage": "https://humanoit.dev",
+  "install_command": "npm run dev",
+  "alternatives": [
+    "makehumancommunity/makehuman",
+    "KhronosGroup/glTF"
+  ],
+  "stars": 3899,
+  "stars_7d": 3899,
+  "forks": 593,
+  "created_at": "2026-12-15T16:09:30Z",
+  "pushed_at": "2026-12-18T23:24:22Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 82.0,
+  "first_seen": "2026-12-19",
+  "last_updated": "2026-12-19",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 3899
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3-flash-preview",
+    "checker": "gemini/gemini-3-flash-preview"
+  }
+}

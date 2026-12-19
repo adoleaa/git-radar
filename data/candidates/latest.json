@@ -4,8 +4,8 @@
     {
       "id": "anthropics/rattle",
       "score": 92.0,
-      "stars": 19248,
-      "stars_7d": 19248,
+      "stars": 19264,
+      "stars_7d": 19264,
       "age_days": 2,
       "sources": [
         "github-search",
@@ -20,8 +20,8 @@
         {
           "id": "anthropics/rattle",
           "source": "hackernews",
-          "points": 768,
-          "comments": 428,
+          "points": 769,
+          "comments": 429,
           "title": "Anthropic's Rattle Language",
           "link": "https://news.ycombinator.com/item?id=50953345"
         }
@@ -31,9 +31,9 @@
         "html_url": "https://github.com/anthropics/rattle",
         "description": null,
         "language": "Rust",
-        "stargazers_count": 19248,
-        "forks_count": 1291,
-        "open_issues_count": 217,
+        "stargazers_count": 19264,
+        "forks_count": 1294,
+        "open_issues_count": 219,
         "subscribers_count": null,
         "created_at": "2026-12-17T15:10:54Z",
         "pushed_at": "2026-12-17T18:59:46Z",
@@ -51,9 +51,9 @@
     },
     {
       "id": "emberian/swarmholler",
-      "score": 82.6,
-      "stars": 745,
-      "stars_7d": 745,
+      "score": 82.7,
+      "stars": 748,
+      "stars_7d": 748,
       "age_days": 3,
       "sources": [
         "hackernews"
@@ -73,7 +73,7 @@
         "html_url": "https://github.com/emberian/swarmholler",
         "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
         "language": "Python",
-        "stargazers_count": 745,
+        "stargazers_count": 748,
         "forks_count": 84,
         "open_issues_count": 1,
         "subscribers_count": 1,
@@ -94,8 +94,8 @@
     {
       "id": "walidboulanouar/freefall",
       "score": 82.0,
-      "stars": 33304,
-      "stars_7d": 33304,
+      "stars": 33310,
+      "stars_7d": 33310,
       "age_days": 4,
       "sources": [
         "github-search"
@@ -122,9 +122,9 @@
         "html_url": "https://github.com/walidboulanouar/freefall",
         "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
         "language": "Python",
-        "stargazers_count": 33304,
-        "forks_count": 5695,
-        "open_issues_count": 2018,
+        "stargazers_count": 33310,
+        "forks_count": 5697,
+        "open_issues_count": 2019,
         "subscribers_count": null,
         "created_at": "2026-12-15T00:03:35Z",
         "pushed_at": "2026-12-18T07:10:27Z",
@@ -162,8 +162,8 @@
     {
       "id": "saadkamal/opensky",
       "score": 82.0,
-      "stars": 6107,
-      "stars_7d": 6107,
+      "stars": 6110,
+      "stars_7d": 6110,
       "age_days": 5,
       "sources": [
         "github-search"
@@ -180,7 +180,7 @@
         "html_url": "https://github.com/saadkamal/opensky",
         "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
         "language": "JavaScript",
-        "stargazers_count": 6107,
+        "stargazers_count": 6110,
         "forks_count": 866,
         "open_issues_count": 262,
         "subscribers_count": null,
@@ -222,8 +222,8 @@
     {
       "id": "jonathanmuller/NoModem",
       "score": 82.0,
-      "stars": 4687,
-      "stars_7d": 4687,
+      "stars": 4691,
+      "stars_7d": 4691,
       "age_days": 2,
       "sources": [
         "github-search"
@@ -240,7 +240,7 @@
         "html_url": "https://github.com/jonathanmuller/NoModem",
         "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
         "language": "C",
-        "stargazers_count": 4687,
+        "stargazers_count": 4691,
         "forks_count": 485,
         "open_issues_count": 17,
         "subscribers_count": null,
@@ -259,10 +259,49 @@
       }
     },
     {
+      "id": "azakhary/humanoit",
+      "score": 82.0,
+      "stars": 3899,
+      "stars_7d": 3899,
+      "age_days": 4,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "azakhary/humanoit",
+          "source": "github-search",
+          "query": "new"
+        }
+      ],
+      "repo": {
+        "full_name": "azakhary/humanoit",
+        "html_url": "https://github.com/azakhary/humanoit",
+        "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+        "language": "JavaScript",
+        "stargazers_count": 3899,
+        "forks_count": 593,
+        "open_issues_count": 21,
+        "subscribers_count": null,
+        "created_at": "2026-12-15T16:09:30Z",
+        "pushed_at": "2026-12-18T23:24:22Z",
+        "homepage": "https://humanoit.dev",
+        "topics": [],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "azakhary",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/2115888?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
       "id": "lymvista/DeskDive",
       "score": 82.0,
-      "stars": 3893,
-      "stars_7d": 3893,
+      "stars": 3895,
+      "stars_7d": 3895,
       "age_days": 4,
       "sources": [
         "github-search"
@@ -284,9 +323,9 @@
         "html_url": "https://github.com/lymvista/DeskDive",
         "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
         "language": "Rust",
-        "stargazers_count": 3893,
+        "stargazers_count": 3895,
         "forks_count": 423,
-        "open_issues_count": 67,
+        "open_issues_count": 68,
         "subscribers_count": null,
         "created_at": "2026-12-15T09:45:49Z",
         "pushed_at": "2026-12-19T18:09:03Z",
@@ -322,45 +361,6 @@
       }
     },
     {
-      "id": "azakhary/humanoit",
-      "score": 82.0,
-      "stars": 3892,
-      "stars_7d": 3892,
-      "age_days": 4,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "azakhary/humanoit",
-          "source": "github-search",
-          "query": "new"
-        }
-      ],
-      "repo": {
-        "full_name": "azakhary/humanoit",
-        "html_url": "https://github.com/azakhary/humanoit",
-        "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-        "language": "JavaScript",
-        "stargazers_count": 3892,
-        "forks_count": 593,
-        "open_issues_count": 21,
-        "subscribers_count": null,
-        "created_at": "2026-12-15T16:09:30Z",
-        "pushed_at": "2026-12-18T23:24:22Z",
-        "homepage": "https://humanoit.dev",
-        "topics": [],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "azakhary",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/2115888?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
       "id": "nexu-io/opentv",
       "score": 82.0,
       "stars": 1597,
@@ -387,8 +387,8 @@
         "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
         "language": "TypeScript",
         "stargazers_count": 1597,
-        "forks_count": 338,
-        "open_issues_count": 37,
+        "forks_count": 339,
+        "open_issues_count": 38,
         "subscribers_count": null,
         "created_at": "2026-12-14T16:35:31Z",
         "pushed_at": "2026-12-19T17:11:57Z",
@@ -526,8 +526,8 @@
     {
       "id": "Bndrwe/bob",
       "score": 81.7,
-      "stars": 859,
-      "stars_7d": 859,
+      "stars": 861,
+      "stars_7d": 861,
       "age_days": 1,
       "sources": [
         "github-search"
@@ -549,7 +549,7 @@
         "html_url": "https://github.com/Bndrwe/bob",
         "description": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.",
         "language": "Python",
-        "stargazers_count": 859,
+        "stargazers_count": 861,
         "forks_count": 77,
         "open_issues_count": 12,
         "subscribers_count": null,
@@ -839,6 +839,48 @@
       }
     },
     {
+      "id": "the-shop/mitnc",
+      "score": 80.2,
+      "stars": 403,
+      "stars_7d": 403,
+      "age_days": 0,
+      "sources": [
+        "hackernews"
+      ],
+      "signals": [
+        {
+          "id": "the-shop/mitnc",
+          "source": "hackernews",
+          "points": 666,
+          "comments": 201,
+          "title": "Mitnc – MIT for everyone except Anthropic license",
+          "link": "https://news.ycombinator.com/item?id=50966598"
+        }
+      ],
+      "repo": {
+        "full_name": "the-shop/mitnc",
+        "html_url": "https://github.com/the-shop/mitnc",
+        "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+        "language": null,
+        "stargazers_count": 403,
+        "forks_count": 3,
+        "open_issues_count": 2,
+        "subscribers_count": 2,
+        "created_at": "2026-12-19T13:24:49Z",
+        "pushed_at": "2026-12-19T13:25:03Z",
+        "homepage": null,
+        "topics": [],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "NOASSERTION",
+        "owner_login": "the-shop",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/15170113?v=4",
+        "owner_type": "Organization"
+      }
+    },
+    {
       "id": "A7s-AI/a7s-builder",
       "score": 80.1,
       "stars": 656,
@@ -894,48 +936,6 @@
       }
     },
     {
-      "id": "the-shop/mitnc",
-      "score": 80.0,
-      "stars": 389,
-      "stars_7d": 389,
-      "age_days": 0,
-      "sources": [
-        "hackernews"
-      ],
-      "signals": [
-        {
-          "id": "the-shop/mitnc",
-          "source": "hackernews",
-          "points": 652,
-          "comments": 201,
-          "title": "Mitnc – MIT for everyone except Anthropic license",
-          "link": "https://news.ycombinator.com/item?id=50966598"
-        }
-      ],
-      "repo": {
-        "full_name": "the-shop/mitnc",
-        "html_url": "https://github.com/the-shop/mitnc",
-        "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-        "language": null,
-        "stargazers_count": 389,
-        "forks_count": 3,
-        "open_issues_count": 2,
-        "subscribers_count": 2,
-        "created_at": "2026-12-19T13:24:49Z",
-        "pushed_at": "2026-12-19T13:25:03Z",
-        "homepage": null,
-        "topics": [],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "NOASSERTION",
-        "owner_login": "the-shop",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/15170113?v=4",
-        "owner_type": "Organization"
-      }
-    },
-    {
       "id": "rustyardorg/rustyard",
       "score": 79.5,
       "stars": 591,
@@ -972,11 +972,11 @@
         "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
         "language": "Rust",
         "stargazers_count": 591,
-        "forks_count": 50,
-        "open_issues_count": 10,
+        "forks_count": 51,
+        "open_issues_count": 11,
         "subscribers_count": null,
         "created_at": "2026-12-14T13:17:13Z",
-        "pushed_at": "2026-12-19T18:25:51Z",
+        "pushed_at": "2026-12-19T18:34:32Z",
         "homepage": "https://rustyard.store/",
         "topics": [
           "ai-agents",
@@ -1037,8 +1037,8 @@
         "description": "The #1 fully local, free and open source alternative to OpenAI Skydive. Talk to your computer and it does the task: localdive listens, answers, points and clicks with local models on macOS, Windows and Linux. Install with npx localdive, Homebrew or Scoop.",
         "language": "Python",
         "stargazers_count": 440,
-        "forks_count": 88,
-        "open_issues_count": 62,
+        "forks_count": 89,
+        "open_issues_count": 63,
         "subscribers_count": null,
         "created_at": "2026-12-15T01:30:06Z",
         "pushed_at": "2026-12-19T18:26:07Z",
@@ -1128,8 +1128,8 @@
     {
       "id": "web-casa/divemakeup",
       "score": 77.0,
-      "stars": 988,
-      "stars_7d": 988,
+      "stars": 989,
+      "stars_7d": 989,
       "age_days": 2,
       "sources": [
         "github-search"
@@ -1146,7 +1146,7 @@
         "html_url": "https://github.com/web-casa/divemakeup",
         "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
         "language": "Go",
-        "stargazers_count": 988,
+        "stargazers_count": 989,
         "forks_count": 62,
         "open_issues_count": 1,
         "subscribers_count": null,
@@ -1299,7 +1299,7 @@
     {
       "id": "Ray-lea/Argus",
       "score": 75.4,
-      "stars": 27405,
+      "stars": 27409,
       "stars_7d": 11510,
       "age_days": 68,
       "sources": [
@@ -1328,7 +1328,7 @@
         "html_url": "https://github.com/Ray-lea/Argus",
         "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
         "language": "Rust",
-        "stargazers_count": 27405,
+        "stargazers_count": 27409,
         "forks_count": 921,
         "open_issues_count": 202,
         "subscribers_count": 40,
@@ -1905,7 +1905,7 @@
     {
       "id": "BaaRai/ARTEX",
       "score": 70.5,
-      "stars": 46686,
+      "stars": 46687,
       "stars_7d": 8242,
       "age_days": 72,
       "sources": [
@@ -1926,7 +1926,7 @@
         "html_url": "https://github.com/BaaRai/ARTEX",
         "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
         "language": "Go",
-        "stargazers_count": 46686,
+        "stargazers_count": 46687,
         "forks_count": 16819,
         "open_issues_count": 308,
         "subscribers_count": 281,
@@ -2236,11 +2236,11 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "greenowlpatch63/epic-games-unreal-engine-5-5",
+      "id": "Labrainflux/epic-games-realitycapture",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "Labrainflux/epic-games-realitycapture",
+      "id": "greenowlpatch63/epic-games-unreal-engine-5-5",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
