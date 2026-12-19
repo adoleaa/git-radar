@@ -12,10 +12,10 @@ Git Radar has two licenses:
 You may copy, share and adapt the written content for any purpose, including commercially, as long as you give credit:
 
 - name **Git Radar**,
-- link to **https://git-radar.pages.dev** (or to the entry's page on the site), and
+- link to **https://git-radar.com** (or to the entry's page on the site), and
 - say if you changed anything.
 
-For example: *"Summary from [Git Radar](https://git-radar.pages.dev), CC BY 4.0."*
+For example: *"Summary from [Git Radar](https://git-radar.com), CC BY 4.0."*
 
 ## What this license does not cover
 
