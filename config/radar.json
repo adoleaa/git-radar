@@ -1,0 +1,62 @@
+{
+  "site": {
+    "name": "Git Radar",
+    "tagline": "The open-source projects the world is starting to use, scanned every day.",
+    "url": "https://git-radar.pages.dev",
+    "owner": "Adole Ahmed",
+    "contact_email": "hello@example.com",
+    "newsletter_signup_url": "https://buttondown.com/api/emails/embed-subscribe/git-radar",
+    "suggest_repo_url": "https://github.com/adoleaa/git-radar/issues/new?template=suggest-repo.yml",
+    "sponsors": [
+      {"name": "Your logo here", "blurb": "Reach developers who track what is next in open source.", "url": "/sponsor", "house": true}
+    ]
+  },
+  "collect": {
+    "trending_languages": ["", "python", "typescript", "rust", "go", "javascript", "c++", "java", "jupyter-notebook"],
+    "trending_periods": ["daily", "weekly"],
+    "search_created_within_days": 30,
+    "search_min_stars": 80,
+    "search_topics": ["llm", "ai-agents", "mcp", "rag", "machine-learning", "deep-learning", "self-hosted", "developer-tools", "cli", "database", "security", "robotics", "time-series", "computer-vision", "local-llm"],
+    "hackernews_min_points": 40,
+    "reddit_subreddits": ["opensource", "selfhosted", "programming", "MachineLearning", "LocalLLaMA", "rust", "Python", "golang", "webdev"],
+    "reddit_min_score": 50
+  },
+  "score": {
+    "keep_top": 40,
+    "min_stars": 50,
+    "max_age_days_for_new": 90
+  },
+  "agents": {
+    "editor_model": "claude-sonnet-5-5",
+    "checker_model": "claude-haiku-5-5",
+    "max_new_entries_per_day": 25,
+    "max_daily_usd": 3.0,
+    "readme_chars": 7000,
+    "price_per_mtok": {
+      "claude-sonnet-5-5": {"input": 3.0, "output": 15.0},
+      "claude-haiku-5-5": {"input": 1.0, "output": 5.0}
+    }
+  },
+  "categories": [
+    {"slug": "ai-agents", "name": "AI Agents", "blurb": "Agents, agent frameworks and the tools they use."},
+    {"slug": "llm-infra", "name": "LLM Infrastructure", "blurb": "Serving, fine-tuning, inference engines and model tooling."},
+    {"slug": "ai-apps", "name": "AI Apps", "blurb": "End-user apps built on models: chat, voice, image, video."},
+    {"slug": "ml-data", "name": "ML & Data", "blurb": "Machine learning libraries, data pipelines, notebooks and analytics."},
+    {"slug": "dev-tools", "name": "Developer Tools", "blurb": "Editors, CLIs, build tools, testing and debugging."},
+    {"slug": "web-frontend", "name": "Web & Frontend", "blurb": "Frameworks, UI kits and everything that runs in the browser."},
+    {"slug": "backend-databases", "name": "Backend & Databases", "blurb": "Servers, APIs, databases, queues and storage."},
+    {"slug": "self-hosted", "name": "Self-Hosted", "blurb": "Software you can run yourself instead of a SaaS."},
+    {"slug": "security", "name": "Security & Privacy", "blurb": "Security tools, scanners, privacy and cryptography."},
+    {"slug": "devops-cloud", "name": "DevOps & Cloud", "blurb": "Infrastructure, containers, observability and deployment."},
+    {"slug": "systems", "name": "Systems & Languages", "blurb": "Languages, compilers, runtimes, OS and low-level work."},
+    {"slug": "science-robotics", "name": "Science & Robotics", "blurb": "Research code, robotics, hardware and scientific computing."},
+    {"slug": "learning", "name": "Learning Resources", "blurb": "Courses, guides, curated lists and books."},
+    {"slug": "other", "name": "Everything Else", "blurb": "Games, media, productivity and the delightfully odd."}
+  ],
+  "collections": [
+    {"slug": "mcp-servers", "name": "MCP servers", "match_tags": ["mcp"]},
+    {"slug": "local-llms", "name": "Local LLMs", "match_tags": ["local-llm", "on-device"]},
+    {"slug": "rust-rewrites", "name": "Written in Rust", "match_languages": ["Rust"]},
+    {"slug": "brand-new", "name": "Under 30 days old", "max_age_days": 30}
+  ]
+}

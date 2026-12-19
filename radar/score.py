@@ -1,0 +1,180 @@
+"""Score candidates (no AI) and refresh the numbers on published entries."""
+
+from __future__ import annotations
+
+import datetime as dt
+import math
+import re
+from typing import Dict, List, Optional
+
+from radar.common import DATA, config, days_ago, entry_path, log, read_json, today, write_json
+
+SPAM_RE = re.compile(r"\b(airdrop|giveaway|free\s+robux|crack(ed)?|keygen|hack\s+tool|cheat|aimbot|"
+                     r"spoofer|free\s+v-?bucks|wallet\s+drainer|sniper\s+bot|pump\s*fun)\b", re.I)
+
+
+def star_on(day: str, rid: str) -> Optional[int]:
+    snap = read_json(DATA / "snapshots" / f"{day}.json", {}) or {}
+    return snap.get(rid)
+
+
+def history(rid: str, days: int = 30, base: Optional[str] = None) -> List[dict]:
+    out = []
+    for i in range(days, -1, -1):
+        d = days_ago(i, base)
+        s = star_on(d, rid)
+        if s is not None:
+            out.append({"date": d, "stars": s})
+    return out
+
+
+def age_days(created_at: Optional[str], base: str) -> int:
+    if not created_at:
+        return 9999
+    c = dt.date.fromisoformat(created_at[:10])
+    return (dt.date.fromisoformat(base) - c).days
+
+
+def growth_7d(rid: str, repo: dict, sigs: List[dict], base: str) -> int:
+    now = repo.get("stargazers_count") or 0
+    week_ago = None
+    for back in range(7, 10):  # tolerate a missing day
+        week_ago = star_on(days_ago(back, base), rid)
+        if week_ago is not None:
+            break
+    if week_ago is not None:
+        return max(0, now - week_ago)
+    weekly = [s["stars_gained"] for s in sigs if s["source"] == "github-trending" and s.get("period") == "weekly"]
+    if weekly:
+        return max(weekly)
+    daily = [s["stars_gained"] for s in sigs if s["source"] == "github-trending" and s.get("period") == "daily"]
+    if daily:
+        return max(daily) * 5  # conservative estimate
+    if age_days(repo.get("created_at"), base) <= 7:
+        return now
+    return 0
+
+
+FILLER_TOPIC_RE = re.compile(r"^(beginner|advanced|tutorial|free|download|crack|full|latest)-|-(tutorial|download|free|crack)$")
+
+
+def owner_is_new(repo: dict, base: str) -> bool:
+    """True when the owner is a personal account under 30 days old with few repos (lure pattern)."""
+    login = repo.get("owner_login")
+    if not login or repo.get("owner_type") == "Organization":
+        return False
+    try:
+        from radar.common import github_headers, http_json
+        u = http_json(f"https://api.github.com/users/{login}", headers=github_headers())
+    except Exception:
+        return False  # unknown, do not punish
+    return age_days(u.get("created_at"), base) < 30 and (u.get("public_repos") or 0) <= 3
+
+
+def is_suspicious(repo: dict, sigs: List[dict], g7: int, base: Optional[str] = None) -> Optional[str]:
+    text = " ".join(filter(None, [repo.get("full_name"), repo.get("description")]))
+    if SPAM_RE.search(text):
+        return "spam keywords"
+    stars = repo.get("stargazers_count") or 0
+    forks = repo.get("forks_count") or 0
+    social = {s["source"] for s in sigs} & {"hackernews", "reddit"}
+    if stars >= 150 and forks / stars < 0.005 and not social:
+        return "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    filler = [t for t in repo.get("topics") or [] if FILLER_TOPIC_RE.search(t)]
+    if len(filler) >= 2:
+        return f"filler topics typical of download lures: {', '.join(filler[:3])}"
+    if g7 > 800 and stars and forks / stars < 0.008 and not social and (repo.get("open_issues_count") or 0) == 0:
+        return "possible fake stars (fast growth, almost no forks or issues, no discussion anywhere)"
+    if base and stars >= 200 and age_days(repo.get("created_at"), base) <= 14 and owner_is_new(repo, base):
+        return "brand-new owner account with a sudden star spike"
+    return None
+
+
+def score_one(rid: str, repo: dict, sigs: List[dict], base: str) -> dict:
+    stars = repo.get("stargazers_count") or 0
+    g7 = growth_7d(rid, repo, sigs, base)
+    momentum = min(40.0, 40 * math.log10(1 + g7) / math.log10(1 + 5000))
+    relative = min(1.0, g7 / max(stars, 1))
+    momentum = min(40.0, momentum * (0.75 + 0.5 * relative))
+
+    sources = {s["source"] for s in sigs}
+    hn_points = max([s.get("points", 0) for s in sigs if s["source"] == "hackernews"] or [0])
+    rd_score = max([s.get("score", 0) for s in sigs if s["source"] == "reddit"] or [0])
+    buzz = min(25.0, 7 * len(sources) + min(8, hn_points / 50) + min(5, rd_score / 200))
+
+    pushed_days = age_days(repo.get("pushed_at"), base)
+    health = (10 if pushed_days <= 7 else 6 if pushed_days <= 30 else 0)
+    health += 5 if repo.get("license") and repo["license"] != "NOASSERTION" else 0
+    health += 5 if repo.get("description") else 0
+
+    age = age_days(repo.get("created_at"), base)
+    novelty = 15 if age <= 30 else 10 if age <= 90 else 4 if age <= 365 else 0
+
+    return {
+        "id": rid,
+        "score": round(momentum + buzz + health + novelty, 1),
+        "stars": stars,
+        "stars_7d": g7,
+        "age_days": age,
+        "sources": sorted(sources),
+        "signals": sigs,
+        "repo": repo,
+    }
+
+
+def refresh_entries(base: str) -> int:
+    n = 0
+    for p in (DATA / "entries").glob("*.json"):
+        e = read_json(p)
+        rid = e["id"]
+        now = star_on(base, rid)
+        if now is None:
+            continue
+        hist = history(rid, 30, base)
+        week = next((h["stars"] for h in reversed(hist) if h["date"] <= days_ago(7, base)), None)
+        e["stars"] = now
+        if week is not None:
+            e["stars_7d"] = max(0, now - week)
+        e["stars_history"] = hist
+        e["last_updated"] = base
+        write_json(p, e)
+        n += 1
+    return n
+
+
+def run() -> List[dict]:
+    cfg = config()
+    base = today()
+    pool = read_json(DATA / "candidates" / "pool.json", {"repos": {}, "signals": {}})
+    published = {p.stem.replace("__", "/", 1) for p in (DATA / "entries").glob("*.json")}
+    rejected_recent = set()
+    for i in range(0, 14):
+        for r in read_json(DATA / "rejected" / f"{days_ago(i, base)}.json", []) or []:
+            rejected_recent.add(r["id"])
+
+    scored, skipped = [], []
+    for rid, sigs in pool["signals"].items():
+        repo = pool["repos"].get(rid)
+        if not repo or rid in published or rid in rejected_recent:
+            continue
+        if repo.get("fork") or repo.get("archived") or repo.get("disabled"):
+            continue
+        if (repo.get("stargazers_count") or 0) < cfg["score"]["min_stars"]:
+            continue
+        s = score_one(rid, repo, sigs, base)
+        why = is_suspicious(repo, sigs, s["stars_7d"], base if s["score"] >= 50 else None)
+        if why:
+            skipped.append({"id": rid, "reason": why})
+            continue
+        scored.append(s)
+
+    scored.sort(key=lambda s: s["score"], reverse=True)
+    top = scored[: cfg["score"]["keep_top"]]
+    write_json(DATA / "candidates" / "latest.json", {"date": base, "candidates": top, "skipped": skipped})
+    refreshed = refresh_entries(base)
+    log(f"scored {len(scored)}, kept {len(top)}, skipped {len(skipped)} as suspicious, refreshed {refreshed} entries")
+    return top
+
+
+if __name__ == "__main__":
+    run()

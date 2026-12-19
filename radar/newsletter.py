@@ -1,0 +1,97 @@
+"""The Daily 5 and the weekly Top 10, built from the same entries as the website.
+
+Each issue is saved to data/newsletter/ (the site shows them as an archive) and, when
+BUTTONDOWN_API_KEY is set, sent through Buttondown.
+"""
+
+from __future__ import annotations
+
+import datetime as dt
+import json
+import os
+import sys
+from typing import List
+
+from radar.common import DATA, config, days_ago, http, log, read_json, today, write_json
+
+NL = DATA / "newsletter"
+
+
+def all_entries() -> List[dict]:
+    return [read_json(p) for p in (DATA / "entries").glob("*.json")]
+
+
+def fmt_num(n: int) -> str:
+    return f"{n / 1000:.1f}k".replace(".0k", "k") if n >= 1000 else str(n)
+
+
+def pick_daily(entries: List[dict], day: str, sent: List[str], n: int = 5) -> List[dict]:
+    recent = [e for e in entries if e["first_seen"] >= days_ago(3, day) and e["id"] not in sent]
+    recent.sort(key=lambda e: (e["first_seen"] == day, e["score"]), reverse=True)
+    return recent[:n]
+
+
+def pick_weekly(entries: List[dict], day: str, n: int = 10) -> List[dict]:
+    pool = [e for e in entries if e.get("last_updated", "") >= days_ago(2, day)]
+    pool.sort(key=lambda e: e.get("stars_7d", 0), reverse=True)
+    return pool[:n]
+
+
+def render(kind: str, picks: List[dict], day: str) -> dict:
+    cfg = config()["site"]
+    pretty = dt.date.fromisoformat(day).strftime("%a %d %b %Y")
+    if kind == "weekly":
+        subject = f"Top {len(picks)} open-source projects of the week ({pretty})"
+        intro = "The repositories that gained the most stars over the last seven days."
+    else:
+        lead = picks[0]["title"] if picks else ""
+        subject = f"The Daily 5: {lead} and {len(picks) - 1} more" if picks else "The Daily 5"
+        intro = f"Five open-source projects developers started paying attention to this week. {pretty}."
+    lines = [intro, ""]
+    for i, e in enumerate(picks, 1):
+        page = f"{cfg['url']}/repo/{e['owner']}/{e['name']}"
+        meta = " · ".join(filter(None, [e.get("language"), f"★ {fmt_num(e['stars'])}",
+                                        f"+{fmt_num(e.get('stars_7d', 0))} this week" if e.get("stars_7d") else ""]))
+        lines += [f"## {i}. [{e['title']}]({page})", f"*{e['id']} · {meta}*", "", e["summary"], ""]
+        if e.get("why_trending"):
+            lines += [f"**Why now:** {e['why_trending']}", ""]
+        if e.get("install_command"):
+            lines += ["```", e["install_command"], "```", ""]
+    lines += ["---", f"Browse everything at [{cfg['name']}]({cfg['url']}). Summaries are written by Claude and checked against each project's README and GitHub data."]
+    return {"date": day, "kind": kind, "subject": subject, "body": "\n".join(lines), "ids": [e["id"] for e in picks]}
+
+
+def send(issue: dict) -> str:
+    key = os.environ.get("BUTTONDOWN_API_KEY")
+    if not key:
+        return "not sent: BUTTONDOWN_API_KEY not set"
+    status = os.environ.get("NEWSLETTER_STATUS", "about_to_send")  # use "draft" to review in Buttondown first
+    body = json.dumps({"subject": issue["subject"], "body": issue["body"], "status": status}).encode()
+    http("https://api.buttondown.com/v1/emails", method="POST", body=body,
+         headers={"Authorization": f"Token {key}", "Content-Type": "application/json"})
+    return f"sent to Buttondown with status {status}"
+
+
+def run(kind: str = "auto") -> dict:
+    day = today()
+    if kind == "auto":
+        kind = "weekly" if dt.date.fromisoformat(day).weekday() == 0 else "daily"
+    entries = all_entries()
+    state = read_json(NL / "sent.json", {"ids": []}) or {"ids": []}
+    picks = pick_weekly(entries, day) if kind == "weekly" else pick_daily(entries, day, state["ids"])
+    if len(picks) < 3:
+        log(f"only {len(picks)} entries available; skipping the {kind} issue")
+        return {"skipped": True}
+    issue = render(kind, picks, day)
+    write_json(NL / "issues" / f"{day}-{kind}.json", issue)
+    result = send(issue)
+    issue["result"] = result
+    if kind == "daily":
+        state["ids"] = (state["ids"] + issue["ids"])[-500:]
+        write_json(NL / "sent.json", state)
+    log(f"{kind} issue '{issue['subject']}': {result}")
+    return issue
+
+
+if __name__ == "__main__":
+    run(sys.argv[1] if len(sys.argv) > 1 else "auto")

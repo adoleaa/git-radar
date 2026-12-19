@@ -1,0 +1,45 @@
+name: Newsletter (Daily 5, weekly Top 10 on Mondays)
+
+on:
+  schedule:
+    - cron: "30 6 * * *"
+  workflow_dispatch:
+    inputs:
+      kind:
+        description: "auto, daily or weekly"
+        default: "auto"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radar-data
+  cancel-in-progress: false
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build and send the issue
+        env:
+          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+          NEWSLETTER_STATUS: ${{ vars.NEWSLETTER_STATUS || 'about_to_send' }}
+        run: python -m radar newsletter "${{ inputs.kind || 'auto' }}"
+      - name: Save the issue to the archive
+        run: |
+          git config user.name "git-radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "newsletter: $(date -u +%Y-%m-%d)"
+          git pull --rebase --autostash
+          git push
+
+  deploy:
+    needs: send
+    uses: ./.github/workflows/deploy.yml
+    secrets: inherit

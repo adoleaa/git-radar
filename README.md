@@ -1,0 +1,56 @@
+# Git Radar
+
+**The open-source projects the world is starting to use, scanned every day.**
+
+Git Radar is a self-running website and newsletter. Every few hours it scans GitHub and developer communities for open-source projects that are taking off, has Claude write a short, checked entry for each one, and publishes them to the site and to a daily email. Nobody picks entries by hand.
+
+## How it works
+
+| Step | When | Done by | What happens |
+|---|---|---|---|
+| Collect | Every 6 hours | Plain Python | GitHub Trending (several languages), GitHub Search for young repos gaining stars fast, Hacker News, Reddit and reader suggestions. Star counts are saved daily, so growth can be measured. |
+| Score | After collect | Plain Python | Ranks by star growth relative to size, buzz across sources, activity and age. Filters fake-star and download-lure repos (lots of stars, zero forks, filler topics, brand-new owner accounts). |
+| Write | Daily 05:07 UTC | Claude (editor) | Reads each README and writes the summary, why it is trending, highlights, category and tags. Rejects spam, scams, malware and placeholders. |
+| Check | Right after | Code + Claude (fact-checker) | Numbers must come from the GitHub API, install commands must appear in the README, alternatives must exist, and a second model compares the entry with the README. Anything that fails is dropped. |
+| Publish | Right after | GitHub Actions | Saves entries to `data/`, rebuilds the static site and deploys it to Cloudflare Pages. |
+| Newsletter | Daily 06:30 UTC | Python | "The Daily 5" (Mondays: the week's Top 10), built from the same entries and sent through Buttondown. Issues are archived on the site. |
+
+READMEs are treated as untrusted input: they are wrapped as data, the agents never run repository code, and the AI step only has its API key.
+
+## Layout
+
+```
+radar/            the pipeline (standard library Python, no dependencies)
+  sources/        GitHub Trending, GitHub Search, Hacker News, Reddit, reader suggestions
+  agents/         Claude editor, fact-checker, API client with a daily cost cap
+config/radar.json site name, sources, scoring, models, budget, categories, sponsors
+data/             snapshots, candidates, published entries, newsletter issues, health
+site/             Next.js static site (feed, repo pages, search, RSS, sitemap)
+.github/workflows collect, daily, newsletter, deploy, tests
+```
+
+## Run it locally
+
+```bash
+python -m radar collect      # gather signals and today's star snapshot
+python -m radar score        # rank candidates, refresh numbers on published entries
+ANTHROPIC_API_KEY=... python -m radar publish   # write, check and publish
+python -m radar newsletter daily                # build (and send, if BUTTONDOWN_API_KEY is set)
+python -m pytest -q                             # offline tests
+
+cd site && npm ci && npx next build && npx serve out
+```
+
+`scripts/seed_preview.py` fills the site from GitHub descriptions without calling Claude, for local previews only. Do not commit its output.
+
+## Costs
+
+GitHub Actions and Cloudflare Pages are free at this scale. Claude usage is capped by `agents.max_daily_usd` in `config/radar.json` (default $3 a day). The per-token prices in that file are estimates used only for the cap: check them against Anthropic's current pricing.
+
+Setup steps are in [SETUP.md](SETUP.md).
+
+Git Radar is not affiliated with GitHub, Inc.
+
+## License
+
+MIT

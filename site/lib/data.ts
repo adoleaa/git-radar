@@ -1,0 +1,168 @@
+import fs from "node:fs";
+import path from "node:path";
+
+const ROOT = path.join(process.cwd(), "..");
+const DATA = path.join(ROOT, "data");
+
+export type Entry = {
+  id: string;
+  url: string;
+  owner: string;
+  name: string;
+  owner_avatar?: string;
+  title: string;
+  description: string;
+  summary: string;
+  why_trending: string;
+  highlights: string[];
+  category: string;
+  tags: string[];
+  language: string | null;
+  license: string | null;
+  topics: string[];
+  homepage: string;
+  install_command: string;
+  alternatives: string[];
+  stars: number;
+  stars_7d: number;
+  forks: number;
+  created_at: string;
+  pushed_at: string;
+  sources: string[];
+  discussions: { source: string; title: string; url: string }[];
+  score: number;
+  first_seen: string;
+  last_updated: string;
+  stars_history: { date: string; stars: number }[];
+};
+
+export type Category = { slug: string; name: string; blurb: string };
+export type Collection = { slug: string; name: string; match_tags?: string[]; match_languages?: string[]; max_age_days?: number };
+export type Sponsor = { name: string; blurb: string; url: string; house?: boolean };
+export type SiteConfig = {
+  name: string;
+  tagline: string;
+  url: string;
+  owner: string;
+  contact_email: string;
+  newsletter_signup_url: string;
+  suggest_repo_url: string;
+  sponsors: Sponsor[];
+};
+export type Issue = { date: string; kind: string; subject: string; body: string; ids: string[] };
+
+function readJson<T>(file: string, fallback: T): T {
+  try {
+    return JSON.parse(fs.readFileSync(file, "utf8")) as T;
+  } catch {
+    return fallback;
+  }
+}
+
+const config = readJson<{ site: SiteConfig; categories: Category[]; collections: Collection[] }>(
+  path.join(ROOT, "config", "radar.json"),
+  { site: {} as SiteConfig, categories: [], collections: [] },
+);
+
+export const site = config.site;
+export const categories = config.categories;
+export const collections = config.collections;
+
+let cache: Entry[] | null = null;
+export function entries(): Entry[] {
+  if (cache) return cache;
+  const dir = path.join(DATA, "entries");
+  const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith(".json")) : [];
+  cache = files.map((f) => readJson<Entry>(path.join(dir, f), null as unknown as Entry)).filter(Boolean);
+  cache.sort((a, b) => b.score - a.score);
+  return cache;
+}
+
+export function entry(owner: string, name: string): Entry | undefined {
+  return entries().find((e) => e.owner === owner && e.name === name);
+}
+
+export function days(): { date: string; ids: string[] }[] {
+  const dir = path.join(DATA, "days");
+  if (!fs.existsSync(dir)) return [];
+  return fs
+    .readdirSync(dir)
+    .filter((f) => f.endsWith(".json"))
+    .map((f) => ({ date: f.replace(".json", ""), ids: readJson<string[]>(path.join(dir, f), []) }))
+    .sort((a, b) => b.date.localeCompare(a.date));
+}
+
+export function issues(): Issue[] {
+  const dir = path.join(DATA, "newsletter", "issues");
+  if (!fs.existsSync(dir)) return [];
+  return fs
+    .readdirSync(dir)
+    .filter((f) => f.endsWith(".json"))
+    .map((f) => ({ ...readJson<Issue>(path.join(dir, f), {} as Issue), slug: f.replace(".json", "") }))
+    .sort((a, b) => b.date.localeCompare(a.date)) as (Issue & { slug: string })[];
+}
+
+export function health(): Record<string, unknown> {
+  return readJson(path.join(DATA, "health", "latest.json"), {});
+}
+
+export const slug = (s: string) => s.toLowerCase().replace(/\+/g, "plus").replace(/#/g, "sharp").replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+
+export function languages(): { name: string; slug: string; count: number }[] {
+  const m = new Map<string, number>();
+  for (const e of entries()) if (e.language) m.set(e.language, (m.get(e.language) || 0) + 1);
+  return [...m.entries()].map(([name, count]) => ({ name, slug: slug(name), count })).sort((a, b) => b.count - a.count);
+}
+
+export function inCollection(c: Collection, e: Entry, today: string): boolean {
+  if (c.match_tags && e.tags.concat(e.topics).some((t) => c.match_tags!.includes(t))) return true;
+  if (c.match_languages && e.language && c.match_languages.includes(e.language)) return true;
+  if (c.max_age_days != null && e.created_at) {
+    const age = (Date.parse(today) - Date.parse(e.created_at)) / 86400000;
+    if (age <= c.max_age_days) return true;
+  }
+  return false;
+}
+
+export function latestDate(): string {
+  return days()[0]?.date || new Date().toISOString().slice(0, 10);
+}
+
+export function fmt(n: number): string {
+  if (n >= 1000000) return (n / 1000000).toFixed(1).replace(/\.0$/, "") + "M";
+  if (n >= 1000) return (n / 1000).toFixed(1).replace(/\.0$/, "") + "k";
+  return String(n);
+}
+
+export const SOURCE_LABEL: Record<string, string> = {
+  "github-trending": "GitHub Trending",
+  "github-search": "New on GitHub",
+  hackernews: "Hacker News",
+  reddit: "Reddit",
+  suggestion: "Reader suggestion",
+};
+
+/** Small card payload for client components (sorting, search, saved). */
+export function cardData(e: Entry) {
+  return {
+    id: e.id,
+    owner: e.owner,
+    name: e.name,
+    title: e.title,
+    summary: e.summary,
+    category: e.category,
+    language: e.language,
+    license: e.license,
+    stars: e.stars,
+    stars_7d: e.stars_7d,
+    score: e.score,
+    first_seen: e.first_seen,
+    created_at: e.created_at,
+    sources: e.sources,
+    install_command: e.install_command,
+    url: e.url,
+    spark: e.stars_history.map((h) => h.stars),
+    tags: e.tags,
+  };
+}
+export type CardData = ReturnType<typeof cardData>;
