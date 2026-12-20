@@ -2,54 +2,51 @@
   "date": "2026-12-20",
   "added": [
     {
-      "id": "Ray-lea/Argus",
-      "stars": 27916
+      "id": "firecrawl/anydoc",
+      "stars": 24060
     },
     {
-      "id": "deepseek-ai/dsh-superagent-prototype",
-      "stars": 25621
+      "id": "storytold/pdfcraft",
+      "stars": 24037
     },
     {
-      "id": "lexmount/moli",
-      "stars": 25278
+      "id": "andrewyng/openworker",
+      "stars": 24010
     },
     {
-      "id": "Droid-Deck/DroidDeck",
-      "stars": 25316
+      "id": "img2threejs/img2threejs",
+      "stars": 23445
     },
     {
-      "id": "browser-use/jev-ultrafast",
-      "stars": 25107
+      "id": "tangency-labs/solidcraft",
+      "stars": 22303
     },
     {
-      "id": "experientiallabs/experiential",
-      "stars": 24731
+      "id": "openai/math",
+      "stars": 21701
+    },
+    {
+      "id": "dataelement/dsh-desktop",
+      "stars": 20914
+    },
+    {
+      "id": "janestreet/agent_skills",
+      "stars": 20736
+    },
+    {
+      "id": "JuneYaooo/rea-video",
+      "stars": 20533
     }
   ],
   "rejected": [
     {
-      "id": "DuarteSantos8/openGym",
-      "by": "checks",
-      "reason": "text states a number that the data does not support"
-    },
-    {
-      "id": "awesome-dsh-plugin/awesome-dsh-plugin",
-      "by": "editor",
-      "reason": "The repository is an empty or placeholder project with no README content to describe its features or purpose."
-    },
-    {
-      "id": "anefzaoui/misterdownloadmanager",
-      "by": "filters",
-      "reason": "filler topics typical of download lures: download-accelerator, download-manager"
-    },
-    {
-      "id": "Zagitta/gpu-unlock",
-      "by": "checks",
-      "reason": "text states a number that the data does not support"
+      "id": "twobirdsfly/Hentai-Park",
+      "by": "fact-checker",
+      "reason": "The entry lists the category as \"web-frontend\" but the repository primarily targets Android (and other platforms are prototype), which is not supported by the README or metadata."
     }
   ],
   "errors": [],
   "stopped": null,
-  "directory_total": 26,
-  "remaining": 568
+  "directory_total": 35,
+  "remaining": 557
 }

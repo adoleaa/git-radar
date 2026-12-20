@@ -1,0 +1,63 @@
+{
+  "id": "tangency-labs/solidcraft",
+  "url": "https://github.com/tangency-labs/solidcraft",
+  "owner": "tangency-labs",
+  "name": "solidcraft",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/343519248?v=4",
+  "title": "SolidCraft",
+  "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
+  "summary": "SolidCraft is an open-source parametric 3D CAD application built in Rust, supporting desktop, web, and automation through MCP.",
+  "why_trending": "SolidCraft provides an open-source parametric 3D CAD application built in pure Rust with support for desktop, web, and automation through MCP.",
+  "highlights": [
+    "Built in pure Rust for desktop, web, and automation",
+    "Comprehensive part modelling, assemblies, and drawing tools",
+    "Built-in Model Context Protocol server for AI agents"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "3d-modeling",
+    "cad",
+    "rust",
+    "parametric-cad",
+    "mcp",
+    "wasm"
+  ],
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "topics": [
+    "3d-modeling",
+    "brep",
+    "cad",
+    "egui",
+    "mcp",
+    "parametric-cad",
+    "rust",
+    "step",
+    "wasm"
+  ],
+  "homepage": "https://solidcraft.io",
+  "install_command": "",
+  "alternatives": [
+    "FreeCAD/FreeCAD",
+    "openscad/openscad"
+  ],
+  "stars": 22303,
+  "stars_7d": 0,
+  "forks": 3247,
+  "created_at": "2026-10-07T18:57:48Z",
+  "pushed_at": "2026-12-20T12:32:55Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "dataelement/dsh-desktop",
+  "url": "https://github.com/dataelement/dsh-desktop",
+  "owner": "dataelement",
+  "name": "dsh-desktop",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/103249391?v=4",
+  "title": "DSH Desktop",
+  "description": "DSHDesktop：DeepSeek Harness Desktop / DeepSeek Harness 桌面版",
+  "summary": "A desktop agent application built on the DeepSeek Harness framework, providing a native desktop experience with model adaptation and office templates.",
+  "why_trending": "Built on the DeepSeek Harness framework, this desktop application provides native management of agent runtimes, mainstream model configuration, and office template generation.",
+  "highlights": [
+    "Supports mainstream model configuration and multi-provider integration",
+    "Includes Office document templates for Word, Excel, and PowerPoint",
+    "Provides phone connectivity via LAN or tunnel pairing"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "agent",
+    "deepseek",
+    "desktop",
+    "javascript"
+  ],
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "agent",
+    "apps",
+    "deepseek",
+    "deepseek-harness",
+    "deepseek-harness-desktop",
+    "desktop",
+    "dsh-desktop",
+    "dsh-plugin",
+    "dsh-plugin-desktop",
+    "dshdesktop",
+    "harness"
+  ],
+  "homepage": "https://dshdesktop.com",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 20914,
+  "stars_7d": 0,
+  "forks": 704,
+  "created_at": "2026-08-13T13:45:50Z",
+  "pushed_at": "2026-12-20T11:10:24Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 31.0,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-08",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

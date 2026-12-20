@@ -1,0 +1,68 @@
+{
+  "id": "JuneYaooo/rea-video",
+  "url": "https://github.com/JuneYaooo/rea-video",
+  "owner": "JuneYaooo",
+  "name": "rea-video",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/60815510?v=4",
+  "title": "Rea Video",
+  "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
+  "summary": "Reverse-engineer any video shot by shot to determine if it was filmed, AI-generated, or coded, outputting structured remake guides.",
+  "why_trending": "Developers are using it as an agent skill to analyze video compositions, timings, and assets into the open VIDEO.md format.",
+  "highlights": [
+    "Shot-by-shot classification of live, AI-generated, and coded videos",
+    "Outputs comprehensive breakdown reports and VIDEO.md files",
+    "Integrates directly into AI coding agents like Claude Code and Codex"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "video-analysis",
+    "ai-agents",
+    "reverse-engineering",
+    "ffmpeg",
+    "python"
+  ],
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "agent-skills",
+    "ai-video",
+    "aigc-detection",
+    "claude-code",
+    "codex",
+    "ffmpeg",
+    "prompt-engineering",
+    "remotion",
+    "reverse-engineering",
+    "short-video",
+    "shot-detection",
+    "subtitles",
+    "video-analysis",
+    "video-breakdown",
+    "video-editing",
+    "video-generation",
+    "videomd",
+    "vlm"
+  ],
+  "homepage": "https://www.reavideo.ai/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 20533,
+  "stars_7d": 0,
+  "forks": 2895,
+  "created_at": "2026-10-29T16:15:01Z",
+  "pushed_at": "2026-12-19T02:03:40Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

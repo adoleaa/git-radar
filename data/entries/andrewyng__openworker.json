@@ -1,0 +1,49 @@
+{
+  "id": "andrewyng/openworker",
+  "url": "https://github.com/andrewyng/openworker",
+  "owner": "andrewyng",
+  "name": "openworker",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/3710007?v=4",
+  "title": "OpenWorker",
+  "description": "",
+  "summary": "A desktop application and harness SDK for building AI agents that handle everyday tasks, coding, and tool integrations.",
+  "why_trending": "It provides a desktop app and harness SDK that lets developers build agentic workflows with cloud or local models, approval gates, and sandboxing.",
+  "highlights": [
+    "Includes a desktop app for everyday work tasks and coding",
+    "Provides a TypeScript SDK and embedded Rust engine for custom agents",
+    "Features governance controls with approval gates and sandboxing"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "rust",
+    "typescript",
+    "desktop-app",
+    "sdk"
+  ],
+  "language": "Rust",
+  "license": "MIT",
+  "topics": [],
+  "homepage": "http://openworker.com",
+  "install_command": "npm install @openworkerai/harness-sdk",
+  "alternatives": [],
+  "stars": 24010,
+  "stars_7d": 0,
+  "forks": 3397,
+  "created_at": "2026-07-20T01:52:32Z",
+  "pushed_at": "2026-12-19T22:50:00Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 26.0,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-07",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

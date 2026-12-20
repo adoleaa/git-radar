@@ -1,0 +1,60 @@
+{
+  "id": "img2threejs/img2threejs",
+  "url": "https://github.com/img2threejs/img2threejs",
+  "owner": "img2threejs",
+  "name": "img2threejs",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/309001690?v=4",
+  "title": "img2threejs",
+  "description": "Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D.",
+  "summary": "Build editable, code-only, procedural Three.js models from a single reference photograph for web graphics developers.",
+  "why_trending": "It sets out to reconstruct reference images as native procedural Three.js code models rather than relying purely on static textured meshes.",
+  "highlights": [
+    "Rebuilds reference objects as code-only procedural models",
+    "Generates animation-ready Three.js output",
+    "Supports optional integration with external generators like Hyper3D or Tripo"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "threejs",
+    "image-to-3d",
+    "procedural-generation",
+    "computer-graphics",
+    "generative"
+  ],
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "3d",
+    "ai-agents",
+    "claude-code",
+    "computer-graphics",
+    "generative",
+    "image-to-3d",
+    "procedural-generation",
+    "threejs",
+    "typescript",
+    "webgl"
+  ],
+  "homepage": "https://img2threejs.io",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 23445,
+  "stars_7d": 0,
+  "forks": 1995,
+  "created_at": "2026-07-15T02:58:39Z",
+  "pushed_at": "2026-12-20T02:28:36Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 31.0,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-07",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}
