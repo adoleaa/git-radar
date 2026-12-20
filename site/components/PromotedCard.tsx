@@ -16,12 +16,14 @@ export default function PromotedCard({ p }: { p: Promotion }) {
           {p.repo && <span className="ml-2 font-mono text-xs font-normal text-muted">{p.repo}</span>}
         </h3>
         <span className="rounded-md border border-accent/50 px-2 py-0.5 font-mono text-[10px] uppercase tracking-wider text-accent">
-          Sponsored
+          {p.house ? "Promoted" : "Sponsored"}
         </span>
       </div>
       <p className="mt-1 text-sm leading-relaxed text-ink/85">{p.summary}</p>
       <div className="mt-3 flex flex-wrap items-center gap-2">
-        <span className="font-mono text-[11px] text-muted">Paid placement by {p.sponsor}</span>
+        <span className="font-mono text-[11px] text-muted">
+          {p.house ? `From ${p.sponsor}` : `Paid placement by ${p.sponsor}`}
+        </span>
         <span className="ml-auto flex gap-1.5">
           {p.repo && (
             <a

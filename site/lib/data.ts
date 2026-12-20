@@ -42,7 +42,9 @@ export type Entry = {
 
 export type Category = { slug: string; name: string; blurb: string };
 export type Collection = { slug: string; name: string; match_tags?: string[]; match_languages?: string[]; max_age_days?: number };
-export type Sponsor = { name: string; blurb: string; url: string; house?: boolean };
+/** cta marks the "your logo here" invitation slot; house marks one of our own, which is still
+ *  labelled and rel="sponsored" so a link between sites we own is never taken for a paid link. */
+export type Sponsor = { name: string; blurb: string; url: string; house?: boolean; cta?: boolean };
 export type SiteConfig = {
   name: string;
   tagline: string;

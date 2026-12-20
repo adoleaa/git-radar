@@ -45,8 +45,14 @@ export function SponsorBar() {
       <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-6 gap-y-1 px-4 py-2 text-xs text-muted">
         <span className="font-mono uppercase tracking-wider">Sponsors</span>
         {items.map((s) => (
-          <a key={s.name} href={s.url} className="hover:text-ink" rel={s.house ? undefined : "sponsored noopener"} target={s.house ? undefined : "_blank"}>
-            <strong className="font-semibold text-ink">{s.house ? "+ " : ""}{s.name}</strong>
+          <a
+            key={s.name}
+            href={s.url}
+            className="hover:text-ink"
+            rel={s.url.startsWith("/") ? undefined : "sponsored noopener"}
+            target={s.url.startsWith("/") ? undefined : "_blank"}
+          >
+            <strong className="font-semibold text-ink">{s.cta ? "+ " : ""}{s.name}</strong>
             <span className="ml-1.5">{s.blurb}</span>
           </a>
         ))}

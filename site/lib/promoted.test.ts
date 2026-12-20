@@ -58,3 +58,9 @@ test("filtering a whole list", () => {
   assert.deepEqual(activePromotions([], "2026-12-24", "site"), []);
   assert.deepEqual(activePromotions(undefined as unknown as Promotion[], "2026-12-24", "site"), []);
 });
+
+test("a house promotion is still a valid, active placement", () => {
+  const house: Promotion = { ...ok, sponsor: "Modalcraft", house: true };
+  assert.equal(isActive(house, "2026-12-24", "site"), true);
+  assert.equal(activePromotions([house], "2026-12-24", "newsletter").length, 1);
+});

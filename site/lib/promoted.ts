@@ -18,6 +18,8 @@ export type Promotion = {
   starts: string;
   ends: string;
   placements?: Placement[];
+  /** Your own promotion rather than a paid one, so the card does not claim money changed hands. */
+  house?: boolean;
 };
 
 const DATE = /^\d{4}-\d{2}-\d{2}$/;

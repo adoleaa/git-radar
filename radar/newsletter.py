@@ -50,7 +50,8 @@ def promo_lines(day: str) -> List[str]:
     """One clearly labelled block per active sponsor, for the end of the issue."""
     lines: List[str] = []
     for p in active_promotions(day):
-        lines += ["---", f"**SPONSORED** · {p['sponsor']}", "",
+        label = "PROMOTED" if p.get("house") else "SPONSORED"
+        lines += ["---", f"**{label}** · {p['sponsor']}", "",
                   f"### [{p['title']}]({p['url']})", "", p.get("summary", ""), ""]
         if p.get("repo"):
             lines += [f"On GitHub: [{p['repo']}](https://github.com/{p['repo']})", ""]

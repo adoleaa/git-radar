@@ -276,3 +276,12 @@ def test_issue_carries_the_sponsored_block_after_the_projects(monkeypatch):
     body = newsletter.render("daily", picks, "2026-12-24")["body"]
     assert body.index("P") < body.index("**SPONSORED**"), "projects come before the advert"
     assert body.index("**SPONSORED**") < body.index("Browse everything at")
+
+
+def test_a_house_promotion_is_labelled_promoted_not_sponsored(monkeypatch):
+    cfg = newsletter.config()
+    house = {"sponsor": "Modalcraft", "title": "Modalcraft", "summary": "x", "url": "https://modalcraft.com",
+             "starts": "2026-12-01", "ends": "2027-01-01", "house": True}
+    monkeypatch.setattr(newsletter, "config", lambda: {**cfg, "promoted": [house]})
+    body = "\n".join(newsletter.promo_lines("2026-12-24"))
+    assert "**PROMOTED**" in body and "SPONSORED" not in body
