@@ -1,11 +1,23 @@
-import { health, metricRows, promotionProblems, promotions, latestDate } from "@/lib/data";
+import { health, latestSocial, metricRows, promotionProblems, promotions, latestDate } from "@/lib/data";
 import { prettyDate } from "@/lib/format";
 import { describe, sparkPath, trend } from "@/lib/metrics";
 
 /** Audience figures shown on this page, in this order. Each is read on the day it is shown. */
 const AUDIENCE: [string, string][] = [
   ["newsletter_subscribers", "Newsletter subscribers"],
+  ["bluesky_followers", "Bluesky followers"],
+  ["mastodon_followers", "Mastodon followers"],
 ];
+
+function socialSummary(): string {
+  const s = latestSocial();
+  if (!s) return "not started";
+  const parts = Object.entries(s.platforms || {}).map(([k, v]) => `${k}: ${v.status || "not started"}`);
+  if (parts.length) return `${prettyDate(s.date)}, ${parts.join("; ")}`;
+  if (s.review?.skipped) return `${prettyDate(s.date)}, skipped in review`;
+  if (s.review?.issue) return `${prettyDate(s.date)}, waiting for review in issue #${s.review.issue}`;
+  return `${prettyDate(s.date)}, composed, no platform set up`;
+}
 
 export const metadata = { title: "Status", robots: { index: false } };
 
@@ -28,6 +40,7 @@ export default function Status() {
       : "n/a"],
     ["AI spend that day", h.spend_usd_today != null ? `$${Number(h.spend_usd_today).toFixed(2)} of $${h.budget_usd} cap` : "n/a"],
     ["Sponsored placements live", `${live.length} on the site, ${liveMail.length} in the newsletter`],
+    ["Social thread", socialSummary()],
     ["Directory filled", h.directory_target ? `${h.directory_total || 0} of ${h.directory_target}${h.directory_complete ? " (complete)" : ""}` : "not started"],
   ];
   const metrics = metricRows();
@@ -49,6 +62,9 @@ export default function Status() {
           The last daily edition stopped early: {String(h.stopped)}
         </p>
       ) : null}
+      {(latestSocial()?.warnings || []).map((w) => (
+        <p key={w} className="mt-3 rounded-lg border border-warm/50 px-3 py-2 text-sm">{w}</p>
+      ))}
       {broken.length > 0 && (
         <div className="mt-3 rounded-lg border border-warm/50 px-3 py-2 text-sm">
           <p>

@@ -101,6 +101,22 @@ Subscriber counts are read from Buttondown by the newsletter workflow (`python -
 
 Links from the newsletter to git-radar.com carry `utm_source`, `utm_medium` and `utm_campaign`, so Cloudflare's referrer and path reports can tell newsletter visits from search and social. Links to GitHub and sponsors are never tagged.
 
+## 8. Social thread (Bluesky, Threads, Mastodon)
+
+Each day's edition goes out as a short thread: an opening post, one post per entry (the fact-checked summary word for word, no figures), and a closing note on how summaries are made. It runs from **Social thread** in the Actions tab, about two hours after each daily-edition run. X is not included: its API has no free tier.
+
+Every platform is optional. One without credentials is skipped and the others still post.
+
+**Bluesky.** Create the account, then Settings > Privacy and security > App passwords > Add. Add the repository **variable** `BLUESKY_HANDLE` (for example `gitradar.bsky.social`) and the **secret** `BLUESKY_APP_PASSWORD`.
+
+**Threads.** At developers.facebook.com create an app with the Threads use case and the `threads_basic` and `threads_content_publish` permissions. Under App roles add your Threads profile as a Threads Tester and accept the invite in Threads (Settings > Account > Website permissions). Generate a long-lived token (60 days) with the Graph API Explorer or the token tool, then add the **secret** `THREADS_ACCESS_TOKEN` and the **variable** `THREADS_TOKEN_ISSUED` with today's date (YYYY-MM-DD). `/status/` and the run log warn 10 days before it expires; refresh it then and update both.
+
+**Mastodon.** Pick an instance that allows automated accounts (fosstodon.org and hachyderm.io both publish their rules; read them first) and tick "This is an automated account" in your profile. Preferences > Development > New application with the `write:statuses` and `read:accounts` scopes. Add the **variable** `MASTODON_INSTANCE` (for example `fosstodon.org`) and the **secret** `MASTODON_ACCESS_TOKEN`.
+
+**Review first.** `social.mode` in `config/radar.json` starts as `review`: each day's thread opens a GitHub issue showing every post, and nothing is posted until you add the `approve-social` label, which posts it within minutes. Close the issue to skip a day. Approve on the same UTC day; the next day starts a new thread. When you trust it, set `social.mode` to `auto`.
+
+Every post id is kept in `data/social/<date>.json`, so a repeat run posts nothing twice and a thread that broke half way resumes from the next post. Links back to the site carry `utm_source=bluesky`, `threads` or `mastodon`. Bluesky and Mastodon follower counts join the daily audience numbers on `/status/`.
+
 ## Selling a sponsorship
 
 Everything is in `config/radar.json`, editable in the browser at

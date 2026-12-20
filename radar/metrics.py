@@ -14,6 +14,7 @@ import os
 from typing import Callable, Dict, List, Optional
 
 from radar.common import DATA, HttpError, http_json, log, read_json, today, write_json
+from radar.social import Bluesky, Mastodon
 
 KEEP_DAYS = 730
 
@@ -35,7 +36,13 @@ def buttondown_subscribers() -> Optional[int]:
 
 # Each reader returns a number, or None when the channel is not set up. A reader that fails
 # raises; collect() records the failure by name and keeps going with the others.
-READERS: Dict[str, Callable[[], Optional[int]]] = {"newsletter_subscribers": buttondown_subscribers}
+READERS: Dict[str, Callable[[], Optional[int]]] = {
+    "newsletter_subscribers": buttondown_subscribers,
+    "bluesky_followers": Bluesky.followers,
+    "mastodon_followers": Mastodon.followers,
+    # Threads follower counts need the extra threads_manage_insights permission, so they are
+    # left out rather than shown as a daily failure.
+}
 
 
 def register(name: str, reader: Callable[[], Optional[int]]) -> None:

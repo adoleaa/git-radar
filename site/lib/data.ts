@@ -202,6 +202,22 @@ export function metricRows(): MetricRow[] {
   return readJson<MetricRow[]>(path.join(DATA, "metrics", "daily.json"), []);
 }
 
+export type SocialLedger = {
+  date: string;
+  mode?: string;
+  review?: { issue?: number; approved?: boolean; skipped?: boolean };
+  platforms?: Record<string, { status?: string }>;
+  warnings?: string[];
+};
+
+/** The newest day's social thread record (data/social/<date>.json), if any. */
+export function latestSocial(): SocialLedger | null {
+  const dir = path.join(DATA, "social");
+  if (!fs.existsSync(dir)) return null;
+  const last = fs.readdirSync(dir).filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort().at(-1);
+  return last ? readJson<SocialLedger | null>(path.join(dir, last), null) : null;
+}
+
 export function health(): Record<string, unknown> {
   return readJson(path.join(DATA, "health", "latest.json"), {});
 }
