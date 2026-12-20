@@ -12,13 +12,19 @@ def health() -> dict:
     pub = read_json(DATA / "health" / "latest-publish.json", {}) or {}
     spend = read_json(DATA / "health" / f"spend-{today()}.json", {}) or {}
     directory = read_json(DATA / "health" / "directory.json", {}) or {}
+    # The publish report can be days old: the backfill and collect jobs also write this file,
+    # and stamping today's date on yesterday's numbers is how a dead pipeline looks healthy.
+    # Figures from the daily edition are reported only when they are actually from today.
+    fresh = pub.get("date") == today()
     h = {
         "date": today(),
+        "last_publish": pub.get("date"),
+        "publish_is_today": fresh,
         "entries_total": len(entries),
-        "published_today": len(pub.get("published", [])),
-        "rejected_today": len(pub.get("rejected", [])),
-        "errors_today": len(pub.get("errors", [])),
-        "stopped": pub.get("stopped"),
+        "published_today": int(pub.get("published_total", len(pub.get("published", [])))) if fresh else 0,
+        "rejected_today": len(pub.get("rejected", [])) if fresh else 0,
+        "errors_today": len(pub.get("errors", [])) if fresh else 0,
+        "stopped": pub.get("stopped") if fresh else None,
         "spend_usd_today": spend.get("usd", 0.0),
         "budget_usd": config()["agents"]["max_daily_usd"],
         "directory_total": directory.get("total", 0),

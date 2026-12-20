@@ -2,7 +2,13 @@ name: Daily edition (write, check, publish)
 
 on:
   schedule:
-    - cron: "7 5 * * *"
+    # Three chances, not one. GitHub treats a scheduled event as best effort and never
+    # retries a dropped one, so a once-a-day cron means a missed morning is a missed day.
+    # A second run publishes only what the first did not, so a repeat costs nothing.
+    # 09:13 also lands after the free Gemini quota resets at 08:00 UTC.
+    - cron: "13 5 * * *"
+    - cron: "13 9 * * *"
+    - cron: "13 13 * * *"
   workflow_dispatch:
 
 permissions:

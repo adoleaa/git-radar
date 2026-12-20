@@ -2,7 +2,11 @@ name: Newsletter (Daily 5, weekly Top 10 on Mondays)
 
 on:
   schedule:
-    - cron: "30 6 * * *"
+    # As with the daily edition: more than one chance, and an issue that already reached
+    # Buttondown is not built again.
+    - cron: "41 6 * * *"
+    - cron: "41 10 * * *"
+    - cron: "41 14 * * *"
   workflow_dispatch:
     inputs:
       kind:

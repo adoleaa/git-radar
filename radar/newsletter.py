@@ -147,6 +147,14 @@ def run(kind: str = "auto") -> dict:
     day = today()
     if kind == "auto":
         kind = "weekly" if dt.date.fromisoformat(day).weekday() == 0 else "daily"
+    archive = NL / "issues" / f"{day}-{kind}.json"
+    done = read_json(archive, {}) or {}
+    if str(done.get("result", "")).startswith("sent to Buttondown"):
+        # A missed schedule is retried later the same day; an issue that already reached
+        # Buttondown must not be built and sent a second time.
+        log(f"the {kind} issue for {day} has already gone out, nothing to do")
+        return {"skipped": f"the {kind} issue for {day} has already gone out"}
+
     entries = all_entries()
     state = read_json(NL / "sent.json", {"ids": []}) or {"ids": []}
     picks = pick_weekly(entries, day) if kind == "weekly" else pick_daily(entries, day, state["ids"])
@@ -154,9 +162,10 @@ def run(kind: str = "auto") -> dict:
         log(f"only {len(picks)} entries available; skipping the {kind} issue")
         return {"skipped": True}
     issue = render(kind, picks, day)
-    write_json(NL / "issues" / f"{day}-{kind}.json", issue)
     result = send(issue)
     issue["result"] = result
+    # Archived with its outcome, so a later run of the same day can tell sent from not sent.
+    write_json(archive, issue)
     # Only remember what actually reached Buttondown. A repo in an issue that never went out
     # must stay eligible for the next one, or nobody ever hears about it.
     if kind == "daily" and not result.startswith("not sent"):

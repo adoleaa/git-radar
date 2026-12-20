@@ -46,21 +46,49 @@ def build_entry(c: dict, d: dict, day: str) -> dict:
     }
 
 
+def report_path():
+    """Resolved on each call, so it follows DATA rather than freezing it at import."""
+    return DATA / "health" / "latest-publish.json"
+
+
+def published_count(day: str) -> int:
+    """How many entries today's runs have published so far, across all of them.
+
+    A dropped schedule is retried later the same day, so a run has to know what earlier
+    runs already did. Without this, the second run of the day would publish a whole second
+    batch instead of finishing the first one.
+    """
+    prev = read_json(report_path(), {}) or {}
+    if prev.get("date") != day:
+        return 0
+    return int(prev.get("published_total", len(prev.get("published") or [])))
+
+
 def run() -> dict:
     cfg = config()
     day = today()
     report = {"date": day, "published": [], "rejected": [], "errors": [], "stopped": None}
+
+    limit = cfg["agents"]["max_new_entries_per_day"]
+    done_today = published_count(day)
+    if done_today >= limit:
+        # Today is finished. Say so and leave the real report in place rather than
+        # overwriting it with an empty one.
+        log(f"nothing to do: {done_today} of {limit} already published today")
+        return {**report, "skipped": f"{done_today} of {limit} already published today", "published_total": done_today}
+
     if not llm.available():
         report["stopped"] = llm.missing_message()
         log(report["stopped"])
-        write_json(DATA / "health" / "latest-publish.json", report)
+        write_json(report_path(), report)
         return report
 
     cands: List[dict] = (read_json(DATA / "candidates" / "latest.json", {}) or {}).get("candidates", [])
-    limit = cfg["agents"]["max_new_entries_per_day"]
+    # What is left of today's quota, so a retry finishes the batch instead of doubling it.
+    remaining = limit - done_today
     streak = 0
     for c in cands:
-        if len(report["published"]) >= limit:
+        if len(report["published"]) >= remaining:
             break
         try:
             d = editor.draft(c)
@@ -107,8 +135,11 @@ def run() -> dict:
         rej = read_json(DATA / "rejected" / f"{day}.json", []) or []
         write_json(DATA / "rejected" / f"{day}.json", rej + report["rejected"])
     report["spend_usd"] = llm.spent_today()
-    write_json(DATA / "health" / "latest-publish.json", report)
-    log(f"published {len(report['published'])}, rejected {len(report['rejected'])}, errors {len(report['errors'])}, spend ${report['spend_usd']}")
+    prev_report = read_json(report_path(), {}) or {}
+    report["published_total"] = done_today + len(report["published"])
+    report["runs_today"] = int((prev_report.get("runs_today", 0) if prev_report.get("date") == day else 0)) + 1
+    write_json(report_path(), report)
+    log(f"published {len(report['published'])} ({report['published_total']} today), rejected {len(report['rejected'])}, errors {len(report['errors'])}, spend ${report['spend_usd']}")
     return report
 
 

@@ -8,12 +8,15 @@ export default function Status() {
   const live = promotions("site");
   const liveMail = promotions("newsletter");
   const broken = promotionProblems();
+  const lastPublish = h.last_publish ? String(h.last_publish) : "";
+  const stale = !h.publish_is_today;
   const rows: [string, string][] = [
-    ["Last daily run", h.date ? prettyDate(String(h.date)) : prettyDate(latestDate())],
+    ["Last daily edition", lastPublish ? prettyDate(lastPublish) : "has not run yet"],
+    ["Checked", h.date ? prettyDate(String(h.date)) : prettyDate(latestDate())],
     ["Projects tracked", String(h.entries_total ?? "n/a")],
-    ["Published in the last run", String(h.published_today ?? "n/a")],
-    ["Rejected in the last run", String(h.rejected_today ?? "n/a")],
-    ["Errors in the last run", String(h.errors_today ?? "n/a")],
+    ["Published today", stale ? "0" : String(h.published_today ?? "n/a")],
+    ["Rejected today", stale ? "0" : String(h.rejected_today ?? "n/a")],
+    ["Errors today", stale ? "0" : String(h.errors_today ?? "n/a")],
     ["AI spend that day", h.spend_usd_today != null ? `$${Number(h.spend_usd_today).toFixed(2)} of $${h.budget_usd} cap` : "n/a"],
     ["Sponsored placements live", `${live.length} on the site, ${liveMail.length} in the newsletter`],
     ["Directory filled", h.directory_target ? `${h.directory_total || 0} of ${h.directory_target}${h.directory_complete ? " (complete)" : ""}` : "not started"],
@@ -22,6 +25,18 @@ export default function Status() {
     <div className="mx-auto max-w-xl">
       <h1 className="text-2xl font-bold tracking-tight">Status</h1>
       {h.stopped && <p className="mt-3 rounded-lg border border-warm/50 px-3 py-2 text-sm">Last run stopped early: {String(h.stopped)}</p>}
+      {stale && (
+        <p className="mt-3 rounded-lg border border-warm/50 px-3 py-2 text-sm">
+          The daily edition has not run today. The last one was{" "}
+          {lastPublish ? prettyDate(lastPublish) : "never"}, so the feed below it is yesterday&apos;s.
+          The schedule retries later today; if it keeps missing, run it by hand from the Actions tab.
+        </p>
+      )}
+      {h.stopped ? (
+        <p className="mt-3 rounded-lg border border-warm/50 px-3 py-2 text-sm">
+          The last daily edition stopped early: {String(h.stopped)}
+        </p>
+      ) : null}
       {broken.length > 0 && (
         <div className="mt-3 rounded-lg border border-warm/50 px-3 py-2 text-sm">
           <p>
