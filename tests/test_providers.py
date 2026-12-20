@@ -248,3 +248,54 @@ def test_the_json_instruction_does_not_invite_a_tool_call():
     text = llm._json_instructions({"name": "write_entry", "input_schema": {"type": "object"}})
     assert "tool call" in text, "the instruction must rule a tool call out"
     assert "`write_entry` tool" not in text, "do not tell the model there is a tool to call"
+
+
+# --- what an entry may say, and what the checker is shown ------------------------------
+
+def test_a_number_the_readme_states_is_allowed():
+    from radar.agents import factcheck as fc
+    readme = "Ships with 40 built-in languages and needs Python 3.11 or newer."
+    assert fc.numbers_supported("Supports 40 languages.", [1200, 50], readme)
+    assert not fc.numbers_supported("Supports 97 languages.", [1200, 50], readme)
+
+
+def test_a_number_from_the_signal_data_is_still_allowed():
+    from radar.agents import factcheck as fc
+    assert fc.numbers_supported("It has 1,210 stars.", [1200], "")
+
+
+def test_a_number_from_nowhere_is_refused():
+    from radar.agents import factcheck as fc
+    assert not fc.numbers_supported("Used by 5000 companies.", [1200], "a readme with no such claim")
+
+
+def test_a_number_must_match_whole_not_as_a_substring():
+    from radar.agents import factcheck as fc
+    # "40" must not be satisfied by the "40" inside "1402" in the README.
+    assert not fc.numbers_supported("Supports 40 languages.", [], "version 1402 of the spec")
+
+
+def test_the_editor_is_told_not_to_quote_popularity_figures():
+    from radar.agents import editor
+    assert "popularity figure" in editor.SYSTEM
+    assert "Do not state star counts or other numbers unless" not in editor.SYSTEM
+
+
+def test_the_checker_is_given_the_same_signals_as_the_editor(monkeypatch):
+    from radar.agents import factcheck as fc
+    seen = {}
+
+    def fake(role, system, user, tool, max_tokens=1200, avoid=None):
+        seen["system"], seen["user"] = system, user
+        return {"verdict": "pass", "problems": []}
+
+    monkeypatch.setattr(fc, "call_tool", fake)
+    candidate = {"id": "a/b", "stars": 1200, "stars_7d": 300, "age_days": 20,
+                 "repo": {"description": "d", "license": "MIT"},
+                 "signals": [{"source": "hackernews", "title": "Show HN: b", "points": 240, "comments": 31}]}
+    d = {"title": "b", "summary": "s", "why_trending": "w", "highlights": ["h"], "category": "tools"}
+    fc.review(d, candidate)
+    assert "<SIGNALS>" in seen["user"]
+    assert "stars_gained_last_7_days: 300" in seen["user"], "the checker can now verify a growth claim"
+    assert "hacker_news" in seen["user"], "and a claim about where it was discussed"
+    assert "SIGNALS block is not" in seen["system"], "it is told the signals are measured, not untrusted"
