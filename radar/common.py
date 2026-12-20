@@ -7,6 +7,7 @@ import json
 import os
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 from typing import Any, Optional
@@ -98,6 +99,20 @@ def github_headers() -> dict:
     if tok:
         h["Authorization"] = f"Bearer {tok}"
     return h
+
+
+def utm(url: str, source: str, medium: str, campaign: str) -> str:
+    """Tag a link to our own site so Cloudflare's referrer list can say which channel sent the visit.
+
+    Links to anywhere else are returned unchanged: we have no business tagging other people's
+    URLs, and GitHub or a sponsor would only see noise. A link that already carries its own
+    utm_ values keeps them."""
+    site = config()["site"]["url"].rstrip("/")
+    if not (url == site or url.startswith(site + "/")) or "utm_source=" in url:
+        return url
+    base, _, frag = url.partition("#")
+    params = urllib.parse.urlencode({"utm_source": source, "utm_medium": medium, "utm_campaign": campaign})
+    return f"{base}{'&' if '?' in base else '?'}{params}" + (f"#{frag}" if frag else "")
 
 
 def log(msg: str) -> None:

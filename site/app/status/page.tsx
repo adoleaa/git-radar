@@ -1,5 +1,11 @@
-import { health, promotionProblems, promotions, latestDate } from "@/lib/data";
+import { health, metricRows, promotionProblems, promotions, latestDate } from "@/lib/data";
 import { prettyDate } from "@/lib/format";
+import { describe, sparkPath, trend } from "@/lib/metrics";
+
+/** Audience figures shown on this page, in this order. Each is read on the day it is shown. */
+const AUDIENCE: [string, string][] = [
+  ["newsletter_subscribers", "Newsletter subscribers"],
+];
 
 export const metadata = { title: "Status", robots: { index: false } };
 
@@ -24,6 +30,9 @@ export default function Status() {
     ["Sponsored placements live", `${live.length} on the site, ${liveMail.length} in the newsletter`],
     ["Directory filled", h.directory_target ? `${h.directory_total || 0} of ${h.directory_target}${h.directory_complete ? " (complete)" : ""}` : "not started"],
   ];
+  const metrics = metricRows();
+  const audience = AUDIENCE.map(([key, label]) => ({ key, label, t: trend(metrics, key) }));
+  const latestMetrics = metrics.at(-1);
   return (
     <div className="mx-auto max-w-xl">
       <h1 className="text-2xl font-bold tracking-tight">Status</h1>
@@ -53,6 +62,26 @@ export default function Status() {
       <dl className="mt-6 divide-y divide-line rounded-xl border border-line bg-card">
         {rows.map(([k, v]) => (
           <div key={k} className="flex justify-between px-4 py-2 text-sm"><dt className="text-muted">{k}</dt><dd className="font-mono">{v}</dd></div>
+        ))}
+      </dl>
+      <h2 className="mt-8 text-lg font-semibold tracking-tight">Audience</h2>
+      <p className="mt-1 text-sm text-muted">
+        Read from each service on the day shown{latestMetrics ? `, last on ${prettyDate(latestMetrics.date)}` : ""}.
+        {latestMetrics?.failed?.length ? ` Could not be read that day: ${latestMetrics.failed.join(", ")}.` : ""}
+      </p>
+      <dl className="mt-3 divide-y divide-line rounded-xl border border-line bg-card">
+        {audience.map(({ key, label, t }) => (
+          <div key={key} className="flex items-center justify-between gap-3 px-4 py-2 text-sm">
+            <dt className="text-muted">{label}</dt>
+            <dd className="flex items-center gap-3 font-mono">
+              {t && t.series.length > 1 && (
+                <svg width="60" height="16" viewBox="-1 -1 62 18" aria-hidden="true" className="text-accent">
+                  <path d={sparkPath(t.series.slice(-30), 60, 16)} fill="none" stroke="currentColor" strokeWidth="1.5" />
+                </svg>
+              )}
+              {describe(t)}
+            </dd>
+          </div>
         ))}
       </dl>
     </div>

@@ -13,7 +13,7 @@ import re
 import sys
 from typing import List
 
-from radar.common import DATA, HttpError, config, days_ago, http, log, read_json, today, write_json
+from radar.common import DATA, HttpError, config, days_ago, http, log, read_json, today, utm, write_json
 
 NL = DATA / "newsletter"
 
@@ -104,8 +104,9 @@ def render(kind: str, picks: List[dict], day: str) -> dict:
         noun = "project" if n == 1 else "projects"
         intro = f"{word} open-source {noun} developers started paying attention to this week. {pretty}."
     lines = [intro, ""]
+    campaign = f"{kind}-{day}"
     for i, e in enumerate(picks, 1):
-        page = f"{cfg['url']}/repo/{e['owner']}/{e['name']}"
+        page = utm(f"{cfg['url']}/repo/{e['owner']}/{e['name']}", "newsletter", "email", campaign)
         meta = " · ".join(filter(None, [e.get("language"), f"★ {fmt_num(e['stars'])}",
                                         f"+{fmt_num(e.get('stars_7d', 0))} this week" if e.get("stars_7d") else ""]))
         lines += [f"## {i}. [{e['title']}]({page})", f"*{e['id']} · {meta}*", "", e["summary"], ""]
@@ -114,7 +115,7 @@ def render(kind: str, picks: List[dict], day: str) -> dict:
         if e.get("install_command"):
             lines += ["```", e["install_command"], "```", ""]
     lines += promo_lines(day)
-    lines += ["---", f"Browse everything at [{cfg['name']}]({cfg['url']}). Summaries are written by an AI model, named on each project's page, and checked against the project's README and GitHub data. Share them freely under CC BY 4.0 with a link back."]
+    lines += ["---", f"Browse everything at [{cfg['name']}]({utm(cfg['url'], 'newsletter', 'email', campaign)}). Summaries are written by an AI model, named on each project's page, and checked against the project's README and GitHub data. Share them freely under CC BY 4.0 with a link back."]
     return {"date": day, "kind": kind, "subject": subject, "body": "\n".join(lines), "ids": [e["id"] for e in picks]}
 
 
