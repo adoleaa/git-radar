@@ -1,0 +1,49 @@
+{
+  "id": "Droid-Deck/DroidDeck",
+  "url": "https://github.com/Droid-Deck/DroidDeck",
+  "owner": "Droid-Deck",
+  "name": "DroidDeck",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/333418672?v=4",
+  "title": "DroidDeck",
+  "description": "DroidDeck brings the SteamOS experience to Android",
+  "summary": "DroidDeck brings the SteamOS experience and a full Linux desktop to Android devices without requiring root access.",
+  "why_trending": "DroidDeck set out to bring Steam Gaming Mode and full Linux desktop integration to Android, offering portable access to multiple storefronts and runtimes.",
+  "highlights": [
+    "Steam Gaming Mode and Linux desktop on Android",
+    "Integrates with major PC storefronts and Steam VR",
+    "Runs x86 games and applications via FEX and Wine/Proton"
+  ],
+  "category": "other",
+  "tags": [
+    "android",
+    "steamos",
+    "gaming",
+    "linux",
+    "emulator"
+  ],
+  "language": "Kotlin",
+  "license": "GPL-3.0",
+  "topics": [],
+  "homepage": "https://droid-deck.dev/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 25316,
+  "stars_7d": 0,
+  "forks": 1299,
+  "created_at": "2026-09-24T15:14:13Z",
+  "pushed_at": "2026-12-20T05:38:38Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-09",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

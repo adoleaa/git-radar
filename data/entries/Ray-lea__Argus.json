@@ -1,0 +1,66 @@
+{
+  "id": "Ray-lea/Argus",
+  "url": "https://github.com/Ray-lea/Argus",
+  "owner": "Ray-lea",
+  "name": "Argus",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/101520596?v=4",
+  "title": "Argus",
+  "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+  "summary": "A modern, fast task manager for Windows built with Rust and the GPUI Kit, offering detailed system metrics and process management.",
+  "why_trending": "It set out to provide a high-performance Windows task manager by leveraging Rust and direct native system calls, backed by continuous hardware monitoring and process diagnostics.",
+  "highlights": [
+    "Built with Rust and GPUI Kit for high-performance rendering",
+    "Tracks CPU temperature, power consumption, and disk SMART attributes",
+    "Provides advanced process diagnostics including file usage and resource leak alerts"
+  ],
+  "category": "systems",
+  "tags": [
+    "rust",
+    "windows",
+    "task-manager",
+    "system-monitor",
+    "gpui"
+  ],
+  "language": "Rust",
+  "license": "AGPL-3.0",
+  "topics": [
+    "gpui",
+    "process-manager",
+    "rust",
+    "system-monitor",
+    "task-manager",
+    "windows",
+    "windows-11"
+  ],
+  "homepage": "https://argustask.com",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 27916,
+  "stars_7d": 0,
+  "forks": 933,
+  "created_at": "2026-10-12T12:11:07Z",
+  "pushed_at": "2026-12-20T04:18:18Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 27538
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 27897
+    }
+  ],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

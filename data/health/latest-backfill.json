@@ -1,54 +1,55 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "added": [
     {
-      "id": "heydamir/unslop",
-      "stars": 31886
+      "id": "Ray-lea/Argus",
+      "stars": 27916
     },
     {
-      "id": "lemomo-ai/lemo-opuscar",
-      "stars": 31071
+      "id": "deepseek-ai/dsh-superagent-prototype",
+      "stars": 25621
     },
     {
-      "id": "guillaumemeyer/watermarks-remover",
-      "stars": 30841
+      "id": "lexmount/moli",
+      "stars": 25278
     },
     {
-      "id": "google-research/harness2",
-      "stars": 30388
+      "id": "Droid-Deck/DroidDeck",
+      "stars": 25316
     },
     {
-      "id": "xai-org/grok-build",
-      "stars": 28328
+      "id": "browser-use/jev-ultrafast",
+      "stars": 25107
     },
     {
-      "id": "deepseek-ai/DeepInfer",
-      "stars": 28157
-    },
-    {
-      "id": "google/elephant-goldfish-model",
-      "stars": 27642
+      "id": "experientiallabs/experiential",
+      "stars": 24731
     }
   ],
   "rejected": [
     {
-      "id": "jub0t/Concat",
-      "by": "fact-checker",
-      "reason": "The entry claims the project is a \"CapCut alternative (with MCP)\" which is not supported by the README or metadata; the README describes it as a free, open‑source video editor but does not mention being an alternative to CapCut."
-    },
-    {
-      "id": "Vincentwei1021/video-shotcraft",
+      "id": "DuarteSantos8/openGym",
       "by": "checks",
       "reason": "text states a number that the data does not support"
     },
     {
-      "id": "xerj-org/xerj",
+      "id": "awesome-dsh-plugin/awesome-dsh-plugin",
+      "by": "editor",
+      "reason": "The repository is an empty or placeholder project with no README content to describe its features or purpose."
+    },
+    {
+      "id": "anefzaoui/misterdownloadmanager",
+      "by": "filters",
+      "reason": "filler topics typical of download lures: download-accelerator, download-manager"
+    },
+    {
+      "id": "Zagitta/gpu-unlock",
       "by": "checks",
       "reason": "text states a number that the data does not support"
     }
   ],
   "errors": [],
   "stopped": null,
-  "directory_total": 20,
-  "remaining": 578
+  "directory_total": 26,
+  "remaining": 568
 }

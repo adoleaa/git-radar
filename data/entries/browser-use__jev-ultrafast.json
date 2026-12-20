@@ -1,0 +1,53 @@
+{
+  "id": "browser-use/jev-ultrafast",
+  "url": "https://github.com/browser-use/jev-ultrafast",
+  "owner": "browser-use",
+  "name": "jev-ultrafast",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/192012301?v=4",
+  "title": "Jev Ultrafast",
+  "description": "Fastest and cheapest web agent",
+  "summary": "A fast browser automation agent featuring a dynamic, indexed action space designed for web navigation and data retrieval tasks.",
+  "why_trending": "It set out to build an efficient web agent that uses structured element tables and speculative target questions to execute actions in a single network round trip.",
+  "highlights": [
+    "Dynamic, indexed action space with numbered page elements",
+    "Single network round trip per decision cycle",
+    "Consumes structured state rather than sending screenshots"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "browser-automation",
+    "ai-agent",
+    "python",
+    "web-scraping",
+    "llm"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [],
+  "homepage": "https://browser-use.com",
+  "install_command": "",
+  "alternatives": [
+    "browser-use/browser-use",
+    "vercel/ai",
+    "puppeteer/puppeteer"
+  ],
+  "stars": 25107,
+  "stars_7d": 0,
+  "forks": 1919,
+  "created_at": "2026-09-16T21:30:12Z",
+  "pushed_at": "2026-11-30T08:38:53Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 27.0,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-09",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

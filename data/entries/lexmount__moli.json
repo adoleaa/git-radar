@@ -1,0 +1,70 @@
+{
+  "id": "lexmount/moli",
+  "url": "https://github.com/lexmount/moli",
+  "owner": "lexmount",
+  "name": "moli",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/231927209?v=4",
+  "title": "Moli",
+  "description": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
+  "summary": "A headless browser built in Rust specifically designed for AI agents and web automation tasks.",
+  "why_trending": "Moli provides an on-demand layout and rendering design combining a complete browser runtime with a lightweight resource footprint for AI agent workloads.",
+  "highlights": [
+    "Supports CLI, CDP, WebDriver Classic, and WebDriver BiDi",
+    "Extracts pages to Markdown, semantic trees, screenshots, or PDFs",
+    "Integrates full JavaScript, DOM, CSS, and storage capabilities"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "browser",
+    "headless",
+    "rust",
+    "ai-agents",
+    "web-scraping",
+    "automation"
+  ],
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "topics": [
+    "ai-agents",
+    "ai-tools",
+    "browser",
+    "browser-automation",
+    "cloud-browser",
+    "headless",
+    "headless-browser",
+    "kitesurf",
+    "playwright",
+    "puppeteer",
+    "rust",
+    "servo",
+    "web-crawler",
+    "web-crawling",
+    "web-scraper",
+    "web-scraping"
+  ],
+  "homepage": "https://browser.lexmount.com",
+  "install_command": "",
+  "alternatives": [
+    "puppeteer/puppeteer",
+    "microsoft/playwright"
+  ],
+  "stars": 25278,
+  "stars_7d": 0,
+  "forks": 747,
+  "created_at": "2026-08-10T13:20:30Z",
+  "pushed_at": "2026-12-20T05:19:00Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 31.0,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-08",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

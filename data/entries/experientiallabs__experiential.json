@@ -1,0 +1,52 @@
+{
+  "id": "experientiallabs/experiential",
+  "url": "https://github.com/experientiallabs/experiential",
+  "owner": "experientiallabs",
+  "name": "experiential",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/233532581?v=4",
+  "title": "Experiential",
+  "description": "Experiential is the open source, zero markup gateway for BYOK, self-hosted and 1000+ marketplace models. It learns from your traffic to cut costs, recommend better models, and train a specialized model you own.",
+  "summary": "An open source gateway and router for agent workflows that supports hosted, BYOK, and local models via an OpenAI-compatible API.",
+  "why_trending": "It set out to unify multiple model providers under a single API and turn production traffic into a custom router optimized for cost, speed, and quality.",
+  "highlights": [
+    "OpenAI-compatible API for hosted, BYOK, and local models",
+    "Control user access, use cases, and spending limits",
+    "Train and optimize custom routers from production traffic"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "ai",
+    "gateway",
+    "llm",
+    "router",
+    "agents"
+  ],
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [],
+  "homepage": "https://experientiallabs.ai",
+  "install_command": "pip install experiential",
+  "alternatives": [
+    "BerriAI/litellm",
+    "vllm-project/vllm"
+  ],
+  "stars": 24731,
+  "stars_7d": 0,
+  "forks": 389,
+  "created_at": "2026-06-24T22:40:57Z",
+  "pushed_at": "2026-12-20T05:12:02Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 31.0,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-06",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}
