@@ -1,0 +1,51 @@
+name: Social thread (Bluesky, Threads, Mastodon)
+
+on:
+  schedule:
+    # Two hours after each daily-edition run, so the repo pages the posts link to are live.
+    # As with the edition and the newsletter, a repeat run posts nothing already posted.
+    - cron: "37 7 * * *"
+    - cron: "37 11 * * *"
+    - cron: "37 15 * * *"
+  issues:
+    # Review mode: adding the approve-social label posts the thread straight away.
+    types: [labeled]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: radar-data
+  cancel-in-progress: false
+
+jobs:
+  post:
+    if: github.event_name != 'issues' || github.event.label.name == 'approve-social'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compose and post
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BLUESKY_HANDLE: ${{ vars.BLUESKY_HANDLE }}
+          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          THREADS_TOKEN_ISSUED: ${{ vars.THREADS_TOKEN_ISSUED }}
+          MASTODON_INSTANCE: ${{ vars.MASTODON_INSTANCE }}
+          MASTODON_ACCESS_TOKEN: ${{ secrets.MASTODON_ACCESS_TOKEN }}
+        run: python -m radar social
+      - name: Save the ledger
+        if: always()  # a thread that broke half way must remember what already went out
+        run: |
+          git config user.name "git-radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "social: $(date -u +%Y-%m-%d)"
+          git pull --rebase --autostash
+          git push

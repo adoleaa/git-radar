@@ -320,5 +320,22 @@
     ],
     "keep_candidates": 600
   },
+  "social": {
+    "mode": "review",
+    "platforms": [
+      "bluesky",
+      "threads",
+      "mastodon"
+    ],
+    "entries_per_thread": 3,
+    "hashtags": [
+      "opensource"
+    ],
+    "limits": {
+      "bluesky": 300,
+      "threads": 500,
+      "mastodon": 500
+    }
+  },
   "promoted": []
 }
