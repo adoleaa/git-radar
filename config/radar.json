@@ -166,7 +166,7 @@
         },
         {
           "provider": "openrouter",
-          "model": "openai/gpt-oss-120b:free"
+          "model": "openrouter/free"
         },
         {
           "provider": "anthropic",

@@ -59,7 +59,11 @@ def providers(ping: bool) -> int:
                 print(f"  - {label} / {c['model']}: OK")
             except Exception as e:  # report and keep testing the rest
                 ok = False
-                print(f"  - {label} / {c['model']}: FAILED ({str(e)[:140]})")
+                # The body is where the reason lives: an unknown model, a bad argument, a
+                # quota. Without it this check only says something is wrong, not what.
+                body = getattr(e, "body", "") or ""
+                detail = f"{str(e)[:120]}{' said: ' + body[:300] if body else ''}"
+                print(f"  - {label} / {c['model']}: FAILED ({detail})")
         if not llm.chain_for(role):
             ok = False
             print("  no provider configured for this role")
