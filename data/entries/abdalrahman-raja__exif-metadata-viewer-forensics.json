@@ -1,0 +1,68 @@
+{
+  "id": "abdalrahman-raja/exif-metadata-viewer-forensics",
+  "url": "https://github.com/abdalrahman-raja/exif-metadata-viewer-forensics",
+  "owner": "abdalrahman-raja",
+  "name": "exif-metadata-viewer-forensics",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/104999811?v=4",
+  "title": "EXIF Metadata Viewer Forensics",
+  "description": "EXIF forensics: camera, software and timestamps (runs in your browser). FaceOnLive on-device face recognition, liveness detection and ID verification SDK example across platforms for identity verification. Source code, setup steps and integration notes.",
+  "summary": "A browser-based tool and dependency-free JavaScript parser for inspecting photo EXIF metadata and detecting image editing signs.",
+  "why_trending": "Developers are exploring this repository as a lightweight utility for client-side image forensics and EXIF metadata extraction.",
+  "highlights": [
+    "Parses Exif APP1 segments and TIFF headers directly in the browser",
+    "Flags missing camera data, mismatched modification times, and editing software",
+    "Includes a test suite running via Node"
+  ],
+  "category": "security",
+  "tags": [
+    "forensics",
+    "exif",
+    "metadata",
+    "javascript",
+    "browser",
+    "security"
+  ],
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "biometrics",
+    "computer-vision",
+    "cross-platform",
+    "face-recognition",
+    "face-sdk",
+    "faceonlive",
+    "identity-verification",
+    "liveness-detection",
+    "sample-code",
+    "sdk"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 71,
+  "stars_7d": 71,
+  "forks": 71,
+  "created_at": "2026-12-18T15:00:51Z",
+  "pushed_at": "2026-12-18T15:01:05Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 67.1,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 58
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 71
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

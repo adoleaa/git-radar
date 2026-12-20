@@ -1,0 +1,63 @@
+{
+  "id": "ademirj93/aadhaar-number-checker",
+  "url": "https://github.com/ademirj93/aadhaar-number-checker",
+  "owner": "ademirj93",
+  "name": "aadhaar-number-checker",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/71949197?v=4",
+  "title": "Aadhaar Number Checker",
+  "description": "Aadhaar number format and Verhoeff checksum validator (runs in your browser). FaceOnLive on-device face recognition, liveness detection and ID verification SDK example across platforms for identity verification. Source code, setup steps and integration notes.",
+  "summary": "A browser-based JavaScript validator for Aadhaar numbers that checks format and Verhoeff checksums locally.",
+  "why_trending": "Developers are looking at this repository as a new utility for validating Indian identification numbers in the browser before triggering external verification APIs.",
+  "highlights": [
+    "Validates format and Verhoeff checksum locally in the browser",
+    "Exposes standalone Verhoeff routines and a masking helper for logs",
+    "Includes a test suite running via Node"
+  ],
+  "category": "security",
+  "tags": [
+    "javascript",
+    "validation",
+    "security",
+    "browser",
+    "checksum"
+  ],
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "biometrics",
+    "computer-vision",
+    "cross-platform",
+    "face-recognition",
+    "face-sdk",
+    "faceonlive",
+    "identity-verification",
+    "liveness-detection",
+    "sample-code",
+    "sdk"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 71,
+  "stars_7d": 71,
+  "forks": 66,
+  "created_at": "2026-12-18T15:01:12Z",
+  "pushed_at": "2026-12-18T15:01:23Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 67.1,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [
+    {
+      "date": "2026-12-20",
+      "stars": 71
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

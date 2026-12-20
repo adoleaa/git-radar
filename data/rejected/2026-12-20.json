@@ -183,5 +183,30 @@
     "id": "levpopov10/wp-scam-help",
     "by": "fact-checker",
     "reason": "The entry claims the repository gained 72 stars in its first 6 days, but the README and provided metadata do not contain any information about star count or trending metrics."
+  },
+  {
+    "id": "google/GNM",
+    "by": "fact-checker",
+    "reason": "The entry's claim about why the project is trending (developers exploring following the release of GNM Head) is not supported by the README, metadata, or SIGNALS data."
+  },
+  {
+    "id": "erenmikasa015-collab/nextjs-secnews",
+    "by": "editor",
+    "reason": "The repository is primarily a wrapper/frontend widget for a third-party paid or hosted search service (faceseek.online) rather than a standalone open-source developer tool."
+  },
+  {
+    "id": "38Muhammed/iban-validator-python",
+    "by": "fact-checker",
+    "reason": "The entry claims the repository is gaining traction as a new project focusing on computer-vision and verification workflows, which is not supported by the README or repository purpose (IBAN validation); The why_trending statement is inaccurate and not backed by the provided signals or metadata"
+  },
+  {
+    "id": "12shoaibraza/codice-fiscale-validator-python",
+    "by": "fact-checker",
+    "reason": "The entry claims the repository is a computer‑vision and identity‑verification utility, but the README and repository content describe only a Python library for validating Italian tax codes; the computer‑vision claim is unsupported; The why_trending statement links the project to computer‑vision and identity verification, which is not reflected in the README or metadata and appears exaggerated; Th"
+  },
+  {
+    "id": "Aegi31/aml-name-screening-python",
+    "by": "fact-checker",
+    "reason": "The entry claims the repository includes FaceOnLive face recognition and liveness features, which is not supported by the README, metadata, or SIGNALS; The 'why_trending' statement about developers looking at it as a lightweight reference implementation is not substantiated by any provided data; The entry adds context (e.g., category 'security') not verified by the source material"
   }
 ]

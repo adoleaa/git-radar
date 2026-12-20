@@ -1,0 +1,65 @@
+{
+  "id": "luckyundmaui-commits/portfolio-guard-express",
+  "url": "https://github.com/luckyundmaui-commits/portfolio-guard-express",
+  "owner": "luckyundmaui-commits",
+  "name": "portfolio-guard-express",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/254293549?v=4",
+  "title": "Portfolio Guard Express",
+  "description": "Model Portfolio Guard. Fake agencies reuse models' pictures. Check where yours are being used. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "summary": "Sample application to help models check where their portfolio pictures are being used online.",
+  "why_trending": "Gained initial traction as a new repository focused on computer-vision workflows.",
+  "highlights": [
+    "Integrates reverse face search widgets",
+    "Includes AI and deepfake detection widget snippets"
+  ],
+  "category": "security",
+  "tags": [
+    "biometrics",
+    "face-recognition",
+    "computer-vision",
+    "identity-verification"
+  ],
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "biometrics",
+    "computer-vision",
+    "cross-platform",
+    "face-recognition",
+    "face-sdk",
+    "faceonlive",
+    "identity-verification",
+    "liveness-detection",
+    "sample-code",
+    "sdk"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 71,
+  "stars_7d": 71,
+  "forks": 66,
+  "created_at": "2026-12-14T23:50:19Z",
+  "pushed_at": "2026-12-14T23:50:30Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 67.1,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 58
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 71
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

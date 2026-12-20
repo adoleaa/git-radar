@@ -1,0 +1,63 @@
+{
+  "id": "glaydxx/event-entry-tablet",
+  "url": "https://github.com/glaydxx/event-entry-tablet",
+  "owner": "glaydxx",
+  "name": "event-entry-tablet",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/313494664?v=4",
+  "title": "Event Entry Tablet",
+  "description": "event-entry-tablet. A full-screen kiosk for the main gate that resets itself after every attendee and has an operator fallback. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "summary": "A full-screen Android kiosk application designed for event gate check-ins using facial recognition and liveness detection.",
+  "why_trending": "Newly released as a sample implementation utilizing on-device facial recognition SDKs for event access control.",
+  "highlights": [
+    "Resets automatically after each attendee check-in",
+    "Operator fallback with PIN protection",
+    "On-device face matching and liveness detection"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "android",
+    "biometrics",
+    "face-recognition",
+    "kiosk",
+    "kotlin"
+  ],
+  "language": "Kotlin",
+  "license": "MIT",
+  "topics": [
+    "biometrics",
+    "computer-vision",
+    "cross-platform",
+    "face-recognition",
+    "face-sdk",
+    "faceonlive",
+    "identity-verification",
+    "liveness-detection",
+    "sample-code",
+    "sdk"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 72,
+  "stars_7d": 72,
+  "forks": 68,
+  "created_at": "2026-12-15T00:54:40Z",
+  "pushed_at": "2026-12-15T00:54:47Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 67.2,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [
+    {
+      "date": "2026-12-20",
+      "stars": 72
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

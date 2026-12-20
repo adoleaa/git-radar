@@ -2,2246 +2,2102 @@
   "date": "2026-12-20",
   "candidates": [
     {
-      "id": "the-shop/mitnc",
-      "score": 92.0,
-      "stars": 6244,
-      "stars_7d": 6244,
-      "age_days": 1,
+      "id": "google/GNM",
+      "score": 71.0,
+      "stars": 3552,
+      "stars_7d": 6205,
+      "age_days": 272,
       "sources": [
-        "github-search",
-        "hackernews"
+        "github-trending"
       ],
       "signals": [
         {
-          "id": "the-shop/mitnc",
-          "source": "github-search",
-          "query": "new"
+          "id": "google/GNM",
+          "source": "github-trending",
+          "period": "daily",
+          "language_filter": "all",
+          "rank": 1,
+          "stars_gained": 1241
         },
         {
-          "id": "the-shop/mitnc",
-          "source": "hackernews",
-          "points": 1923,
-          "comments": 449,
-          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-          "link": "https://news.ycombinator.com/item?id=50966598"
+          "id": "google/GNM",
+          "source": "github-trending",
+          "period": "daily",
+          "language_filter": "python",
+          "rank": 1,
+          "stars_gained": 1241
         }
       ],
       "repo": {
-        "full_name": "the-shop/mitnc",
-        "html_url": "https://github.com/the-shop/mitnc",
-        "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-        "language": null,
-        "stargazers_count": 6244,
-        "forks_count": 163,
-        "open_issues_count": 41,
-        "subscribers_count": null,
-        "created_at": "2026-12-19T13:24:49Z",
-        "pushed_at": "2026-12-19T13:25:03Z",
-        "homepage": null,
-        "topics": [],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "NOASSERTION",
-        "owner_login": "the-shop",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/15170113?v=4",
-        "owner_type": "Organization"
-      }
-    },
-    {
-      "id": "emberian/swarmholler",
-      "score": 84.2,
-      "stars": 1608,
-      "stars_7d": 1608,
-      "age_days": 4,
-      "sources": [
-        "hackernews"
-      ],
-      "signals": [
-        {
-          "id": "emberian/swarmholler",
-          "source": "hackernews",
-          "points": 360,
-          "comments": 27,
-          "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-          "link": "https://news.ycombinator.com/item?id=50954980"
-        }
-      ],
-      "repo": {
-        "full_name": "emberian/swarmholler",
-        "html_url": "https://github.com/emberian/swarmholler",
-        "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+        "full_name": "google/GNM",
+        "html_url": "https://github.com/google/GNM",
+        "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
         "language": "Python",
-        "stargazers_count": 1608,
-        "forks_count": 179,
-        "open_issues_count": 2,
-        "subscribers_count": 13,
-        "created_at": "2026-12-16T21:24:57Z",
-        "pushed_at": "2026-12-17T01:41:57Z",
-        "homepage": null,
-        "topics": [],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": null,
-        "owner_login": "emberian",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/704250?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "V3sr/chonk.cpp",
-      "score": 82.6,
-      "stars": 258,
-      "stars_7d": 258,
-      "age_days": 2,
-      "sources": [
-        "hackernews"
-      ],
-      "signals": [
-        {
-          "id": "V3sr/chonk.cpp",
-          "source": "hackernews",
-          "points": 414,
-          "comments": 116,
-          "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-          "link": "https://news.ycombinator.com/item?id=50956530"
-        },
-        {
-          "id": "V3sr/chonk.cpp",
-          "source": "hackernews",
-          "points": 414,
-          "comments": 116,
-          "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-          "link": "https://news.ycombinator.com/item?id=50956530"
-        }
-      ],
-      "repo": {
-        "full_name": "V3sr/chonk.cpp",
-        "html_url": "https://github.com/V3sr/chonk.cpp",
-        "description": "CUDA extensions for llama.cpp that cache MoE experts in VRAM and overlap PCIe transfers with inference.",
-        "language": "Python",
-        "stargazers_count": 258,
-        "forks_count": 18,
-        "open_issues_count": 1,
-        "subscribers_count": 3,
-        "created_at": "2026-12-18T10:16:36Z",
-        "pushed_at": "2026-12-20T09:31:25Z",
-        "homepage": null,
-        "topics": [],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "V3sr",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/115036642?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "web-casa/divemakeup",
-      "score": 82.0,
-      "stars": 1117,
-      "stars_7d": 1117,
-      "age_days": 3,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "web-casa/divemakeup",
-          "source": "github-search",
-          "query": "topic:mcp"
-        }
-      ],
-      "repo": {
-        "full_name": "web-casa/divemakeup",
-        "html_url": "https://github.com/web-casa/divemakeup",
-        "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
-        "language": "Go",
-        "stargazers_count": 1117,
-        "forks_count": 78,
-        "open_issues_count": 2,
-        "subscribers_count": null,
-        "created_at": "2026-12-17T04:27:51Z",
-        "pushed_at": "2026-12-20T05:07:26Z",
-        "homepage": "https://dive.makeup",
+        "stargazers_count": 3552,
+        "forks_count": 332,
+        "open_issues_count": 52,
+        "subscribers_count": 49,
+        "created_at": "2026-03-23T14:54:38Z",
+        "pushed_at": "2026-12-20T03:10:27Z",
+        "homepage": "https://google.github.io/GNM/",
         "topics": [
-          "ai-agent",
-          "byok",
-          "computer-use",
-          "computer-use-agent",
-          "desktop-agent",
-          "desktop-automation",
-          "gemini-live",
-          "linux",
-          "macos",
-          "mcp",
-          "mcp-server",
-          "mygo",
-          "ollama",
-          "openai-skydive",
-          "realtime-ai",
-          "skydive",
-          "skydive-alternative",
-          "voice-assistant",
-          "voice-control",
-          "windows"
+          "3dmm",
+          "digital-human",
+          "gnm",
+          "parametric-model"
         ],
         "fork": false,
         "archived": false,
         "disabled": false,
         "default_branch": "main",
         "license": "Apache-2.0",
-        "owner_login": "web-casa",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/263680607?v=4",
+        "owner_login": "google",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/1342004?v=4",
         "owner_type": "Organization"
       }
     },
     {
-      "id": "ds-kimi/keytremor",
-      "score": 81.0,
-      "stars": 761,
-      "stars_7d": 761,
+      "id": "derviiigustaf-bit/listing-check-nextjs",
+      "score": 67.2,
+      "stars": 72,
+      "stars_7d": 72,
       "age_days": 6,
       "sources": [
         "github-search"
       ],
       "signals": [
         {
-          "id": "ds-kimi/keytremor",
+          "id": "derviiigustaf-bit/listing-check-nextjs",
           "source": "github-search",
-          "query": "topic:machine-learning"
+          "query": "topic:computer-vision"
         }
       ],
       "repo": {
-        "full_name": "ds-kimi/keytremor",
-        "html_url": "https://github.com/ds-kimi/keytremor",
-        "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
-        "language": "Python",
-        "stargazers_count": 761,
-        "forks_count": 67,
-        "open_issues_count": 3,
-        "subscribers_count": null,
-        "created_at": "2026-12-14T05:09:41Z",
-        "pushed_at": "2026-12-17T19:16:44Z",
-        "homepage": null,
-        "topics": [
-          "accelerometer",
-          "apple-silicon",
-          "gyroscope",
-          "keystroke-inference",
-          "macbook",
-          "machine-learning",
-          "macos",
-          "privacy",
-          "pytorch",
-          "security-research",
-          "side-channel",
-          "swift"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "ds-kimi",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/45228918?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "rustyardorg/rustyard",
-      "score": 80.9,
-      "stars": 759,
-      "stars_7d": 759,
-      "age_days": 6,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "rustyardorg/rustyard",
-          "source": "github-search",
-          "query": "topic:ai-agents"
-        },
-        {
-          "id": "rustyardorg/rustyard",
-          "source": "github-search",
-          "query": "topic:mcp"
-        },
-        {
-          "id": "rustyardorg/rustyard",
-          "source": "github-search",
-          "query": "topic:developer-tools"
-        },
-        {
-          "id": "rustyardorg/rustyard",
-          "source": "github-search",
-          "query": "topic:cli"
-        }
-      ],
-      "repo": {
-        "full_name": "rustyardorg/rustyard",
-        "html_url": "https://github.com/rustyardorg/rustyard",
-        "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
-        "language": "Rust",
-        "stargazers_count": 759,
-        "forks_count": 65,
-        "open_issues_count": 30,
-        "subscribers_count": null,
-        "created_at": "2026-12-14T13:17:13Z",
-        "pushed_at": "2026-12-20T00:32:53Z",
-        "homepage": "https://rustyard.store/",
-        "topics": [
-          "ai-agents",
-          "app-store",
-          "cli",
-          "cross-platform",
-          "desktop-app",
-          "developer-tools",
-          "iced",
-          "linux",
-          "macos",
-          "mcp",
-          "mcp-server",
-          "model-context-protocol",
-          "openapi",
-          "package-manager",
-          "registry",
-          "rest-api",
-          "rust",
-          "rust-alternatives",
-          "rust-apps",
-          "windows"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "rustyardorg",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/368971516?v=4",
-        "owner_type": "Organization"
-      }
-    },
-    {
-      "id": "A7s-AI/a7s-builder",
-      "score": 80.4,
-      "stars": 693,
-      "stars_7d": 693,
-      "age_days": 6,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "A7s-AI/a7s-builder",
-          "source": "github-search",
-          "query": "topic:ai-agents"
-        },
-        {
-          "id": "A7s-AI/a7s-builder",
-          "source": "github-search",
-          "query": "topic:mcp"
-        }
-      ],
-      "repo": {
-        "full_name": "A7s-AI/a7s-builder",
-        "html_url": "https://github.com/A7s-AI/a7s-builder",
-        "description": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
-        "language": "TypeScript",
-        "stargazers_count": 693,
-        "forks_count": 320,
-        "open_issues_count": 4,
-        "subscribers_count": null,
-        "created_at": "2026-12-14T15:33:41Z",
-        "pushed_at": "2026-12-19T14:06:28Z",
-        "homepage": "https://builder.a7s.ai",
-        "topics": [
-          "ai-agents",
-          "claude-code",
-          "cloudflare-d1",
-          "cloudflare-workers",
-          "codex",
-          "mcp",
-          "saas-starter",
-          "tanstack-start",
-          "typescript",
-          "vibe-coding"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "A7s-AI",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/366924830?v=4",
-        "owner_type": "Organization"
-      }
-    },
-    {
-      "id": "RitOnchain/opentick",
-      "score": 79.5,
-      "stars": 591,
-      "stars_7d": 591,
-      "age_days": 1,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "RitOnchain/opentick",
-          "source": "github-search",
-          "query": "topic:self-hosted"
-        }
-      ],
-      "repo": {
-        "full_name": "RitOnchain/opentick",
-        "html_url": "https://github.com/RitOnchain/opentick",
-        "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
-        "language": "HTML",
-        "stargazers_count": 591,
-        "forks_count": 78,
+        "full_name": "derviiigustaf-bit/listing-check-nextjs",
+        "html_url": "https://github.com/derviiigustaf-bit/listing-check-nextjs",
+        "description": "listing-check-nextjs. Scam listings reuse photos of real homes and real agents. Check before you pay a deposit. FaceOnLive face recognition and liveness across platforms for identity verification.",
+        "language": "JavaScript",
+        "stargazers_count": 72,
+        "forks_count": 68,
         "open_issues_count": 0,
         "subscribers_count": null,
-        "created_at": "2026-12-19T18:23:00Z",
-        "pushed_at": "2026-12-20T10:27:21Z",
-        "homepage": "https://x.com/RitOnchain",
+        "created_at": "2026-12-14T23:46:07Z",
+        "pushed_at": "2026-12-14T23:46:14Z",
+        "homepage": null,
         "topics": [
-          "anthropic",
-          "rattle",
-          "self-hosted",
-          "tradingview-alternative"
+          "biometrics",
+          "computer-vision",
+          "cross-platform",
+          "face-recognition",
+          "face-sdk",
+          "faceonlive",
+          "identity-verification",
+          "liveness-detection",
+          "sample-code",
+          "sdk"
         ],
         "fork": false,
         "archived": false,
         "disabled": false,
         "default_branch": "main",
         "license": "MIT",
-        "owner_login": "RitOnchain",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/184302462?v=4",
+        "owner_login": "derviiigustaf-bit",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/307241735?v=4",
         "owner_type": "User"
       }
     },
     {
-      "id": "EschatiaLabs/localdive",
-      "score": 78.7,
-      "stars": 514,
-      "stars_7d": 514,
+      "id": "glaydxx/event-entry-tablet",
+      "score": 67.2,
+      "stars": 72,
+      "stars_7d": 72,
       "age_days": 5,
       "sources": [
         "github-search"
       ],
       "signals": [
         {
-          "id": "EschatiaLabs/localdive",
+          "id": "glaydxx/event-entry-tablet",
           "source": "github-search",
-          "query": "topic:mcp"
-        },
+          "query": "topic:computer-vision"
+        }
+      ],
+      "repo": {
+        "full_name": "glaydxx/event-entry-tablet",
+        "html_url": "https://github.com/glaydxx/event-entry-tablet",
+        "description": "event-entry-tablet. A full-screen kiosk for the main gate that resets itself after every attendee and has an operator fallback. FaceOnLive face recognition and liveness across platforms for identity verification.",
+        "language": "Kotlin",
+        "stargazers_count": 72,
+        "forks_count": 68,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-15T00:54:40Z",
+        "pushed_at": "2026-12-15T00:54:47Z",
+        "homepage": null,
+        "topics": [
+          "biometrics",
+          "computer-vision",
+          "cross-platform",
+          "face-recognition",
+          "face-sdk",
+          "faceonlive",
+          "identity-verification",
+          "liveness-detection",
+          "sample-code",
+          "sdk"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "glaydxx",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/313494664?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "FNGames/turnstile-unlock",
+      "score": 67.2,
+      "stars": 72,
+      "stars_7d": 72,
+      "age_days": 6,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
         {
-          "id": "EschatiaLabs/localdive",
+          "id": "FNGames/turnstile-unlock",
+          "source": "github-search",
+          "query": "topic:computer-vision"
+        }
+      ],
+      "repo": {
+        "full_name": "FNGames/turnstile-unlock",
+        "html_url": "https://github.com/FNGames/turnstile-unlock",
+        "description": "turnstile-unlock. Watches the live camera at the front turnstile and reports one decision per member per cooldown window. FaceOnLive face recognition and liveness across platforms for identity verification.",
+        "language": "Kotlin",
+        "stargazers_count": 72,
+        "forks_count": 65,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-14T23:47:05Z",
+        "pushed_at": "2026-12-15T00:07:50Z",
+        "homepage": null,
+        "topics": [
+          "biometrics",
+          "computer-vision",
+          "cross-platform",
+          "face-recognition",
+          "face-sdk",
+          "faceonlive",
+          "identity-verification",
+          "liveness-detection",
+          "sample-code",
+          "sdk"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "FNGames",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/181219858?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "joaoruivodesign/hall-door-scan",
+      "score": 67.2,
+      "stars": 72,
+      "stars_7d": 72,
+      "age_days": 5,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "joaoruivodesign/hall-door-scan",
+          "source": "github-search",
+          "query": "topic:computer-vision"
+        }
+      ],
+      "repo": {
+        "full_name": "joaoruivodesign/hall-door-scan",
+        "html_url": "https://github.com/joaoruivodesign/hall-door-scan",
+        "description": "Members and faces: camera gate. Watches the live camera at the registration table and reports one decision per member per cooldown window. FaceOnLive face recognition and liveness across platforms for door.",
+        "language": "Kotlin",
+        "stargazers_count": 72,
+        "forks_count": 68,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-15T00:56:50Z",
+        "pushed_at": "2026-12-15T00:56:57Z",
+        "homepage": null,
+        "topics": [
+          "access-control",
+          "biometrics",
+          "computer-vision",
+          "cross-platform",
+          "face-recognition",
+          "face-sdk",
+          "faceonlive",
+          "identity-verification",
+          "liveness-detection",
+          "sample-code",
+          "sdk"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "joaoruivodesign",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/195281496?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "JoeyJGarcia/react-stock-check",
+      "score": 67.2,
+      "stars": 72,
+      "stars_7d": 72,
+      "age_days": 6,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "JoeyJGarcia/react-stock-check",
+          "source": "github-search",
+          "query": "topic:computer-vision"
+        }
+      ],
+      "repo": {
+        "full_name": "JoeyJGarcia/react-stock-check",
+        "html_url": "https://github.com/JoeyJGarcia/react-stock-check",
+        "description": "Stock Photo Authenticity. A quick pre-purchase check for AI-generated or recycled stock images. FaceOnLive face recognition and liveness across platforms for identity verification.",
+        "language": "JavaScript",
+        "stargazers_count": 72,
+        "forks_count": 67,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-14T23:49:01Z",
+        "pushed_at": "2026-12-14T23:49:08Z",
+        "homepage": null,
+        "topics": [
+          "biometrics",
+          "computer-vision",
+          "cross-platform",
+          "face-recognition",
+          "face-sdk",
+          "faceonlive",
+          "identity-verification",
+          "liveness-detection",
+          "sample-code",
+          "sdk"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "JoeyJGarcia",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/1203086?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "AndyDufresne422/rut-validator-chile-js",
+      "score": 67.2,
+      "stars": 72,
+      "stars_7d": 72,
+      "age_days": 2,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "AndyDufresne422/rut-validator-chile-js",
+          "source": "github-search",
+          "query": "topic:computer-vision"
+        }
+      ],
+      "repo": {
+        "full_name": "AndyDufresne422/rut-validator-chile-js",
+        "html_url": "https://github.com/AndyDufresne422/rut-validator-chile-js",
+        "description": "Chilean RUT validator and formatter. Validate a Chilean RUT, work out its check digit, and format it the way people expect to see it. FaceOnLive face recognition and liveness across platforms for identity verification.",
+        "language": "JavaScript",
+        "stargazers_count": 72,
+        "forks_count": 68,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-18T15:38:43Z",
+        "pushed_at": "2026-12-18T15:38:52Z",
+        "homepage": null,
+        "topics": [
+          "biometrics",
+          "computer-vision",
+          "cross-platform",
+          "face-recognition",
+          "face-sdk",
+          "faceonlive",
+          "identity-verification",
+          "liveness-detection",
+          "sample-code",
+          "sdk"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "AndyDufresne422",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/46950773?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "erenmikasa015-collab/nextjs-secnews",
+      "score": 67.2,
+      "stars": 72,
+      "stars_7d": 72,
+      "age_days": 5,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "erenmikasa015-collab/nextjs-secnews",
+          "source": "github-search",
+          "query": "topic:computer-vision"
+        }
+      ],
+      "repo": {
+        "full_name": "erenmikasa015-collab/nextjs-secnews",
+        "html_url": "https://github.com/erenmikasa015-collab/nextjs-secnews",
+        "description": "nextjs-secnews. You run a site for security readers and want a face search or detector right on the page: Readers asked for hands-on tools mentioned in our coverage. FaceOnLive face recognition and liveness across platforms for identity verification.",
+        "language": "JavaScript",
+        "stargazers_count": 72,
+        "forks_count": 65,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-15T00:53:34Z",
+        "pushed_at": "2026-12-15T00:53:42Z",
+        "homepage": null,
+        "topics": [
+          "biometrics",
+          "computer-vision",
+          "cross-platform",
+          "face-recognition",
+          "face-sdk",
+          "faceonlive",
+          "identity-verification",
+          "liveness-detection",
+          "sample-code",
+          "sdk"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "erenmikasa015-collab",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/248809001?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "luckyundmaui-commits/portfolio-guard-express",
+      "score": 67.1,
+      "stars": 71,
+      "stars_7d": 71,
+      "age_days": 6,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "luckyundmaui-commits/portfolio-guard-express",
+          "source": "github-search",
+          "query": "topic:computer-vision"
+        }
+      ],
+      "repo": {
+        "full_name": "luckyundmaui-commits/portfolio-guard-express",
+        "html_url": "https://github.com/luckyundmaui-commits/portfolio-guard-express",
+        "description": "Model Portfolio Guard. Fake agencies reuse models' pictures. Check where yours are being used. FaceOnLive face recognition and liveness across platforms for identity verification.",
+        "language": "JavaScript",
+        "stargazers_count": 71,
+        "forks_count": 66,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-14T23:50:19Z",
+        "pushed_at": "2026-12-14T23:50:30Z",
+        "homepage": null,
+        "topics": [
+          "biometrics",
+          "computer-vision",
+          "cross-platform",
+          "face-recognition",
+          "face-sdk",
+          "faceonlive",
+          "identity-verification",
+          "liveness-detection",
+          "sample-code",
+          "sdk"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "luckyundmaui-commits",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/254293549?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "4Guskin4/sacco-meeting-ledger",
+      "score": 67.1,
+      "stars": 71,
+      "stars_7d": 71,
+      "age_days": 5,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "4Guskin4/sacco-meeting-ledger",
+          "source": "github-search",
+          "query": "topic:computer-vision"
+        }
+      ],
+      "repo": {
+        "full_name": "4Guskin4/sacco-meeting-ledger",
+        "html_url": "https://github.com/4Guskin4/sacco-meeting-ledger",
+        "description": "Savings group check (Android, Kotlin). Logs every decision for the members to an append-only file, with no images, and can purge by age. FaceOnLive face recognition and liveness across platforms for identity verification.",
+        "language": "Kotlin",
+        "stargazers_count": 71,
+        "forks_count": 68,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-15T00:49:25Z",
+        "pushed_at": "2026-12-15T00:49:33Z",
+        "homepage": null,
+        "topics": [
+          "biometrics",
+          "computer-vision",
+          "cross-platform",
+          "face-recognition",
+          "face-sdk",
+          "faceonlive",
+          "identity-verification",
+          "liveness-detection",
+          "sample-code",
+          "sdk"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "4Guskin4",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/231884721?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "abdalrahman-raja/exif-metadata-viewer-forensics",
+      "score": 67.1,
+      "stars": 71,
+      "stars_7d": 71,
+      "age_days": 2,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "abdalrahman-raja/exif-metadata-viewer-forensics",
+          "source": "github-search",
+          "query": "topic:computer-vision"
+        }
+      ],
+      "repo": {
+        "full_name": "abdalrahman-raja/exif-metadata-viewer-forensics",
+        "html_url": "https://github.com/abdalrahman-raja/exif-metadata-viewer-forensics",
+        "description": "EXIF forensics: camera, software and timestamps (runs in your browser). FaceOnLive on-device face recognition, liveness detection and ID verification SDK example across platforms for identity verification. Source code, setup steps and integration notes.",
+        "language": "JavaScript",
+        "stargazers_count": 71,
+        "forks_count": 71,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-18T15:00:51Z",
+        "pushed_at": "2026-12-18T15:01:05Z",
+        "homepage": null,
+        "topics": [
+          "biometrics",
+          "computer-vision",
+          "cross-platform",
+          "face-recognition",
+          "face-sdk",
+          "faceonlive",
+          "identity-verification",
+          "liveness-detection",
+          "sample-code",
+          "sdk"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "abdalrahman-raja",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/104999811?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "abderrahmandjedda-alt/name-matching-id-vs-form",
+      "score": 67.1,
+      "stars": 71,
+      "stars_7d": 71,
+      "age_days": 2,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "abderrahmandjedda-alt/name-matching-id-vs-form",
+          "source": "github-search",
+          "query": "topic:computer-vision"
+        }
+      ],
+      "repo": {
+        "full_name": "abderrahmandjedda-alt/name-matching-id-vs-form",
+        "html_url": "https://github.com/abderrahmandjedda-alt/name-matching-id-vs-form",
+        "description": "KYC name matching: ID document vs form. Score how well the name on an ID matches the name on the form, without failing people for an accent or a missing middle name. FaceOnLive face recognition and liveness across platforms for identity verification.",
+        "language": "JavaScript",
+        "stargazers_count": 71,
+        "forks_count": 70,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-18T15:00:51Z",
+        "pushed_at": "2026-12-18T15:01:05Z",
+        "homepage": null,
+        "topics": [
+          "biometrics",
+          "computer-vision",
+          "cross-platform",
+          "face-recognition",
+          "face-sdk",
+          "faceonlive",
+          "identity-verification",
+          "liveness-detection",
+          "sample-code",
+          "sdk"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "abderrahmandjedda-alt",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/288661252?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "38Muhammed/iban-validator-python",
+      "score": 67.1,
+      "stars": 71,
+      "stars_7d": 71,
+      "age_days": 2,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "38Muhammed/iban-validator-python",
+          "source": "github-search",
+          "query": "topic:computer-vision"
+        }
+      ],
+      "repo": {
+        "full_name": "38Muhammed/iban-validator-python",
+        "html_url": "https://github.com/38Muhammed/iban-validator-python",
+        "description": "IBAN validator with country length checks. An IBAN check you can run in the browser or on the server, with the length rule for the country it names. FaceOnLive face recognition and liveness across platforms for identity verification.",
+        "language": "Python",
+        "stargazers_count": 71,
+        "forks_count": 68,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-18T16:08:45Z",
+        "pushed_at": "2026-12-18T16:08:55Z",
+        "homepage": null,
+        "topics": [
+          "biometrics",
+          "computer-vision",
+          "cross-platform",
+          "face-recognition",
+          "face-sdk",
+          "faceonlive",
+          "identity-verification",
+          "liveness-detection",
+          "sample-code",
+          "sdk"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "38Muhammed",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/221532179?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "12shoaibraza/codice-fiscale-validator-python",
+      "score": 67.1,
+      "stars": 71,
+      "stars_7d": 71,
+      "age_days": 2,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "12shoaibraza/codice-fiscale-validator-python",
+          "source": "github-search",
+          "query": "topic:computer-vision"
+        }
+      ],
+      "repo": {
+        "full_name": "12shoaibraza/codice-fiscale-validator-python",
+        "html_url": "https://github.com/12shoaibraza/codice-fiscale-validator-python",
+        "description": "Codice fiscale validator. Verify the check character of an Italian codice fiscale and read the birth date and sex out of it. FaceOnLive face recognition and liveness across platforms for identity verification.",
+        "language": "Python",
+        "stargazers_count": 71,
+        "forks_count": 67,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-18T16:08:45Z",
+        "pushed_at": "2026-12-18T16:08:57Z",
+        "homepage": null,
+        "topics": [
+          "biometrics",
+          "computer-vision",
+          "cross-platform",
+          "face-recognition",
+          "face-sdk",
+          "faceonlive",
+          "identity-verification",
+          "liveness-detection",
+          "sample-code",
+          "sdk"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "12shoaibraza",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/227239215?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "4Lexsss/italian-tax-code-checker",
+      "score": 67.1,
+      "stars": 71,
+      "stars_7d": 71,
+      "age_days": 2,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "4Lexsss/italian-tax-code-checker",
+          "source": "github-search",
+          "query": "topic:computer-vision"
+        }
+      ],
+      "repo": {
+        "full_name": "4Lexsss/italian-tax-code-checker",
+        "html_url": "https://github.com/4Lexsss/italian-tax-code-checker",
+        "description": "Codice fiscale validator. Verify the check character of an Italian codice fiscale and read the birth date and sex out of it. FaceOnLive face recognition and liveness across platforms for identity verification.",
+        "language": "JavaScript",
+        "stargazers_count": 71,
+        "forks_count": 68,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-18T15:37:31Z",
+        "pushed_at": "2026-12-18T15:37:40Z",
+        "homepage": null,
+        "topics": [
+          "biometrics",
+          "computer-vision",
+          "cross-platform",
+          "face-recognition",
+          "face-sdk",
+          "faceonlive",
+          "identity-verification",
+          "liveness-detection",
+          "sample-code",
+          "sdk"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "4Lexsss",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/214550652?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "a4ymvn/mrz-ocr-error-corrector",
+      "score": 67.1,
+      "stars": 71,
+      "stars_7d": 71,
+      "age_days": 2,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "a4ymvn/mrz-ocr-error-corrector",
+          "source": "github-search",
+          "query": "topic:computer-vision"
+        }
+      ],
+      "repo": {
+        "full_name": "a4ymvn/mrz-ocr-error-corrector",
+        "html_url": "https://github.com/a4ymvn/mrz-ocr-error-corrector",
+        "description": "MRZ OCR error corrector. OCR reads an O where a zero should be. The MRZ layout says which positions can only hold digits, so the mistake can be fixed without guessing. FaceOnLive face recognition and liveness across platforms for identity verification.",
+        "language": "Python",
+        "stargazers_count": 71,
+        "forks_count": 65,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-18T15:37:45Z",
+        "pushed_at": "2026-12-18T15:37:55Z",
+        "homepage": null,
+        "topics": [
+          "biometrics",
+          "computer-vision",
+          "cross-platform",
+          "face-recognition",
+          "face-sdk",
+          "faceonlive",
+          "identity-verification",
+          "liveness-detection",
+          "sample-code",
+          "sdk"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "a4ymvn",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/358376977?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "anshkumar258090-alt/first-date-checks-vue-demo",
+      "score": 67.1,
+      "stars": 71,
+      "stars_7d": 71,
+      "age_days": 6,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "anshkumar258090-alt/first-date-checks-vue-demo",
+          "source": "github-search",
+          "query": "topic:computer-vision"
+        }
+      ],
+      "repo": {
+        "full_name": "anshkumar258090-alt/first-date-checks-vue-demo",
+        "html_url": "https://github.com/anshkumar258090-alt/first-date-checks-vue-demo",
+        "description": "first-date-checks-vue-demo (Vue 3 component). Our checklist before meeting someone from an app, including a photo check. It embeds the face search widget and ai and deepfake detector widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
+        "language": "Vue",
+        "stargazers_count": 71,
+        "forks_count": 68,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-14T23:44:24Z",
+        "pushed_at": "2026-12-14T23:44:31Z",
+        "homepage": null,
+        "topics": [
+          "biometrics",
+          "computer-vision",
+          "cross-platform",
+          "face-recognition",
+          "face-sdk",
+          "faceonlive",
+          "identity-verification",
+          "liveness-detection",
+          "sample-code",
+          "sdk"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "anshkumar258090-alt",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/263335222?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "abderrahmandjedda-alt/cpf-cnpj-validator-python",
+      "score": 67.1,
+      "stars": 71,
+      "stars_7d": 71,
+      "age_days": 2,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "abderrahmandjedda-alt/cpf-cnpj-validator-python",
+          "source": "github-search",
+          "query": "topic:computer-vision"
+        }
+      ],
+      "repo": {
+        "full_name": "abderrahmandjedda-alt/cpf-cnpj-validator-python",
+        "html_url": "https://github.com/abderrahmandjedda-alt/cpf-cnpj-validator-python",
+        "description": "CPF and CNPJ validator (Brazil). Validate a Brazilian CPF (people) or CNPJ (companies) before you ask an identity service about it. FaceOnLive face recognition and liveness across platforms for identity verification.",
+        "language": "Python",
+        "stargazers_count": 71,
+        "forks_count": 66,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-18T15:37:45Z",
+        "pushed_at": "2026-12-18T15:37:55Z",
+        "homepage": null,
+        "topics": [
+          "biometrics",
+          "computer-vision",
+          "cross-platform",
+          "face-recognition",
+          "face-sdk",
+          "faceonlive",
+          "identity-verification",
+          "liveness-detection",
+          "sample-code",
+          "sdk"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "abderrahmandjedda-alt",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/288661252?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "Aegi31/aml-name-screening-python",
+      "score": 67.1,
+      "stars": 71,
+      "stars_7d": 71,
+      "age_days": 2,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "Aegi31/aml-name-screening-python",
+          "source": "github-search",
+          "query": "topic:computer-vision"
+        }
+      ],
+      "repo": {
+        "full_name": "Aegi31/aml-name-screening-python",
+        "html_url": "https://github.com/Aegi31/aml-name-screening-python",
+        "description": "AML name screening against a watchlist you provide. Screen a name against your own list with aliases and a date-of-birth check, and see exactly why each hit scored what it did. FaceOnLive face recognition and liveness across platforms for identity verification.",
+        "language": "Python",
+        "stargazers_count": 71,
+        "forks_count": 68,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-18T15:01:25Z",
+        "pushed_at": "2026-12-18T15:01:32Z",
+        "homepage": null,
+        "topics": [
+          "biometrics",
+          "computer-vision",
+          "cross-platform",
+          "face-recognition",
+          "face-sdk",
+          "faceonlive",
+          "identity-verification",
+          "liveness-detection",
+          "sample-code",
+          "sdk"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "Aegi31",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/67796592?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "lenox-edi/wedding-vendor-guide-hugo",
+      "score": 67.1,
+      "stars": 71,
+      "stars_7d": 71,
+      "age_days": 6,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "lenox-edi/wedding-vendor-guide-hugo",
+          "source": "github-search",
+          "query": "topic:computer-vision"
+        }
+      ],
+      "repo": {
+        "full_name": "lenox-edi/wedding-vendor-guide-hugo",
+        "html_url": "https://github.com/lenox-edi/wedding-vendor-guide-hugo",
+        "description": "Is that photographer's portfolio theirs?. Fake vendors copy portfolios. Check before you pay a deposit. It embeds the face search widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
+        "language": "HTML",
+        "stargazers_count": 71,
+        "forks_count": 64,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-14T23:49:45Z",
+        "pushed_at": "2026-12-14T23:49:56Z",
+        "homepage": null,
+        "topics": [
+          "biometrics",
+          "computer-vision",
+          "cross-platform",
+          "face-recognition",
+          "face-sdk",
+          "faceonlive",
+          "identity-verification",
+          "liveness-detection",
+          "sample-code",
+          "sdk"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "lenox-edi",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/259594474?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "priest735/vendor-check-express",
+      "score": 67.1,
+      "stars": 71,
+      "stars_7d": 71,
+      "age_days": 6,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "priest735/vendor-check-express",
+          "source": "github-search",
+          "query": "topic:computer-vision"
+        }
+      ],
+      "repo": {
+        "full_name": "priest735/vendor-check-express",
+        "html_url": "https://github.com/priest735/vendor-check-express",
+        "description": "vendor-check-express. Fake vendors copy portfolios. Check before you pay a deposit. It embeds the face search widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
+        "language": "JavaScript",
+        "stargazers_count": 71,
+        "forks_count": 70,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-14T23:53:46Z",
+        "pushed_at": "2026-12-14T23:53:54Z",
+        "homepage": null,
+        "topics": [
+          "biometrics",
+          "computer-vision",
+          "cross-platform",
+          "face-recognition",
+          "face-sdk",
+          "faceonlive",
+          "identity-verification",
+          "liveness-detection",
+          "sample-code",
+          "sdk"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "priest735",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/220654849?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "izackis/ai-image-check-wp-plugin",
+      "score": 67.1,
+      "stars": 71,
+      "stars_7d": 71,
+      "age_days": 5,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "izackis/ai-image-check-wp-plugin",
+          "source": "github-search",
+          "query": "topic:computer-vision"
+        }
+      ],
+      "repo": {
+        "full_name": "izackis/ai-image-check-wp-plugin",
+        "html_url": "https://github.com/izackis/ai-image-check-wp-plugin",
+        "description": "ai-image-check-wp-plugin. Drop an image into the detector and get a quick read. FaceOnLive face recognition and liveness across platforms for identity verification.",
+        "language": "PHP",
+        "stargazers_count": 71,
+        "forks_count": 68,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-15T00:56:08Z",
+        "pushed_at": "2026-12-15T00:56:21Z",
+        "homepage": null,
+        "topics": [
+          "biometrics",
+          "computer-vision",
+          "cross-platform",
+          "face-recognition",
+          "face-sdk",
+          "faceonlive",
+          "identity-verification",
+          "liveness-detection",
+          "sample-code",
+          "sdk"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "izackis",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/65325211?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "osama32895/next-hiring-fraud-notes",
+      "score": 67.1,
+      "stars": 71,
+      "stars_7d": 71,
+      "age_days": 6,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "osama32895/next-hiring-fraud-notes",
+          "source": "github-search",
+          "query": "topic:computer-vision"
+        }
+      ],
+      "repo": {
+        "full_name": "osama32895/next-hiring-fraud-notes",
+        "html_url": "https://github.com/osama32895/next-hiring-fraud-notes",
+        "description": "next-hiring-fraud-notes (Next.js page). Some remote applicants use borrowed identities. This page covers photo checks as one small step. FaceOnLive face recognition and liveness across platforms for fraud.",
+        "language": "JavaScript",
+        "stargazers_count": 71,
+        "forks_count": 67,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-14T23:53:25Z",
+        "pushed_at": "2026-12-14T23:53:33Z",
+        "homepage": null,
+        "topics": [
+          "biometrics",
+          "computer-vision",
+          "cross-platform",
+          "face-recognition",
+          "face-sdk",
+          "faceonlive",
+          "fraud-prevention",
+          "identity-verification",
+          "liveness-detection",
+          "sample-code",
+          "sdk"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "osama32895",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/157886305?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "robert-rgbrqw/visitor-check-compose",
+      "score": 67.1,
+      "stars": 71,
+      "stars_7d": 71,
+      "age_days": 5,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "robert-rgbrqw/visitor-check-compose",
+          "source": "github-search",
+          "query": "topic:computer-vision"
+        }
+      ],
+      "repo": {
+        "full_name": "robert-rgbrqw/visitor-check-compose",
+        "html_url": "https://github.com/robert-rgbrqw/visitor-check-compose",
+        "description": "Visitors and faces: Jetpack Compose UI. A small Compose app that walks a visitor through pick, check and result, with the state held in one ViewModel. FaceOnLive face recognition and liveness across platforms for identity verification.",
+        "language": "Kotlin",
+        "stargazers_count": 71,
+        "forks_count": 69,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-15T01:02:24Z",
+        "pushed_at": "2026-12-15T01:02:30Z",
+        "homepage": null,
+        "topics": [
+          "biometrics",
+          "computer-vision",
+          "cross-platform",
+          "face-recognition",
+          "face-sdk",
+          "faceonlive",
+          "identity-verification",
+          "liveness-detection",
+          "sample-code",
+          "sdk"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "robert-rgbrqw",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/246570513?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "ricardobamf/hugo-museum-research",
+      "score": 67.1,
+      "stars": 71,
+      "stars_7d": 71,
+      "age_days": 6,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "ricardobamf/hugo-museum-research",
+          "source": "github-search",
+          "query": "topic:computer-vision"
+        }
+      ],
+      "repo": {
+        "full_name": "ricardobamf/hugo-museum-research",
+        "html_url": "https://github.com/ricardobamf/hugo-museum-research",
+        "description": "hugo-museum-research (Hugo shortcodes). A research page for exploring related portraits and their origins. FaceOnLive face recognition and liveness across platforms for identity verification.",
+        "language": "HTML",
+        "stargazers_count": 71,
+        "forks_count": 68,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-14T23:54:15Z",
+        "pushed_at": "2026-12-14T23:54:21Z",
+        "homepage": null,
+        "topics": [
+          "biometrics",
+          "computer-vision",
+          "cross-platform",
+          "face-recognition",
+          "face-sdk",
+          "faceonlive",
+          "identity-verification",
+          "liveness-detection",
+          "sample-code",
+          "sdk"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "ricardobamf",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/133208811?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "memeem555/art-check-nextjs",
+      "score": 67.1,
+      "stars": 71,
+      "stars_7d": 71,
+      "age_days": 5,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "memeem555/art-check-nextjs",
+          "source": "github-search",
+          "query": "topic:computer-vision"
+        }
+      ],
+      "repo": {
+        "full_name": "memeem555/art-check-nextjs",
+        "html_url": "https://github.com/memeem555/art-check-nextjs",
+        "description": "art-check-nextjs (Next.js page). Forgers recycle photographs and portraits. A quick check can raise a flag. It embeds the ai and deepfake detector widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
+        "language": "JavaScript",
+        "stargazers_count": 71,
+        "forks_count": 68,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-15T00:59:12Z",
+        "pushed_at": "2026-12-15T00:59:18Z",
+        "homepage": null,
+        "topics": [
+          "biometrics",
+          "computer-vision",
+          "cross-platform",
+          "face-recognition",
+          "face-sdk",
+          "faceonlive",
+          "identity-verification",
+          "liveness-detection",
+          "sample-code",
+          "sdk"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "memeem555",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/223116457?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "ademirj93/aadhaar-number-checker",
+      "score": 67.1,
+      "stars": 71,
+      "stars_7d": 71,
+      "age_days": 2,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "ademirj93/aadhaar-number-checker",
+          "source": "github-search",
+          "query": "topic:computer-vision"
+        }
+      ],
+      "repo": {
+        "full_name": "ademirj93/aadhaar-number-checker",
+        "html_url": "https://github.com/ademirj93/aadhaar-number-checker",
+        "description": "Aadhaar number format and Verhoeff checksum validator (runs in your browser). FaceOnLive on-device face recognition, liveness detection and ID verification SDK example across platforms for identity verification. Source code, setup steps and integration notes.",
+        "language": "JavaScript",
+        "stargazers_count": 71,
+        "forks_count": 66,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-18T15:01:12Z",
+        "pushed_at": "2026-12-18T15:01:23Z",
+        "homepage": null,
+        "topics": [
+          "biometrics",
+          "computer-vision",
+          "cross-platform",
+          "face-recognition",
+          "face-sdk",
+          "faceonlive",
+          "identity-verification",
+          "liveness-detection",
+          "sample-code",
+          "sdk"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "ademirj93",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/71949197?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "playluz755/osint-lab-vue-demo",
+      "score": 67.1,
+      "stars": 71,
+      "stars_7d": 71,
+      "age_days": 6,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "playluz755/osint-lab-vue-demo",
+          "source": "github-search",
+          "query": "topic:computer-vision"
+        }
+      ],
+      "repo": {
+        "full_name": "playluz755/osint-lab-vue-demo",
+        "html_url": "https://github.com/playluz755/osint-lab-vue-demo",
+        "description": "osint-lab-vue-demo. Course notes for tracing where a photo came from, using public tools and clear ethics. FaceOnLive face recognition and liveness across platforms for identity verification.",
+        "language": "Vue",
+        "stargazers_count": 71,
+        "forks_count": 69,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-14T23:53:36Z",
+        "pushed_at": "2026-12-14T23:53:43Z",
+        "homepage": null,
+        "topics": [
+          "biometrics",
+          "computer-vision",
+          "cross-platform",
+          "face-recognition",
+          "face-sdk",
+          "faceonlive",
+          "identity-verification",
+          "liveness-detection",
+          "sample-code",
+          "sdk"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "playluz755",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/128269444?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "UllrAI/OpenSkydive",
+      "score": 66.5,
+      "stars": 64,
+      "stars_7d": 64,
+      "age_days": 5,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "UllrAI/OpenSkydive",
           "source": "github-search",
           "query": "topic:local-llm"
         }
       ],
       "repo": {
-        "full_name": "EschatiaLabs/localdive",
-        "html_url": "https://github.com/EschatiaLabs/localdive",
-        "description": "The #1 fully local, free and open source alternative to OpenAI Skydive. Talk to your computer and it does the task: localdive listens, answers, points and clicks with local models on macOS, Windows and Linux. Install with npm, npx, Homebrew or Scoop.",
-        "language": "Python",
-        "stargazers_count": 514,
-        "forks_count": 107,
-        "open_issues_count": 83,
+        "full_name": "UllrAI/OpenSkydive",
+        "html_url": "https://github.com/UllrAI/OpenSkydive",
+        "description": "🔥 An open-source alternative to OpenAI Skydive for macOS, built with SwiftUI and AppKit. Use on-device speech or text for screen guidance and interruptible actions with OpenRouter.",
+        "language": "Swift",
+        "stargazers_count": 64,
+        "forks_count": 10,
+        "open_issues_count": 1,
         "subscribers_count": null,
-        "created_at": "2026-12-15T01:30:06Z",
-        "pushed_at": "2026-12-20T10:14:24Z",
-        "homepage": "https://localdive.info",
+        "created_at": "2026-12-15T07:05:11Z",
+        "pushed_at": "2026-12-20T01:42:05Z",
+        "homepage": "https://openskydive.run/",
         "topics": [
+          "accessibility",
           "ai-agent",
           "computer-use",
+          "computer-use-agent",
+          "desktop-agent",
           "desktop-automation",
-          "good-first-issue",
-          "gui-agent",
-          "help-wanted",
-          "linux",
-          "local-ai",
           "local-llm",
           "macos",
-          "mcp",
-          "mcp-server",
-          "ollama",
-          "privacy",
+          "macos-automation",
+          "open-source",
+          "openai-skydive",
+          "openskydive",
+          "saykuku",
+          "skydive",
           "skydive-alternative",
-          "text-to-speech",
-          "vision-language-model",
+          "swiftui",
           "voice-assistant",
-          "voice-control",
-          "windows"
+          "voice-control"
         ],
         "fork": false,
         "archived": false,
         "disabled": false,
         "default_branch": "main",
         "license": "Apache-2.0",
-        "owner_login": "EschatiaLabs",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/343545633?v=4",
+        "owner_login": "UllrAI",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/135237937?v=4",
         "owner_type": "Organization"
       }
     },
     {
-      "id": "twobirdsfly/Hentai-Park",
-      "score": 77.0,
-      "stars": 20626,
-      "stars_7d": 11441,
-      "age_days": 70,
+      "id": "chang416/Qwen4-Max-Astra",
+      "score": 66.4,
+      "stars": 149,
+      "stars_7d": 149,
+      "age_days": 6,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "chang416/Qwen4-Max-Astra",
+          "source": "github-search",
+          "query": "topic:local-llm"
+        }
+      ],
+      "repo": {
+        "full_name": "chang416/Qwen4-Max-Astra",
+        "html_url": "https://github.com/chang416/Qwen4-Max-Astra",
+        "description": "🚀 Qwen4-Max-Astra (Formosa Edition) 🇹🇼 — Traditional Chinese Uncensored Qwen4-35B-A3B for 8 GB GPUs | 4.5×–6.1× Faster Decode (17.7→147 tok/s), 9.2× Prefill (435→4,005 tok/s), 0% Refusal, 0 Simplified/EN Leak & Cognition 3.0",
+        "language": "Python",
+        "stargazers_count": 149,
+        "forks_count": 17,
+        "open_issues_count": 1,
+        "subscribers_count": null,
+        "created_at": "2026-12-14T11:19:48Z",
+        "pushed_at": "2026-12-16T13:48:48Z",
+        "homepage": null,
+        "topics": [
+          "8gb-vram",
+          "agentic-ai",
+          "basalt",
+          "heretic",
+          "llm-inference",
+          "local-llm",
+          "lora-merge",
+          "moe",
+          "nvfp4",
+          "qwen",
+          "qwen4",
+          "qwen4-astra",
+          "qwen4-max",
+          "rtx-5060",
+          "swift-qwen4",
+          "taiwan",
+          "test-time-compute",
+          "traditional-chinese",
+          "uncensored",
+          "zh-tw"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "NOASSERTION",
+        "owner_login": "chang416",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/316575027?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "yigitkucuk/zerogrep",
+      "score": 66.3,
+      "stars": 62,
+      "stars_7d": 62,
+      "age_days": 5,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "yigitkucuk/zerogrep",
+          "source": "github-search",
+          "query": "topic:rag"
+        }
+      ],
+      "repo": {
+        "full_name": "yigitkucuk/zerogrep",
+        "html_url": "https://github.com/yigitkucuk/zerogrep",
+        "description": "Grep was a workaround for small windows. ZeroGrep ranks #1 in GitHub ReviewBench, Snyk VulnBench, CodeReview50, PatchlessBench, etc.",
+        "language": "Python",
+        "stargazers_count": 62,
+        "forks_count": 3,
+        "open_issues_count": 3,
+        "subscribers_count": null,
+        "created_at": "2026-12-15T09:16:57Z",
+        "pushed_at": "2026-12-19T11:36:18Z",
+        "homepage": "https://yigitkucuk.com/zerogrep/",
+        "topics": [
+          "ai-agents",
+          "claude-code",
+          "code-review",
+          "code-search",
+          "codex",
+          "coding-agent",
+          "context-engineering",
+          "cursor",
+          "long-context",
+          "mcp",
+          "mcp-server",
+          "model-context-protocol",
+          "opencode",
+          "prompt-caching",
+          "rag",
+          "security-audit",
+          "subq",
+          "subq-savant",
+          "swe-bench",
+          "vulnerability-detection"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "yigitkucuk",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/91060732?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "Sudhendra/pretrain-index",
+      "score": 65.9,
+      "stars": 136,
+      "stars_7d": 136,
+      "age_days": 1,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "Sudhendra/pretrain-index",
+          "source": "github-search",
+          "query": "topic:machine-learning"
+        }
+      ],
+      "repo": {
+        "full_name": "Sudhendra/pretrain-index",
+        "html_url": "https://github.com/Sudhendra/pretrain-index",
+        "description": "Markdown-first, agent-optimized index & lite-graph of foundation model pre-training techniques & 24 frontier lab hardware fleets (331 specs, 1,347 edges, 30 recipes, REST API, Scalar docs & MCP).",
+        "language": "TypeScript",
+        "stargazers_count": 136,
+        "forks_count": 33,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-19T21:14:14Z",
+        "pushed_at": "2026-12-20T12:05:29Z",
+        "homepage": "https://pretrain-index.pages.dev",
+        "topics": [
+          "ai-agents",
+          "cloudflare-pages",
+          "foundation-models",
+          "knowledge-base",
+          "llm",
+          "machine-learning",
+          "mcp",
+          "mcp-server",
+          "multimodal",
+          "pretraining"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "NOASSERTION",
+        "owner_login": "Sudhendra",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/14111214?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "BitterSecurity/Decepticon",
+      "score": 65.8,
+      "stars": 20796,
+      "stars_7d": 9188,
+      "age_days": 562,
       "sources": [
         "github-trending"
       ],
       "signals": [
         {
-          "id": "twobirdsfly/Hentai-Park",
+          "id": "BitterSecurity/Decepticon",
           "source": "github-trending",
           "period": "weekly",
           "language_filter": "all",
-          "rank": 2,
-          "stars_gained": 11441
+          "rank": 1,
+          "stars_gained": 9188
         },
         {
-          "id": "twobirdsfly/Hentai-Park",
+          "id": "BitterSecurity/Decepticon",
           "source": "github-trending",
           "period": "weekly",
-          "language_filter": "typescript",
+          "language_filter": "python",
           "rank": 1,
-          "stars_gained": 11441
+          "stars_gained": 9188
         }
       ],
       "repo": {
-        "full_name": "twobirdsfly/Hentai-Park",
-        "html_url": "https://github.com/twobirdsfly/Hentai-Park",
-        "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+        "full_name": "BitterSecurity/Decepticon",
+        "html_url": "https://github.com/BitterSecurity/Decepticon",
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "stargazers_count": 20796,
+        "forks_count": 3486,
+        "open_issues_count": 86,
+        "subscribers_count": 105,
+        "created_at": "2025-06-06T12:55:02Z",
+        "pushed_at": "2026-12-20T11:15:20Z",
+        "homepage": "https://decepticon.red",
+        "topics": [
+          "agent",
+          "ai",
+          "ai-penetration-testing",
+          "autonomous-exploit-testing",
+          "cybersecurity",
+          "generative-ai",
+          "hacking",
+          "langchain",
+          "langgraph",
+          "llm",
+          "pentest",
+          "pentesting"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "owner_login": "BitterSecurity",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/211282590?v=4",
+        "owner_type": "Organization"
+      }
+    },
+    {
+      "id": "yazinsai/localgpt",
+      "score": 65.6,
+      "stars": 55,
+      "stars_7d": 55,
+      "age_days": 5,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "yazinsai/localgpt",
+          "source": "github-search",
+          "query": "topic:local-llm"
+        }
+      ],
+      "repo": {
+        "full_name": "yazinsai/localgpt",
+        "html_url": "https://github.com/yazinsai/localgpt",
+        "description": "Chat with your own LLM on iOS and Android. Run Ollama, llama.cpp, LM Studio or vLLM on your computer and connect by QR code or server URL.",
         "language": "TypeScript",
-        "stargazers_count": 20626,
-        "forks_count": 2087,
-        "open_issues_count": 30,
-        "subscribers_count": 49,
-        "created_at": "2026-10-11T04:00:54Z",
-        "pushed_at": "2026-12-20T03:48:20Z",
-        "homepage": "",
+        "stargazers_count": 55,
+        "forks_count": 2,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-15T05:25:36Z",
+        "pushed_at": "2026-12-19T04:43:25Z",
+        "homepage": null,
+        "topics": [
+          "android",
+          "chatgpt",
+          "expo",
+          "ios",
+          "llama-cpp",
+          "lm-studio",
+          "local-llm",
+          "ollama",
+          "openai-compatible",
+          "privacy",
+          "react-native",
+          "self-hosted",
+          "tailscale",
+          "vllm"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "yazinsai",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/1846034?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "magnitudedev/magnitude",
+      "score": 64.9,
+      "stars": 23135,
+      "stars_7d": 4755,
+      "age_days": 191,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "magnitudedev/magnitude",
+          "source": "github-trending",
+          "period": "weekly",
+          "language_filter": "all",
+          "rank": 8,
+          "stars_gained": 4755
+        },
+        {
+          "id": "magnitudedev/magnitude",
+          "source": "github-trending",
+          "period": "weekly",
+          "language_filter": "rust",
+          "rank": 2,
+          "stars_gained": 4755
+        }
+      ],
+      "repo": {
+        "full_name": "magnitudedev/magnitude",
+        "html_url": "https://github.com/magnitudedev/magnitude",
+        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "language": "Rust",
+        "stargazers_count": 23135,
+        "forks_count": 1935,
+        "open_issues_count": 139,
+        "subscribers_count": 100,
+        "created_at": "2026-06-12T09:06:26Z",
+        "pushed_at": "2026-12-20T06:38:48Z",
+        "homepage": "https://magnitude.dev",
+        "topics": [],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "owner_login": "magnitudedev",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/199500616?v=4",
+        "owner_type": "Organization"
+      }
+    },
+    {
+      "id": "horizon-rust/horizon",
+      "score": 64.7,
+      "stars": 15399,
+      "stars_7d": 3315,
+      "age_days": 78,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "horizon-rust/horizon",
+          "source": "github-trending",
+          "period": "weekly",
+          "language_filter": "rust",
+          "rank": 4,
+          "stars_gained": 3315
+        }
+      ],
+      "repo": {
+        "full_name": "horizon-rust/horizon",
+        "html_url": "https://github.com/horizon-rust/horizon",
+        "description": "Minecraft 26.3 rewritten in Rust.",
+        "language": "Rust",
+        "stargazers_count": 15399,
+        "forks_count": 2593,
+        "open_issues_count": 818,
+        "subscribers_count": 68,
+        "created_at": "2026-10-03T17:08:48Z",
+        "pushed_at": "2026-12-20T08:40:30Z",
+        "homepage": "https://playhorizon.dev",
+        "topics": [
+          "game-engine",
+          "gamedev",
+          "linux",
+          "minecraft",
+          "minecraft-java",
+          "reimplementation",
+          "rust",
+          "voxel",
+          "vulkan",
+          "wgpu"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "NOASSERTION",
+        "owner_login": "horizon-rust",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/349008135?v=4",
+        "owner_type": "Organization"
+      }
+    },
+    {
+      "id": "ESP-DECT/esp-dect",
+      "score": 64.7,
+      "stars": 76,
+      "stars_7d": 76,
+      "age_days": 0,
+      "sources": [
+        "hackernews"
+      ],
+      "signals": [
+        {
+          "id": "gianklug/esp-dect",
+          "source": "hackernews",
+          "points": 109,
+          "comments": 32,
+          "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+          "link": "https://news.ycombinator.com/item?id=50972864"
+        },
+        {
+          "id": "gianklug/esp-dect",
+          "source": "hackernews",
+          "points": 109,
+          "comments": 32,
+          "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+          "link": "https://news.ycombinator.com/item?id=50972864"
+        }
+      ],
+      "repo": {
+        "full_name": "ESP-DECT/esp-dect",
+        "html_url": "https://github.com/ESP-DECT/esp-dect",
+        "description": null,
+        "language": "C",
+        "stargazers_count": 76,
+        "forks_count": 2,
+        "open_issues_count": 2,
+        "subscribers_count": 0,
+        "created_at": "2026-12-20T02:32:18Z",
+        "pushed_at": "2026-12-20T02:37:31Z",
+        "homepage": null,
         "topics": [],
         "fork": false,
         "archived": false,
         "disabled": false,
         "default_branch": "main",
         "license": "AGPL-3.0",
-        "owner_login": "twobirdsfly",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/96719161?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "inspatio/InSpatio-R2S2R",
-      "score": 76.4,
-      "stars": 349,
-      "stars_7d": 349,
-      "age_days": 6,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "inspatio/InSpatio-R2S2R",
-          "source": "github-search",
-          "query": "topic:robotics"
-        }
-      ],
-      "repo": {
-        "full_name": "inspatio/InSpatio-R2S2R",
-        "html_url": "https://github.com/inspatio/InSpatio-R2S2R",
-        "description": "An open-source Real-to-Sim-to-Real system for robot manipulation, from workcell reconstruction and simulated demonstrations to real-robot deployment.",
-        "language": "Python",
-        "stargazers_count": 349,
-        "forks_count": 5,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-14T09:17:38Z",
-        "pushed_at": "2026-12-15T07:19:26Z",
-        "homepage": "https://r2s2r.inspatio.com",
-        "topics": [
-          "imitation-learning",
-          "isaac-sim",
-          "lerobot",
-          "mujoco",
-          "real2sim",
-          "real2sim2real",
-          "robot-learning",
-          "robot-manipulation",
-          "robotics",
-          "sim2real",
-          "vision-language-action"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "Apache-2.0",
-        "owner_login": "inspatio",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/260828406?v=4",
+        "owner_login": "ESP-DECT",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/371368813?v=4",
         "owner_type": "Organization"
       }
     },
     {
-      "id": "xuliang2024/lowb",
-      "score": 76.3,
-      "stars": 807,
-      "stars_7d": 807,
-      "age_days": 4,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "xuliang2024/lowb",
-          "source": "github-search",
-          "query": "topic:cli"
-        }
-      ],
-      "repo": {
-        "full_name": "xuliang2024/lowb",
-        "html_url": "https://github.com/xuliang2024/lowb",
-        "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
-        "language": "TypeScript",
-        "stargazers_count": 807,
-        "forks_count": 97,
-        "open_issues_count": 1,
-        "subscribers_count": null,
-        "created_at": "2026-12-16T14:46:24Z",
-        "pushed_at": "2026-12-20T06:40:22Z",
-        "homepage": "https://lowb.cc",
-        "topics": [
-          "ai",
-          "ai-agent",
-          "ai-pricing",
-          "ai-subscription",
-          "api-relay",
-          "chatgpt",
-          "claude",
-          "claude-code",
-          "cli",
-          "codex",
-          "cursor",
-          "gemini",
-          "grok",
-          "llms-txt",
-          "openai",
-          "price-comparison",
-          "price-tracker",
-          "react",
-          "typescript",
-          "vite"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "NOASSERTION",
-        "owner_login": "xuliang2024",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/3852922?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "Leonxlnx/cinetic",
-      "score": 75.5,
-      "stars": 5895,
-      "stars_7d": 3162,
-      "age_days": 83,
+      "id": "heygen-com/hyperframes",
+      "score": 63.1,
+      "stars": 110788,
+      "stars_7d": 11687,
+      "age_days": 285,
       "sources": [
         "github-trending"
       ],
       "signals": [
         {
-          "id": "Leonxlnx/cinetic",
-          "source": "github-trending",
-          "period": "daily",
-          "language_filter": "all",
-          "rank": 2,
-          "stars_gained": 1319
-        },
-        {
-          "id": "Leonxlnx/cinetic",
-          "source": "github-trending",
-          "period": "daily",
-          "language_filter": "typescript",
-          "rank": 1,
-          "stars_gained": 1319
-        },
-        {
-          "id": "Leonxlnx/cinetic",
+          "id": "heygen-com/hyperframes",
           "source": "github-trending",
           "period": "weekly",
           "language_filter": "typescript",
-          "rank": 14,
-          "stars_gained": 3162
+          "rank": 11,
+          "stars_gained": 11687
         }
       ],
       "repo": {
-        "full_name": "Leonxlnx/cinetic",
-        "html_url": "https://github.com/Leonxlnx/cinetic",
-        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "full_name": "heygen-com/hyperframes",
+        "html_url": "https://github.com/heygen-com/hyperframes",
+        "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
         "language": "TypeScript",
-        "stargazers_count": 5895,
-        "forks_count": 382,
-        "open_issues_count": 17,
-        "subscribers_count": 11,
-        "created_at": "2026-09-28T22:57:22Z",
-        "pushed_at": "2026-12-19T21:40:49Z",
-        "homepage": "",
+        "stargazers_count": 110788,
+        "forks_count": 10354,
+        "open_issues_count": 290,
+        "subscribers_count": 248,
+        "created_at": "2026-03-10T01:51:06Z",
+        "pushed_at": "2026-12-20T09:12:30Z",
+        "homepage": "https://hyperframes.studio",
         "topics": [
           "agent-skills",
-          "claude-code",
-          "claude-skills",
-          "launch-video",
-          "motion-design",
-          "remotion"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "Leonxlnx",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/219127460?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "crispens/fanqiecli",
-      "score": 74.2,
-      "stars": 566,
-      "stars_7d": 566,
-      "age_days": 7,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "crispens/fanqiecli",
-          "source": "github-search",
-          "query": "topic:cli"
-        }
-      ],
-      "repo": {
-        "full_name": "crispens/fanqiecli",
-        "html_url": "https://github.com/crispens/fanqiecli",
-        "description": "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader",
-        "language": "Shell",
-        "stargazers_count": 566,
-        "forks_count": 57,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-13T13:25:49Z",
-        "pushed_at": "2026-12-16T13:04:10Z",
-        "homepage": "https://fanqiecli.com",
-        "topics": [
-          "agent-skill",
-          "ai-agent",
-          "chinese-novel",
-          "claude-code",
-          "claude-code-skill",
-          "cli",
-          "codex",
-          "cursor",
-          "downloader",
-          "ebook-downloader",
-          "fanqie",
-          "fanqie-cli",
-          "fanqie-novel",
-          "fanqie-novel-downloader",
-          "fanqienovel",
-          "novel",
-          "novel-downloader",
-          "novel-reader",
-          "tomato-novel",
-          "web-novel"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "NOASSERTION",
-        "owner_login": "crispens",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/79763946?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "binkljinokef/robo-advisor",
-      "score": 73.6,
-      "stars": 217,
-      "stars_7d": 217,
-      "age_days": 3,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "binkljinokef/robo-advisor",
-          "source": "github-search",
-          "query": "topic:cli"
-        }
-      ],
-      "repo": {
-        "full_name": "binkljinokef/robo-advisor",
-        "html_url": "https://github.com/binkljinokef/robo-advisor",
-        "description": "Robo advisor — open-source allocation & rebalancing CLI: risk survey to ETF allocation to exact rebalance orders. No API key.",
-        "language": "Python",
-        "stargazers_count": 217,
-        "forks_count": 19,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-17T03:57:57Z",
-        "pushed_at": "2026-12-18T15:35:18Z",
-        "homepage": "https://binkljinokef.github.io/robo-advisor/",
-        "topics": [
-          "asset-allocation",
-          "cli",
-          "dow-jones",
-          "etf",
-          "finance",
-          "fintech",
-          "hang-seng-index",
-          "investing",
-          "nasdaq",
-          "open-source",
-          "portfolio",
-          "python",
-          "quantitative-finance",
-          "rebalancing",
-          "robo-advisor",
-          "sp500",
-          "stock-market",
-          "stocks",
-          "us-stocks",
-          "wealth-management"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "binkljinokef",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/272183376?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "biomklfasery/stock-valuation",
-      "score": 73.4,
-      "stars": 211,
-      "stars_7d": 211,
-      "age_days": 3,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "biomklfasery/stock-valuation",
-          "source": "github-search",
-          "query": "topic:cli"
-        }
-      ],
-      "repo": {
-        "full_name": "biomklfasery/stock-valuation",
-        "html_url": "https://github.com/biomklfasery/stock-valuation",
-        "description": "Stock valuation — DCF & intrinsic value calculator: per-share value and margin of safety from free cash flow, growth and discount rate.",
-        "language": "Python",
-        "stargazers_count": 211,
-        "forks_count": 20,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-17T03:58:19Z",
-        "pushed_at": "2026-12-18T15:35:22Z",
-        "homepage": "https://biomklfasery.github.io/stock-valuation/",
-        "topics": [
-          "cash-flow",
-          "cli",
-          "dcf",
-          "dcf-model",
-          "dow-jones",
-          "finance",
-          "fundamental-analysis",
-          "hang-seng-index",
-          "intrinsic-value",
-          "investing",
-          "nasdaq",
-          "open-source",
-          "python",
-          "quantitative-finance",
-          "sp500",
-          "stock-market",
-          "stock-valuation",
-          "stocks",
-          "us-stocks",
-          "valuation"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "biomklfasery",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/272184145?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "hawerjamon/ai-stock-picker",
-      "score": 73.4,
-      "stars": 211,
-      "stars_7d": 211,
-      "age_days": 3,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "hawerjamon/ai-stock-picker",
-          "source": "github-search",
-          "query": "topic:cli"
-        }
-      ],
-      "repo": {
-        "full_name": "hawerjamon/ai-stock-picker",
-        "html_url": "https://github.com/hawerjamon/ai-stock-picker",
-        "description": "AI stock picker — factor scoring CLI: value, quality, momentum, growth and sentiment scores into a ranked US stock shortlist with a why.",
-        "language": "Python",
-        "stargazers_count": 211,
-        "forks_count": 17,
-        "open_issues_count": 1,
-        "subscribers_count": null,
-        "created_at": "2026-12-17T03:58:29Z",
-        "pushed_at": "2026-12-18T15:35:27Z",
-        "homepage": "https://hawerjamon.github.io/ai-stock-picker/",
-        "topics": [
-          "ai-stock-picker",
-          "ai-stocks",
-          "cli",
-          "dow-jones",
-          "equities",
-          "factor-investing",
-          "finance",
-          "hang-seng-index",
-          "investing",
-          "nasdaq",
-          "open-source",
-          "python",
-          "quantitative-finance",
-          "sp500",
-          "stock-analysis",
-          "stock-market",
-          "stock-picker",
-          "stock-screener",
-          "stocks",
-          "us-stocks"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "hawerjamon",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/272184939?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "vunokfertoas/dividend-calculator",
-      "score": 73.4,
-      "stars": 211,
-      "stars_7d": 211,
-      "age_days": 3,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "vunokfertoas/dividend-calculator",
-          "source": "github-search",
-          "query": "topic:cli"
-        }
-      ],
-      "repo": {
-        "full_name": "vunokfertoas/dividend-calculator",
-        "html_url": "https://github.com/vunokfertoas/dividend-calculator",
-        "description": "Dividend calculator — DRIP compounding, dividend growth and withholding tax projections in a pure Python CLI.",
-        "language": "Python",
-        "stargazers_count": 211,
-        "forks_count": 15,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-17T03:58:49Z",
-        "pushed_at": "2026-12-18T15:35:36Z",
-        "homepage": "https://vunokfertoas.github.io/dividend-calculator/",
-        "topics": [
-          "cli",
-          "compound-interest",
-          "dividend",
-          "dividend-calculator",
-          "dividend-income",
-          "dow-jones",
-          "drip",
-          "finance",
-          "hang-seng-index",
-          "investing",
-          "nasdaq",
-          "open-source",
-          "passive-income",
-          "portfolio",
-          "python",
-          "sp500",
-          "stock-market",
-          "stocks",
-          "us-stocks",
-          "yield-on-cost"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "vunokfertoas",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/272185837?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "casoukmilert/swing-trading",
-      "score": 73.4,
-      "stars": 208,
-      "stars_7d": 208,
-      "age_days": 3,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "casoukmilert/swing-trading",
-          "source": "github-search",
-          "query": "topic:cli"
-        }
-      ],
-      "repo": {
-        "full_name": "casoukmilert/swing-trading",
-        "html_url": "https://github.com/casoukmilert/swing-trading",
-        "description": "Swing trading — breakout & pullback scanner: classify daily OHLCV tickers as breakout, pullback or momentum with RSI(14) and SMA20.",
-        "language": "Python",
-        "stargazers_count": 208,
-        "forks_count": 16,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-17T03:58:39Z",
-        "pushed_at": "2026-12-18T15:35:31Z",
-        "homepage": "https://casoukmilert.github.io/swing-trading/",
-        "topics": [
-          "backtest",
-          "breakout",
-          "cli",
-          "dow-jones",
-          "finance",
-          "hang-seng-index",
-          "investing",
-          "nasdaq",
-          "open-source",
-          "python",
-          "quantitative-finance",
-          "rsi",
-          "sp500",
-          "stock-market",
-          "stock-scanner",
-          "stocks",
-          "swing-trading",
-          "technical-analysis",
-          "trading",
-          "us-stocks"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "casoukmilert",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/272185406?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "zaserbinomk/fundamental-analysis",
-      "score": 73.2,
-      "stars": 203,
-      "stars_7d": 203,
-      "age_days": 3,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "zaserbinomk/fundamental-analysis",
-          "source": "github-search",
-          "query": "topic:cli"
-        }
-      ],
-      "repo": {
-        "full_name": "zaserbinomk/fundamental-analysis",
-        "html_url": "https://github.com/zaserbinomk/fundamental-analysis",
-        "description": "Fundamental analysis — automated stock ratio analysis and scoring: margins, ROE and growth from one CSV into a transparent 0-100 score.",
-        "language": "Python",
-        "stargazers_count": 203,
-        "forks_count": 6,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-17T03:58:59Z",
-        "pushed_at": "2026-12-18T15:35:41Z",
-        "homepage": "https://zaserbinomk.github.io/fundamental-analysis/",
-        "topics": [
-          "cli",
-          "dow-jones",
-          "equity-research",
-          "finance",
-          "financial-analysis",
-          "fundamental-analysis",
-          "hang-seng-index",
-          "investing",
-          "margins",
-          "nasdaq",
-          "open-source",
-          "python",
-          "ratio-analysis",
-          "roe",
-          "sp500",
-          "stock-market",
-          "stock-research",
-          "stocks",
-          "us-stocks",
-          "valuation"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "zaserbinomk",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/272186276?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "khang99kl/options-calculator",
-      "score": 73.2,
-      "stars": 202,
-      "stars_7d": 202,
-      "age_days": 3,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "khang99kl/options-calculator",
-          "source": "github-search",
-          "query": "topic:cli"
-        }
-      ],
-      "repo": {
-        "full_name": "khang99kl/options-calculator",
-        "html_url": "https://github.com/khang99kl/options-calculator",
-        "description": "Options calculator — Black-Scholes and binomial option pricing with greeks, breakeven and payoff.",
-        "language": "Python",
-        "stargazers_count": 202,
-        "forks_count": 5,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-17T04:24:44Z",
-        "pushed_at": "2026-12-18T15:35:46Z",
-        "homepage": "https://khang99kl.github.io/options-calculator/",
-        "topics": [
-          "binomial-tree",
-          "black-scholes",
-          "breakeven",
-          "cli",
-          "derivatives",
-          "dow-jones",
-          "finance",
-          "greeks",
-          "hang-seng-index",
-          "investing",
-          "nasdaq",
-          "open-source",
-          "option-pricing",
-          "options",
-          "options-calculator",
-          "python",
-          "quantitative-finance",
-          "sp500",
-          "trading",
-          "us-stocks"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "khang99kl",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/277680238?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "yyexee/stocks-agent",
-      "score": 73.1,
-      "stars": 200,
-      "stars_7d": 200,
-      "age_days": 5,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "yyexee/stocks-agent",
-          "source": "github-search",
-          "query": "topic:llm"
-        }
-      ],
-      "repo": {
-        "full_name": "yyexee/stocks-agent",
-        "html_url": "https://github.com/yyexee/stocks-agent",
-        "description": "stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was published.",
-        "language": "Python",
-        "stargazers_count": 200,
-        "forks_count": 6,
-        "open_issues_count": 1,
-        "subscribers_count": null,
-        "created_at": "2026-12-15T06:09:53Z",
-        "pushed_at": "2026-12-18T15:35:08Z",
-        "homepage": null,
-        "topics": [
-          "ai-agents",
-          "dow-jones",
-          "finance",
-          "hang-seng-index",
-          "investing",
-          "llm",
-          "nasdaq",
-          "sp500",
-          "stock-analysis",
-          "stock-market",
-          "stocks",
-          "stocks-agent",
-          "trading",
-          "trading-agents",
-          "us-stocks"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "yyexee",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/277675995?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "bharinosha/best-ai-stocks",
-      "score": 73.1,
-      "stars": 199,
-      "stars_7d": 199,
-      "age_days": 3,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "bharinosha/best-ai-stocks",
-          "source": "github-search",
-          "query": "topic:cli"
-        }
-      ],
-      "repo": {
-        "full_name": "bharinosha/best-ai-stocks",
-        "html_url": "https://github.com/bharinosha/best-ai-stocks",
-        "description": "Best AI stocks — open-source ranker that scores US AI stocks on growth, profitability, momentum and valuation. No API key.",
-        "language": "Python",
-        "stargazers_count": 199,
-        "forks_count": 6,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-17T03:59:09Z",
-        "pushed_at": "2026-12-18T15:35:51Z",
-        "homepage": "https://bharinosha.github.io/best-ai-stocks/",
-        "topics": [
           "ai",
-          "ai-stocks",
-          "best-ai-stocks",
-          "cli",
-          "dow-jones",
-          "equities",
-          "finance",
-          "hang-seng-index",
-          "investing",
-          "nasdaq",
-          "open-source",
-          "python",
-          "quantitative-finance",
-          "sp500",
-          "stock-analysis",
-          "stock-market",
-          "stock-ranker",
-          "stock-screener",
-          "stocks",
-          "us-stocks"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "bharinosha",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/272133226?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "agentrail-co/agentrail",
-      "score": 72.7,
-      "stars": 187,
-      "stars_7d": 187,
-      "age_days": 7,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "agentrail-co/agentrail",
-          "source": "github-search",
-          "query": "topic:self-hosted"
-        },
-        {
-          "id": "agentrail-co/agentrail",
-          "source": "github-search",
-          "query": "topic:cli"
-        }
-      ],
-      "repo": {
-        "full_name": "agentrail-co/agentrail",
-        "html_url": "https://github.com/agentrail-co/agentrail",
-        "description": "Open-source Agent Experience (AX) platform. See how AI agents discover, choose, and use your product and fix where they get stuck.",
-        "language": "TypeScript",
-        "stargazers_count": 187,
-        "forks_count": 22,
-        "open_issues_count": 28,
-        "subscribers_count": null,
-        "created_at": "2026-12-13T20:41:24Z",
-        "pushed_at": "2026-12-19T11:44:05Z",
-        "homepage": "https://www.agentrail.co",
-        "topics": [
-          "a2a",
-          "agent-analytics",
-          "agent-evals",
-          "agent-readiness",
           "ai-agents",
-          "cli",
-          "developer-tools",
-          "docker-compose",
-          "github-action",
-          "llms-txt",
-          "mcp",
-          "model-context-protocol",
-          "observability",
-          "open-core",
-          "openapi",
-          "opentelemetry",
-          "self-hosted",
-          "typescript",
-          "webmcp",
-          "x402"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "Apache-2.0",
-        "owner_login": "agentrail-co",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/224778176?v=4",
-        "owner_type": "Organization"
-      }
-    },
-    {
-      "id": "xiaoguo123456/qc-meteo",
-      "score": 72.6,
-      "stars": 184,
-      "stars_7d": 184,
-      "age_days": 6,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "xiaoguo123456/qc-meteo",
-          "source": "github-search",
-          "query": "topic:cli"
-        }
-      ],
-      "repo": {
-        "full_name": "xiaoguo123456/qc-meteo",
-        "html_url": "https://github.com/xiaoguo123456/qc-meteo",
-        "description": "免费中国城市天气(3577城)、全国中央气象台实时预警、ECMWF/GFS/GRAPES数值预报与ERA5历史API · 零依赖CLI(qc-meteo) / AI Skill / Remote MCP Server",
-        "language": "Python",
-        "stargazers_count": 184,
-        "forks_count": 4,
-        "open_issues_count": 1,
-        "subscribers_count": null,
-        "created_at": "2026-12-14T13:09:45Z",
-        "pushed_at": "2026-12-15T04:39:53Z",
-        "homepage": "https://meteo.weishenai.cn/weather-api/",
-        "topics": [
-          "agent-skills",
-          "ai-agent",
-          "china-weather",
-          "claude-code",
-          "cli",
-          "cursor",
-          "ecmwf",
-          "era5",
-          "mcp",
-          "mcp-server",
-          "meteorology",
-          "nwp",
-          "open-meteo",
-          "python",
-          "weather-api",
-          "weather-warnings"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "xiaoguo123456",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/61319504?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "ZSeven-W/craft-flow",
-      "score": 72.5,
-      "stars": 422,
-      "stars_7d": 422,
-      "age_days": 6,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "ZSeven-W/craft-flow",
-          "source": "github-search",
-          "query": "topic:mcp"
-        }
-      ],
-      "repo": {
-        "full_name": "ZSeven-W/craft-flow",
-        "html_url": "https://github.com/ZSeven-W/craft-flow",
-        "description": "AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in preview.",
-        "language": "JavaScript",
-        "stargazers_count": 422,
-        "forks_count": 33,
-        "open_issues_count": 6,
-        "subscribers_count": null,
-        "created_at": "2026-12-14T08:46:08Z",
-        "pushed_at": "2026-12-19T17:10:57Z",
-        "homepage": "https://finiyang.com",
-        "topics": [
-          "ai-native",
           "ai-video",
-          "antigravity",
-          "creative-studio",
-          "flow-music",
-          "gemini",
-          "google-antigravity",
-          "google-flow",
-          "image-generation",
-          "lyria-4",
+          "ai-video-editor",
+          "animation",
+          "claude-code",
+          "ffmpeg",
+          "gsap",
+          "html",
+          "html-to-video",
           "mcp",
-          "mcp-app",
-          "mcp-server",
-          "music-generation",
-          "open-source",
-          "svg-editor",
+          "motion-graphics",
+          "puppeteer",
+          "remotion-alternative",
+          "rendering",
+          "typescript",
           "video-editing",
+          "video-editor",
           "video-generation"
         ],
         "fork": false,
         "archived": false,
         "disabled": false,
         "default_branch": "main",
-        "license": "NOASSERTION",
-        "owner_login": "ZSeven-W",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/218180147?v=4",
+        "license": "Apache-2.0",
+        "owner_login": "heygen-com",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/65394575?v=4",
         "owner_type": "Organization"
       }
     },
     {
-      "id": "TianyuCodings/NanoSkydive",
-      "score": 71.8,
-      "stars": 160,
-      "stars_7d": 160,
+      "id": "AutonomOps/OpenDevv",
+      "score": 63.0,
+      "stars": 83,
+      "stars_7d": 83,
       "age_days": 5,
       "sources": [
         "github-search"
       ],
       "signals": [
         {
-          "id": "TianyuCodings/NanoSkydive",
+          "id": "AutonomOps/OpenDevv",
           "source": "github-search",
-          "query": "topic:robotics"
+          "query": "topic:local-llm"
         }
       ],
       "repo": {
-        "full_name": "TianyuCodings/NanoSkydive",
-        "html_url": "https://github.com/TianyuCodings/NanoSkydive",
-        "description": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
-        "language": "Python",
-        "stargazers_count": 160,
-        "forks_count": 8,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-15T22:21:09Z",
-        "pushed_at": "2026-12-15T22:58:43Z",
-        "homepage": null,
-        "topics": [
-          "ai-agents",
-          "computer-use",
-          "llm",
-          "macos",
-          "mujoco",
-          "robotics",
-          "vision-language-model"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "TianyuCodings",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/48460209?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "Linus-Ma/CryptoPerpML",
-      "score": 71.5,
-      "stars": 355,
-      "stars_7d": 355,
-      "age_days": 6,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "Linus-Ma/CryptoPerpML",
-          "source": "github-search",
-          "query": "topic:machine-learning"
-        },
-        {
-          "id": "Linus-Ma/CryptoPerpML",
-          "source": "github-search",
-          "query": "topic:deep-learning"
-        }
-      ],
-      "repo": {
-        "full_name": "Linus-Ma/CryptoPerpML",
-        "html_url": "https://github.com/Linus-Ma/CryptoPerpML",
-        "description": "Deep learning CTA system for cryptocurrency perpetual futures. Quantitative research and systematic trading with PyTorch, walk-forward validation, event-driven backtesting, portfolio risk controls and autonomous cloud paper trading. Includes an offline replay.",
-        "language": "Python",
-        "stargazers_count": 355,
-        "forks_count": 11,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-14T04:07:05Z",
-        "pushed_at": "2026-12-14T04:07:15Z",
-        "homepage": null,
-        "topics": [
-          "algorithmic-trading",
-          "backtesting",
-          "crypto-trading",
-          "cta",
-          "data-engineering",
-          "deep-learning",
-          "machine-learning",
-          "paper-trading",
-          "perpetual-futures",
-          "portfolio-management",
-          "pytorch",
-          "quantitative-finance",
-          "quantitative-research",
-          "risk-management",
-          "systematic-trading"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": null,
-        "owner_login": "Linus-Ma",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/291023461?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "latrixlabs/obs-splat",
-      "score": 71.5,
-      "stars": 152,
-      "stars_7d": 152,
-      "age_days": 4,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "latrixlabs/obs-splat",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "latrixlabs/obs-splat",
-        "html_url": "https://github.com/latrixlabs/obs-splat",
-        "description": "Continuous space-time video super-resolution by observation splatting, for real-world footage.",
-        "language": "Python",
-        "stargazers_count": 152,
-        "forks_count": 10,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-16T06:22:25Z",
-        "pushed_at": "2026-12-17T17:48:53Z",
-        "homepage": "https://docs.latrixlabs.com/obssplat/",
-        "topics": [
-          "computer-vision",
-          "frame-interpolation",
-          "pytorch",
-          "space-time-video-super-resolution",
-          "super-resolution",
-          "video-restoration",
-          "video-super-resolution",
-          "video-upscaling"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "Apache-2.0",
-        "owner_login": "latrixlabs",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/212811054?v=4",
-        "owner_type": "Organization"
-      }
-    },
-    {
-      "id": "manifold-security/chicane",
-      "score": 71.1,
-      "stars": 140,
-      "stars_7d": 140,
-      "age_days": 3,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "manifold-security/chicane",
-          "source": "github-search",
-          "query": "topic:security"
-        }
-      ],
-      "repo": {
-        "full_name": "manifold-security/chicane",
-        "html_url": "https://github.com/manifold-security/chicane",
-        "description": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
-        "language": "Go",
-        "stargazers_count": 140,
-        "forks_count": 7,
-        "open_issues_count": 7,
-        "subscribers_count": null,
-        "created_at": "2026-12-17T10:51:39Z",
-        "pushed_at": "2026-12-20T10:14:08Z",
-        "homepage": "https://manifold.security",
-        "topics": [
-          "agents",
-          "deception",
-          "envoy",
-          "ext-proc",
-          "honeypot",
-          "proxy",
-          "security"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "Apache-2.0",
-        "owner_login": "manifold-security",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/247119705?v=4",
-        "owner_type": "Organization"
-      }
-    },
-    {
-      "id": "crateosai/warehouse-twin",
-      "score": 71.1,
-      "stars": 141,
-      "stars_7d": 141,
-      "age_days": 4,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "crateosai/warehouse-twin",
-          "source": "github-search",
-          "query": "topic:robotics"
-        }
-      ],
-      "repo": {
-        "full_name": "crateosai/warehouse-twin",
-        "html_url": "https://github.com/crateosai/warehouse-twin",
-        "description": "Open-source framework for building warehouse digital twins, replaying operational data and simulating warehouse processes in 3D.",
-        "language": "Python",
-        "stargazers_count": 141,
-        "forks_count": 34,
+        "full_name": "AutonomOps/OpenDevv",
+        "html_url": "https://github.com/AutonomOps/OpenDevv",
+        "description": "The open-source Personal AI Software Engineer.",
+        "language": "TypeScript",
+        "stargazers_count": 83,
+        "forks_count": 30,
         "open_issues_count": 1,
         "subscribers_count": null,
-        "created_at": "2026-12-16T00:18:45Z",
-        "pushed_at": "2026-12-18T13:20:04Z",
-        "homepage": "https://crateos.ai",
-        "topics": [
-          "3d-visualization",
-          "digital-twin",
-          "epcis",
-          "intralogistics",
-          "logistics",
-          "robotics",
-          "simulation",
-          "supply-chain",
-          "warehouse",
-          "warehouse-automation",
-          "warehouse-management"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "Apache-2.0",
-        "owner_login": "crateosai",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/268916348?v=4",
-        "owner_type": "Organization"
-      }
-    },
-    {
-      "id": "BaaRai/ARTEX",
-      "score": 70.4,
-      "stars": 47147,
-      "stars_7d": 7935,
-      "age_days": 73,
-      "sources": [
-        "github-trending"
-      ],
-      "signals": [
-        {
-          "id": "BaaRai/ARTEX",
-          "source": "github-trending",
-          "period": "weekly",
-          "language_filter": "go",
-          "rank": 7,
-          "stars_gained": 7935
-        }
-      ],
-      "repo": {
-        "full_name": "BaaRai/ARTEX",
-        "html_url": "https://github.com/BaaRai/ARTEX",
-        "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-        "language": "Go",
-        "stargazers_count": 47147,
-        "forks_count": 16976,
-        "open_issues_count": 290,
-        "subscribers_count": 286,
-        "created_at": "2026-10-08T21:14:39Z",
-        "pushed_at": "2026-12-20T10:31:38Z",
+        "created_at": "2026-12-15T19:48:37Z",
+        "pushed_at": "2026-12-20T05:52:20Z",
         "homepage": "",
         "topics": [
+          "agent-harness",
+          "agentic-ai",
           "ai",
           "ai-agents",
-          "artex",
-          "autonomous-agents",
-          "bug-bounty",
-          "docker",
-          "golang",
-          "linux",
+          "ai-code-review",
+          "ai-coding-agent",
+          "ai-software-engineer",
+          "code-graph",
+          "code-review",
+          "code-search",
+          "coding-assistant",
+          "developer-tools",
+          "electron",
           "llm",
+          "local-llm",
           "mcp",
-          "nextjs",
-          "penetration-testing",
-          "pentest",
-          "postgresql",
-          "rea",
-          "red-team",
-          "security",
-          "security-automation",
-          "sqlite",
+          "ollama",
+          "open-source",
+          "pull-requests",
           "typescript"
         ],
         "fork": false,
         "archived": false,
         "disabled": false,
         "default_branch": "main",
-        "license": "AGPL-3.0",
-        "owner_login": "BaaRai",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/130491490?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "QazSmartVision-AI/ALPR-SDK-Android-iOS",
-      "score": 70.2,
-      "stars": 287,
-      "stars_7d": 287,
-      "age_days": 2,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "QazSmartVision-AI/ALPR-SDK-Android-iOS",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "QazSmartVision-AI/ALPR-SDK-Android-iOS",
-        "html_url": "https://github.com/QazSmartVision-AI/ALPR-SDK-Android-iOS",
-        "description": "Vehicle and License Plate Recognition(ALPR/ANPR) SDK for Android, iOS, Flutter, React-Native, .NET-MAUI, Ionic-Cordova",
-        "language": null,
-        "stargazers_count": 287,
-        "forks_count": 282,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-18T16:46:27Z",
-        "pushed_at": "2026-12-20T06:13:18Z",
-        "homepage": "https://qazsmartvision.com/vehicle-recognition-sdk",
-        "topics": [
-          "alpr",
-          "alpr-library",
-          "alpr-sdk",
-          "android",
-          "android-sdk",
-          "anpr",
-          "automatic-license-plate-recognition",
-          "computer-vision",
-          "ios",
-          "ios-sdk",
-          "license-plate",
-          "license-plate-detection",
-          "license-plate-reader",
-          "license-plate-recognition",
-          "number-plate-recognition",
-          "ocr",
-          "on-device-ai",
-          "vehicle-detection",
-          "vehicle-make-model-recognition",
-          "vehicle-recognition"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": null,
-        "owner_login": "QazSmartVision-AI",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/239261020?v=4",
-        "owner_type": "Organization"
-      }
-    },
-    {
-      "id": "openwaka/openwaka",
-      "score": 69.9,
-      "stars": 270,
-      "stars_7d": 270,
-      "age_days": 6,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "openwaka/openwaka",
-          "source": "github-search",
-          "query": "topic:self-hosted"
-        }
-      ],
-      "repo": {
-        "full_name": "openwaka/openwaka",
-        "html_url": "https://github.com/openwaka/openwaka",
-        "description": "Open Source AI employee: Not a chatbot. A hire. The Open Source Alternative to Viktor.",
-        "language": "TypeScript",
-        "stargazers_count": 270,
-        "forks_count": 29,
-        "open_issues_count": 19,
-        "subscribers_count": null,
-        "created_at": "2026-12-14T07:22:55Z",
-        "pushed_at": "2026-12-20T10:41:17Z",
-        "homepage": "https://go.openwaka.com/github",
-        "topics": [
-          "ai-agent",
-          "ai-coworker",
-          "grok-bot",
-          "mcp",
-          "nextjs",
-          "self-hosted",
-          "slack-bot",
-          "telegram-bot",
-          "typescript",
-          "vercel",
-          "viktor",
-          "whatsapp-bot"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
         "license": "NOASSERTION",
-        "owner_login": "openwaka",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/342255029?v=4",
+        "owner_login": "AutonomOps",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/176627458?v=4",
         "owner_type": "Organization"
       }
     },
     {
-      "id": "dmoliveira/scikit-learn-in-rust",
-      "score": 69.4,
-      "stars": 106,
-      "stars_7d": 106,
-      "age_days": 7,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "dmoliveira/scikit-learn-in-rust",
-          "source": "github-search",
-          "query": "topic:machine-learning"
-        }
-      ],
-      "repo": {
-        "full_name": "dmoliveira/scikit-learn-in-rust",
-        "html_url": "https://github.com/dmoliveira/scikit-learn-in-rust",
-        "description": "Scikit-learn in Rust 🦀 | A personal, experimental machine learning project for learning by doing. Explore interactive 3D models, Rust notebooks and Python examples on GitHub Pages.",
-        "language": "Rust",
-        "stargazers_count": 106,
-        "forks_count": 18,
-        "open_issues_count": 15,
-        "subscribers_count": null,
-        "created_at": "2026-12-13T07:34:16Z",
-        "pushed_at": "2026-12-20T10:37:55Z",
-        "homepage": "https://dmoliveira.github.io/scikit-learn-in-rust/",
-        "topics": [
-          "algorithms",
-          "artificial-intelligence",
-          "classification",
-          "clustering",
-          "data-science",
-          "education",
-          "github-pages",
-          "lean4",
-          "machine-learning",
-          "machine-learning-education",
-          "machine-learning-library",
-          "parallel-computing",
-          "pyo3",
-          "python",
-          "regression",
-          "rust",
-          "scikit-learn",
-          "sklearn"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "dmoliveira",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/4332052?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "primorLee/solved-jepa-robotics",
-      "score": 69.2,
-      "stars": 101,
-      "stars_7d": 101,
-      "age_days": 5,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "primorLee/solved-jepa-robotics",
-          "source": "github-search",
-          "query": "topic:robotics"
-        }
-      ],
-      "repo": {
-        "full_name": "primorLee/solved-jepa-robotics",
-        "html_url": "https://github.com/primorLee/solved-jepa-robotics",
-        "description": "One 7.87M scratch-trained 2-frame CNN with training-only Solved-JEPA (Delta-z AC-JEPA + SIGReg + SADL) achieving 82.5% closed-loop success across 92 official tasks in 6 physics simulators.",
-        "language": "Python",
-        "stargazers_count": 101,
-        "forks_count": 0,
-        "open_issues_count": 2,
-        "subscribers_count": null,
-        "created_at": "2026-12-15T16:41:36Z",
-        "pushed_at": "2026-12-18T14:44:28Z",
-        "homepage": "https://primorlee.github.io/solved-jepa-robotics/",
-        "topics": [
-          "dagger",
-          "embodied-ai",
-          "imitation-learning",
-          "isaac-lab",
-          "jepa",
-          "maniskill",
-          "metaworld",
-          "pytorch",
-          "robotics"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "Apache-2.0",
-        "owner_login": "primorLee",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/252785625?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "jesdga95/basalt",
-      "score": 68.6,
-      "stars": 8740,
-      "stars_7d": 2194,
-      "age_days": 75,
+      "id": "stablyai/orca",
+      "score": 62.9,
+      "stars": 197862,
+      "stars_7d": 19157,
+      "age_days": 278,
       "sources": [
         "github-trending"
       ],
       "signals": [
         {
-          "id": "jesdga95/basalt",
+          "id": "stablyai/orca",
           "source": "github-trending",
           "period": "weekly",
           "language_filter": "all",
-          "rank": 15,
-          "stars_gained": 2194
+          "rank": 13,
+          "stars_gained": 19157
         },
         {
-          "id": "jesdga95/basalt",
+          "id": "stablyai/orca",
           "source": "github-trending",
           "period": "weekly",
-          "language_filter": "c++",
-          "rank": 1,
-          "stars_gained": 2194
+          "language_filter": "typescript",
+          "rank": 2,
+          "stars_gained": 19157
         }
       ],
       "repo": {
-        "full_name": "jesdga95/basalt",
-        "html_url": "https://github.com/jesdga95/basalt",
-        "description": "Local inference engine optimized for NVIDIA Blackwell",
-        "language": "C++",
-        "stargazers_count": 8740,
-        "forks_count": 1444,
-        "open_issues_count": 596,
-        "subscribers_count": 34,
-        "created_at": "2026-10-06T22:17:02Z",
-        "pushed_at": "2026-12-20T09:48:21Z",
-        "homepage": "https://basaltllm.com",
-        "topics": [
-          "blackwell",
-          "cuda",
-          "llm-inference",
-          "local-llm",
-          "moe",
-          "nvidia"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "jesdga95",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/778141?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "midudev/brechas.es",
-      "score": 67.3,
-      "stars": 73,
-      "stars_7d": 73,
-      "age_days": 5,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "midudev/brechas.es",
-          "source": "github-search",
-          "query": "topic:security"
-        }
-      ],
-      "repo": {
-        "full_name": "midudev/brechas.es",
-        "html_url": "https://github.com/midudev/brechas.es",
-        "description": "Registro ciudadano de brechas de seguridad y datos personales en España. Historial de empresas, fuentes y manifiesto.",
+        "full_name": "stablyai/orca",
+        "html_url": "https://github.com/stablyai/orca",
+        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
-        "stargazers_count": 73,
-        "forks_count": 13,
-        "open_issues_count": 5,
-        "subscribers_count": null,
-        "created_at": "2026-12-15T10:02:53Z",
-        "pushed_at": "2026-12-20T10:37:01Z",
-        "homepage": "https://brechas.es",
+        "stargazers_count": 197862,
+        "forks_count": 12812,
+        "open_issues_count": 14955,
+        "subscribers_count": 222,
+        "created_at": "2026-03-17T03:28:57Z",
+        "pushed_at": "2026-12-20T12:09:18Z",
+        "homepage": "https://orca.dev",
         "topics": [
-          "aepd",
-          "brechas-de-seguridad",
-          "ciberseguridad",
-          "civic-tech",
-          "cybersecurity",
-          "data-breach",
-          "data-breaches",
-          "data-protection",
-          "datos-abiertos",
-          "datos-personales",
-          "gdpr",
-          "infosec",
-          "open-data",
-          "privacidad",
-          "privacy",
-          "proteccion-de-datos",
-          "rgpd",
-          "security",
-          "spain",
-          "transparencia"
+          "ade",
+          "agent-ide",
+          "ai-agents",
+          "automation",
+          "bot",
+          "claude-code",
+          "codex",
+          "ghostty",
+          "grok-bot",
+          "hermes-agent",
+          "mobile-app",
+          "openclaw",
+          "opencode",
+          "orchestration",
+          "pi",
+          "runtime",
+          "swarm",
+          "terminal",
+          "worktrees",
+          "yc-backed"
         ],
         "fork": false,
         "archived": false,
         "disabled": false,
         "default_branch": "main",
         "license": "MIT",
-        "owner_login": "midudev",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/1561955?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "Domo5785/picker-enrol-desk",
-      "score": 67.2,
-      "stars": 72,
-      "stars_7d": 72,
-      "age_days": 5,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "Domo5785/picker-enrol-desk",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "Domo5785/picker-enrol-desk",
-        "html_url": "https://github.com/Domo5785/picker-enrol-desk",
-        "description": "picker-enrol-desk. A guided capture screen that coaches the picker into a good enrolment photo before saving them. FaceOnLive face recognition and liveness across platforms for identity verification.",
-        "language": "Kotlin",
-        "stargazers_count": 72,
-        "forks_count": 66,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-15T00:53:19Z",
-        "pushed_at": "2026-12-15T00:53:28Z",
-        "homepage": null,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition",
-          "face-sdk",
-          "faceonlive",
-          "identity-verification",
-          "liveness-detection",
-          "sample-code",
-          "sdk"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "Domo5785",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/47263019?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "levpopov10/wp-scam-help",
-      "score": 67.2,
-      "stars": 72,
-      "stars_7d": 72,
-      "age_days": 6,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "levpopov10/wp-scam-help",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "levpopov10/wp-scam-help",
-        "html_url": "https://github.com/levpopov10/wp-scam-help",
-        "description": "Scam Help for Nonprofits. A helper's page for sitting with a victim and checking a photo together. FaceOnLive face recognition and liveness across platforms for identity verification.",
-        "language": "PHP",
-        "stargazers_count": 72,
-        "forks_count": 67,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-14T23:49:55Z",
-        "pushed_at": "2026-12-14T23:50:06Z",
-        "homepage": null,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition",
-          "face-sdk",
-          "faceonlive",
-          "identity-verification",
-          "liveness-detection",
-          "sample-code",
-          "sdk"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "levpopov10",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/82215070?v=4",
-        "owner_type": "User"
+        "owner_login": "stablyai",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/127256420?v=4",
+        "owner_type": "Organization"
       }
     }
   ],
@@ -2423,6 +2279,10 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
+      "id": "mdkishere33/topaz-video-enhance-ai",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
       "id": "hoangnamtran8980-dotcom/adaway-deployment-pipeline",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
@@ -2436,10 +2296,6 @@
     },
     {
       "id": "kakulisaree-alt/twinmotion-deployment-environment",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "mdkishere33/topaz-video-enhance-ai",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {

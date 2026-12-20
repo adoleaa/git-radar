@@ -1,0 +1,63 @@
+{
+  "id": "a4ymvn/mrz-ocr-error-corrector",
+  "url": "https://github.com/a4ymvn/mrz-ocr-error-corrector",
+  "owner": "a4ymvn",
+  "name": "mrz-ocr-error-corrector",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/358376977?v=4",
+  "title": "MRZ OCR Error Corrector",
+  "description": "MRZ OCR error corrector. OCR reads an O where a zero should be. The MRZ layout says which positions can only hold digits, so the mistake can be fixed without guessing. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "summary": "A Python utility to correct common OCR mistakes in machine-readable zones of identity documents using layout rules.",
+  "why_trending": "Featured as a new and rising repository in the computer-vision space for its deterministic approach to fixing character confusions.",
+  "highlights": [
+    "Automatically detects TD1, TD2, and TD3 MRZ formats",
+    "Corrects look-alike character errors based on field constraints",
+    "Provides both a Python API and a command-line interface"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "python",
+    "ocr",
+    "mrz",
+    "parsing",
+    "identity-verification"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "biometrics",
+    "computer-vision",
+    "cross-platform",
+    "face-recognition",
+    "face-sdk",
+    "faceonlive",
+    "identity-verification",
+    "liveness-detection",
+    "sample-code",
+    "sdk"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 71,
+  "stars_7d": 71,
+  "forks": 65,
+  "created_at": "2026-12-18T15:37:45Z",
+  "pushed_at": "2026-12-18T15:37:55Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 67.1,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [
+    {
+      "date": "2026-12-20",
+      "stars": 71
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

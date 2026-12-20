@@ -1,0 +1,63 @@
+{
+  "id": "JoeyJGarcia/react-stock-check",
+  "url": "https://github.com/JoeyJGarcia/react-stock-check",
+  "owner": "JoeyJGarcia",
+  "name": "react-stock-check",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/1203086?v=4",
+  "title": "React Stock Check",
+  "description": "Stock Photo Authenticity. A quick pre-purchase check for AI-generated or recycled stock images. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "summary": "A React component to check stock photos for AI generation and recycled images before purchase using a widget.",
+  "why_trending": "Gained attention as a new and rising repository in computer vision by providing a React wrapper for AI image detection widgets.",
+  "highlights": [
+    "Integrates FaceSeek widget safely within React lifecycle methods",
+    "Cleans up injected scripts automatically on unmount",
+    "Includes environment configuration for referral codes"
+  ],
+  "category": "web-frontend",
+  "tags": [
+    "react",
+    "ai-detection",
+    "stock-photos",
+    "computer-vision",
+    "widget"
+  ],
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "biometrics",
+    "computer-vision",
+    "cross-platform",
+    "face-recognition",
+    "face-sdk",
+    "faceonlive",
+    "identity-verification",
+    "liveness-detection",
+    "sample-code",
+    "sdk"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 72,
+  "stars_7d": 72,
+  "forks": 67,
+  "created_at": "2026-12-14T23:49:01Z",
+  "pushed_at": "2026-12-14T23:49:08Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 67.2,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [
+    {
+      "date": "2026-12-20",
+      "stars": 72
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

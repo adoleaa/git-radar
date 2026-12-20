@@ -2,208 +2,124 @@
   "date": "2026-12-20",
   "published": [
     {
-      "id": "V3sr/chonk.cpp",
-      "score": 82.6
+      "id": "derviiigustaf-bit/listing-check-nextjs",
+      "score": 67.2
     },
     {
-      "id": "rustyardorg/rustyard",
-      "score": 80.9
+      "id": "glaydxx/event-entry-tablet",
+      "score": 67.2
     },
     {
-      "id": "zaserbinomk/fundamental-analysis",
-      "score": 73.2
+      "id": "FNGames/turnstile-unlock",
+      "score": 67.2
+    },
+    {
+      "id": "joaoruivodesign/hall-door-scan",
+      "score": 67.2
+    },
+    {
+      "id": "JoeyJGarcia/react-stock-check",
+      "score": 67.2
+    },
+    {
+      "id": "AndyDufresne422/rut-validator-chile-js",
+      "score": 67.2
+    },
+    {
+      "id": "luckyundmaui-commits/portfolio-guard-express",
+      "score": 67.1
+    },
+    {
+      "id": "4Guskin4/sacco-meeting-ledger",
+      "score": 67.1
+    },
+    {
+      "id": "abdalrahman-raja/exif-metadata-viewer-forensics",
+      "score": 67.1
+    },
+    {
+      "id": "abderrahmandjedda-alt/name-matching-id-vs-form",
+      "score": 67.1
+    },
+    {
+      "id": "4Lexsss/italian-tax-code-checker",
+      "score": 67.1
+    },
+    {
+      "id": "a4ymvn/mrz-ocr-error-corrector",
+      "score": 67.1
+    },
+    {
+      "id": "anshkumar258090-alt/first-date-checks-vue-demo",
+      "score": 67.1
+    },
+    {
+      "id": "abderrahmandjedda-alt/cpf-cnpj-validator-python",
+      "score": 67.1
+    },
+    {
+      "id": "lenox-edi/wedding-vendor-guide-hugo",
+      "score": 67.1
+    },
+    {
+      "id": "priest735/vendor-check-express",
+      "score": 67.1
+    },
+    {
+      "id": "izackis/ai-image-check-wp-plugin",
+      "score": 67.1
+    },
+    {
+      "id": "osama32895/next-hiring-fraud-notes",
+      "score": 67.1
+    },
+    {
+      "id": "robert-rgbrqw/visitor-check-compose",
+      "score": 67.1
+    },
+    {
+      "id": "ricardobamf/hugo-museum-research",
+      "score": 67.1
+    },
+    {
+      "id": "memeem555/art-check-nextjs",
+      "score": 67.1
+    },
+    {
+      "id": "ademirj93/aadhaar-number-checker",
+      "score": 67.1
     }
   ],
   "rejected": [
     {
-      "id": "the-shop/mitnc",
+      "id": "google/GNM",
       "by": "fact-checker",
-      "reason": "The entry claims the repository gained over 6,000 stars and sparked intense discussion on Hacker News, but the README provides no evidence of star count or Hacker News activity. This claim is unsupported."
+      "reason": "The entry's claim about why the project is trending (developers exploring following the release of GNM Head) is not supported by the README, metadata, or SIGNALS data."
     },
     {
-      "id": "emberian/swarmholler",
+      "id": "erenmikasa015-collab/nextjs-secnews",
       "by": "editor",
-      "reason": "Tool's main purpose involves downloading content from shadow libraries/copyrighted repositories (Anna's Archive, LibGen)."
+      "reason": "The repository is primarily a wrapper/frontend widget for a third-party paid or hosted search service (faceseek.online) rather than a standalone open-source developer tool."
     },
     {
-      "id": "web-casa/divemakeup",
+      "id": "38Muhammed/iban-validator-python",
       "by": "fact-checker",
-      "reason": "The entry claims the project \"gained over 1,100 stars in its first three days on GitHub,\" but the README and repository metadata do not provide any evidence for this star count or timeline. This claim is unsupported."
+      "reason": "The entry claims the repository is gaining traction as a new project focusing on computer-vision and verification workflows, which is not supported by the README or repository purpose (IBAN validation); The why_trending statement is inaccurate and not backed by the provided signals or metadata"
     },
     {
-      "id": "ds-kimi/keytremor",
+      "id": "12shoaibraza/codice-fiscale-validator-python",
       "by": "fact-checker",
-      "reason": "The entry claims the repository has 761 stars in its first 6 days and is trending rapidly, which is not supported by the README or metadata; The entry’s “why_trending” statement is unsupported by the provided information"
+      "reason": "The entry claims the repository is a computer‑vision and identity‑verification utility, but the README and repository content describe only a Python library for validating Italian tax codes; the computer‑vision claim is unsupported; The why_trending statement links the project to computer‑vision and identity verification, which is not reflected in the README or metadata and appears exaggerated; Th"
     },
     {
-      "id": "A7s-AI/a7s-builder",
+      "id": "Aegi31/aml-name-screening-python",
       "by": "fact-checker",
-      "reason": "The entry claims the repository gained 693 stars in its first 6 days, but the README and provided metadata do not contain any information to support this star count claim."
-    },
-    {
-      "id": "RitOnchain/opentick",
-      "by": "checks",
-      "reason": "text states a number that the data does not support"
-    },
-    {
-      "id": "EschatiaLabs/localdive",
-      "by": "fact-checker",
-      "reason": "The claim in 'why_trending' regarding the repository gaining over 500 stars in its first week is not supported by the provided README or metadata."
-    },
-    {
-      "id": "twobirdsfly/Hentai-Park",
-      "by": "editor",
-      "reason": "Adult content (NSFW/Hentai aggregator)"
-    },
-    {
-      "id": "inspatio/InSpatio-R2S2R",
-      "by": "fact-checker",
-      "reason": "The entry claims the repository \"Gained 349 stars in its first 6 days\" which is not supported by the provided README or metadata."
-    },
-    {
-      "id": "xuliang2024/lowb",
-      "by": "checks",
-      "reason": "text states a number that the data does not support"
-    },
-    {
-      "id": "Leonxlnx/cinetic",
-      "by": "fact-checker",
-      "reason": "The entry claims the repository gained over 3,000 stars in the past week, which is not supported by the README or metadata."
-    },
-    {
-      "id": "crispens/fanqiecli",
-      "by": "checks",
-      "reason": "text states a number that the data does not support"
-    },
-    {
-      "id": "binkljinokef/robo-advisor",
-      "by": "fact-checker",
-      "reason": "The entry claims the repository gained 217 stars in its first 3 days, but the README and metadata provide no evidence for this star count or timeline, so the claim is unsupported."
-    },
-    {
-      "id": "biomklfasery/stock-valuation",
-      "by": "checks",
-      "reason": "text states a number that the data does not support"
-    },
-    {
-      "id": "hawerjamon/ai-stock-picker",
-      "by": "fact-checker",
-      "reason": "The entry claims the repository gained 211 stars over the last 3 days, but the README and metadata provide no evidence for this star count or recent star surge."
-    },
-    {
-      "id": "vunokfertoas/dividend-calculator",
-      "by": "fact-checker",
-      "reason": "The entry claims the project is \"gaining attention as a new and rising CLI tool\" which is not supported by the README or metadata."
-    },
-    {
-      "id": "casoukmilert/swing-trading",
-      "by": "fact-checker",
-      "reason": "The claim about gaining 208 stars in the last 7 days is not supported by the README or metadata."
-    },
-    {
-      "id": "khang99kl/options-calculator",
-      "by": "checks",
-      "reason": "text states a number that the data does not support"
-    },
-    {
-      "id": "yyexee/stocks-agent",
-      "by": "fact-checker",
-      "reason": "The claim that the repository gained 200 stars in its first 5 days is not supported by the README or metadata."
-    },
-    {
-      "id": "bharinosha/best-ai-stocks",
-      "by": "fact-checker",
-      "reason": "The entry claims the repository gained 199 stars in the last 7 days, but the README and metadata do not provide any information to support this claim."
-    },
-    {
-      "id": "agentrail-co/agentrail",
-      "by": "checks",
-      "reason": "text states a number that the data does not support"
-    },
-    {
-      "id": "xiaoguo123456/qc-meteo",
-      "by": "checks",
-      "reason": "text states a number that the data does not support"
-    },
-    {
-      "id": "ZSeven-W/craft-flow",
-      "by": "fact-checker",
-      "reason": "The entry claims the project gained 422 stars in its first 6 days, but the README and metadata provide no evidence of any star count; It mentions \"MCP integration for Google Flow\" which is not supported by the provided README or metadata; The entry’s summary repeats wording from the README, but the entry adds unsupported details, making it inaccurate"
-    },
-    {
-      "id": "TianyuCodings/NanoSkydive",
-      "by": "checks",
-      "reason": "text states a number that the data does not support"
-    },
-    {
-      "id": "Linus-Ma/CryptoPerpML",
-      "by": "fact-checker",
-      "reason": "The entry claims the repository gained 355 stars in its first week, but the README provides no evidence or mention of star count, making this claim unsupported."
-    },
-    {
-      "id": "latrixlabs/obs-splat",
-      "by": "checks",
-      "reason": "text states a number that the data does not support"
-    },
-    {
-      "id": "manifold-security/chicane",
-      "by": "fact-checker",
-      "reason": "The claim that Chicane is a \"recent release\" is not supported by the README or metadata; The entry’s why_trending section adds unsupported context about trending and recent release without evidence"
-    },
-    {
-      "id": "crateosai/warehouse-twin",
-      "by": "fact-checker",
-      "reason": "The claim of gaining 141 stars in its first 4 days is not supported by the README or repository metadata."
-    },
-    {
-      "id": "BaaRai/ARTEX",
-      "by": "fact-checker",
-      "reason": "The claim that the repository gained over 7,900 stars in the past week is not supported by the README or metadata."
-    },
-    {
-      "id": "QazSmartVision-AI/ALPR-SDK-Android-iOS",
-      "by": "checks",
-      "reason": "text states a number that the data does not support"
-    },
-    {
-      "id": "openwaka/openwaka",
-      "by": "checks",
-      "reason": "text states a number that the data does not support"
-    },
-    {
-      "id": "dmoliveira/scikit-learn-in-rust",
-      "by": "fact-checker",
-      "reason": "The claim of gaining 106 stars in its first 7 days is not supported by the README or repository metadata."
-    },
-    {
-      "id": "primorLee/solved-jepa-robotics",
-      "by": "checks",
-      "reason": "text states a number that the data does not support"
-    },
-    {
-      "id": "jesdga95/basalt",
-      "by": "checks",
-      "reason": "text states a number that the data does not support"
-    },
-    {
-      "id": "midudev/brechas.es",
-      "by": "fact-checker",
-      "reason": "The entry claims the repository gained 73 stars in its first 5 days, but the README and metadata provide no evidence for this star count."
-    },
-    {
-      "id": "Domo5785/picker-enrol-desk",
-      "by": "fact-checker",
-      "reason": "The entry claims the repository gained 72 stars in its first 5 days, which is not supported by the README or metadata."
-    },
-    {
-      "id": "levpopov10/wp-scam-help",
-      "by": "fact-checker",
-      "reason": "The entry claims the repository gained 72 stars in its first 6 days, but the README and provided metadata do not contain any information about star count or trending metrics."
+      "reason": "The entry claims the repository includes FaceOnLive face recognition and liveness features, which is not supported by the README, metadata, or SIGNALS; The 'why_trending' statement about developers looking at it as a lightweight reference implementation is not substantiated by any provided data; The entry adds context (e.g., category 'security') not verified by the source material"
     }
   ],
   "errors": [],
   "stopped": null,
   "spend_usd": 0.0,
-  "published_total": 3,
-  "runs_today": 1
+  "published_total": 25,
+  "runs_today": 2
 }

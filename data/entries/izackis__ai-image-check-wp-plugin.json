@@ -1,0 +1,63 @@
+{
+  "id": "izackis/ai-image-check-wp-plugin",
+  "url": "https://github.com/izackis/ai-image-check-wp-plugin",
+  "owner": "izackis",
+  "name": "ai-image-check-wp-plugin",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/65325211?v=4",
+  "title": "AI Image Check WP Plugin",
+  "description": "ai-image-check-wp-plugin. Drop an image into the detector and get a quick read. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "summary": "A WordPress plugin that provides a widget for detecting AI-generated images and deepfakes.",
+  "why_trending": "New and rising in the computer vision topic, drawing interest for its AI and deepfake detection capabilities in WordPress.",
+  "highlights": [
+    "Includes an AI and deepfake detector widget",
+    "Configurable referral code settings",
+    "Shortcode support for embedding in posts and pages"
+  ],
+  "category": "security",
+  "tags": [
+    "wordpress",
+    "deepfake",
+    "ai-detector",
+    "computer-vision",
+    "security"
+  ],
+  "language": "PHP",
+  "license": "MIT",
+  "topics": [
+    "biometrics",
+    "computer-vision",
+    "cross-platform",
+    "face-recognition",
+    "face-sdk",
+    "faceonlive",
+    "identity-verification",
+    "liveness-detection",
+    "sample-code",
+    "sdk"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 71,
+  "stars_7d": 71,
+  "forks": 68,
+  "created_at": "2026-12-15T00:56:08Z",
+  "pushed_at": "2026-12-15T00:56:21Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 67.1,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [
+    {
+      "date": "2026-12-20",
+      "stars": 71
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

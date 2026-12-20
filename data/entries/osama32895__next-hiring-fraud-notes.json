@@ -1,0 +1,62 @@
+{
+  "id": "osama32895/next-hiring-fraud-notes",
+  "url": "https://github.com/osama32895/next-hiring-fraud-notes",
+  "owner": "osama32895",
+  "name": "next-hiring-fraud-notes",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/157886305?v=4",
+  "title": "Next Hiring Fraud Notes",
+  "description": "next-hiring-fraud-notes (Next.js page). Some remote applicants use borrowed identities. This page covers photo checks as one small step. FaceOnLive face recognition and liveness across platforms for fraud.",
+  "summary": "A Next.js sample page demonstrating photo checks and face verification steps to help detect borrowed identities in remote hiring.",
+  "why_trending": "The project is gaining traction among developers exploring remote identity verification and reverse face search integrations.",
+  "highlights": [
+    "Includes a client component widget for facial verification",
+    "Covers responsible use notes for identity checks"
+  ],
+  "category": "security",
+  "tags": [
+    "nextjs",
+    "fraud-prevention",
+    "identity-verification",
+    "biometrics"
+  ],
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "biometrics",
+    "computer-vision",
+    "cross-platform",
+    "face-recognition",
+    "face-sdk",
+    "faceonlive",
+    "fraud-prevention",
+    "identity-verification",
+    "liveness-detection",
+    "sample-code",
+    "sdk"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 71,
+  "stars_7d": 71,
+  "forks": 67,
+  "created_at": "2026-12-14T23:53:25Z",
+  "pushed_at": "2026-12-14T23:53:33Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 67.1,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [
+    {
+      "date": "2026-12-20",
+      "stars": 71
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

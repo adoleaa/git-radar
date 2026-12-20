@@ -1,0 +1,66 @@
+{
+  "id": "AndyDufresne422/rut-validator-chile-js",
+  "url": "https://github.com/AndyDufresne422/rut-validator-chile-js",
+  "owner": "AndyDufresne422",
+  "name": "rut-validator-chile-js",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/46950773?v=4",
+  "title": "Rut Validator Chile JS",
+  "description": "Chilean RUT validator and formatter. Validate a Chilean RUT, work out its check digit, and format it the way people expect to see it. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "summary": "A JavaScript library for validating, formatting, and calculating check digits for Chilean RUT numbers.",
+  "why_trending": "The repository is gaining attention as a new and rising project for validating Chilean identification numbers.",
+  "highlights": [
+    "Validates and formats Chilean RUT strings",
+    "Calculates check digits correctly",
+    "Zero dependencies and runs on Node 18 or newer"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "javascript",
+    "validation",
+    "chile",
+    "utilities"
+  ],
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "biometrics",
+    "computer-vision",
+    "cross-platform",
+    "face-recognition",
+    "face-sdk",
+    "faceonlive",
+    "identity-verification",
+    "liveness-detection",
+    "sample-code",
+    "sdk"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 72,
+  "stars_7d": 72,
+  "forks": 68,
+  "created_at": "2026-12-18T15:38:43Z",
+  "pushed_at": "2026-12-18T15:38:52Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 67.2,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 59
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 72
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}
