@@ -1,0 +1,73 @@
+{
+  "id": "zaserbinomk/fundamental-analysis",
+  "url": "https://github.com/zaserbinomk/fundamental-analysis",
+  "owner": "zaserbinomk",
+  "name": "fundamental-analysis",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/272186276?v=4",
+  "title": "Fundamental Analysis",
+  "description": "Fundamental analysis — automated stock ratio analysis and scoring: margins, ROE and growth from one CSV into a transparent 0-100 score.",
+  "summary": "Automated stock ratio analysis and scoring tool for evaluating financial statements from a CSV.",
+  "why_trending": "Gaining traction as a new CLI tool for performing transparent fundamental analysis and peer comparisons on stock data.",
+  "highlights": [
+    "Computes margins, ROE, and revenue growth",
+    "Generates a composite score using fixed weights",
+    "Supports analyzing single tickers or ranking entire universes"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "finance",
+    "cli",
+    "python",
+    "investing",
+    "fundamental-analysis"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "cli",
+    "dow-jones",
+    "equity-research",
+    "finance",
+    "financial-analysis",
+    "fundamental-analysis",
+    "hang-seng-index",
+    "investing",
+    "margins",
+    "nasdaq",
+    "open-source",
+    "python",
+    "ratio-analysis",
+    "roe",
+    "sp500",
+    "stock-market",
+    "stock-research",
+    "stocks",
+    "us-stocks",
+    "valuation"
+  ],
+  "homepage": "https://zaserbinomk.github.io/fundamental-analysis/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 203,
+  "stars_7d": 203,
+  "forks": 6,
+  "created_at": "2026-12-17T03:58:59Z",
+  "pushed_at": "2026-12-18T15:35:41Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 73.2,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [
+    {
+      "date": "2026-12-20",
+      "stars": 203
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

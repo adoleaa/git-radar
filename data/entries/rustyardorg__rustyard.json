@@ -1,0 +1,78 @@
+{
+  "id": "rustyardorg/rustyard",
+  "url": "https://github.com/rustyardorg/rustyard",
+  "owner": "rustyardorg",
+  "name": "rustyard",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/368971516?v=4",
+  "title": "Rustyard",
+  "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+  "summary": "An open-source app store and package manager for finding and installing Rust-based software alternatives.",
+  "why_trending": "Developers are exploring it rapidly for its native GUI, CLI interface, and support for AI agents via MCP servers.",
+  "highlights": [
+    "Search for Rust alternatives to common tools like VS Code or grep",
+    "Verified installs checked against published checksums",
+    "Includes local and remote Model Context Protocol (MCP) servers"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "rust",
+    "package-manager",
+    "app-store",
+    "cli",
+    "ai-agents",
+    "mcp"
+  ],
+  "language": "Rust",
+  "license": "MIT",
+  "topics": [
+    "ai-agents",
+    "app-store",
+    "cli",
+    "cross-platform",
+    "desktop-app",
+    "developer-tools",
+    "iced",
+    "linux",
+    "macos",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "openapi",
+    "package-manager",
+    "registry",
+    "rest-api",
+    "rust",
+    "rust-alternatives",
+    "rust-apps",
+    "windows"
+  ],
+  "homepage": "https://rustyard.store/",
+  "install_command": "brew install --cask rustyardorg/tap/rustyard",
+  "alternatives": [],
+  "stars": 759,
+  "stars_7d": 759,
+  "forks": 65,
+  "created_at": "2026-12-14T13:17:13Z",
+  "pushed_at": "2026-12-20T00:32:53Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 80.9,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 629
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 759
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}
