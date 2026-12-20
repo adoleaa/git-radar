@@ -9,12 +9,6 @@
     "suggest_repo_url": "https://github.com/adoleaa/git-radar/issues/new?template=suggest-repo.yml",
     "sponsors": [
       {
-        "name": "Modalcraft",
-        "blurb": "Salesforce and CPQ consulting, DACH and UK.",
-        "url": "https://modalcraft.com/site.html",
-        "house": true
-      },
-      {
         "name": "Your logo here",
         "blurb": "Reach developers who track what is next in open source.",
         "url": "/sponsor",
@@ -326,19 +320,5 @@
     ],
     "keep_candidates": 600
   },
-  "promoted": [
-    {
-      "sponsor": "Modalcraft",
-      "title": "Modalcraft: Salesforce and CPQ consulting",
-      "summary": "Salesforce and CPQ built so quotes, pricing, approvals and billing work together in daily use. Health checks, rollouts, CPQ rescues and AI automation across the DACH region, the UK and the EU.",
-      "url": "https://modalcraft.com/site.html",
-      "starts": "2026-12-20",
-      "ends": "2027-01-31",
-      "house": true,
-      "placements": [
-        "site",
-        "newsletter"
-      ]
-    }
-  ]
+  "promoted": []
 }

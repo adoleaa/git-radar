@@ -1,4 +1,4 @@
-import { health, misconfiguredPromotions, promotions, latestDate } from "@/lib/data";
+import { health, promotionProblems, promotions, latestDate } from "@/lib/data";
 import { prettyDate } from "@/lib/format";
 
 export const metadata = { title: "Status", robots: { index: false } };
@@ -7,7 +7,7 @@ export default function Status() {
   const h = health() as Record<string, string | number | null>;
   const live = promotions("site");
   const liveMail = promotions("newsletter");
-  const broken = misconfiguredPromotions();
+  const broken = promotionProblems();
   const rows: [string, string][] = [
     ["Last daily run", h.date ? prettyDate(String(h.date)) : prettyDate(latestDate())],
     ["Projects tracked", String(h.entries_total ?? "n/a")],
@@ -23,10 +23,14 @@ export default function Status() {
       <h1 className="text-2xl font-bold tracking-tight">Status</h1>
       {h.stopped && <p className="mt-3 rounded-lg border border-warm/50 px-3 py-2 text-sm">Last run stopped early: {String(h.stopped)}</p>}
       {broken.length > 0 && (
-        <p className="mt-3 rounded-lg border border-warm/50 px-3 py-2 text-sm">
-          {broken.length} sponsored placement{broken.length === 1 ? " has" : "s have"} a missing or malformed date and will never show:{" "}
-          {broken.map((p) => p.sponsor || "(no sponsor name)").join(", ")}. Fix the dates in config/radar.json.
-        </p>
+        <div className="mt-3 rounded-lg border border-warm/50 px-3 py-2 text-sm">
+          <p>
+            {broken.length} sponsored placement{broken.length === 1 ? "" : "s"} will not show. Fix in config/radar.json:
+          </p>
+          <ul className="mt-1 list-disc pl-5 text-muted">
+            {broken.map((b) => <li key={b}>{b}</li>)}
+          </ul>
+        </div>
       )}
       <dl className="mt-6 divide-y divide-line rounded-xl border border-line bg-card">
         {rows.map(([k, v]) => (

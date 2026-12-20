@@ -29,12 +29,17 @@ def fmt_num(n: int) -> str:
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 
+REPO_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*/[A-Za-z0-9][A-Za-z0-9._-]*$")
+MAX_PITCH = 200
+
+
 def active_promotions(day: str, placement: str = "newsletter") -> List[dict]:
     """Paid placements running on `day`. Anything malformed stays off rather than running
     forever: a placement nobody can switch off is worse than one that never appears."""
     out = []
     for p in config().get("promoted", []) or []:
-        if not (p.get("sponsor") and p.get("title") and p.get("url")):
+        pitch = p.get("pitch") or ""
+        if not (p.get("sponsor") and REPO_RE.match(p.get("repo") or "") and pitch and len(pitch) <= MAX_PITCH):
             continue
         starts, ends = p.get("starts", ""), p.get("ends", "")
         if not (DATE_RE.match(starts) and DATE_RE.match(ends)) or ends < starts:
@@ -47,14 +52,26 @@ def active_promotions(day: str, placement: str = "newsletter") -> List[dict]:
 
 
 def promo_lines(day: str) -> List[str]:
-    """One clearly labelled block per active sponsor, for the end of the issue."""
+    """One clearly labelled block per active sponsor, for the end of the issue.
+
+    The numbers come from the same promoted.json the site reads, so a sponsor's block in
+    the mail cannot claim a star count the site would contradict. A placement whose repo
+    has not been fetched yet, or that was blocked, is left out rather than guessed at."""
+    data = read_json(DATA / "promoted.json", {}) or {}
     lines: List[str] = []
     for p in active_promotions(day):
-        label = "PROMOTED" if p.get("house") else "SPONSORED"
-        lines += ["---", f"**{label}** · {p['sponsor']}", "",
-                  f"### [{p['title']}]({p['url']})", "", p.get("summary", ""), ""]
-        if p.get("repo"):
-            lines += [f"On GitHub: [{p['repo']}](https://github.com/{p['repo']})", ""]
+        repo = data.get(p["repo"])
+        if not repo or repo.get("blocked"):
+            continue
+        stars = f" · ★ {repo.get('stars', 0):,}" if repo.get("stars") else ""
+        name = p["repo"].split("/")[1]
+        lines += ["---", f"**SPONSORED** · paid placement by {p['sponsor']}", "",
+                  f"### [{name}](https://github.com/{p['repo']})", "",
+                  f"*{p['repo']}{stars}*", "", p["pitch"], ""]
+        if repo.get("description"):
+            lines += [f"On GitHub: {repo['description']}", ""]
+        if p.get("url"):
+            lines += [f"[More from {p['sponsor']}]({p['url']})", ""]
     return lines
 
 

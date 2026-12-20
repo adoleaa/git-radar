@@ -38,29 +38,6 @@ export function Logo({ className = "h-7 w-auto" }: { className?: string }) {
   );
 }
 
-export function SponsorBar() {
-  const items = site.sponsors?.length ? site.sponsors : [];
-  return (
-    <aside aria-label="Sponsors" className="border-b border-line bg-card/60">
-      <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-6 gap-y-1 px-4 py-2 text-xs text-muted">
-        <span className="font-mono uppercase tracking-wider">Sponsors</span>
-        {items.map((s) => (
-          <a
-            key={s.name}
-            href={s.url}
-            className="hover:text-ink"
-            rel={s.url.startsWith("/") ? undefined : "sponsored noopener"}
-            target={s.url.startsWith("/") ? undefined : "_blank"}
-          >
-            <strong className="font-semibold text-ink">{s.cta ? "+ " : ""}{s.name}</strong>
-            <span className="ml-1.5">{s.blurb}</span>
-          </a>
-        ))}
-      </div>
-    </aside>
-  );
-}
-
 export function Sidebar({ active }: { active?: string }) {
   const all = entries();
   const daily = dailyEntries();

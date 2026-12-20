@@ -44,7 +44,7 @@ export type Category = { slug: string; name: string; blurb: string };
 export type Collection = { slug: string; name: string; match_tags?: string[]; match_languages?: string[]; max_age_days?: number };
 /** cta marks the "your logo here" invitation slot; house marks one of our own, which is still
  *  labelled and rel="sponsored" so a link between sites we own is never taken for a paid link. */
-export type Sponsor = { name: string; blurb: string; url: string; house?: boolean; cta?: boolean };
+export type Sponsor = { name: string; blurb: string; url: string; logo?: string; mark?: string; cta?: boolean };
 export type SiteConfig = {
   name: string;
   tagline: string;
@@ -92,16 +92,53 @@ function readConfig() {
 
 const config = readConfig();
 
-/** Paid placements for a given day. The build date decides, so the site rebuilds at least
- *  every six hours and a campaign ends within that window of its last day. */
-export function promotions(placement: Placement, day?: string): Promo[] {
-  // The build date, not the last publish date: a campaign ends on the calendar day it was
-  // sold until, even if the pipeline has not published anything for a while.
-  return activePromotions(config.promoted || [], day || new Date().toISOString().slice(0, 10), placement);
+/** What the pipeline read from GitHub for a placed repository. */
+export type PromotedRepo = {
+  id: string;
+  url?: string;
+  description?: string;
+  language?: string | null;
+  license?: string | null;
+  stars?: number;
+  owner_avatar?: string;
+  created_at?: string;
+  refreshed?: string;
+  /** Set when the repo may not hold a paid slot, or has gone away. */
+  blocked?: string | null;
+};
+
+export type PlacedRepo = { promo: Promo; repo: PromotedRepo };
+
+function promotedData(): Record<string, PromotedRepo> {
+  return readJson<Record<string, PromotedRepo>>(path.join(DATA, "promoted.json"), {});
 }
 
-export function misconfiguredPromotions(): Promo[] {
-  return brokenPromotions(config.promoted || []);
+/** Paid placements for a given day, joined to live GitHub data.
+ *
+ *  A placement only renders once the pipeline has fetched its repository and cleared it,
+ *  so a slot shows real numbers or nothing at all. The build date decides the window: the
+ *  site rebuilds at least every six hours, so a campaign ends within that of its last day. */
+export function promotions(placement: Placement, day?: string): PlacedRepo[] {
+  const today = day || new Date().toISOString().slice(0, 10);
+  const data = promotedData();
+  return activePromotions(config.promoted || [], today, placement)
+    .map((promo) => ({ promo, repo: data[promo.repo] }))
+    .filter((x): x is PlacedRepo => Boolean(x.repo) && !x.repo.blocked);
+}
+
+/** Everything wrong with the configured placements, in words, for the status page. */
+export function promotionProblems(day?: string): string[] {
+  const today = day || new Date().toISOString().slice(0, 10);
+  const data = promotedData();
+  const out = brokenPromotions(config.promoted || []).map(({ promo, why }) => `${promo?.sponsor || "a placement"}: ${why}`);
+  for (const p of config.promoted || []) {
+    if (brokenPromotions([p]).length) continue;
+    if (p.ends < today || p.starts > today) continue;
+    const repo = data[p.repo];
+    if (!repo) out.push(`${p.sponsor}: ${p.repo} has no GitHub data yet, so the slot is empty until the next data run`);
+    else if (repo.blocked) out.push(`${p.sponsor}: ${p.repo} is not allowed in a paid slot, ${repo.blocked}`);
+  }
+  return out;
 }
 
 export const site = config.site;

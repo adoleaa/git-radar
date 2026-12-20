@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import { Footer, Header, SponsorBar } from "@/components/Chrome";
+import { Footer, Header } from "@/components/Chrome";
+import SponsorTicker from "@/components/SponsorTicker";
 import { themeScript } from "@/components/ThemeToggle";
 import { site } from "@/lib/data";
 
@@ -19,12 +20,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
-      <body className="min-h-screen">
+      <body className="min-h-screen pb-12">
         <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded focus:bg-card focus:px-3 focus:py-2">Skip to content</a>
         <Header />
-        <SponsorBar />
         <main id="main" className="mx-auto max-w-6xl px-4 py-8">{children}</main>
         <Footer />
+        <SponsorTicker sponsors={site.sponsors || []} />
       </body>
     </html>
   );

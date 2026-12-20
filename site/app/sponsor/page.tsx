@@ -5,9 +5,9 @@ export const metadata = { title: "Sponsor", description: "Put your product in fr
 export default function Sponsor() {
   const n = entries().length;
   const placements = [
-    ["Sponsor bar", "Your name, logo text and one line in the bar on every page. Up to three sponsors rotate at a time."],
-    ["Sponsored project of the week", "One clearly labelled card at the top of the feed for the dates you book, with a link to your repo or site."],
-    ["Newsletter slot", "One short sponsored block in The Daily 5 or the Monday top 10."],
+    ["Sponsor strip", "Your name and one line in the strip at the foot of every page, alongside the other sponsors. Readers can hide it, so keep the line short and worth reading."],
+    ["Sponsored project", "Your open-source repository, as a labelled card in the feed for the dates you book. You write one sentence; the stars, language and licence come from the GitHub API, the same as every other card."],
+    ["Newsletter slot", "The same repository as one labelled block in The Daily 5 or the Monday top 10."],
   ];
   return (
     <div className="mx-auto max-w-2xl">
@@ -26,7 +26,9 @@ export default function Sponsor() {
       </ul>
       <h2 className="mt-8 text-lg font-semibold">Rules</h2>
       <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-muted">
-        <li>Sponsored items are always labelled &ldquo;Sponsored&rdquo;.</li>
+        <li>A sponsored slot is for a public GitHub repository. We do not sell a card to anything else.</li>
+        <li>Sponsored items are always labelled &ldquo;Sponsored&rdquo;, and every link carries <code className="font-mono text-xs">rel=&quot;sponsored&quot;</code>.</li>
+        <li>The numbers on a sponsored card are read from GitHub, not supplied by the sponsor.</li>
         <li>Sponsorship never changes rankings, scores or what the editors write.</li>
         <li>No gambling, crypto token sales, or products that collect data without consent.</li>
       </ul>

@@ -38,12 +38,6 @@ export default function Home() {
       <div className="grid gap-10 lg:grid-cols-[220px_minmax(0,1fr)]">
         <div className="hidden lg:block"><div className="sticky top-20"><Sidebar active="all" /></div></div>
         <div className="min-w-0 space-y-12">
-          {promoted.length > 0 && (
-            <section aria-label="Sponsored">
-              <div className="grid gap-3">{promoted.map((p) => <PromotedCard key={p.sponsor + p.title} p={p} />)}</div>
-            </section>
-          )}
-
           {fresh.length > 0 && (
             <section>
               <div className="mb-3 flex items-baseline justify-between">
@@ -51,6 +45,13 @@ export default function Home() {
                 <Link href="/new/" className="text-sm text-accent hover:underline">All by day</Link>
               </div>
               <div className="grid gap-3">{fresh.map((e) => <RepoCard key={e.id} e={cardData(e)} />)}</div>
+            </section>
+          )}
+
+          {promoted.length > 0 && (
+            <section>
+              <h2 className="mb-3 text-lg font-semibold">Sponsored</h2>
+              <div className="grid gap-3">{promoted.map((p) => <PromotedCard key={p.promo.sponsor + p.promo.repo} placed={p} />)}</div>
             </section>
           )}
 

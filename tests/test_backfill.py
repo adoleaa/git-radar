@@ -230,58 +230,91 @@ def test_equal_scores_break_on_stars_so_issues_are_reproducible():
     assert [e["id"] for e in newsletter.pick_daily([b, a], "2026-12-19", [], 2)] == ["b/big", "a/small"]
 
 
-def test_newsletter_sponsored_block(monkeypatch):
-    promo = {"sponsor": "Acme Dev Tools", "title": "Acme", "summary": "Ship faster.",
-             "url": "https://acme.dev", "repo": "acme/devtools",
-             "starts": "2026-12-20", "ends": "2026-12-27"}
+# --- paid placements: repo-only, GitHub-sourced, fail closed ---------------------------
+
+PROMO = {"sponsor": "Acme Inc", "repo": "acme/devtools", "pitch": "A faster way to ship.",
+         "starts": "2026-12-01", "ends": "2027-01-01"}
+REPO_DATA = {"acme/devtools": {"id": "acme/devtools", "stars": 4210, "description": "Build tools.",
+                               "url": "https://github.com/acme/devtools", "blocked": None}}
+
+
+def _promo(monkeypatch, promos, data=REPO_DATA):
     cfg = newsletter.config()
-    monkeypatch.setattr(newsletter, "config", lambda: {**cfg, "promoted": [promo]})
+    monkeypatch.setattr(newsletter, "config", lambda: {**cfg, "promoted": promos})
+    monkeypatch.setattr(newsletter, "read_json", lambda p, d=None: data if "promoted" in str(p) else d)
 
-    assert [p["sponsor"] for p in newsletter.active_promotions("2026-12-20")] == ["Acme Dev Tools"]
-    assert newsletter.active_promotions("2026-12-27")  # the last day still runs
-    assert newsletter.active_promotions("2026-12-28") == []  # and then it stops by itself
-    assert newsletter.active_promotions("2026-12-19") == []
 
+def test_a_sponsored_repo_appears_with_its_real_star_count(monkeypatch):
+    _promo(monkeypatch, [PROMO])
     body = "\n".join(newsletter.promo_lines("2026-12-24"))
-    assert "**SPONSORED**" in body and "Acme Dev Tools" in body
-    assert "https://acme.dev" in body and "github.com/acme/devtools" in body
+    assert "**SPONSORED** · paid placement by Acme Inc" in body
+    assert "github.com/acme/devtools" in body
+    assert "4,210" in body, "the star count comes from GitHub, not from the sponsor"
+    assert "A faster way to ship." in body
 
 
-def test_a_promotion_sold_for_the_site_only_stays_out_of_the_newsletter(monkeypatch):
-    promo = {"sponsor": "S", "title": "T", "summary": "x", "url": "https://x.dev",
-             "starts": "2026-12-20", "ends": "2026-12-27", "placements": ["site"]}
-    cfg = newsletter.config()
-    monkeypatch.setattr(newsletter, "config", lambda: {**cfg, "promoted": [promo]})
-    assert newsletter.active_promotions("2026-12-24") == []
+def test_a_placement_with_no_github_data_yet_shows_nothing(monkeypatch):
+    _promo(monkeypatch, [PROMO], data={})
     assert newsletter.promo_lines("2026-12-24") == []
 
 
-def test_a_malformed_promotion_never_runs(monkeypatch):
-    base = {"sponsor": "S", "title": "T", "summary": "x", "url": "https://x.dev",
-            "starts": "2026-12-20", "ends": "2026-12-27"}
-    cfg = newsletter.config()
-    for bad in ({**base, "ends": ""}, {**base, "ends": "27-12-2026"}, {**base, "starts": ""},
-                {**base, "ends": "2026-12-19"}, {**base, "url": ""}, {**base, "sponsor": ""}):
-        monkeypatch.setattr(newsletter, "config", lambda b=bad: {**cfg, "promoted": [b]})
-        assert newsletter.active_promotions("2026-12-24") == [], bad
+def test_a_blocked_repo_cannot_buy_its_way_in(monkeypatch):
+    _promo(monkeypatch, [PROMO], data={"acme/devtools": {"id": "acme/devtools", "blocked": "spam keywords"}})
+    assert newsletter.promo_lines("2026-12-24") == []
 
 
-def test_issue_carries_the_sponsored_block_after_the_projects(monkeypatch):
-    promo = {"sponsor": "Acme", "title": "Acme", "summary": "Ship faster.",
-             "url": "https://acme.dev", "starts": "2026-12-01", "ends": "2027-01-01"}
-    cfg = newsletter.config()
-    monkeypatch.setattr(newsletter, "config", lambda: {**cfg, "promoted": [promo]})
+def test_free_text_placements_are_no_longer_accepted(monkeypatch):
+    _promo(monkeypatch, [{"sponsor": "Acme", "title": "Acme", "summary": "x", "url": "https://acme.dev",
+                          "starts": "2026-12-01", "ends": "2027-01-01"}])
+    assert newsletter.active_promotions("2026-12-24") == [], "a placement must name a repo"
+
+
+def test_an_over_long_pitch_is_refused(monkeypatch):
+    _promo(monkeypatch, [{**PROMO, "pitch": "x" * 201}])
+    assert newsletter.active_promotions("2026-12-24") == []
+
+
+def test_a_site_only_placement_stays_out_of_the_newsletter(monkeypatch):
+    _promo(monkeypatch, [{**PROMO, "placements": ["site"]}])
+    assert newsletter.promo_lines("2026-12-24") == []
+
+
+def test_a_placement_outside_its_window_does_not_run(monkeypatch):
+    _promo(monkeypatch, [PROMO])
+    assert newsletter.active_promotions("2027-01-02") == []
+    assert newsletter.active_promotions("2026-11-30") == []
+
+
+def test_the_sponsored_block_sits_after_the_projects(monkeypatch):
+    _promo(monkeypatch, [PROMO])
     picks = [{"title": "P", "id": "a/p", "owner": "a", "name": "p", "summary": "s", "stars": 10,
               "stars_7d": 1, "language": "Python", "why_trending": "", "install_command": ""}]
     body = newsletter.render("daily", picks, "2026-12-24")["body"]
-    assert body.index("P") < body.index("**SPONSORED**"), "projects come before the advert"
+    assert body.index("P") < body.index("**SPONSORED**")
     assert body.index("**SPONSORED**") < body.index("Browse everything at")
 
 
-def test_a_house_promotion_is_labelled_promoted_not_sponsored(monkeypatch):
-    cfg = newsletter.config()
-    house = {"sponsor": "Modalcraft", "title": "Modalcraft", "summary": "x", "url": "https://modalcraft.com",
-             "starts": "2026-12-01", "ends": "2027-01-01", "house": True}
-    monkeypatch.setattr(newsletter, "config", lambda: {**cfg, "promoted": [house]})
-    body = "\n".join(newsletter.promo_lines("2026-12-24"))
-    assert "**PROMOTED**" in body and "SPONSORED" not in body
+def test_spam_and_lures_are_blocked_from_a_paid_slot():
+    from radar import promoted as pr
+    assert pr.blocked_reason({"full_name": "x/claimer", "description": "Claim your airdrop", "topics": []})
+    assert pr.blocked_reason({"full_name": "x/keygen", "description": "", "topics": []})
+    assert pr.blocked_reason({"full_name": "x/tool", "description": "d", "topics": [], "archived": True})
+    assert pr.blocked_reason({"full_name": "x/t", "description": "d", "topics": []}) is None
+
+
+def test_a_popular_repo_with_few_forks_is_still_allowed_to_buy_a_slot():
+    from radar import promoted as pr
+    # The fake-star heuristics judge whether something is trending. A paid slot makes no
+    # such claim, so a real company project must not be refused by them.
+    assert pr.blocked_reason({"full_name": "corp/sdk", "description": "Official SDK.", "topics": [],
+                              "stargazers_count": 40000, "forks_count": 3}) is None
+
+
+def test_only_placements_in_or_near_their_window_are_fetched():
+    from radar import promoted as pr
+    ps = [{**PROMO, "starts": "2026-12-01", "ends": "2026-12-31"},
+          {**PROMO, "repo": "b/later", "starts": "2027-06-01", "ends": "2027-06-30"},
+          {**PROMO, "repo": "c/past", "starts": "2026-01-01", "ends": "2026-02-01"},
+          {**PROMO, "repo": "not-a-repo", "starts": "2026-12-01", "ends": "2026-12-31"}]
+    assert pr.due(ps, "2026-12-20") == ["acme/devtools"]
+    assert pr.due(ps, "2027-05-28") == ["b/later"], "a slot is fetched before its first morning"

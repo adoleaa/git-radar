@@ -94,24 +94,34 @@ Actions tab > enable workflows if asked > run **Daily edition** once with "Run w
 Everything is in `config/radar.json`, editable in the browser at
 <https://github.com/adoleaa/git-radar/edit/main/config/radar.json>. Commit and the site rebuilds in about two minutes.
 
-**The bar on every page.** Add an entry to `site.sponsors`:
+### The strip at the foot of every page
+
+Add an entry to `site.sponsors`:
 
 ```json
 { "name": "Acme Dev Tools", "blurb": "Ship faster with automated code review.", "url": "https://acme.dev" }
 ```
 
-Keep the `"house": true` entry at the end; that is your own "Your logo here" filler. Real sponsors must not have it, because the flag is what decides whether the link carries `rel="sponsored"`.
+Optional: `"logo"` (a square image URL) or `"mark"` (one or two letters). Without either, the
+initials of the name are used, ignoring Inc, Ltd, GmbH and the like.
 
-**The card at the top of the feed, and the block in the newsletter.** Add an entry to `promoted`:
+Keep the `"cta": true` entry at the end; that is your own "Your logo here" filler. Real sponsors
+must not have it: `cta` is only the invitation slot, and any entry with an external URL gets
+`rel="sponsored"` automatically. The strip scrolls once there are three or more entries, pauses
+when the reader hovers it, and can be dismissed, which is remembered in that browser.
+
+### The sponsored card, and the block in the newsletter
+
+**A paid slot is a GitHub repository.** You cannot sell a card to a company, a product page or a
+newsletter; those belong in the strip above. Add an entry to `promoted`:
 
 ```json
 "promoted": [
   {
     "sponsor": "Acme Dev Tools",
-    "title": "Acme Dev Tools",
-    "summary": "One or two sentences, supplied by the sponsor.",
-    "url": "https://acme.dev",
     "repo": "acme/devtools",
+    "pitch": "The code review bot that reads your style guide.",
+    "url": "https://acme.dev",
     "starts": "2026-12-20",
     "ends": "2026-12-27",
     "placements": ["site", "newsletter"]
@@ -121,13 +131,29 @@ Keep the `"house": true` entry at the end; that is your own "Your logo here" fil
 
 | Field | Notes |
 |---|---|
+| `repo` | Required, as `owner/name`. Everything factual on the card (stars, language, licence, description) is read from the GitHub API, so a sponsor cannot supply a number. |
+| `pitch` | Required. One sentence in the sponsor's words, up to 200 characters. It is not fact-checked, which is why it is labelled. |
 | `starts`, `ends` | `YYYY-MM-DD`, both days included. Required. The placement disappears by itself the day after `ends`. |
+| `url` | Optional landing page, added as an extra button. Without it the card points at the repository. |
 | `placements` | Leave it out to sell both. Use `["site"]` or `["newsletter"]` to sell one. |
-| `repo` | Optional. Adds the repo name and a View repo button. |
-| `summary` | The sponsor's own words. It is not fact-checked, which is why it is labelled. |
 
-Both placements say **Sponsored** in plain words and link out with `rel="sponsored"`. Leave that alone: undisclosed paid links are what search engines penalise, and the labelling is what keeps an automated directory worth advertising on.
+The card renders only after the pipeline has fetched the repository, which happens every six hours
+and immediately after a daily run. Sell a slot a day or two ahead and it will be ready; `/status/`
+tells you when a placement is configured but still has no data.
 
-A placement with a missing or malformed date never runs, rather than running forever. `/status/` lists how many are live and warns about any that will never show, so check there after you edit.
+**Money does not buy past the filters.** A repository that trips the spam or download-lure patterns,
+or that is archived, deleted or made private, is refused the slot and the reason is printed on
+`/status/`. The fake-star heuristics used for editorial entries are deliberately not applied, because
+those judge whether something is genuinely trending and a paid slot makes no such claim.
 
-Expiry happens at build time and the site rebuilds every few hours, so a campaign ends within a few hours of midnight UTC on its last day.
+The AI editor never writes a word of a sponsored card. Putting machine-written praise, checked by
+your own fact-checker, on a paid slot would launder an advert through the part of the site readers
+are meant to trust.
+
+Both placements say **Sponsored** in plain words and link out with `rel="sponsored"`. Leave that
+alone: undisclosed paid links are what search engines penalise, and the labelling is what keeps an
+automated directory worth advertising on.
+
+A placement with a missing or malformed date, a bad repository name or an over-long pitch never
+runs, rather than running forever. `/status/` lists how many are live and spells out what is wrong
+with any that will never show, so check there after you edit.

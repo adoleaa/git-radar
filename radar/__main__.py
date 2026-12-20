@@ -1,8 +1,8 @@
-"""Command line: python -m radar <collect|score|publish|newsletter [daily|weekly]|health|providers [--ping]|backfill [--rebuild]|all>."""
+"""Command line: python -m radar <collect|score|publish|newsletter [daily|weekly]|health|providers [--ping]|backfill [--rebuild]|promoted|all>."""
 
 import sys
 
-from radar import backfill, collect, newsletter, publish, score
+from radar import backfill, collect, newsletter, promoted, publish, score
 from radar.agents import llm
 from radar.common import DATA, config, log, read_json, today, write_json
 
@@ -79,6 +79,8 @@ def main(argv):
         return providers("--ping" in argv)
     elif cmd == "backfill":
         backfill.run("--rebuild" in argv)
+    elif cmd == "promoted":
+        promoted.run()
         health()
     elif cmd == "all":
         collect.run()

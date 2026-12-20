@@ -30,6 +30,7 @@ jobs:
         run: |
           python -m radar collect
           python -m radar score
+          python -m radar promoted
       - name: Save data
         run: |
           git config user.name "git-radar-bot"

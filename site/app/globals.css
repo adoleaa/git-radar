@@ -38,3 +38,13 @@ a { text-underline-offset: 3px; }
 .prose-issue a { color: var(--color-accent); text-decoration: underline; }
 .prose-issue em { color: var(--color-muted); font-style: normal; font-size: 0.85rem; font-family: var(--font-mono); }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+/* The sponsor strip scrolls one list length, with a second copy behind it so the loop has no seam.
+   The duration is set inline from the number of sponsors; it is written as its own rule because
+   Tailwind's arbitrary animation value drops the space around a var() and breaks the shorthand. */
+@keyframes ticker {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.ticker-track { animation-name: ticker; animation-timing-function: linear; animation-iteration-count: infinite; }
+.ticker-strip:hover .ticker-track { animation-play-state: paused; }

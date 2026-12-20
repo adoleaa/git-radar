@@ -30,6 +30,7 @@ jobs:
         run: |
           python -m radar collect
           python -m radar score
+          python -m radar promoted
       - name: AI editor and fact-checker
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
