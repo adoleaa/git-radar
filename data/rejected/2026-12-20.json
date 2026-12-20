@@ -208,5 +208,40 @@
     "id": "Aegi31/aml-name-screening-python",
     "by": "fact-checker",
     "reason": "The entry claims the repository includes FaceOnLive face recognition and liveness features, which is not supported by the README, metadata, or SIGNALS; The 'why_trending' statement about developers looking at it as a lightweight reference implementation is not substantiated by any provided data; The entry adds context (e.g., category 'security') not verified by the source material"
+  },
+  {
+    "id": "BitterSecurity/Decepticon",
+    "by": "fact-checker",
+    "reason": "The highlight 'LangGraph-powered agent runtime' is not supported by the provided README content, which explicitly states the current runtime is Python-based and mentions a future migration to 'Quantum Agent' and a Rust port, but does not confirm the current runtime is LangGraph-powered."
+  },
+  {
+    "id": "yetone/magpie",
+    "by": "fact-checker",
+    "reason": "The claim in why_trending that developers are adopting it for seamless sharing is not supported by the README, metadata, or SIGNALS data."
+  },
+  {
+    "id": "RitOnchain/awesome-free-private-ai",
+    "by": "fact-checker",
+    "reason": "The claim in \"why_trending\" that developers are sharing this newly released guide and script is not supported by the README, metadata, or SIGNALS data."
+  },
+  {
+    "id": "mattpocock/skills",
+    "by": "fact-checker",
+    "reason": "The entry's why_trending claim about developers turning to these custom skills for better communication workflows and shared domain language is not supported by the README, metadata, or SIGNALS data."
+  },
+  {
+    "id": "degenview/degenview",
+    "by": "fact-checker",
+    "reason": "The claim that the project gained attention on Hacker News is not supported by the README, metadata, or SIGNALS data."
+  },
+  {
+    "id": "AienTech/dossier",
+    "by": "fact-checker",
+    "reason": "The 'why_trending' claim regarding Hacker News is not supported by the provided SIGNALS block, which only lists GitHub trending data."
+  },
+  {
+    "id": "QuincyColin9394/coregold-usdt-vcc-deep-sea-general-purpose-robotics-telemetry-procurement-guide",
+    "by": "fact-checker",
+    "reason": "The project is a crypto virtual credit card (VCC) spam repository promoting a referral link under the guise of a robotics telemetry procurement guide."
   }
 ]

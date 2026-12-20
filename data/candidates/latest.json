@@ -232,7 +232,7 @@
     {
       "id": "BitterSecurity/Decepticon",
       "score": 65.8,
-      "stars": 20803,
+      "stars": 20806,
       "stars_7d": 9188,
       "age_days": 562,
       "sources": [
@@ -261,8 +261,8 @@
         "html_url": "https://github.com/BitterSecurity/Decepticon",
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
-        "stargazers_count": 20803,
-        "forks_count": 3486,
+        "stargazers_count": 20806,
+        "forks_count": 3487,
         "open_issues_count": 86,
         "subscribers_count": 105,
         "created_at": "2025-06-06T12:55:02Z",
@@ -349,7 +349,7 @@
     {
       "id": "magnitudedev/magnitude",
       "score": 64.9,
-      "stars": 23140,
+      "stars": 23141,
       "stars_7d": 4755,
       "age_days": 191,
       "sources": [
@@ -378,8 +378,8 @@
         "html_url": "https://github.com/magnitudedev/magnitude",
         "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
         "language": "Rust",
-        "stargazers_count": 23140,
-        "forks_count": 1935,
+        "stargazers_count": 23141,
+        "forks_count": 1937,
         "open_issues_count": 139,
         "subscribers_count": 100,
         "created_at": "2026-06-12T09:06:26Z",
@@ -472,10 +472,10 @@
         "language": "Rust",
         "stargazers_count": 15400,
         "forks_count": 2592,
-        "open_issues_count": 820,
+        "open_issues_count": 822,
         "subscribers_count": 68,
         "created_at": "2026-10-03T17:08:48Z",
-        "pushed_at": "2026-12-20T08:40:30Z",
+        "pushed_at": "2026-12-20T12:23:16Z",
         "homepage": "https://playhorizon.dev",
         "topics": [
           "game-engine",
@@ -502,7 +502,7 @@
     {
       "id": "heygen-com/hyperframes",
       "score": 63.1,
-      "stars": 110792,
+      "stars": 110793,
       "stars_7d": 11687,
       "age_days": 285,
       "sources": [
@@ -523,7 +523,7 @@
         "html_url": "https://github.com/heygen-com/hyperframes",
         "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
         "language": "TypeScript",
-        "stargazers_count": 110792,
+        "stargazers_count": 110793,
         "forks_count": 10354,
         "open_issues_count": 290,
         "subscribers_count": 248,
@@ -625,7 +625,7 @@
     {
       "id": "stablyai/orca",
       "score": 62.9,
-      "stars": 197895,
+      "stars": 197904,
       "stars_7d": 19157,
       "age_days": 278,
       "sources": [
@@ -654,12 +654,12 @@
         "html_url": "https://github.com/stablyai/orca",
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
-        "stargazers_count": 197895,
+        "stargazers_count": 197904,
         "forks_count": 12812,
-        "open_issues_count": 14952,
+        "open_issues_count": 14953,
         "subscribers_count": 222,
         "created_at": "2026-03-17T03:28:57Z",
-        "pushed_at": "2026-12-20T12:20:30Z",
+        "pushed_at": "2026-12-20T12:23:21Z",
         "homepage": "https://orca.dev",
         "topics": [
           "ade",
@@ -722,7 +722,7 @@
         "open_issues_count": 7338,
         "subscribers_count": 63,
         "created_at": "2026-09-23T16:22:35Z",
-        "pushed_at": "2026-12-20T12:19:14Z",
+        "pushed_at": "2026-12-20T12:21:43Z",
         "homepage": "https://usemagpie.ai",
         "topics": [
           "ai-agents",
@@ -800,7 +800,7 @@
     {
       "id": "DietrichGebert/ponytail",
       "score": 61.6,
-      "stars": 216931,
+      "stars": 216934,
       "stars_7d": 6668,
       "age_days": 191,
       "sources": [
@@ -829,7 +829,7 @@
         "html_url": "https://github.com/DietrichGebert/ponytail",
         "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
         "language": "JavaScript",
-        "stargazers_count": 216931,
+        "stargazers_count": 216934,
         "forks_count": 12777,
         "open_issues_count": 445,
         "subscribers_count": 493,
@@ -924,7 +924,7 @@
     {
       "id": "HKUDS/Vibe-Trading",
       "score": 61.1,
-      "stars": 40968,
+      "stars": 40969,
       "stars_7d": 3300,
       "age_days": 263,
       "sources": [
@@ -953,8 +953,8 @@
         "html_url": "https://github.com/HKUDS/Vibe-Trading",
         "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
         "language": "Python",
-        "stargazers_count": 40968,
-        "forks_count": 6600,
+        "stargazers_count": 40969,
+        "forks_count": 6601,
         "open_issues_count": 30,
         "subscribers_count": 176,
         "created_at": "2026-04-01T09:52:20Z",
@@ -985,7 +985,7 @@
     {
       "id": "mattpocock/skills",
       "score": 61.0,
-      "stars": 353466,
+      "stars": 353467,
       "stars_7d": 4685,
       "age_days": 320,
       "sources": [
@@ -1006,7 +1006,7 @@
         "html_url": "https://github.com/mattpocock/skills",
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
-        "stargazers_count": 353466,
+        "stargazers_count": 353467,
         "forks_count": 29955,
         "open_issues_count": 230,
         "subscribers_count": 1762,
@@ -1050,10 +1050,10 @@
         "language": "Rust",
         "stargazers_count": 578,
         "forks_count": 145,
-        "open_issues_count": 231,
+        "open_issues_count": 230,
         "subscribers_count": 11,
         "created_at": "2026-10-10T06:52:49Z",
-        "pushed_at": "2026-12-20T12:20:09Z",
+        "pushed_at": "2026-12-20T12:23:32Z",
         "homepage": "https://degenview.app",
         "topics": [
           "charts",
@@ -1078,7 +1078,7 @@
     {
       "id": "tt-a1i/archify",
       "score": 60.8,
-      "stars": 112566,
+      "stars": 112567,
       "stars_7d": 3866,
       "age_days": 249,
       "sources": [
@@ -1099,7 +1099,7 @@
         "html_url": "https://github.com/tt-a1i/archify",
         "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
         "language": "JavaScript",
-        "stargazers_count": 112566,
+        "stargazers_count": 112567,
         "forks_count": 7738,
         "open_issues_count": 402,
         "subscribers_count": 249,
@@ -1141,7 +1141,7 @@
     {
       "id": "AienTech/dossier",
       "score": 60.7,
-      "stars": 6190,
+      "stars": 6191,
       "stars_7d": 570,
       "age_days": 78,
       "sources": [
@@ -1162,7 +1162,7 @@
         "html_url": "https://github.com/AienTech/dossier",
         "description": "A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.",
         "language": "TypeScript",
-        "stargazers_count": 6190,
+        "stargazers_count": 6191,
         "forks_count": 1227,
         "open_issues_count": 24,
         "subscribers_count": 29,
@@ -1255,7 +1255,7 @@
     {
       "id": "sickn33/agentic-awesome-skills",
       "score": 60.4,
-      "stars": 52431,
+      "stars": 52432,
       "stars_7d": 3065,
       "age_days": 340,
       "sources": [
@@ -1284,7 +1284,7 @@
         "html_url": "https://github.com/sickn33/agentic-awesome-skills",
         "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
         "language": "Python",
-        "stargazers_count": 52431,
+        "stargazers_count": 52432,
         "forks_count": 7619,
         "open_issues_count": 17,
         "subscribers_count": 304,
@@ -1542,7 +1542,7 @@
     {
       "id": "NVIDIA/physicsnemo",
       "score": 59.7,
-      "stars": 4268,
+      "stars": 4269,
       "stars_7d": 1630,
       "age_days": 1424,
       "sources": [
@@ -1571,7 +1571,7 @@
         "html_url": "https://github.com/NVIDIA/physicsnemo",
         "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
         "language": "Python",
-        "stargazers_count": 4268,
+        "stargazers_count": 4269,
         "forks_count": 915,
         "open_issues_count": 160,
         "subscribers_count": 66,
@@ -1861,7 +1861,7 @@
     {
       "id": "flectar/mail",
       "score": 59.0,
-      "stars": 5143,
+      "stars": 5145,
       "stars_7d": 1072,
       "age_days": 108,
       "sources": [
@@ -1882,8 +1882,8 @@
         "html_url": "https://github.com/flectar/mail",
         "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
         "language": "Rust",
-        "stargazers_count": 5143,
-        "forks_count": 325,
+        "stargazers_count": 5145,
+        "forks_count": 326,
         "open_issues_count": 187,
         "subscribers_count": 16,
         "created_at": "2026-09-03T00:12:32Z",
@@ -1924,7 +1924,7 @@
     {
       "id": "mksglu/context-mode",
       "score": 58.6,
-      "stars": 43040,
+      "stars": 43041,
       "stars_7d": 5515,
       "age_days": 300,
       "sources": [
@@ -1953,7 +1953,7 @@
         "html_url": "https://github.com/mksglu/context-mode",
         "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "language": "JavaScript",
-        "stargazers_count": 43040,
+        "stargazers_count": 43041,
         "forks_count": 2836,
         "open_issues_count": 34,
         "subscribers_count": 134,
@@ -1995,7 +1995,7 @@
     {
       "id": "AlexsJones/llmfit",
       "score": 58.4,
-      "stars": 41694,
+      "stars": 41695,
       "stars_7d": 1896,
       "age_days": 308,
       "sources": [
@@ -2016,7 +2016,7 @@
         "html_url": "https://github.com/AlexsJones/llmfit",
         "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
         "language": "Rust",
-        "stargazers_count": 41694,
+        "stargazers_count": 41695,
         "forks_count": 2743,
         "open_issues_count": 67,
         "subscribers_count": 115,
@@ -2044,7 +2044,7 @@
     {
       "id": "Leonxlnx/taste-skill",
       "score": 57.9,
-      "stars": 131502,
+      "stars": 131504,
       "stars_7d": 1930,
       "age_days": 304,
       "sources": [
@@ -2065,7 +2065,7 @@
         "html_url": "https://github.com/Leonxlnx/taste-skill",
         "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
         "language": "JavaScript",
-        "stargazers_count": 131502,
+        "stargazers_count": 131504,
         "forks_count": 8938,
         "open_issues_count": 48,
         "subscribers_count": 293,
@@ -2121,10 +2121,10 @@
         "language": "TypeScript",
         "stargazers_count": 123205,
         "forks_count": 20580,
-        "open_issues_count": 6948,
+        "open_issues_count": 6949,
         "subscribers_count": 544,
         "created_at": "2026-03-02T15:01:51Z",
-        "pushed_at": "2026-12-20T12:20:01Z",
+        "pushed_at": "2026-12-20T12:23:45Z",
         "homepage": "https://paperclip.ing",
         "topics": [
           "acpx",
@@ -2161,7 +2161,7 @@
     {
       "id": "future-agi/future-agi",
       "score": 57.8,
-      "stars": 3599,
+      "stars": 3600,
       "stars_7d": 777,
       "age_days": 241,
       "sources": [
@@ -2182,12 +2182,12 @@
         "html_url": "https://github.com/future-agi/future-agi",
         "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
         "language": "Python",
-        "stargazers_count": 3599,
+        "stargazers_count": 3600,
         "forks_count": 766,
         "open_issues_count": 1859,
         "subscribers_count": 14,
         "created_at": "2026-04-23T14:11:31Z",
-        "pushed_at": "2026-12-20T12:17:19Z",
+        "pushed_at": "2026-12-20T12:21:06Z",
         "homepage": "https://futureagi.com",
         "topics": [
           "agent-evaluation",
@@ -2224,7 +2224,7 @@
     {
       "id": "hindsightai/hindsight",
       "score": 57.8,
-      "stars": 75240,
+      "stars": 75239,
       "stars_7d": 4527,
       "age_days": 416,
       "sources": [
@@ -2245,8 +2245,8 @@
         "html_url": "https://github.com/hindsightai/hindsight",
         "description": "Hindsight: Agent Memory That Learns",
         "language": "Python",
-        "stargazers_count": 75240,
-        "forks_count": 9278,
+        "stargazers_count": 75239,
+        "forks_count": 9277,
         "open_issues_count": 185,
         "subscribers_count": 137,
         "created_at": "2025-10-30T11:49:48Z",
@@ -2271,7 +2271,7 @@
     {
       "id": "longbridge/nsh",
       "score": 57.6,
-      "stars": 5255,
+      "stars": 5256,
       "stars_7d": 752,
       "age_days": 67,
       "sources": [
@@ -2300,7 +2300,7 @@
         "html_url": "https://github.com/longbridge/nsh",
         "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
         "language": "Rust",
-        "stargazers_count": 5255,
+        "stargazers_count": 5256,
         "forks_count": 449,
         "open_issues_count": 83,
         "subscribers_count": 12,
@@ -2351,10 +2351,6 @@
     },
     {
       "id": "meka-im/google-trends-for-agent",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "bubugx/lumo",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {

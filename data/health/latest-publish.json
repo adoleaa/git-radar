@@ -2,46 +2,134 @@
   "date": "2026-12-20",
   "published": [
     {
-      "id": "V3sr/chonk.cpp"
+      "id": "UllrAI/OpenSkydive",
+      "score": 66.5
     },
     {
-      "id": "rustyardorg/rustyard"
+      "id": "chang416/Qwen4-Max-Astra",
+      "score": 66.4
     },
     {
-      "id": "zaserbinomk/fundamental-analysis"
+      "id": "yigitkucuk/zerogrep",
+      "score": 66.3
+    },
+    {
+      "id": "Sudhendra/pretrain-index",
+      "score": 66.0
+    },
+    {
+      "id": "yazinsai/localgpt",
+      "score": 65.6
+    },
+    {
+      "id": "magnitudedev/magnitude",
+      "score": 64.9
+    },
+    {
+      "id": "ESP-DECT/esp-dect",
+      "score": 64.8
+    },
+    {
+      "id": "horizon-rust/horizon",
+      "score": 64.7
+    },
+    {
+      "id": "heygen-com/hyperframes",
+      "score": 63.1
+    },
+    {
+      "id": "AutonomOps/OpenDevv",
+      "score": 63.0
+    },
+    {
+      "id": "stablyai/orca",
+      "score": 62.9
+    },
+    {
+      "id": "DietrichGebert/ponytail",
+      "score": 61.6
+    },
+    {
+      "id": "GeorgeXie2333/usque-app",
+      "score": 61.3
+    },
+    {
+      "id": "HKUDS/Vibe-Trading",
+      "score": 61.1
+    },
+    {
+      "id": "tt-a1i/archify",
+      "score": 60.8
+    },
+    {
+      "id": "openai/plugins",
+      "score": 60.5
+    },
+    {
+      "id": "sickn33/agentic-awesome-skills",
+      "score": 60.4
+    },
+    {
+      "id": "google-gemini/gemini-skills",
+      "score": 60.3
+    },
+    {
+      "id": "westpoint-io/mimik",
+      "score": 60.0
+    },
+    {
+      "id": "cloudflare/security-audit-skill",
+      "score": 59.9
+    },
+    {
+      "id": "NVIDIA/physicsnemo",
+      "score": 59.7
+    },
+    {
+      "id": "spin311/epic-free-games-claim",
+      "score": 59.4
     }
   ],
   "rejected": [
     {
-      "id": "google/GNM",
+      "id": "BitterSecurity/Decepticon",
       "by": "fact-checker",
-      "reason": "The entry's claim about why the project is trending (developers exploring following the release of GNM Head) is not supported by the README, metadata, or SIGNALS data."
+      "reason": "The highlight 'LangGraph-powered agent runtime' is not supported by the provided README content, which explicitly states the current runtime is Python-based and mentions a future migration to 'Quantum Agent' and a Rust port, but does not confirm the current runtime is LangGraph-powered."
     },
     {
-      "id": "erenmikasa015-collab/nextjs-secnews",
-      "by": "editor",
-      "reason": "The repository is primarily a wrapper/frontend widget for a third-party paid or hosted search service (faceseek.online) rather than a standalone open-source developer tool."
+      "id": "yetone/magpie",
+      "by": "fact-checker",
+      "reason": "The claim in why_trending that developers are adopting it for seamless sharing is not supported by the README, metadata, or SIGNALS data."
     },
     {
-      "id": "38Muhammed/iban-validator-python",
+      "id": "RitOnchain/awesome-free-private-ai",
       "by": "fact-checker",
-      "reason": "The entry claims the repository is gaining traction as a new project focusing on computer-vision and verification workflows, which is not supported by the README or repository purpose (IBAN validation); The why_trending statement is inaccurate and not backed by the provided signals or metadata"
+      "reason": "The claim in \"why_trending\" that developers are sharing this newly released guide and script is not supported by the README, metadata, or SIGNALS data."
     },
     {
-      "id": "12shoaibraza/codice-fiscale-validator-python",
+      "id": "mattpocock/skills",
       "by": "fact-checker",
-      "reason": "The entry claims the repository is a computer\u2011vision and identity\u2011verification utility, but the README and repository content describe only a Python library for validating Italian tax codes; the computer\u2011vision claim is unsupported; The why_trending statement links the project to computer\u2011vision and identity verification, which is not reflected in the README or metadata and appears exaggerated; Th"
+      "reason": "The entry's why_trending claim about developers turning to these custom skills for better communication workflows and shared domain language is not supported by the README, metadata, or SIGNALS data."
     },
     {
-      "id": "Aegi31/aml-name-screening-python",
+      "id": "degenview/degenview",
       "by": "fact-checker",
-      "reason": "The entry claims the repository includes FaceOnLive face recognition and liveness features, which is not supported by the README, metadata, or SIGNALS; The 'why_trending' statement about developers looking at it as a lightweight reference implementation is not substantiated by any provided data; The entry adds context (e.g., category 'security') not verified by the source material"
+      "reason": "The claim that the project gained attention on Hacker News is not supported by the README, metadata, or SIGNALS data."
+    },
+    {
+      "id": "AienTech/dossier",
+      "by": "fact-checker",
+      "reason": "The 'why_trending' claim regarding Hacker News is not supported by the provided SIGNALS block, which only lists GitHub trending data."
+    },
+    {
+      "id": "QuincyColin9394/coregold-usdt-vcc-deep-sea-general-purpose-robotics-telemetry-procurement-guide",
+      "by": "fact-checker",
+      "reason": "The project is a crypto virtual credit card (VCC) spam repository promoting a referral link under the guise of a robotics telemetry procurement guide."
     }
   ],
   "errors": [],
   "stopped": null,
   "spend_usd": 0.0,
-  "published_total": 3,
-  "runs_today": 2,
-  "note": "22 entries from a star-buying cluster were removed; the count reflects what is published"
+  "published_total": 25,
+  "runs_today": 3
 }

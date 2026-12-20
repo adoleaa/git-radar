@@ -1,0 +1,77 @@
+{
+  "id": "sickn33/agentic-awesome-skills",
+  "url": "https://github.com/sickn33/agentic-awesome-skills",
+  "owner": "sickn33",
+  "name": "agentic-awesome-skills",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/184072420?v=4",
+  "title": "Agentic Awesome Skills",
+  "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+  "summary": "A large library of installable skills for AI coding agents to handle tasks like pull request reviews and database migrations.",
+  "why_trending": "Featured on GitHub Trending as developers seek structured, reusable instruction sets for AI coding assistants.",
+  "highlights": [
+    "Provides thousands of repeatable skill files for AI coding agents",
+    "Compatible with Claude Code, Codex, Cursor, and Gemini CLI",
+    "Includes local catalog discovery and agent-owned selection"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "ai-coding",
+    "claude-code",
+    "cursor",
+    "developer-tools"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "agent-skills",
+    "agentic-skills",
+    "ai-agent-skills",
+    "ai-agents",
+    "ai-coding",
+    "ai-workflows",
+    "antigravity",
+    "antigravity-skills",
+    "claude-code",
+    "claude-code-skills",
+    "codex-cli",
+    "codex-skills",
+    "cursor",
+    "cursor-skills",
+    "developer-tools",
+    "gemini-cli",
+    "gemini-skills",
+    "kiro",
+    "mcp",
+    "skill-library"
+  ],
+  "homepage": "https://aaskills.tech/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 52432,
+  "stars_7d": 3065,
+  "forks": 7619,
+  "created_at": "2026-01-14T17:48:09Z",
+  "pushed_at": "2026-12-20T09:56:16Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 60.4,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 52088
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 52432
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

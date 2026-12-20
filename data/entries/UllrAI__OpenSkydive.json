@@ -1,0 +1,75 @@
+{
+  "id": "UllrAI/OpenSkydive",
+  "url": "https://github.com/UllrAI/OpenSkydive",
+  "owner": "UllrAI",
+  "name": "OpenSkydive",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/135237937?v=4",
+  "title": "OpenSkydive",
+  "description": "🔥 An open-source alternative to OpenAI Skydive for macOS, built with SwiftUI and AppKit. Use on-device speech or text for screen guidance and interruptible actions with OpenRouter.",
+  "summary": "An open-source alternative to OpenAI Skydive for macOS, offering on-device speech and screen guidance.",
+  "why_trending": "Drawing attention as a new open-source desktop automation tool for macOS with local speech transcription and OpenRouter integration.",
+  "highlights": [
+    "Native SwiftUI and AppKit interface for macOS 14+",
+    "On-device speech transcription and screen guidance",
+    "Interruptible actions and real-time corrections"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "macos",
+    "swiftui",
+    "ai-agent",
+    "voice-assistant",
+    "desktop-automation"
+  ],
+  "language": "Swift",
+  "license": "Apache-2.0",
+  "topics": [
+    "accessibility",
+    "ai-agent",
+    "computer-use",
+    "computer-use-agent",
+    "desktop-agent",
+    "desktop-automation",
+    "local-llm",
+    "macos",
+    "macos-automation",
+    "open-source",
+    "openai-skydive",
+    "openskydive",
+    "saykuku",
+    "skydive",
+    "skydive-alternative",
+    "swiftui",
+    "voice-assistant",
+    "voice-control"
+  ],
+  "homepage": "https://openskydive.run/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 64,
+  "stars_7d": 64,
+  "forks": 10,
+  "created_at": "2026-12-15T07:05:11Z",
+  "pushed_at": "2026-12-20T01:42:05Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 66.5,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 63
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 64
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

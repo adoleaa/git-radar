@@ -1,0 +1,55 @@
+{
+  "id": "openai/plugins",
+  "url": "https://github.com/openai/plugins",
+  "owner": "openai",
+  "name": "plugins",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
+  "title": "OpenAI Plugins",
+  "description": "OpenAI Plugins",
+  "summary": "A collection of plugin examples and manifests for extending Codex with integrations for tools like Figma, Notion, and Expo.",
+  "why_trending": "Developers are exploring the newly highlighted plugin examples and marketplace configurations following recent trending activity.",
+  "highlights": [
+    "Includes plugin examples for Figma, Notion, and iOS development",
+    "Provides marketplace configuration files and manifests",
+    "Supports skill and MCP-backed plugin bundles"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "plugins",
+    "codex",
+    "integration",
+    "ai"
+  ],
+  "language": "JavaScript",
+  "license": null,
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 12355,
+  "stars_7d": 3634,
+  "forks": 1452,
+  "created_at": "2026-03-04T21:52:32Z",
+  "pushed_at": "2026-12-18T00:03:26Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 60.5,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 12256
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 12355
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

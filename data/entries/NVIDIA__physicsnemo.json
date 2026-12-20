@@ -1,0 +1,71 @@
+{
+  "id": "NVIDIA/physicsnemo",
+  "url": "https://github.com/NVIDIA/physicsnemo",
+  "owner": "NVIDIA",
+  "name": "physicsnemo",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/1728152?v=4",
+  "title": "NVIDIA PhysicsNeMo",
+  "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+  "summary": "An open-source PyTorch framework by NVIDIA for building, training, and scaling physics-based machine learning and scientific AI models.",
+  "why_trending": "Developers are exploring PhysicsNeMo for its comprehensive end-to-end training recipes and reusable library components across diverse scientific domains.",
+  "highlights": [
+    "Supports aerodynamic, weather forecasting, and structural mechanics models",
+    "Provides end-to-end training recipes for scientific machine learning",
+    "Built natively on PyTorch for scalable physics AI applications"
+  ],
+  "category": "science-robotics",
+  "tags": [
+    "pytorch",
+    "scientific-machine-learning",
+    "physics-ai",
+    "deep-learning",
+    "cfd",
+    "pde"
+  ],
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "cfd",
+    "deep-learning",
+    "machine-learning",
+    "nvidia-gpu",
+    "nvidia-warp",
+    "pde",
+    "physics",
+    "physics-ai",
+    "pytorch",
+    "scientific-machine-learning",
+    "sciml",
+    "structural-engineering",
+    "weather"
+  ],
+  "homepage": "https://developer.nvidia.com/physicsnemo",
+  "install_command": "pip install \"nvidia-physicsnemo[cu13]\"",
+  "alternatives": [],
+  "stars": 4269,
+  "stars_7d": 1630,
+  "forks": 915,
+  "created_at": "2023-01-26T20:34:45Z",
+  "pushed_at": "2026-12-19T18:06:23Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 59.7,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 4092
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 4269
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

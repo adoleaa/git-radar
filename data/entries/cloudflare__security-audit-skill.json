@@ -1,0 +1,56 @@
+{
+  "id": "cloudflare/security-audit-skill",
+  "url": "https://github.com/cloudflare/security-audit-skill",
+  "owner": "cloudflare",
+  "name": "security-audit-skill",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/314135?v=4",
+  "title": "Security Audit Skill",
+  "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+  "summary": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings.",
+  "why_trending": "Trending on GitHub as developers explore its multi-phase vulnerability discovery workflow for coding agents.",
+  "highlights": [
+    "Performs multi-phase code security audits using sub-agents",
+    "Generates threat model files and attack paths for codebases",
+    "Supports multiple coding agent harnesses like OpenCode and Claude Code"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "security",
+    "audit",
+    "coding-agent",
+    "ai",
+    "vulnerability-scanner"
+  ],
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 89110,
+  "stars_7d": 3042,
+  "forks": 6141,
+  "created_at": "2026-06-18T14:08:44Z",
+  "pushed_at": "2026-12-17T12:50:39Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 59.9,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 88987
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 89110
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "yazinsai/localgpt",
+  "url": "https://github.com/yazinsai/localgpt",
+  "owner": "yazinsai",
+  "name": "localgpt",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/1846034?v=4",
+  "title": "LocalGPT",
+  "description": "Chat with your own LLM on iOS and Android. Run Ollama, llama.cpp, LM Studio or vLLM on your computer and connect by QR code or server URL.",
+  "summary": "Chat with local large language models on iOS and Android by connecting to your own computer running Ollama, llama.cpp, LM Studio, or vLLM.",
+  "why_trending": "Developers are exploring it as a new open source mobile client for interacting with self-hosted language models.",
+  "highlights": [
+    "Connects mobile devices via QR code or server URL pairing",
+    "Supports voice dictation, audio playback, and file processing",
+    "Maintains local search and organized chat folders"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "ios",
+    "android",
+    "ollama",
+    "react-native",
+    "self-hosted"
+  ],
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "android",
+    "chatgpt",
+    "expo",
+    "ios",
+    "llama-cpp",
+    "lm-studio",
+    "local-llm",
+    "ollama",
+    "openai-compatible",
+    "privacy",
+    "react-native",
+    "self-hosted",
+    "tailscale",
+    "vllm"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [
+    "ggml-org/llama.cpp",
+    "ollama/ollama"
+  ],
+  "stars": 55,
+  "stars_7d": 55,
+  "forks": 2,
+  "created_at": "2026-12-15T05:25:36Z",
+  "pushed_at": "2026-12-19T04:43:25Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 65.6,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 54
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 55
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

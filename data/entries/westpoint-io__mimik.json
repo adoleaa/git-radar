@@ -1,0 +1,74 @@
+{
+  "id": "westpoint-io/mimik",
+  "url": "https://github.com/westpoint-io/mimik",
+  "owner": "westpoint-io",
+  "name": "mimik",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/48803318?v=4",
+  "title": "Mimik",
+  "description": "🎬 A browser extension and desktop app that turns your clicks into step-by-step guides with annotated screenshots 📖",
+  "summary": "A browser extension and desktop app that captures workflows into step-by-step guides with annotated screenshots.",
+  "why_trending": "Developers are exploring it for its local-first approach to documentation that runs entirely without cloud accounts or telemetry.",
+  "highlights": [
+    "Auto-captures clicks, keystrokes, and navigation into distinct steps",
+    "Includes smart privacy blur for sensitive data like emails and numbers",
+    "Exports guides into multiple formats locally"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "browser-extension",
+    "documentation",
+    "screenshot",
+    "local-first",
+    "productivity",
+    "react"
+  ],
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "browser-extension",
+    "chrome-extension",
+    "documentation",
+    "firefox-extension",
+    "guide-generator",
+    "local-first",
+    "manifest-v3",
+    "privacy-first",
+    "productivity",
+    "react",
+    "screenshot",
+    "step-by-step-guide",
+    "tutorial",
+    "typescript",
+    "workflow",
+    "wxt"
+  ],
+  "homepage": "https://mimik.westpoint.io",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 2762,
+  "stars_7d": 880,
+  "forks": 289,
+  "created_at": "2026-03-20T15:16:16Z",
+  "pushed_at": "2026-12-18T20:12:04Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 60.0,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 2703
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 2762
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

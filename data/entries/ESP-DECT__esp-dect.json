@@ -1,0 +1,63 @@
+{
+  "id": "ESP-DECT/esp-dect",
+  "url": "https://github.com/ESP-DECT/esp-dect",
+  "owner": "ESP-DECT",
+  "name": "esp-dect",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/371368813?v=4",
+  "title": "ESP-DECT",
+  "description": "",
+  "summary": "A software-defined DECT base station running directly on an ESP32-S3 without any extra radio hardware. It allows ordinary cordless phones to make calls via echo tests, SIP accounts, or Home Assistant.",
+  "why_trending": "The project is gaining traction after being featured on Hacker News for implementing a functional DECT base station on inexpensive microcontroller hardware.",
+  "highlights": [
+    "Turns an ESP32-S3 into a DECT base station using software-defined radio",
+    "Supports standard GAP cordless handset registration and calls",
+    "Bridges calls to echo tests, internet radio, SIP, or Home Assistant"
+  ],
+  "category": "systems",
+  "tags": [
+    "esp32",
+    "dect",
+    "telephony",
+    "sdr",
+    "embedded"
+  ],
+  "language": "C",
+  "license": "AGPL-3.0",
+  "topics": [],
+  "homepage": "",
+  "install_command": "pip install numpy pyserial",
+  "alternatives": [],
+  "stars": 77,
+  "stars_7d": 77,
+  "forks": 2,
+  "created_at": "2026-12-20T02:32:18Z",
+  "pushed_at": "2026-12-20T02:37:31Z",
+  "sources": [
+    "hackernews"
+  ],
+  "discussions": [
+    {
+      "source": "hackernews",
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "url": "https://news.ycombinator.com/item?id=50972864"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "url": "https://news.ycombinator.com/item?id=50972864"
+    }
+  ],
+  "score": 64.8,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [
+    {
+      "date": "2026-12-20",
+      "stars": 77
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

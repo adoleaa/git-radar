@@ -1,0 +1,67 @@
+{
+  "id": "DietrichGebert/ponytail",
+  "url": "https://github.com/DietrichGebert/ponytail",
+  "owner": "DietrichGebert",
+  "name": "ponytail",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/137048761?v=4",
+  "title": "Ponytail",
+  "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+  "summary": "An AI agent skill designed to make coding assistants write minimal, efficient code by following YAGNI principles.",
+  "why_trending": "The repository gained significant attention on GitHub trending this week following the release of version 5, which features major reductions in token usage and code length.",
+  "highlights": [
+    "Reduces generated code size and token usage",
+    "Maintains high test coverage for risky logic",
+    "Includes review tools for catching bugs outside the diff"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "claude-code",
+    "developer-tools",
+    "llm",
+    "yagni"
+  ],
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude",
+    "claude-code",
+    "claude-code-plugin",
+    "cursor-rules",
+    "developer-tools",
+    "llm",
+    "prompt-engineering",
+    "yagni"
+  ],
+  "homepage": "https://ponytail.dev",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 216934,
+  "stars_7d": 6668,
+  "forks": 12777,
+  "created_at": "2026-06-12T00:52:37Z",
+  "pushed_at": "2026-12-14T17:44:57Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 61.6,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 216567
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 216934
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

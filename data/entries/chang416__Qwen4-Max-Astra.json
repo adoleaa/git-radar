@@ -1,0 +1,77 @@
+{
+  "id": "chang416/Qwen4-Max-Astra",
+  "url": "https://github.com/chang416/Qwen4-Max-Astra",
+  "owner": "chang416",
+  "name": "Qwen4-Max-Astra",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/316575027?v=4",
+  "title": "Qwen4-Max-Astra",
+  "description": "🚀 Qwen4-Max-Astra (Formosa Edition) 🇹🇼 — Traditional Chinese Uncensored Qwen4-35B-A3B for 8 GB GPUs | 4.5×–6.1× Faster Decode (17.7→147 tok/s), 9.2× Prefill (435→4,005 tok/s), 0% Refusal, 0 Simplified/EN Leak & Cognition 3.0",
+  "summary": "An optimized and uncensored Traditional Chinese Qwen4 model engine tailored for 8 GB VRAM consumer GPUs.",
+  "why_trending": "Gaining attention for its recent v2.0 release, which significantly improves decode speed, reduces SSD memory paging, and enhances Traditional Chinese language support on modest hardware.",
+  "highlights": [
+    "Zero SSD memory paging with optimized VRAM expert residency",
+    "Tailored for Traditional Chinese without simplified leaks",
+    "Uncensored reasoning and code generation on 8 GB GPUs"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "llm-inference",
+    "local-llm",
+    "qwen",
+    "uncensored",
+    "traditional-chinese"
+  ],
+  "language": "Python",
+  "license": "NOASSERTION",
+  "topics": [
+    "8gb-vram",
+    "agentic-ai",
+    "basalt",
+    "heretic",
+    "llm-inference",
+    "local-llm",
+    "lora-merge",
+    "moe",
+    "nvfp4",
+    "qwen",
+    "qwen4",
+    "qwen4-astra",
+    "qwen4-max",
+    "rtx-5060",
+    "swift-qwen4",
+    "taiwan",
+    "test-time-compute",
+    "traditional-chinese",
+    "uncensored",
+    "zh-tw"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 149,
+  "stars_7d": 149,
+  "forks": 17,
+  "created_at": "2026-12-14T11:19:48Z",
+  "pushed_at": "2026-12-16T13:48:48Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 66.4,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 147
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 149
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

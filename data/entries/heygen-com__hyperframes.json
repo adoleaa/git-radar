@@ -1,0 +1,79 @@
+{
+  "id": "heygen-com/hyperframes",
+  "url": "https://github.com/heygen-com/hyperframes",
+  "owner": "heygen-com",
+  "name": "hyperframes",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/65394575?v=4",
+  "title": "HyperFrames",
+  "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+  "summary": "An open-source AI video editor and framework that turns HTML, CSS, and media into deterministic MP4 videos, built for developers and coding agents.",
+  "why_trending": "Developers are using HyperFrames to programmatically generate and edit videos using AI coding agents and CLI tools.",
+  "highlights": [
+    "Turn HTML, CSS, JavaScript, and media into MP4 videos",
+    "Integrate with coding agents like Claude Code and Codex",
+    "Use locally via the command line or desktop app"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "ai-video",
+    "video-editor",
+    "ai-agents",
+    "typescript",
+    "animation"
+  ],
+  "language": "TypeScript",
+  "license": "Apache-2.0",
+  "topics": [
+    "agent-skills",
+    "ai",
+    "ai-agents",
+    "ai-video",
+    "ai-video-editor",
+    "animation",
+    "claude-code",
+    "ffmpeg",
+    "gsap",
+    "html",
+    "html-to-video",
+    "mcp",
+    "motion-graphics",
+    "puppeteer",
+    "remotion-alternative",
+    "rendering",
+    "typescript",
+    "video-editing",
+    "video-editor",
+    "video-generation"
+  ],
+  "homepage": "https://hyperframes.studio",
+  "install_command": "npx skills add heygen-com/hyperframes",
+  "alternatives": [
+    "remotion-dev/remotion"
+  ],
+  "stars": 110793,
+  "stars_7d": 11687,
+  "forks": 10354,
+  "created_at": "2026-03-10T01:51:06Z",
+  "pushed_at": "2026-12-20T09:12:30Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 63.1,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 110556
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 110793
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

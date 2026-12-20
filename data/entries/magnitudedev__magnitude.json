@@ -1,0 +1,60 @@
+{
+  "id": "magnitudedev/magnitude",
+  "url": "https://github.com/magnitudedev/magnitude",
+  "owner": "magnitudedev",
+  "name": "magnitude",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/199500616?v=4",
+  "title": "Magnitude",
+  "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+  "summary": "An open source inference engine that distributes large models across your GPU, RAM, and SSD so they run on standard hardware.",
+  "why_trending": "Developers are exploring Magnitude for its ability to run massive sparse mixture-of-experts models locally by streaming weights directly from system memory and storage.",
+  "highlights": [
+    "Spreads model layers across GPU, RAM, and NVMe SSD",
+    "Compatible with Apple Silicon, NVIDIA, AMD, and Intel hardware",
+    "Integrates with popular local coding and chat agents"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "inference-engine",
+    "llm",
+    "rust",
+    "machine-learning",
+    "local-ai"
+  ],
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "topics": [],
+  "homepage": "https://magnitude.dev",
+  "install_command": "",
+  "alternatives": [
+    "ollama/ollama",
+    "ggml-org/llama.cpp",
+    "vllm-project/vllm"
+  ],
+  "stars": 23141,
+  "stars_7d": 4755,
+  "forks": 1937,
+  "created_at": "2026-06-12T09:06:26Z",
+  "pushed_at": "2026-12-20T06:38:48Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 64.9,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 22896
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 23141
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

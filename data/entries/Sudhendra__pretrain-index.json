@@ -1,0 +1,63 @@
+{
+  "id": "Sudhendra/pretrain-index",
+  "url": "https://github.com/Sudhendra/pretrain-index",
+  "owner": "Sudhendra",
+  "name": "pretrain-index",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/14111214?v=4",
+  "title": "Pretrain Index",
+  "description": "Markdown-first pre-training knowledge base & lite-graph: 332 specs, 1,343 edges, 24 frontier lab fleets, 750 live-verified sources, REST/Scalar API & MCP",
+  "summary": "A Markdown-first knowledge base and lite-graph of foundation model pre-training techniques, scaling data, and hardware fleets.",
+  "why_trending": "Trending due to its recent release and comprehensive indexing of foundation model pre-training specs, frontier lab setups, and MCP support for AI agents.",
+  "highlights": [
+    "Primary-source pre-training technique specs with schema-enforced provenance",
+    "Typed lite-graph tracking technique relationships and stack conflicts",
+    "Model Context Protocol (MCP) server and REST API support for agents"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "machine-learning",
+    "llm",
+    "knowledge-base",
+    "mcp",
+    "ai-agents"
+  ],
+  "language": "TypeScript",
+  "license": "NOASSERTION",
+  "topics": [
+    "ai-agents",
+    "cloudflare-pages",
+    "foundation-models",
+    "knowledge-base",
+    "llm",
+    "machine-learning",
+    "mcp",
+    "mcp-server",
+    "multimodal",
+    "pretraining"
+  ],
+  "homepage": "https://pretrain-index.pages.dev",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 138,
+  "stars_7d": 138,
+  "forks": 34,
+  "created_at": "2026-12-19T21:14:14Z",
+  "pushed_at": "2026-12-20T12:11:52Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 66.0,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [
+    {
+      "date": "2026-12-20",
+      "stars": 138
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

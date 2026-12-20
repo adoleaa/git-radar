@@ -1,0 +1,77 @@
+{
+  "id": "yigitkucuk/zerogrep",
+  "url": "https://github.com/yigitkucuk/zerogrep",
+  "owner": "yigitkucuk",
+  "name": "zerogrep",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/91060732?v=4",
+  "title": "ZeroGrep",
+  "description": "Grep was a workaround for small windows. ZeroGrep ranks #1 in GitHub ReviewBench, Snyk VulnBench, CodeReview50, PatchlessBench, etc.",
+  "summary": "Repository memory tool for coding agents that packs repositories and git history into a cached prefix for MCP clients.",
+  "why_trending": "Gained traction on GitHub as developers explore new RAG and context-engineering tools for coding agents.",
+  "highlights": [
+    "Packs repositories into a byte-stable token prefix",
+    "Verifies every cited file and line against disk",
+    "Integrates via Model Context Protocol with Claude Code, Cursor, and Codex"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "mcp",
+    "rag",
+    "code-search",
+    "coding-agent"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "ai-agents",
+    "claude-code",
+    "code-review",
+    "code-search",
+    "codex",
+    "coding-agent",
+    "context-engineering",
+    "cursor",
+    "long-context",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "opencode",
+    "prompt-caching",
+    "rag",
+    "security-audit",
+    "subq",
+    "subq-savant",
+    "swe-bench",
+    "vulnerability-detection"
+  ],
+  "homepage": "https://yigitkucuk.com/zerogrep/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 62,
+  "stars_7d": 62,
+  "forks": 3,
+  "created_at": "2026-12-15T09:16:57Z",
+  "pushed_at": "2026-12-19T11:36:18Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 66.3,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 59
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 62
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}
