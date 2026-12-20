@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import { activePromotions, brokenPromotions, type Placement, type Promotion as Promo } from "./promoted";
 import path from "node:path";
 
 const ROOT = path.join(process.cwd(), "..");
@@ -52,6 +53,8 @@ export type SiteConfig = {
   suggest_repo_url: string;
   sponsors: Sponsor[];
 };
+export type { Promotion } from "./promoted";
+
 export type Issue = { date: string; kind: string; subject: string; body: string; ids: string[] };
 
 function readJson<T>(file: string, fallback: T): T {
@@ -62,10 +65,22 @@ function readJson<T>(file: string, fallback: T): T {
   }
 }
 
-const config = readJson<{ site: SiteConfig; categories: Category[]; collections: Collection[] }>(
+const config = readJson<{ site: SiteConfig; categories: Category[]; collections: Collection[]; promoted?: Promo[] }>(
   path.join(ROOT, "config", "radar.json"),
-  { site: {} as SiteConfig, categories: [], collections: [] },
+  { site: {} as SiteConfig, categories: [], collections: [], promoted: [] },
 );
+
+/** Paid placements for a given day. The build date decides, so the site rebuilds at least
+ *  every six hours and a campaign ends within that window of its last day. */
+export function promotions(placement: Placement, day?: string): Promo[] {
+  // The build date, not the last publish date: a campaign ends on the calendar day it was
+  // sold until, even if the pipeline has not published anything for a while.
+  return activePromotions(config.promoted || [], day || new Date().toISOString().slice(0, 10), placement);
+}
+
+export function misconfiguredPromotions(): Promo[] {
+  return brokenPromotions(config.promoted || []);
+}
 
 export const site = config.site;
 export const categories = config.categories;

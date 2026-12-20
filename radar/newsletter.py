@@ -9,6 +9,7 @@ from __future__ import annotations
 import datetime as dt
 import json
 import os
+import re
 import sys
 from typing import List
 
@@ -23,6 +24,37 @@ def all_entries() -> List[dict]:
 
 def fmt_num(n: int) -> str:
     return f"{n / 1000:.1f}k".replace(".0k", "k") if n >= 1000 else str(n)
+
+
+DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+
+def active_promotions(day: str, placement: str = "newsletter") -> List[dict]:
+    """Paid placements running on `day`. Anything malformed stays off rather than running
+    forever: a placement nobody can switch off is worse than one that never appears."""
+    out = []
+    for p in config().get("promoted", []) or []:
+        if not (p.get("sponsor") and p.get("title") and p.get("url")):
+            continue
+        starts, ends = p.get("starts", ""), p.get("ends", "")
+        if not (DATE_RE.match(starts) and DATE_RE.match(ends)) or ends < starts:
+            continue
+        if placement not in (p.get("placements") or ["site", "newsletter"]):
+            continue
+        if starts <= day <= ends:
+            out.append(p)
+    return out
+
+
+def promo_lines(day: str) -> List[str]:
+    """One clearly labelled block per active sponsor, for the end of the issue."""
+    lines: List[str] = []
+    for p in active_promotions(day):
+        lines += ["---", f"**SPONSORED** · {p['sponsor']}", "",
+                  f"### [{p['title']}]({p['url']})", "", p.get("summary", ""), ""]
+        if p.get("repo"):
+            lines += [f"On GitHub: [{p['repo']}](https://github.com/{p['repo']})", ""]
+    return lines
 
 
 def pick_daily(entries: List[dict], day: str, sent: List[str], n: int = 5) -> List[dict]:
@@ -63,6 +95,7 @@ def render(kind: str, picks: List[dict], day: str) -> dict:
             lines += [f"**Why now:** {e['why_trending']}", ""]
         if e.get("install_command"):
             lines += ["```", e["install_command"], "```", ""]
+    lines += promo_lines(day)
     lines += ["---", f"Browse everything at [{cfg['name']}]({cfg['url']}). Summaries are written by an AI model, named on each project's page, and checked against the project's README and GitHub data. Share them freely under CC BY 4.0 with a link back."]
     return {"date": day, "kind": kind, "subject": subject, "body": "\n".join(lines), "ids": [e["id"] for e in picks]}
 

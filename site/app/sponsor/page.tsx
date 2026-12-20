@@ -6,7 +6,7 @@ export default function Sponsor() {
   const n = entries().length;
   const placements = [
     ["Sponsor bar", "Your name, logo text and one line in the bar on every page. Up to three sponsors rotate at a time."],
-    ["Sponsored project of the week", "One clearly labelled card at the top of the feed for seven days, with a link to your repo or site."],
+    ["Sponsored project of the week", "One clearly labelled card at the top of the feed for the dates you book, with a link to your repo or site."],
     ["Newsletter slot", "One short sponsored block in The Daily 5 or the Monday top 10."],
   ];
   return (

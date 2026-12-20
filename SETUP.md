@@ -89,6 +89,45 @@ Actions tab > enable workflows if asked > run **Daily edition** once with "Run w
 - GitHub emails you when a workflow fails.
 - Everything is tunable in `config/radar.json`: sources, topics, how many entries a day, models, the daily budget, categories and sponsors.
 
-## Sponsors
+## Selling a sponsorship
 
-Edit `site.sponsors` in `config/radar.json`. Entries with `"house": true` are your own "Your logo here" slot. Paid sponsors get `"house": false` and their URL.
+Everything is in `config/radar.json`, editable in the browser at
+<https://github.com/adoleaa/git-radar/edit/main/config/radar.json>. Commit and the site rebuilds in about two minutes.
+
+**The bar on every page.** Add an entry to `site.sponsors`:
+
+```json
+{ "name": "Acme Dev Tools", "blurb": "Ship faster with automated code review.", "url": "https://acme.dev" }
+```
+
+Keep the `"house": true` entry at the end; that is your own "Your logo here" filler. Real sponsors must not have it, because the flag is what decides whether the link carries `rel="sponsored"`.
+
+**The card at the top of the feed, and the block in the newsletter.** Add an entry to `promoted`:
+
+```json
+"promoted": [
+  {
+    "sponsor": "Acme Dev Tools",
+    "title": "Acme Dev Tools",
+    "summary": "One or two sentences, supplied by the sponsor.",
+    "url": "https://acme.dev",
+    "repo": "acme/devtools",
+    "starts": "2026-12-20",
+    "ends": "2026-12-27",
+    "placements": ["site", "newsletter"]
+  }
+]
+```
+
+| Field | Notes |
+|---|---|
+| `starts`, `ends` | `YYYY-MM-DD`, both days included. Required. The placement disappears by itself the day after `ends`. |
+| `placements` | Leave it out to sell both. Use `["site"]` or `["newsletter"]` to sell one. |
+| `repo` | Optional. Adds the repo name and a View repo button. |
+| `summary` | The sponsor's own words. It is not fact-checked, which is why it is labelled. |
+
+Both placements say **Sponsored** in plain words and link out with `rel="sponsored"`. Leave that alone: undisclosed paid links are what search engines penalise, and the labelling is what keeps an automated directory worth advertising on.
+
+A placement with a missing or malformed date never runs, rather than running forever. `/status/` lists how many are live and warns about any that will never show, so check there after you edit.
+
+Expiry happens at build time and the site rebuilds every few hours, so a campaign ends within a few hours of midnight UTC on its last day.

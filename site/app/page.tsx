@@ -2,7 +2,8 @@ import Link from "next/link";
 import { NewsletterBlock, Sidebar } from "@/components/Chrome";
 import Feed from "@/components/Feed";
 import RepoCard from "@/components/RepoCard";
-import { cardData, categories, dailyEntries, days, directoryEntries, entries, latestDate, site } from "@/lib/data";
+import { cardData, categories, dailyEntries, days, directoryEntries, entries, latestDate, promotions, site } from "@/lib/data";
+import PromotedCard from "@/components/PromotedCard";
 import { prettyDate } from "@/lib/format";
 
 export default function Home() {
@@ -10,6 +11,7 @@ export default function Home() {
   const daily = dailyEntries();
   const directory = directoryEntries();
   const latest = latestDate();
+  const promoted = promotions("site");
   const todayIds = new Set(days()[0]?.ids || []);
   const fresh = all.filter((e) => todayIds.has(e.id)).slice(0, 6);
   const byCat = categories
@@ -36,6 +38,12 @@ export default function Home() {
       <div className="grid gap-10 lg:grid-cols-[220px_minmax(0,1fr)]">
         <div className="hidden lg:block"><div className="sticky top-20"><Sidebar active="all" /></div></div>
         <div className="min-w-0 space-y-12">
+          {promoted.length > 0 && (
+            <section aria-label="Sponsored">
+              <div className="grid gap-3">{promoted.map((p) => <PromotedCard key={p.sponsor + p.title} p={p} />)}</div>
+            </section>
+          )}
+
           {fresh.length > 0 && (
             <section>
               <div className="mb-3 flex items-baseline justify-between">

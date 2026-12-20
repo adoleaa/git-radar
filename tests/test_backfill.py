@@ -228,3 +228,51 @@ def test_equal_scores_break_on_stars_so_issues_are_reproducible():
     b = {**base, "id": "b/big", "stars": 3899}
     assert [e["id"] for e in newsletter.pick_daily([a, b], "2026-12-19", [], 2)] == ["b/big", "a/small"]
     assert [e["id"] for e in newsletter.pick_daily([b, a], "2026-12-19", [], 2)] == ["b/big", "a/small"]
+
+
+def test_newsletter_sponsored_block(monkeypatch):
+    promo = {"sponsor": "Acme Dev Tools", "title": "Acme", "summary": "Ship faster.",
+             "url": "https://acme.dev", "repo": "acme/devtools",
+             "starts": "2026-12-20", "ends": "2026-12-27"}
+    cfg = newsletter.config()
+    monkeypatch.setattr(newsletter, "config", lambda: {**cfg, "promoted": [promo]})
+
+    assert [p["sponsor"] for p in newsletter.active_promotions("2026-12-20")] == ["Acme Dev Tools"]
+    assert newsletter.active_promotions("2026-12-27")  # the last day still runs
+    assert newsletter.active_promotions("2026-12-28") == []  # and then it stops by itself
+    assert newsletter.active_promotions("2026-12-19") == []
+
+    body = "\n".join(newsletter.promo_lines("2026-12-24"))
+    assert "**SPONSORED**" in body and "Acme Dev Tools" in body
+    assert "https://acme.dev" in body and "github.com/acme/devtools" in body
+
+
+def test_a_promotion_sold_for_the_site_only_stays_out_of_the_newsletter(monkeypatch):
+    promo = {"sponsor": "S", "title": "T", "summary": "x", "url": "https://x.dev",
+             "starts": "2026-12-20", "ends": "2026-12-27", "placements": ["site"]}
+    cfg = newsletter.config()
+    monkeypatch.setattr(newsletter, "config", lambda: {**cfg, "promoted": [promo]})
+    assert newsletter.active_promotions("2026-12-24") == []
+    assert newsletter.promo_lines("2026-12-24") == []
+
+
+def test_a_malformed_promotion_never_runs(monkeypatch):
+    base = {"sponsor": "S", "title": "T", "summary": "x", "url": "https://x.dev",
+            "starts": "2026-12-20", "ends": "2026-12-27"}
+    cfg = newsletter.config()
+    for bad in ({**base, "ends": ""}, {**base, "ends": "27-12-2026"}, {**base, "starts": ""},
+                {**base, "ends": "2026-12-19"}, {**base, "url": ""}, {**base, "sponsor": ""}):
+        monkeypatch.setattr(newsletter, "config", lambda b=bad: {**cfg, "promoted": [b]})
+        assert newsletter.active_promotions("2026-12-24") == [], bad
+
+
+def test_issue_carries_the_sponsored_block_after_the_projects(monkeypatch):
+    promo = {"sponsor": "Acme", "title": "Acme", "summary": "Ship faster.",
+             "url": "https://acme.dev", "starts": "2026-12-01", "ends": "2027-01-01"}
+    cfg = newsletter.config()
+    monkeypatch.setattr(newsletter, "config", lambda: {**cfg, "promoted": [promo]})
+    picks = [{"title": "P", "id": "a/p", "owner": "a", "name": "p", "summary": "s", "stars": 10,
+              "stars_7d": 1, "language": "Python", "why_trending": "", "install_command": ""}]
+    body = newsletter.render("daily", picks, "2026-12-24")["body"]
+    assert body.index("P") < body.index("**SPONSORED**"), "projects come before the advert"
+    assert body.index("**SPONSORED**") < body.index("Browse everything at")
