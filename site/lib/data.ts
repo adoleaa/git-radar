@@ -65,10 +65,30 @@ function readJson<T>(file: string, fallback: T): T {
   }
 }
 
-const config = readJson<{ site: SiteConfig; categories: Category[]; collections: Collection[]; promoted?: Promo[] }>(
-  path.join(ROOT, "config", "radar.json"),
-  { site: {} as SiteConfig, categories: [], collections: [], promoted: [] },
-);
+/**
+ * The config is read strictly: a typo must fail the build loudly, so Cloudflare keeps the
+ * last good deploy live instead of publishing a site with no name and no categories.
+ * Data files are different and may legitimately be missing, so those still fall back.
+ */
+function readConfig() {
+  const file = path.join(ROOT, "config", "radar.json");
+  let raw: string;
+  try {
+    raw = fs.readFileSync(file, "utf8");
+  } catch {
+    throw new Error(`config/radar.json could not be read at ${file}`);
+  }
+  try {
+    return JSON.parse(raw) as { site: SiteConfig; categories: Category[]; collections: Collection[]; promoted?: Promo[] };
+  } catch (e) {
+    throw new Error(
+      `config/radar.json is not valid JSON: ${(e as Error).message}. ` +
+        "A stray or missing comma is the usual cause. Nothing was published; the previous site is still live.",
+    );
+  }
+}
+
+const config = readConfig();
 
 /** Paid placements for a given day. The build date decides, so the site rebuilds at least
  *  every six hours and a campaign ends within that window of its last day. */
