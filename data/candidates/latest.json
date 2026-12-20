@@ -2,1413 +2,6 @@
   "date": "2026-12-20",
   "candidates": [
     {
-      "id": "google/GNM",
-      "score": 71.0,
-      "stars": 3552,
-      "stars_7d": 6205,
-      "age_days": 272,
-      "sources": [
-        "github-trending"
-      ],
-      "signals": [
-        {
-          "id": "google/GNM",
-          "source": "github-trending",
-          "period": "daily",
-          "language_filter": "all",
-          "rank": 1,
-          "stars_gained": 1241
-        },
-        {
-          "id": "google/GNM",
-          "source": "github-trending",
-          "period": "daily",
-          "language_filter": "python",
-          "rank": 1,
-          "stars_gained": 1241
-        }
-      ],
-      "repo": {
-        "full_name": "google/GNM",
-        "html_url": "https://github.com/google/GNM",
-        "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-        "language": "Python",
-        "stargazers_count": 3552,
-        "forks_count": 332,
-        "open_issues_count": 52,
-        "subscribers_count": 49,
-        "created_at": "2026-03-23T14:54:38Z",
-        "pushed_at": "2026-12-20T03:10:27Z",
-        "homepage": "https://google.github.io/GNM/",
-        "topics": [
-          "3dmm",
-          "digital-human",
-          "gnm",
-          "parametric-model"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "Apache-2.0",
-        "owner_login": "google",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/1342004?v=4",
-        "owner_type": "Organization"
-      }
-    },
-    {
-      "id": "derviiigustaf-bit/listing-check-nextjs",
-      "score": 67.2,
-      "stars": 72,
-      "stars_7d": 72,
-      "age_days": 6,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "derviiigustaf-bit/listing-check-nextjs",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "derviiigustaf-bit/listing-check-nextjs",
-        "html_url": "https://github.com/derviiigustaf-bit/listing-check-nextjs",
-        "description": "listing-check-nextjs. Scam listings reuse photos of real homes and real agents. Check before you pay a deposit. FaceOnLive face recognition and liveness across platforms for identity verification.",
-        "language": "JavaScript",
-        "stargazers_count": 72,
-        "forks_count": 68,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-14T23:46:07Z",
-        "pushed_at": "2026-12-14T23:46:14Z",
-        "homepage": null,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition",
-          "face-sdk",
-          "faceonlive",
-          "identity-verification",
-          "liveness-detection",
-          "sample-code",
-          "sdk"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "derviiigustaf-bit",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/307241735?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "glaydxx/event-entry-tablet",
-      "score": 67.2,
-      "stars": 72,
-      "stars_7d": 72,
-      "age_days": 5,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "glaydxx/event-entry-tablet",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "glaydxx/event-entry-tablet",
-        "html_url": "https://github.com/glaydxx/event-entry-tablet",
-        "description": "event-entry-tablet. A full-screen kiosk for the main gate that resets itself after every attendee and has an operator fallback. FaceOnLive face recognition and liveness across platforms for identity verification.",
-        "language": "Kotlin",
-        "stargazers_count": 72,
-        "forks_count": 68,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-15T00:54:40Z",
-        "pushed_at": "2026-12-15T00:54:47Z",
-        "homepage": null,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition",
-          "face-sdk",
-          "faceonlive",
-          "identity-verification",
-          "liveness-detection",
-          "sample-code",
-          "sdk"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "glaydxx",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/313494664?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "FNGames/turnstile-unlock",
-      "score": 67.2,
-      "stars": 72,
-      "stars_7d": 72,
-      "age_days": 6,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "FNGames/turnstile-unlock",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "FNGames/turnstile-unlock",
-        "html_url": "https://github.com/FNGames/turnstile-unlock",
-        "description": "turnstile-unlock. Watches the live camera at the front turnstile and reports one decision per member per cooldown window. FaceOnLive face recognition and liveness across platforms for identity verification.",
-        "language": "Kotlin",
-        "stargazers_count": 72,
-        "forks_count": 65,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-14T23:47:05Z",
-        "pushed_at": "2026-12-15T00:07:50Z",
-        "homepage": null,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition",
-          "face-sdk",
-          "faceonlive",
-          "identity-verification",
-          "liveness-detection",
-          "sample-code",
-          "sdk"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "FNGames",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/181219858?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "joaoruivodesign/hall-door-scan",
-      "score": 67.2,
-      "stars": 72,
-      "stars_7d": 72,
-      "age_days": 5,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "joaoruivodesign/hall-door-scan",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "joaoruivodesign/hall-door-scan",
-        "html_url": "https://github.com/joaoruivodesign/hall-door-scan",
-        "description": "Members and faces: camera gate. Watches the live camera at the registration table and reports one decision per member per cooldown window. FaceOnLive face recognition and liveness across platforms for door.",
-        "language": "Kotlin",
-        "stargazers_count": 72,
-        "forks_count": 68,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-15T00:56:50Z",
-        "pushed_at": "2026-12-15T00:56:57Z",
-        "homepage": null,
-        "topics": [
-          "access-control",
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition",
-          "face-sdk",
-          "faceonlive",
-          "identity-verification",
-          "liveness-detection",
-          "sample-code",
-          "sdk"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "joaoruivodesign",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/195281496?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "JoeyJGarcia/react-stock-check",
-      "score": 67.2,
-      "stars": 72,
-      "stars_7d": 72,
-      "age_days": 6,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "JoeyJGarcia/react-stock-check",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "JoeyJGarcia/react-stock-check",
-        "html_url": "https://github.com/JoeyJGarcia/react-stock-check",
-        "description": "Stock Photo Authenticity. A quick pre-purchase check for AI-generated or recycled stock images. FaceOnLive face recognition and liveness across platforms for identity verification.",
-        "language": "JavaScript",
-        "stargazers_count": 72,
-        "forks_count": 67,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-14T23:49:01Z",
-        "pushed_at": "2026-12-14T23:49:08Z",
-        "homepage": null,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition",
-          "face-sdk",
-          "faceonlive",
-          "identity-verification",
-          "liveness-detection",
-          "sample-code",
-          "sdk"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "JoeyJGarcia",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/1203086?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "AndyDufresne422/rut-validator-chile-js",
-      "score": 67.2,
-      "stars": 72,
-      "stars_7d": 72,
-      "age_days": 2,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "AndyDufresne422/rut-validator-chile-js",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "AndyDufresne422/rut-validator-chile-js",
-        "html_url": "https://github.com/AndyDufresne422/rut-validator-chile-js",
-        "description": "Chilean RUT validator and formatter. Validate a Chilean RUT, work out its check digit, and format it the way people expect to see it. FaceOnLive face recognition and liveness across platforms for identity verification.",
-        "language": "JavaScript",
-        "stargazers_count": 72,
-        "forks_count": 68,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-18T15:38:43Z",
-        "pushed_at": "2026-12-18T15:38:52Z",
-        "homepage": null,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition",
-          "face-sdk",
-          "faceonlive",
-          "identity-verification",
-          "liveness-detection",
-          "sample-code",
-          "sdk"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "AndyDufresne422",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/46950773?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "erenmikasa015-collab/nextjs-secnews",
-      "score": 67.2,
-      "stars": 72,
-      "stars_7d": 72,
-      "age_days": 5,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "erenmikasa015-collab/nextjs-secnews",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "erenmikasa015-collab/nextjs-secnews",
-        "html_url": "https://github.com/erenmikasa015-collab/nextjs-secnews",
-        "description": "nextjs-secnews. You run a site for security readers and want a face search or detector right on the page: Readers asked for hands-on tools mentioned in our coverage. FaceOnLive face recognition and liveness across platforms for identity verification.",
-        "language": "JavaScript",
-        "stargazers_count": 72,
-        "forks_count": 65,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-15T00:53:34Z",
-        "pushed_at": "2026-12-15T00:53:42Z",
-        "homepage": null,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition",
-          "face-sdk",
-          "faceonlive",
-          "identity-verification",
-          "liveness-detection",
-          "sample-code",
-          "sdk"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "erenmikasa015-collab",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/248809001?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "luckyundmaui-commits/portfolio-guard-express",
-      "score": 67.1,
-      "stars": 71,
-      "stars_7d": 71,
-      "age_days": 6,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "luckyundmaui-commits/portfolio-guard-express",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "luckyundmaui-commits/portfolio-guard-express",
-        "html_url": "https://github.com/luckyundmaui-commits/portfolio-guard-express",
-        "description": "Model Portfolio Guard. Fake agencies reuse models' pictures. Check where yours are being used. FaceOnLive face recognition and liveness across platforms for identity verification.",
-        "language": "JavaScript",
-        "stargazers_count": 71,
-        "forks_count": 66,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-14T23:50:19Z",
-        "pushed_at": "2026-12-14T23:50:30Z",
-        "homepage": null,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition",
-          "face-sdk",
-          "faceonlive",
-          "identity-verification",
-          "liveness-detection",
-          "sample-code",
-          "sdk"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "luckyundmaui-commits",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/254293549?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "4Guskin4/sacco-meeting-ledger",
-      "score": 67.1,
-      "stars": 71,
-      "stars_7d": 71,
-      "age_days": 5,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "4Guskin4/sacco-meeting-ledger",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "4Guskin4/sacco-meeting-ledger",
-        "html_url": "https://github.com/4Guskin4/sacco-meeting-ledger",
-        "description": "Savings group check (Android, Kotlin). Logs every decision for the members to an append-only file, with no images, and can purge by age. FaceOnLive face recognition and liveness across platforms for identity verification.",
-        "language": "Kotlin",
-        "stargazers_count": 71,
-        "forks_count": 68,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-15T00:49:25Z",
-        "pushed_at": "2026-12-15T00:49:33Z",
-        "homepage": null,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition",
-          "face-sdk",
-          "faceonlive",
-          "identity-verification",
-          "liveness-detection",
-          "sample-code",
-          "sdk"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "4Guskin4",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/231884721?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "abdalrahman-raja/exif-metadata-viewer-forensics",
-      "score": 67.1,
-      "stars": 71,
-      "stars_7d": 71,
-      "age_days": 2,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "abdalrahman-raja/exif-metadata-viewer-forensics",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "abdalrahman-raja/exif-metadata-viewer-forensics",
-        "html_url": "https://github.com/abdalrahman-raja/exif-metadata-viewer-forensics",
-        "description": "EXIF forensics: camera, software and timestamps (runs in your browser). FaceOnLive on-device face recognition, liveness detection and ID verification SDK example across platforms for identity verification. Source code, setup steps and integration notes.",
-        "language": "JavaScript",
-        "stargazers_count": 71,
-        "forks_count": 71,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-18T15:00:51Z",
-        "pushed_at": "2026-12-18T15:01:05Z",
-        "homepage": null,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition",
-          "face-sdk",
-          "faceonlive",
-          "identity-verification",
-          "liveness-detection",
-          "sample-code",
-          "sdk"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "abdalrahman-raja",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/104999811?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "abderrahmandjedda-alt/name-matching-id-vs-form",
-      "score": 67.1,
-      "stars": 71,
-      "stars_7d": 71,
-      "age_days": 2,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "abderrahmandjedda-alt/name-matching-id-vs-form",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "abderrahmandjedda-alt/name-matching-id-vs-form",
-        "html_url": "https://github.com/abderrahmandjedda-alt/name-matching-id-vs-form",
-        "description": "KYC name matching: ID document vs form. Score how well the name on an ID matches the name on the form, without failing people for an accent or a missing middle name. FaceOnLive face recognition and liveness across platforms for identity verification.",
-        "language": "JavaScript",
-        "stargazers_count": 71,
-        "forks_count": 70,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-18T15:00:51Z",
-        "pushed_at": "2026-12-18T15:01:05Z",
-        "homepage": null,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition",
-          "face-sdk",
-          "faceonlive",
-          "identity-verification",
-          "liveness-detection",
-          "sample-code",
-          "sdk"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "abderrahmandjedda-alt",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/288661252?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "38Muhammed/iban-validator-python",
-      "score": 67.1,
-      "stars": 71,
-      "stars_7d": 71,
-      "age_days": 2,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "38Muhammed/iban-validator-python",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "38Muhammed/iban-validator-python",
-        "html_url": "https://github.com/38Muhammed/iban-validator-python",
-        "description": "IBAN validator with country length checks. An IBAN check you can run in the browser or on the server, with the length rule for the country it names. FaceOnLive face recognition and liveness across platforms for identity verification.",
-        "language": "Python",
-        "stargazers_count": 71,
-        "forks_count": 68,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-18T16:08:45Z",
-        "pushed_at": "2026-12-18T16:08:55Z",
-        "homepage": null,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition",
-          "face-sdk",
-          "faceonlive",
-          "identity-verification",
-          "liveness-detection",
-          "sample-code",
-          "sdk"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "38Muhammed",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/221532179?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "12shoaibraza/codice-fiscale-validator-python",
-      "score": 67.1,
-      "stars": 71,
-      "stars_7d": 71,
-      "age_days": 2,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "12shoaibraza/codice-fiscale-validator-python",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "12shoaibraza/codice-fiscale-validator-python",
-        "html_url": "https://github.com/12shoaibraza/codice-fiscale-validator-python",
-        "description": "Codice fiscale validator. Verify the check character of an Italian codice fiscale and read the birth date and sex out of it. FaceOnLive face recognition and liveness across platforms for identity verification.",
-        "language": "Python",
-        "stargazers_count": 71,
-        "forks_count": 67,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-18T16:08:45Z",
-        "pushed_at": "2026-12-18T16:08:57Z",
-        "homepage": null,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition",
-          "face-sdk",
-          "faceonlive",
-          "identity-verification",
-          "liveness-detection",
-          "sample-code",
-          "sdk"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "12shoaibraza",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/227239215?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "4Lexsss/italian-tax-code-checker",
-      "score": 67.1,
-      "stars": 71,
-      "stars_7d": 71,
-      "age_days": 2,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "4Lexsss/italian-tax-code-checker",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "4Lexsss/italian-tax-code-checker",
-        "html_url": "https://github.com/4Lexsss/italian-tax-code-checker",
-        "description": "Codice fiscale validator. Verify the check character of an Italian codice fiscale and read the birth date and sex out of it. FaceOnLive face recognition and liveness across platforms for identity verification.",
-        "language": "JavaScript",
-        "stargazers_count": 71,
-        "forks_count": 68,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-18T15:37:31Z",
-        "pushed_at": "2026-12-18T15:37:40Z",
-        "homepage": null,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition",
-          "face-sdk",
-          "faceonlive",
-          "identity-verification",
-          "liveness-detection",
-          "sample-code",
-          "sdk"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "4Lexsss",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/214550652?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "a4ymvn/mrz-ocr-error-corrector",
-      "score": 67.1,
-      "stars": 71,
-      "stars_7d": 71,
-      "age_days": 2,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "a4ymvn/mrz-ocr-error-corrector",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "a4ymvn/mrz-ocr-error-corrector",
-        "html_url": "https://github.com/a4ymvn/mrz-ocr-error-corrector",
-        "description": "MRZ OCR error corrector. OCR reads an O where a zero should be. The MRZ layout says which positions can only hold digits, so the mistake can be fixed without guessing. FaceOnLive face recognition and liveness across platforms for identity verification.",
-        "language": "Python",
-        "stargazers_count": 71,
-        "forks_count": 65,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-18T15:37:45Z",
-        "pushed_at": "2026-12-18T15:37:55Z",
-        "homepage": null,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition",
-          "face-sdk",
-          "faceonlive",
-          "identity-verification",
-          "liveness-detection",
-          "sample-code",
-          "sdk"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "a4ymvn",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/358376977?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "anshkumar258090-alt/first-date-checks-vue-demo",
-      "score": 67.1,
-      "stars": 71,
-      "stars_7d": 71,
-      "age_days": 6,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "anshkumar258090-alt/first-date-checks-vue-demo",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "anshkumar258090-alt/first-date-checks-vue-demo",
-        "html_url": "https://github.com/anshkumar258090-alt/first-date-checks-vue-demo",
-        "description": "first-date-checks-vue-demo (Vue 3 component). Our checklist before meeting someone from an app, including a photo check. It embeds the face search widget and ai and deepfake detector widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
-        "language": "Vue",
-        "stargazers_count": 71,
-        "forks_count": 68,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-14T23:44:24Z",
-        "pushed_at": "2026-12-14T23:44:31Z",
-        "homepage": null,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition",
-          "face-sdk",
-          "faceonlive",
-          "identity-verification",
-          "liveness-detection",
-          "sample-code",
-          "sdk"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "anshkumar258090-alt",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/263335222?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "abderrahmandjedda-alt/cpf-cnpj-validator-python",
-      "score": 67.1,
-      "stars": 71,
-      "stars_7d": 71,
-      "age_days": 2,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "abderrahmandjedda-alt/cpf-cnpj-validator-python",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "abderrahmandjedda-alt/cpf-cnpj-validator-python",
-        "html_url": "https://github.com/abderrahmandjedda-alt/cpf-cnpj-validator-python",
-        "description": "CPF and CNPJ validator (Brazil). Validate a Brazilian CPF (people) or CNPJ (companies) before you ask an identity service about it. FaceOnLive face recognition and liveness across platforms for identity verification.",
-        "language": "Python",
-        "stargazers_count": 71,
-        "forks_count": 66,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-18T15:37:45Z",
-        "pushed_at": "2026-12-18T15:37:55Z",
-        "homepage": null,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition",
-          "face-sdk",
-          "faceonlive",
-          "identity-verification",
-          "liveness-detection",
-          "sample-code",
-          "sdk"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "abderrahmandjedda-alt",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/288661252?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "Aegi31/aml-name-screening-python",
-      "score": 67.1,
-      "stars": 71,
-      "stars_7d": 71,
-      "age_days": 2,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "Aegi31/aml-name-screening-python",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "Aegi31/aml-name-screening-python",
-        "html_url": "https://github.com/Aegi31/aml-name-screening-python",
-        "description": "AML name screening against a watchlist you provide. Screen a name against your own list with aliases and a date-of-birth check, and see exactly why each hit scored what it did. FaceOnLive face recognition and liveness across platforms for identity verification.",
-        "language": "Python",
-        "stargazers_count": 71,
-        "forks_count": 68,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-18T15:01:25Z",
-        "pushed_at": "2026-12-18T15:01:32Z",
-        "homepage": null,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition",
-          "face-sdk",
-          "faceonlive",
-          "identity-verification",
-          "liveness-detection",
-          "sample-code",
-          "sdk"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "Aegi31",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/67796592?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "lenox-edi/wedding-vendor-guide-hugo",
-      "score": 67.1,
-      "stars": 71,
-      "stars_7d": 71,
-      "age_days": 6,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "lenox-edi/wedding-vendor-guide-hugo",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "lenox-edi/wedding-vendor-guide-hugo",
-        "html_url": "https://github.com/lenox-edi/wedding-vendor-guide-hugo",
-        "description": "Is that photographer's portfolio theirs?. Fake vendors copy portfolios. Check before you pay a deposit. It embeds the face search widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
-        "language": "HTML",
-        "stargazers_count": 71,
-        "forks_count": 64,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-14T23:49:45Z",
-        "pushed_at": "2026-12-14T23:49:56Z",
-        "homepage": null,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition",
-          "face-sdk",
-          "faceonlive",
-          "identity-verification",
-          "liveness-detection",
-          "sample-code",
-          "sdk"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "lenox-edi",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/259594474?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "priest735/vendor-check-express",
-      "score": 67.1,
-      "stars": 71,
-      "stars_7d": 71,
-      "age_days": 6,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "priest735/vendor-check-express",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "priest735/vendor-check-express",
-        "html_url": "https://github.com/priest735/vendor-check-express",
-        "description": "vendor-check-express. Fake vendors copy portfolios. Check before you pay a deposit. It embeds the face search widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
-        "language": "JavaScript",
-        "stargazers_count": 71,
-        "forks_count": 70,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-14T23:53:46Z",
-        "pushed_at": "2026-12-14T23:53:54Z",
-        "homepage": null,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition",
-          "face-sdk",
-          "faceonlive",
-          "identity-verification",
-          "liveness-detection",
-          "sample-code",
-          "sdk"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "priest735",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/220654849?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "izackis/ai-image-check-wp-plugin",
-      "score": 67.1,
-      "stars": 71,
-      "stars_7d": 71,
-      "age_days": 5,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "izackis/ai-image-check-wp-plugin",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "izackis/ai-image-check-wp-plugin",
-        "html_url": "https://github.com/izackis/ai-image-check-wp-plugin",
-        "description": "ai-image-check-wp-plugin. Drop an image into the detector and get a quick read. FaceOnLive face recognition and liveness across platforms for identity verification.",
-        "language": "PHP",
-        "stargazers_count": 71,
-        "forks_count": 68,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-15T00:56:08Z",
-        "pushed_at": "2026-12-15T00:56:21Z",
-        "homepage": null,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition",
-          "face-sdk",
-          "faceonlive",
-          "identity-verification",
-          "liveness-detection",
-          "sample-code",
-          "sdk"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "izackis",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/65325211?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "osama32895/next-hiring-fraud-notes",
-      "score": 67.1,
-      "stars": 71,
-      "stars_7d": 71,
-      "age_days": 6,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "osama32895/next-hiring-fraud-notes",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "osama32895/next-hiring-fraud-notes",
-        "html_url": "https://github.com/osama32895/next-hiring-fraud-notes",
-        "description": "next-hiring-fraud-notes (Next.js page). Some remote applicants use borrowed identities. This page covers photo checks as one small step. FaceOnLive face recognition and liveness across platforms for fraud.",
-        "language": "JavaScript",
-        "stargazers_count": 71,
-        "forks_count": 67,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-14T23:53:25Z",
-        "pushed_at": "2026-12-14T23:53:33Z",
-        "homepage": null,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition",
-          "face-sdk",
-          "faceonlive",
-          "fraud-prevention",
-          "identity-verification",
-          "liveness-detection",
-          "sample-code",
-          "sdk"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "osama32895",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/157886305?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "robert-rgbrqw/visitor-check-compose",
-      "score": 67.1,
-      "stars": 71,
-      "stars_7d": 71,
-      "age_days": 5,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "robert-rgbrqw/visitor-check-compose",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "robert-rgbrqw/visitor-check-compose",
-        "html_url": "https://github.com/robert-rgbrqw/visitor-check-compose",
-        "description": "Visitors and faces: Jetpack Compose UI. A small Compose app that walks a visitor through pick, check and result, with the state held in one ViewModel. FaceOnLive face recognition and liveness across platforms for identity verification.",
-        "language": "Kotlin",
-        "stargazers_count": 71,
-        "forks_count": 69,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-15T01:02:24Z",
-        "pushed_at": "2026-12-15T01:02:30Z",
-        "homepage": null,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition",
-          "face-sdk",
-          "faceonlive",
-          "identity-verification",
-          "liveness-detection",
-          "sample-code",
-          "sdk"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "robert-rgbrqw",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/246570513?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "ricardobamf/hugo-museum-research",
-      "score": 67.1,
-      "stars": 71,
-      "stars_7d": 71,
-      "age_days": 6,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "ricardobamf/hugo-museum-research",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "ricardobamf/hugo-museum-research",
-        "html_url": "https://github.com/ricardobamf/hugo-museum-research",
-        "description": "hugo-museum-research (Hugo shortcodes). A research page for exploring related portraits and their origins. FaceOnLive face recognition and liveness across platforms for identity verification.",
-        "language": "HTML",
-        "stargazers_count": 71,
-        "forks_count": 68,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-14T23:54:15Z",
-        "pushed_at": "2026-12-14T23:54:21Z",
-        "homepage": null,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition",
-          "face-sdk",
-          "faceonlive",
-          "identity-verification",
-          "liveness-detection",
-          "sample-code",
-          "sdk"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "ricardobamf",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/133208811?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "memeem555/art-check-nextjs",
-      "score": 67.1,
-      "stars": 71,
-      "stars_7d": 71,
-      "age_days": 5,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "memeem555/art-check-nextjs",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "memeem555/art-check-nextjs",
-        "html_url": "https://github.com/memeem555/art-check-nextjs",
-        "description": "art-check-nextjs (Next.js page). Forgers recycle photographs and portraits. A quick check can raise a flag. It embeds the ai and deepfake detector widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
-        "language": "JavaScript",
-        "stargazers_count": 71,
-        "forks_count": 68,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-15T00:59:12Z",
-        "pushed_at": "2026-12-15T00:59:18Z",
-        "homepage": null,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition",
-          "face-sdk",
-          "faceonlive",
-          "identity-verification",
-          "liveness-detection",
-          "sample-code",
-          "sdk"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "memeem555",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/223116457?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "ademirj93/aadhaar-number-checker",
-      "score": 67.1,
-      "stars": 71,
-      "stars_7d": 71,
-      "age_days": 2,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "ademirj93/aadhaar-number-checker",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "ademirj93/aadhaar-number-checker",
-        "html_url": "https://github.com/ademirj93/aadhaar-number-checker",
-        "description": "Aadhaar number format and Verhoeff checksum validator (runs in your browser). FaceOnLive on-device face recognition, liveness detection and ID verification SDK example across platforms for identity verification. Source code, setup steps and integration notes.",
-        "language": "JavaScript",
-        "stargazers_count": 71,
-        "forks_count": 66,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-18T15:01:12Z",
-        "pushed_at": "2026-12-18T15:01:23Z",
-        "homepage": null,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition",
-          "face-sdk",
-          "faceonlive",
-          "identity-verification",
-          "liveness-detection",
-          "sample-code",
-          "sdk"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "ademirj93",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/71949197?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "playluz755/osint-lab-vue-demo",
-      "score": 67.1,
-      "stars": 71,
-      "stars_7d": 71,
-      "age_days": 6,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "playluz755/osint-lab-vue-demo",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "playluz755/osint-lab-vue-demo",
-        "html_url": "https://github.com/playluz755/osint-lab-vue-demo",
-        "description": "osint-lab-vue-demo. Course notes for tracing where a photo came from, using public tools and clear ethics. FaceOnLive face recognition and liveness across platforms for identity verification.",
-        "language": "Vue",
-        "stargazers_count": 71,
-        "forks_count": 69,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-14T23:53:36Z",
-        "pushed_at": "2026-12-14T23:53:43Z",
-        "homepage": null,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition",
-          "face-sdk",
-          "faceonlive",
-          "identity-verification",
-          "liveness-detection",
-          "sample-code",
-          "sdk"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "playluz755",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/128269444?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
       "id": "UllrAI/OpenSkydive",
       "score": 66.5,
       "stars": 64,
@@ -1588,9 +181,9 @@
     },
     {
       "id": "Sudhendra/pretrain-index",
-      "score": 65.9,
-      "stars": 136,
-      "stars_7d": 136,
+      "score": 66.0,
+      "stars": 138,
+      "stars_7d": 138,
       "age_days": 1,
       "sources": [
         "github-search"
@@ -1605,14 +198,14 @@
       "repo": {
         "full_name": "Sudhendra/pretrain-index",
         "html_url": "https://github.com/Sudhendra/pretrain-index",
-        "description": "Markdown-first, agent-optimized index & lite-graph of foundation model pre-training techniques & 24 frontier lab hardware fleets (331 specs, 1,347 edges, 30 recipes, REST API, Scalar docs & MCP).",
+        "description": "Markdown-first pre-training knowledge base & lite-graph: 332 specs, 1,343 edges, 24 frontier lab fleets, 750 live-verified sources, REST/Scalar API & MCP",
         "language": "TypeScript",
-        "stargazers_count": 136,
-        "forks_count": 33,
+        "stargazers_count": 138,
+        "forks_count": 34,
         "open_issues_count": 0,
         "subscribers_count": null,
         "created_at": "2026-12-19T21:14:14Z",
-        "pushed_at": "2026-12-20T12:05:29Z",
+        "pushed_at": "2026-12-20T12:11:52Z",
         "homepage": "https://pretrain-index.pages.dev",
         "topics": [
           "ai-agents",
@@ -1639,7 +232,7 @@
     {
       "id": "BitterSecurity/Decepticon",
       "score": 65.8,
-      "stars": 20796,
+      "stars": 20803,
       "stars_7d": 9188,
       "age_days": 562,
       "sources": [
@@ -1668,7 +261,7 @@
         "html_url": "https://github.com/BitterSecurity/Decepticon",
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
-        "stargazers_count": 20796,
+        "stargazers_count": 20803,
         "forks_count": 3486,
         "open_issues_count": 86,
         "subscribers_count": 105,
@@ -1756,7 +349,7 @@
     {
       "id": "magnitudedev/magnitude",
       "score": 64.9,
-      "stars": 23135,
+      "stars": 23140,
       "stars_7d": 4755,
       "age_days": 191,
       "sources": [
@@ -1785,7 +378,7 @@
         "html_url": "https://github.com/magnitudedev/magnitude",
         "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
         "language": "Rust",
-        "stargazers_count": 23135,
+        "stargazers_count": 23140,
         "forks_count": 1935,
         "open_issues_count": 139,
         "subscribers_count": 100,
@@ -1804,9 +397,59 @@
       }
     },
     {
+      "id": "ESP-DECT/esp-dect",
+      "score": 64.8,
+      "stars": 77,
+      "stars_7d": 77,
+      "age_days": 0,
+      "sources": [
+        "hackernews"
+      ],
+      "signals": [
+        {
+          "id": "gianklug/esp-dect",
+          "source": "hackernews",
+          "points": 110,
+          "comments": 32,
+          "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+          "link": "https://news.ycombinator.com/item?id=50972864"
+        },
+        {
+          "id": "gianklug/esp-dect",
+          "source": "hackernews",
+          "points": 110,
+          "comments": 32,
+          "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+          "link": "https://news.ycombinator.com/item?id=50972864"
+        }
+      ],
+      "repo": {
+        "full_name": "ESP-DECT/esp-dect",
+        "html_url": "https://github.com/ESP-DECT/esp-dect",
+        "description": null,
+        "language": "C",
+        "stargazers_count": 77,
+        "forks_count": 2,
+        "open_issues_count": 2,
+        "subscribers_count": 0,
+        "created_at": "2026-12-20T02:32:18Z",
+        "pushed_at": "2026-12-20T02:37:31Z",
+        "homepage": null,
+        "topics": [],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "AGPL-3.0",
+        "owner_login": "ESP-DECT",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/371368813?v=4",
+        "owner_type": "Organization"
+      }
+    },
+    {
       "id": "horizon-rust/horizon",
       "score": 64.7,
-      "stars": 15399,
+      "stars": 15400,
       "stars_7d": 3315,
       "age_days": 78,
       "sources": [
@@ -1827,9 +470,9 @@
         "html_url": "https://github.com/horizon-rust/horizon",
         "description": "Minecraft 26.3 rewritten in Rust.",
         "language": "Rust",
-        "stargazers_count": 15399,
-        "forks_count": 2593,
-        "open_issues_count": 818,
+        "stargazers_count": 15400,
+        "forks_count": 2592,
+        "open_issues_count": 820,
         "subscribers_count": 68,
         "created_at": "2026-10-03T17:08:48Z",
         "pushed_at": "2026-12-20T08:40:30Z",
@@ -1857,59 +500,9 @@
       }
     },
     {
-      "id": "ESP-DECT/esp-dect",
-      "score": 64.7,
-      "stars": 76,
-      "stars_7d": 76,
-      "age_days": 0,
-      "sources": [
-        "hackernews"
-      ],
-      "signals": [
-        {
-          "id": "gianklug/esp-dect",
-          "source": "hackernews",
-          "points": 109,
-          "comments": 32,
-          "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-          "link": "https://news.ycombinator.com/item?id=50972864"
-        },
-        {
-          "id": "gianklug/esp-dect",
-          "source": "hackernews",
-          "points": 109,
-          "comments": 32,
-          "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-          "link": "https://news.ycombinator.com/item?id=50972864"
-        }
-      ],
-      "repo": {
-        "full_name": "ESP-DECT/esp-dect",
-        "html_url": "https://github.com/ESP-DECT/esp-dect",
-        "description": null,
-        "language": "C",
-        "stargazers_count": 76,
-        "forks_count": 2,
-        "open_issues_count": 2,
-        "subscribers_count": 0,
-        "created_at": "2026-12-20T02:32:18Z",
-        "pushed_at": "2026-12-20T02:37:31Z",
-        "homepage": null,
-        "topics": [],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "AGPL-3.0",
-        "owner_login": "ESP-DECT",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/371368813?v=4",
-        "owner_type": "Organization"
-      }
-    },
-    {
       "id": "heygen-com/hyperframes",
       "score": 63.1,
-      "stars": 110788,
+      "stars": 110792,
       "stars_7d": 11687,
       "age_days": 285,
       "sources": [
@@ -1930,7 +523,7 @@
         "html_url": "https://github.com/heygen-com/hyperframes",
         "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
         "language": "TypeScript",
-        "stargazers_count": 110788,
+        "stargazers_count": 110792,
         "forks_count": 10354,
         "open_issues_count": 290,
         "subscribers_count": 248,
@@ -2032,7 +625,7 @@
     {
       "id": "stablyai/orca",
       "score": 62.9,
-      "stars": 197862,
+      "stars": 197895,
       "stars_7d": 19157,
       "age_days": 278,
       "sources": [
@@ -2061,12 +654,12 @@
         "html_url": "https://github.com/stablyai/orca",
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
-        "stargazers_count": 197862,
+        "stargazers_count": 197895,
         "forks_count": 12812,
-        "open_issues_count": 14955,
+        "open_issues_count": 14952,
         "subscribers_count": 222,
         "created_at": "2026-03-17T03:28:57Z",
-        "pushed_at": "2026-12-20T12:09:18Z",
+        "pushed_at": "2026-12-20T12:20:30Z",
         "homepage": "https://orca.dev",
         "topics": [
           "ade",
@@ -2097,6 +690,1636 @@
         "license": "MIT",
         "owner_login": "stablyai",
         "owner_avatar": "https://avatars.githubusercontent.com/u/127256420?v=4",
+        "owner_type": "Organization"
+      }
+    },
+    {
+      "id": "yetone/magpie",
+      "score": 62.8,
+      "stars": 50628,
+      "stars_7d": 1325,
+      "age_days": 88,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "yetone/magpie",
+          "source": "github-trending",
+          "period": "daily",
+          "language_filter": "go",
+          "rank": 13,
+          "stars_gained": 265
+        }
+      ],
+      "repo": {
+        "full_name": "yetone/magpie",
+        "html_url": "https://github.com/yetone/magpie",
+        "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+        "language": "Go",
+        "stargazers_count": 50628,
+        "forks_count": 4802,
+        "open_issues_count": 7338,
+        "subscribers_count": 63,
+        "created_at": "2026-09-23T16:22:35Z",
+        "pushed_at": "2026-12-20T12:19:14Z",
+        "homepage": "https://usemagpie.ai",
+        "topics": [
+          "ai-agents",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "codex",
+          "deepseek",
+          "gemini-cli",
+          "github-copilot",
+          "glm",
+          "kimi",
+          "linux",
+          "llm",
+          "llm-gateway",
+          "macos",
+          "windows"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "yetone",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/1206493?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "RitOnchain/awesome-free-private-ai",
+      "score": 62.5,
+      "stars": 76,
+      "stars_7d": 76,
+      "age_days": 3,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "RitOnchain/awesome-free-private-ai",
+          "source": "github-search",
+          "query": "topic:local-llm"
+        }
+      ],
+      "repo": {
+        "full_name": "RitOnchain/awesome-free-private-ai",
+        "html_url": "https://github.com/RitOnchain/awesome-free-private-ai",
+        "description": "The 54 GB Qwen 3.8 27B AI now fits in 6 GB. Run it free on your laptop and chat with it from your phone. Private, offline, step-by-step guide for Windows, Mac, Linux & Phone.",
+        "language": "Python",
+        "stargazers_count": 76,
+        "forks_count": 13,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-17T06:54:38Z",
+        "pushed_at": "2026-12-17T14:04:53Z",
+        "homepage": "https://x.com/RitOnchain",
+        "topics": [
+          "ai-on-phone",
+          "awesome",
+          "free-ai",
+          "local-ai",
+          "local-llm",
+          "private-ai"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "NOASSERTION",
+        "owner_login": "RitOnchain",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/184302462?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "DietrichGebert/ponytail",
+      "score": 61.6,
+      "stars": 216931,
+      "stars_7d": 6668,
+      "age_days": 191,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "DietrichGebert/ponytail",
+          "source": "github-trending",
+          "period": "weekly",
+          "language_filter": "all",
+          "rank": 14,
+          "stars_gained": 6668
+        },
+        {
+          "id": "DietrichGebert/ponytail",
+          "source": "github-trending",
+          "period": "weekly",
+          "language_filter": "javascript",
+          "rank": 3,
+          "stars_gained": 6668
+        }
+      ],
+      "repo": {
+        "full_name": "DietrichGebert/ponytail",
+        "html_url": "https://github.com/DietrichGebert/ponytail",
+        "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+        "language": "JavaScript",
+        "stargazers_count": 216931,
+        "forks_count": 12777,
+        "open_issues_count": 445,
+        "subscribers_count": 493,
+        "created_at": "2026-06-12T00:52:37Z",
+        "pushed_at": "2026-12-14T17:44:57Z",
+        "homepage": "https://ponytail.dev",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "claude",
+          "claude-code",
+          "claude-code-plugin",
+          "cursor-rules",
+          "developer-tools",
+          "llm",
+          "prompt-engineering",
+          "yagni"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "DietrichGebert",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/137048761?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "GeorgeXie2333/usque-app",
+      "score": 61.3,
+      "stars": 1927,
+      "stars_7d": 815,
+      "age_days": 143,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "GeorgeXie2333/usque-app",
+          "source": "github-trending",
+          "period": "weekly",
+          "language_filter": "rust",
+          "rank": 13,
+          "stars_gained": 815
+        }
+      ],
+      "repo": {
+        "full_name": "GeorgeXie2333/usque-app",
+        "html_url": "https://github.com/GeorgeXie2333/usque-app",
+        "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
+        "language": "Rust",
+        "stargazers_count": 1927,
+        "forks_count": 312,
+        "open_issues_count": 14,
+        "subscribers_count": 14,
+        "created_at": "2026-07-30T02:47:06Z",
+        "pushed_at": "2026-12-20T12:01:08Z",
+        "homepage": "https://github.com/GeorgeXie2333/usque-app/wiki",
+        "topics": [
+          "android-application",
+          "android-tv",
+          "cloudflare",
+          "connect-ip",
+          "flutter",
+          "gui",
+          "http-proxy",
+          "linux",
+          "macos-application",
+          "masque",
+          "quic",
+          "rust",
+          "socks5",
+          "tunnel",
+          "usque",
+          "vpn",
+          "warp",
+          "windows-application",
+          "wireguard",
+          "zero-trust"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "GeorgeXie2333",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/65408965?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "HKUDS/Vibe-Trading",
+      "score": 61.1,
+      "stars": 40968,
+      "stars_7d": 3300,
+      "age_days": 263,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "HKUDS/Vibe-Trading",
+          "source": "github-trending",
+          "period": "daily",
+          "language_filter": "all",
+          "rank": 14,
+          "stars_gained": 660
+        },
+        {
+          "id": "HKUDS/Vibe-Trading",
+          "source": "github-trending",
+          "period": "daily",
+          "language_filter": "python",
+          "rank": 7,
+          "stars_gained": 660
+        }
+      ],
+      "repo": {
+        "full_name": "HKUDS/Vibe-Trading",
+        "html_url": "https://github.com/HKUDS/Vibe-Trading",
+        "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+        "language": "Python",
+        "stargazers_count": 40968,
+        "forks_count": 6600,
+        "open_issues_count": 30,
+        "subscribers_count": 176,
+        "created_at": "2026-04-01T09:52:20Z",
+        "pushed_at": "2026-12-19T05:01:04Z",
+        "homepage": "https://vibetrading.wiki/",
+        "topics": [
+          "ai-agent",
+          "algorithmic-trading",
+          "backtesting",
+          "fintech",
+          "llm",
+          "mcp",
+          "multi-agent",
+          "python",
+          "quantitative-finance",
+          "trading"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "HKUDS",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
+        "owner_type": "Organization"
+      }
+    },
+    {
+      "id": "mattpocock/skills",
+      "score": 61.0,
+      "stars": 353466,
+      "stars_7d": 4685,
+      "age_days": 320,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "mattpocock/skills",
+          "source": "github-trending",
+          "period": "daily",
+          "language_filter": "all",
+          "rank": 5,
+          "stars_gained": 937
+        }
+      ],
+      "repo": {
+        "full_name": "mattpocock/skills",
+        "html_url": "https://github.com/mattpocock/skills",
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "stargazers_count": 353466,
+        "forks_count": 29955,
+        "open_issues_count": 230,
+        "subscribers_count": 1762,
+        "created_at": "2026-02-03T11:15:53Z",
+        "pushed_at": "2026-12-19T13:36:11Z",
+        "homepage": "https://aihero.dev/skills",
+        "topics": [],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "mattpocock",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/28293365?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "degenview/degenview",
+      "score": 60.8,
+      "stars": 578,
+      "stars_7d": 220,
+      "age_days": 71,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "degenview/degenview",
+          "source": "github-trending",
+          "period": "daily",
+          "language_filter": "rust",
+          "rank": 6,
+          "stars_gained": 44
+        }
+      ],
+      "repo": {
+        "full_name": "degenview/degenview",
+        "html_url": "https://github.com/degenview/degenview",
+        "description": "Open-source TradingView alternative with Pine Script & MT5 support",
+        "language": "Rust",
+        "stargazers_count": 578,
+        "forks_count": 145,
+        "open_issues_count": 231,
+        "subscribers_count": 11,
+        "created_at": "2026-10-10T06:52:49Z",
+        "pushed_at": "2026-12-20T12:20:09Z",
+        "homepage": "https://degenview.app",
+        "topics": [
+          "charts",
+          "crypto",
+          "mt5",
+          "pine-script",
+          "pinescript",
+          "stock",
+          "trading",
+          "tradingview"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "GPL-3.0",
+        "owner_login": "degenview",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/319947050?v=4",
+        "owner_type": "Organization"
+      }
+    },
+    {
+      "id": "tt-a1i/archify",
+      "score": 60.8,
+      "stars": 112566,
+      "stars_7d": 3866,
+      "age_days": 249,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "tt-a1i/archify",
+          "source": "github-trending",
+          "period": "weekly",
+          "language_filter": "javascript",
+          "rank": 4,
+          "stars_gained": 3866
+        }
+      ],
+      "repo": {
+        "full_name": "tt-a1i/archify",
+        "html_url": "https://github.com/tt-a1i/archify",
+        "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+        "language": "JavaScript",
+        "stargazers_count": 112566,
+        "forks_count": 7738,
+        "open_issues_count": 402,
+        "subscribers_count": 249,
+        "created_at": "2026-04-15T05:27:37Z",
+        "pushed_at": "2026-12-20T09:48:26Z",
+        "homepage": "https://archify.si",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "architecture-diagram",
+          "claude-code",
+          "claude-skills",
+          "code-analysis",
+          "codex",
+          "coding-agents",
+          "deepseek-harness",
+          "developer-tools",
+          "diagrams",
+          "diagrams-as-code",
+          "dsh-plugin",
+          "flowchart",
+          "llm",
+          "mermaid",
+          "opencode",
+          "software-architecture",
+          "system-design",
+          "visualization"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "owner_login": "tt-a1i",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/53142663?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "AienTech/dossier",
+      "score": 60.7,
+      "stars": 6190,
+      "stars_7d": 570,
+      "age_days": 78,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "AienTech/dossier",
+          "source": "github-trending",
+          "period": "daily",
+          "language_filter": "typescript",
+          "rank": 10,
+          "stars_gained": 114
+        }
+      ],
+      "repo": {
+        "full_name": "AienTech/dossier",
+        "html_url": "https://github.com/AienTech/dossier",
+        "description": "A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.",
+        "language": "TypeScript",
+        "stargazers_count": 6190,
+        "forks_count": 1227,
+        "open_issues_count": 24,
+        "subscribers_count": 29,
+        "created_at": "2026-10-03T21:26:15Z",
+        "pushed_at": "2026-12-13T22:17:12Z",
+        "homepage": "https://dossier.aien.me",
+        "topics": [
+          "caprover",
+          "cover-letter",
+          "docker",
+          "job-application-tracker",
+          "job-search",
+          "llm",
+          "local-llm",
+          "nextjs",
+          "ollama",
+          "postgresql",
+          "resume",
+          "self-hosted",
+          "typescript"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "AGPL-3.0",
+        "owner_login": "AienTech",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/2676700?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "openai/plugins",
+      "score": 60.5,
+      "stars": 12355,
+      "stars_7d": 3634,
+      "age_days": 291,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "openai/plugins",
+          "source": "github-trending",
+          "period": "daily",
+          "language_filter": "javascript",
+          "rank": 3,
+          "stars_gained": 355
+        },
+        {
+          "id": "openai/plugins",
+          "source": "github-trending",
+          "period": "weekly",
+          "language_filter": "all",
+          "rank": 3,
+          "stars_gained": 3634
+        },
+        {
+          "id": "openai/plugins",
+          "source": "github-trending",
+          "period": "weekly",
+          "language_filter": "javascript",
+          "rank": 1,
+          "stars_gained": 3634
+        }
+      ],
+      "repo": {
+        "full_name": "openai/plugins",
+        "html_url": "https://github.com/openai/plugins",
+        "description": "OpenAI Plugins",
+        "language": "JavaScript",
+        "stargazers_count": 12355,
+        "forks_count": 1452,
+        "open_issues_count": 114,
+        "subscribers_count": 72,
+        "created_at": "2026-03-04T21:52:32Z",
+        "pushed_at": "2026-12-18T00:03:26Z",
+        "homepage": "",
+        "topics": [],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": null,
+        "owner_login": "openai",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
+        "owner_type": "Organization"
+      }
+    },
+    {
+      "id": "sickn33/agentic-awesome-skills",
+      "score": 60.4,
+      "stars": 52431,
+      "stars_7d": 3065,
+      "age_days": 340,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "sickn33/agentic-awesome-skills",
+          "source": "github-trending",
+          "period": "daily",
+          "language_filter": "all",
+          "rank": 3,
+          "stars_gained": 613
+        },
+        {
+          "id": "sickn33/agentic-awesome-skills",
+          "source": "github-trending",
+          "period": "daily",
+          "language_filter": "python",
+          "rank": 2,
+          "stars_gained": 613
+        }
+      ],
+      "repo": {
+        "full_name": "sickn33/agentic-awesome-skills",
+        "html_url": "https://github.com/sickn33/agentic-awesome-skills",
+        "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+        "language": "Python",
+        "stargazers_count": 52431,
+        "forks_count": 7619,
+        "open_issues_count": 17,
+        "subscribers_count": 304,
+        "created_at": "2026-01-14T17:48:09Z",
+        "pushed_at": "2026-12-20T09:56:16Z",
+        "homepage": "https://aaskills.tech/",
+        "topics": [
+          "agent-skills",
+          "agentic-skills",
+          "ai-agent-skills",
+          "ai-agents",
+          "ai-coding",
+          "ai-workflows",
+          "antigravity",
+          "antigravity-skills",
+          "claude-code",
+          "claude-code-skills",
+          "codex-cli",
+          "codex-skills",
+          "cursor",
+          "cursor-skills",
+          "developer-tools",
+          "gemini-cli",
+          "gemini-skills",
+          "kiro",
+          "mcp",
+          "skill-library"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "sickn33",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/184072420?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "google-gemini/gemini-skills",
+      "score": 60.3,
+      "stars": 7350,
+      "stars_7d": 1508,
+      "age_days": 317,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "google-gemini/gemini-skills",
+          "source": "github-trending",
+          "period": "daily",
+          "language_filter": "all",
+          "rank": 13,
+          "stars_gained": 564
+        },
+        {
+          "id": "google-gemini/gemini-skills",
+          "source": "github-trending",
+          "period": "daily",
+          "language_filter": "python",
+          "rank": 6,
+          "stars_gained": 564
+        },
+        {
+          "id": "google-gemini/gemini-skills",
+          "source": "github-trending",
+          "period": "weekly",
+          "language_filter": "all",
+          "rank": 11,
+          "stars_gained": 1508
+        },
+        {
+          "id": "google-gemini/gemini-skills",
+          "source": "github-trending",
+          "period": "weekly",
+          "language_filter": "python",
+          "rank": 5,
+          "stars_gained": 1508
+        }
+      ],
+      "repo": {
+        "full_name": "google-gemini/gemini-skills",
+        "html_url": "https://github.com/google-gemini/gemini-skills",
+        "description": "Skills for the Gemini API, SDK and model/agent interactions",
+        "language": "Python",
+        "stargazers_count": 7350,
+        "forks_count": 733,
+        "open_issues_count": 25,
+        "subscribers_count": 68,
+        "created_at": "2026-02-06T04:17:28Z",
+        "pushed_at": "2026-12-18T16:38:38Z",
+        "homepage": "https://ai.google.dev/gemini-api/docs",
+        "topics": [
+          "gemini",
+          "gemini-api",
+          "skills"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "owner_login": "google-gemini",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/161781182?v=4",
+        "owner_type": "Organization"
+      }
+    },
+    {
+      "id": "QuincyColin9394/coregold-usdt-vcc-deep-sea-general-purpose-robotics-telemetry-procurement-guide",
+      "score": 60.2,
+      "stars": 51,
+      "stars_7d": 51,
+      "age_days": 6,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "QuincyColin9394/coregold-usdt-vcc-deep-sea-general-purpose-robotics-telemetry-procurement-guide",
+          "source": "github-search",
+          "query": "topic:robotics"
+        }
+      ],
+      "repo": {
+        "full_name": "QuincyColin9394/coregold-usdt-vcc-deep-sea-general-purpose-robotics-telemetry-procurement-guide",
+        "html_url": "https://github.com/QuincyColin9394/coregold-usdt-vcc-deep-sea-general-purpose-robotics-telemetry-procurement-guide",
+        "description": "Industry updates on December 13, 2026 highlight deep-sea robotics advancing toward general-purpose, multi-sensor autonomy—discover how field-robotics engineers streamline cross-border sensor orders and cloud simulation spend with CoreGold.",
+        "language": null,
+        "stargazers_count": 51,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-14T09:39:19Z",
+        "pushed_at": "2026-12-14T09:40:02Z",
+        "homepage": "https://app.coregold.io/signup?invite_code=ADvlj9b",
+        "topics": [
+          "coregold",
+          "general",
+          "robotics",
+          "saas",
+          "vcc"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": null,
+        "owner_login": "QuincyColin9394",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/329393311?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "westpoint-io/mimik",
+      "score": 60.0,
+      "stars": 2762,
+      "stars_7d": 880,
+      "age_days": 275,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "westpoint-io/mimik",
+          "source": "github-trending",
+          "period": "daily",
+          "language_filter": "typescript",
+          "rank": 7,
+          "stars_gained": 176
+        }
+      ],
+      "repo": {
+        "full_name": "westpoint-io/mimik",
+        "html_url": "https://github.com/westpoint-io/mimik",
+        "description": "🎬 A browser extension and desktop app that turns your clicks into step-by-step guides with annotated screenshots 📖",
+        "language": "TypeScript",
+        "stargazers_count": 2762,
+        "forks_count": 289,
+        "open_issues_count": 12,
+        "subscribers_count": 6,
+        "created_at": "2026-03-20T15:16:16Z",
+        "pushed_at": "2026-12-18T20:12:04Z",
+        "homepage": "https://mimik.westpoint.io",
+        "topics": [
+          "browser-extension",
+          "chrome-extension",
+          "documentation",
+          "firefox-extension",
+          "guide-generator",
+          "local-first",
+          "manifest-v3",
+          "privacy-first",
+          "productivity",
+          "react",
+          "screenshot",
+          "step-by-step-guide",
+          "tutorial",
+          "typescript",
+          "workflow",
+          "wxt"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "dev",
+        "license": "MIT",
+        "owner_login": "westpoint-io",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/48803318?v=4",
+        "owner_type": "Organization"
+      }
+    },
+    {
+      "id": "cloudflare/security-audit-skill",
+      "score": 59.9,
+      "stars": 89110,
+      "stars_7d": 3042,
+      "age_days": 185,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "cloudflare/security-audit-skill",
+          "source": "github-trending",
+          "period": "weekly",
+          "language_filter": "javascript",
+          "rank": 5,
+          "stars_gained": 3042
+        }
+      ],
+      "repo": {
+        "full_name": "cloudflare/security-audit-skill",
+        "html_url": "https://github.com/cloudflare/security-audit-skill",
+        "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+        "language": "JavaScript",
+        "stargazers_count": 89110,
+        "forks_count": 6141,
+        "open_issues_count": 36,
+        "subscribers_count": 282,
+        "created_at": "2026-06-18T14:08:44Z",
+        "pushed_at": "2026-12-17T12:50:39Z",
+        "homepage": "",
+        "topics": [],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "cloudflare",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/314135?v=4",
+        "owner_type": "Organization"
+      }
+    },
+    {
+      "id": "NVIDIA/physicsnemo",
+      "score": 59.7,
+      "stars": 4268,
+      "stars_7d": 1630,
+      "age_days": 1424,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "NVIDIA/physicsnemo",
+          "source": "github-trending",
+          "period": "daily",
+          "language_filter": "all",
+          "rank": 8,
+          "stars_gained": 326
+        },
+        {
+          "id": "NVIDIA/physicsnemo",
+          "source": "github-trending",
+          "period": "daily",
+          "language_filter": "python",
+          "rank": 4,
+          "stars_gained": 326
+        }
+      ],
+      "repo": {
+        "full_name": "NVIDIA/physicsnemo",
+        "html_url": "https://github.com/NVIDIA/physicsnemo",
+        "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+        "language": "Python",
+        "stargazers_count": 4268,
+        "forks_count": 915,
+        "open_issues_count": 160,
+        "subscribers_count": 66,
+        "created_at": "2023-01-26T20:34:45Z",
+        "pushed_at": "2026-12-19T18:06:23Z",
+        "homepage": "https://developer.nvidia.com/physicsnemo",
+        "topics": [
+          "cfd",
+          "deep-learning",
+          "machine-learning",
+          "nvidia-gpu",
+          "nvidia-warp",
+          "pde",
+          "physics",
+          "physics-ai",
+          "pytorch",
+          "scientific-machine-learning",
+          "sciml",
+          "structural-engineering",
+          "weather"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "owner_login": "NVIDIA",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/1728152?v=4",
+        "owner_type": "Organization"
+      }
+    },
+    {
+      "id": "spin311/epic-free-games-claim",
+      "score": 59.4,
+      "stars": 2236,
+      "stars_7d": 1069,
+      "age_days": 540,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "spin311/epic-free-games-claim",
+          "source": "github-trending",
+          "period": "weekly",
+          "language_filter": "typescript",
+          "rank": 15,
+          "stars_gained": 1069
+        }
+      ],
+      "repo": {
+        "full_name": "spin311/epic-free-games-claim",
+        "html_url": "https://github.com/spin311/epic-free-games-claim",
+        "description": "Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. Chrome & Firefox. Free and open source (GPL-3.0).",
+        "language": "TypeScript",
+        "stargazers_count": 2236,
+        "forks_count": 112,
+        "open_issues_count": 47,
+        "subscribers_count": 9,
+        "created_at": "2025-06-28T15:26:55Z",
+        "pushed_at": "2026-12-19T14:08:46Z",
+        "homepage": null,
+        "topics": [
+          "auto-claim",
+          "browser-extension",
+          "chrome-extension",
+          "epic-games",
+          "epic-games-store",
+          "firefox-addon",
+          "free-games",
+          "giveaways",
+          "gog",
+          "indiegala",
+          "open-source",
+          "prime-gaming",
+          "react",
+          "steam",
+          "typescript",
+          "wxt"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "GPL-3.0",
+        "owner_login": "spin311",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/79504899?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "mw00/project-maya",
+      "score": 59.3,
+      "stars": 4298,
+      "stars_7d": 388,
+      "age_days": 75,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "mw00/project-maya",
+          "source": "github-trending",
+          "period": "daily",
+          "language_filter": "c++",
+          "rank": 3,
+          "stars_gained": 49
+        },
+        {
+          "id": "mw00/project-maya",
+          "source": "github-trending",
+          "period": "weekly",
+          "language_filter": "c++",
+          "rank": 11,
+          "stars_gained": 388
+        }
+      ],
+      "repo": {
+        "full_name": "mw00/project-maya",
+        "html_url": "https://github.com/mw00/project-maya",
+        "description": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Mistral 5 Nano (95B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.",
+        "language": "C++",
+        "stargazers_count": 4298,
+        "forks_count": 647,
+        "open_issues_count": 455,
+        "subscribers_count": 24,
+        "created_at": "2026-10-06T22:55:13Z",
+        "pushed_at": "2026-12-20T07:46:18Z",
+        "homepage": "https://huggingface.co/peasantsmith",
+        "topics": [
+          "anthropic-api",
+          "cuda",
+          "deepseek",
+          "gguf",
+          "glm",
+          "hy4-flash",
+          "inkling",
+          "ling",
+          "llm",
+          "llm-inference",
+          "local-llm",
+          "minimax",
+          "mistral",
+          "mixture-of-experts",
+          "openai-api",
+          "quantization",
+          "rocm",
+          "self-hosted",
+          "strix-halo",
+          "windows"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "mw00",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/14845178?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "koala73/worldmonitor",
+      "score": 59.1,
+      "stars": 95825,
+      "stars_7d": 2563,
+      "age_days": 346,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "koala73/worldmonitor",
+          "source": "github-trending",
+          "period": "weekly",
+          "language_filter": "all",
+          "rank": 16,
+          "stars_gained": 2563
+        },
+        {
+          "id": "koala73/worldmonitor",
+          "source": "github-trending",
+          "period": "weekly",
+          "language_filter": "typescript",
+          "rank": 3,
+          "stars_gained": 2563
+        }
+      ],
+      "repo": {
+        "full_name": "koala73/worldmonitor",
+        "html_url": "https://github.com/koala73/worldmonitor",
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "language": "TypeScript",
+        "stargazers_count": 95825,
+        "forks_count": 14666,
+        "open_issues_count": 383,
+        "subscribers_count": 531,
+        "created_at": "2026-01-08T17:26:06Z",
+        "pushed_at": "2026-12-20T12:18:50Z",
+        "homepage": "https://www.worldmonitor.app",
+        "topics": [
+          "agent",
+          "ai",
+          "dashboard",
+          "gemini-cli-extension",
+          "geopolitics",
+          "mcp",
+          "mcp-server",
+          "monitoring",
+          "news",
+          "opensource",
+          "osint",
+          "palantir",
+          "situation"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "AGPL-3.0",
+        "owner_login": "koala73",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/996596?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "abhinavxd/libredesk",
+      "score": 59.1,
+      "stars": 5494,
+      "stars_7d": 1794,
+      "age_days": 952,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "abhinavxd/libredesk",
+          "source": "github-trending",
+          "period": "weekly",
+          "language_filter": "go",
+          "rank": 4,
+          "stars_gained": 1794
+        }
+      ],
+      "repo": {
+        "full_name": "abhinavxd/libredesk",
+        "html_url": "https://github.com/abhinavxd/libredesk",
+        "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+        "language": "Go",
+        "stargazers_count": 5494,
+        "forks_count": 513,
+        "open_issues_count": 129,
+        "subscribers_count": 21,
+        "created_at": "2024-05-12T12:14:24Z",
+        "pushed_at": "2026-12-20T10:04:24Z",
+        "homepage": "https://libredesk.io",
+        "topics": [
+          "ai-agent",
+          "chat-widget",
+          "customer-service",
+          "customer-success",
+          "customer-support",
+          "customer-support-automation",
+          "golang",
+          "helpcenter",
+          "helpdesk",
+          "intercom",
+          "knowledge-base",
+          "livechat",
+          "omnichannel",
+          "self-hosted",
+          "support",
+          "ticketing-system",
+          "vue",
+          "zendesk"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "AGPL-3.0",
+        "owner_login": "abhinavxd",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/48166553?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "flectar/mail",
+      "score": 59.0,
+      "stars": 5143,
+      "stars_7d": 1072,
+      "age_days": 108,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "flectar/mail",
+          "source": "github-trending",
+          "period": "weekly",
+          "language_filter": "rust",
+          "rank": 6,
+          "stars_gained": 1072
+        }
+      ],
+      "repo": {
+        "full_name": "flectar/mail",
+        "html_url": "https://github.com/flectar/mail",
+        "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+        "language": "Rust",
+        "stargazers_count": 5143,
+        "forks_count": 325,
+        "open_issues_count": 187,
+        "subscribers_count": 16,
+        "created_at": "2026-09-03T00:12:32Z",
+        "pushed_at": "2026-12-20T09:00:10Z",
+        "homepage": "http://flectar.com/mail/",
+        "topics": [
+          "android",
+          "caldav",
+          "calendar",
+          "contacts",
+          "cross-platform",
+          "desktop-app",
+          "email",
+          "email-client",
+          "groupware",
+          "imap",
+          "ios",
+          "jmap",
+          "lightweight",
+          "linux",
+          "macos",
+          "mail-client",
+          "rust",
+          "slint",
+          "smtp",
+          "windows"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "AGPL-3.0",
+        "owner_login": "flectar",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/92962995?v=4",
+        "owner_type": "Organization"
+      }
+    },
+    {
+      "id": "mksglu/context-mode",
+      "score": 58.6,
+      "stars": 43040,
+      "stars_7d": 5515,
+      "age_days": 300,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "mksglu/context-mode",
+          "source": "github-trending",
+          "period": "weekly",
+          "language_filter": "all",
+          "rank": 4,
+          "stars_gained": 5515
+        },
+        {
+          "id": "mksglu/context-mode",
+          "source": "github-trending",
+          "period": "weekly",
+          "language_filter": "javascript",
+          "rank": 2,
+          "stars_gained": 5515
+        }
+      ],
+      "repo": {
+        "full_name": "mksglu/context-mode",
+        "html_url": "https://github.com/mksglu/context-mode",
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "language": "JavaScript",
+        "stargazers_count": 43040,
+        "forks_count": 2836,
+        "open_issues_count": 34,
+        "subscribers_count": 134,
+        "created_at": "2026-02-23T05:56:28Z",
+        "pushed_at": "2026-12-20T07:08:26Z",
+        "homepage": "https://contextmode.ai/engine",
+        "topics": [
+          "antigravity",
+          "claude",
+          "claude-code",
+          "claude-code-hooks",
+          "claude-code-plugins",
+          "claude-code-skill",
+          "codex",
+          "codex-cli",
+          "context-mode",
+          "copilot",
+          "cursor-plugin",
+          "kiro",
+          "mcp",
+          "mcp-server",
+          "mcp-tools",
+          "openclaw",
+          "opencode",
+          "pi-agent",
+          "skills",
+          "zed-extension"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "NOASSERTION",
+        "owner_login": "mksglu",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/6067714?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "AlexsJones/llmfit",
+      "score": 58.4,
+      "stars": 41694,
+      "stars_7d": 1896,
+      "age_days": 308,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "AlexsJones/llmfit",
+          "source": "github-trending",
+          "period": "weekly",
+          "language_filter": "rust",
+          "rank": 5,
+          "stars_gained": 1896
+        }
+      ],
+      "repo": {
+        "full_name": "AlexsJones/llmfit",
+        "html_url": "https://github.com/AlexsJones/llmfit",
+        "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+        "language": "Rust",
+        "stargazers_count": 41694,
+        "forks_count": 2743,
+        "open_issues_count": 67,
+        "subscribers_count": 115,
+        "created_at": "2026-02-15T16:11:31Z",
+        "pushed_at": "2026-12-20T11:38:36Z",
+        "homepage": "",
+        "topics": [
+          "gguf",
+          "llm",
+          "localai",
+          "mlx",
+          "skill",
+          "unsloth"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "AlexsJones",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/1235925?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "Leonxlnx/taste-skill",
+      "score": 57.9,
+      "stars": 131502,
+      "stars_7d": 1930,
+      "age_days": 304,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "Leonxlnx/taste-skill",
+          "source": "github-trending",
+          "period": "daily",
+          "language_filter": "javascript",
+          "rank": 2,
+          "stars_gained": 386
+        }
+      ],
+      "repo": {
+        "full_name": "Leonxlnx/taste-skill",
+        "html_url": "https://github.com/Leonxlnx/taste-skill",
+        "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+        "language": "JavaScript",
+        "stargazers_count": 131502,
+        "forks_count": 8938,
+        "open_issues_count": 48,
+        "subscribers_count": 293,
+        "created_at": "2026-02-19T21:44:05Z",
+        "pushed_at": "2026-12-20T11:53:21Z",
+        "homepage": "https://tasteskill.dev",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "anti-slop",
+          "claude-code",
+          "codex",
+          "cursor",
+          "design-system",
+          "frontend",
+          "landing-page",
+          "ui-design",
+          "web-design"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "Leonxlnx",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/219127460?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "paperclipai/paperclip",
+      "score": 57.9,
+      "stars": 123205,
+      "stars_7d": 1896,
+      "age_days": 293,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "paperclipai/paperclip",
+          "source": "github-trending",
+          "period": "weekly",
+          "language_filter": "typescript",
+          "rank": 20,
+          "stars_gained": 1896
+        }
+      ],
+      "repo": {
+        "full_name": "paperclipai/paperclip",
+        "html_url": "https://github.com/paperclipai/paperclip",
+        "description": "The open-source app everyone uses to manage agents at work",
+        "language": "TypeScript",
+        "stargazers_count": 123205,
+        "forks_count": 20580,
+        "open_issues_count": 6948,
+        "subscribers_count": 544,
+        "created_at": "2026-03-02T15:01:51Z",
+        "pushed_at": "2026-12-20T12:20:01Z",
+        "homepage": "https://paperclip.ing",
+        "topics": [
+          "acpx",
+          "agent-orchestration",
+          "agent-skills",
+          "agentic-ai",
+          "ai-agents",
+          "ai-engineering",
+          "ai-governance",
+          "ai-tools",
+          "autonomous-agents",
+          "claude",
+          "claude-code",
+          "claude-skills",
+          "codex",
+          "hermes",
+          "llm",
+          "mcp",
+          "multi-agent",
+          "openclaw",
+          "project-management",
+          "workflow-automation"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "master",
+        "license": "MIT",
+        "owner_login": "paperclipai",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/264498616?v=4",
+        "owner_type": "Organization"
+      }
+    },
+    {
+      "id": "future-agi/future-agi",
+      "score": 57.8,
+      "stars": 3599,
+      "stars_7d": 777,
+      "age_days": 241,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "future-agi/future-agi",
+          "source": "github-trending",
+          "period": "weekly",
+          "language_filter": "python",
+          "rank": 8,
+          "stars_gained": 777
+        }
+      ],
+      "repo": {
+        "full_name": "future-agi/future-agi",
+        "html_url": "https://github.com/future-agi/future-agi",
+        "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+        "language": "Python",
+        "stargazers_count": 3599,
+        "forks_count": 766,
+        "open_issues_count": 1859,
+        "subscribers_count": 14,
+        "created_at": "2026-04-23T14:11:31Z",
+        "pushed_at": "2026-12-20T12:17:19Z",
+        "homepage": "https://futureagi.com",
+        "topics": [
+          "agent-evaluation",
+          "ai-agents",
+          "ai-evals",
+          "ai-gateway",
+          "ai-observability",
+          "evals",
+          "evaluation-framework",
+          "guardrails",
+          "hallucination-detection",
+          "llm-evaluation",
+          "llm-observability",
+          "llm-tracing",
+          "llmops",
+          "model-evaluation",
+          "observability",
+          "opentelemetry",
+          "rag-evaluation",
+          "simulation",
+          "telemetry",
+          "tracing"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "owner_login": "future-agi",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/147392366?v=4",
+        "owner_type": "Organization"
+      }
+    },
+    {
+      "id": "hindsightai/hindsight",
+      "score": 57.8,
+      "stars": 75240,
+      "stars_7d": 4527,
+      "age_days": 416,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "hindsightai/hindsight",
+          "source": "github-trending",
+          "period": "weekly",
+          "language_filter": "python",
+          "rank": 11,
+          "stars_gained": 4527
+        }
+      ],
+      "repo": {
+        "full_name": "hindsightai/hindsight",
+        "html_url": "https://github.com/hindsightai/hindsight",
+        "description": "Hindsight: Agent Memory That Learns",
+        "language": "Python",
+        "stargazers_count": 75240,
+        "forks_count": 9278,
+        "open_issues_count": 185,
+        "subscribers_count": 137,
+        "created_at": "2025-10-30T11:49:48Z",
+        "pushed_at": "2026-12-19T20:25:17Z",
+        "homepage": "https://hindsight.ai/oss",
+        "topics": [
+          "agentic-ai",
+          "agents",
+          "ai-memory",
+          "memory"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "hindsightai",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/255575677?v=4",
+        "owner_type": "Organization"
+      }
+    },
+    {
+      "id": "longbridge/nsh",
+      "score": 57.6,
+      "stars": 5255,
+      "stars_7d": 752,
+      "age_days": 67,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "longbridge/nsh",
+          "source": "github-trending",
+          "period": "daily",
+          "language_filter": "rust",
+          "rank": 5,
+          "stars_gained": 117
+        },
+        {
+          "id": "longbridge/nsh",
+          "source": "github-trending",
+          "period": "weekly",
+          "language_filter": "rust",
+          "rank": 12,
+          "stars_gained": 752
+        }
+      ],
+      "repo": {
+        "full_name": "longbridge/nsh",
+        "html_url": "https://github.com/longbridge/nsh",
+        "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
+        "language": "Rust",
+        "stargazers_count": 5255,
+        "forks_count": 449,
+        "open_issues_count": 83,
+        "subscribers_count": 12,
+        "created_at": "2026-10-14T14:59:36Z",
+        "pushed_at": "2026-12-20T12:16:09Z",
+        "homepage": "https://nsh.dev",
+        "topics": [
+          "cross-platform",
+          "gui",
+          "native",
+          "nsh"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "NOASSERTION",
+        "owner_login": "longbridge",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/68419756?v=4",
         "owner_type": "Organization"
       }
     }
@@ -2271,11 +2494,11 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "Ramesh1Bafna/quant-trading-bot",
+      "id": "douglassantos9751-cloud/openiv-modding-tool",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "douglassantos9751-cloud/openiv-modding-tool",
+      "id": "Ramesh1Bafna/quant-trading-bot",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2307,11 +2530,11 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "Shamshah123/invideo-ai-environment",
+      "id": "gotransbpermana-ai/steamrip-desktop-utility",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "gotransbpermana-ai/steamrip-desktop-utility",
+      "id": "Shamshah123/invideo-ai-environment",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2493,6 +2716,106 @@
     {
       "id": "harishgutierrez1/science-d-visions-3dequalizer",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "luckyundmaui-commits/portfolio-guard-express",
+      "reason": "one of 25 new repositories that appeared together with 71 to 74 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "4Guskin4/sacco-meeting-ledger",
+      "reason": "one of 25 new repositories that appeared together with 71 to 74 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "abdalrahman-raja/exif-metadata-viewer-forensics",
+      "reason": "one of 25 new repositories that appeared together with 71 to 74 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "abderrahmandjedda-alt/name-matching-id-vs-form",
+      "reason": "one of 25 new repositories that appeared together with 71 to 74 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "4Lexsss/italian-tax-code-checker",
+      "reason": "one of 25 new repositories that appeared together with 71 to 74 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "a4ymvn/mrz-ocr-error-corrector",
+      "reason": "one of 25 new repositories that appeared together with 71 to 74 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "anshkumar258090-alt/first-date-checks-vue-demo",
+      "reason": "one of 25 new repositories that appeared together with 71 to 74 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "priest735/vendor-check-express",
+      "reason": "one of 25 new repositories that appeared together with 71 to 74 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "izackis/ai-image-check-wp-plugin",
+      "reason": "one of 25 new repositories that appeared together with 71 to 74 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "osama32895/next-hiring-fraud-notes",
+      "reason": "one of 25 new repositories that appeared together with 71 to 74 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "abderrahmandjedda-alt/cpf-cnpj-validator-python",
+      "reason": "one of 25 new repositories that appeared together with 71 to 74 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "lenox-edi/wedding-vendor-guide-hugo",
+      "reason": "one of 25 new repositories that appeared together with 71 to 74 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "robert-rgbrqw/visitor-check-compose",
+      "reason": "one of 25 new repositories that appeared together with 71 to 74 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "ricardobamf/hugo-museum-research",
+      "reason": "one of 25 new repositories that appeared together with 71 to 74 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "ademirj93/aadhaar-number-checker",
+      "reason": "one of 25 new repositories that appeared together with 71 to 74 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "playluz755/osint-lab-vue-demo",
+      "reason": "one of 25 new repositories that appeared together with 71 to 74 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "memeem555/art-check-nextjs",
+      "reason": "one of 25 new repositories that appeared together with 71 to 74 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "derviiigustaf-bit/listing-check-nextjs",
+      "reason": "one of 25 new repositories that appeared together with 71 to 74 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "glaydxx/event-entry-tablet",
+      "reason": "one of 25 new repositories that appeared together with 71 to 74 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "FNGames/turnstile-unlock",
+      "reason": "one of 25 new repositories that appeared together with 71 to 74 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "joaoruivodesign/hall-door-scan",
+      "reason": "one of 25 new repositories that appeared together with 71 to 74 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "JoeyJGarcia/react-stock-check",
+      "reason": "one of 25 new repositories that appeared together with 71 to 74 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "AndyDufresne422/rut-validator-chile-js",
+      "reason": "one of 25 new repositories that appeared together with 71 to 74 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "off-grid-ai/qwen4-phone",
+      "reason": "one of 25 new repositories that appeared together with 71 to 74 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "kareem-g/swooplet",
+      "reason": "one of 25 new repositories that appeared together with 71 to 74 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
     }
   ]
 }
