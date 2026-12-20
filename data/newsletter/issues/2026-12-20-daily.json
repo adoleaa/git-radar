@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-20",
+  "kind": "daily",
+  "subject": "The Daily 5: chonk.cpp and 4 more",
+  "body": "Five open-source projects developers started paying attention to this week. Sun 20 Dec 2026.\n\n## 1. [chonk.cpp](https://git-radar.com/repo/V3sr/chonk.cpp)\n*V3sr/chonk.cpp · Python · ★ 279 · +258 this week*\n\nCUDA extensions for llama.cpp that cache mixture-of-experts model weights in VRAM and overlap PCIe transfers with inference.\n\n**Why now:** Developers are noticing its impressive token generation speeds on single consumer GPUs when running large mixture-of-experts models that exceed VRAM capacity.\n\n## 2. [Rustyard](https://git-radar.com/repo/rustyardorg/rustyard)\n*rustyardorg/rustyard · Rust · ★ 845 · +759 this week*\n\nAn open-source app store and package manager for finding and installing Rust-based software alternatives.\n\n**Why now:** Developers are exploring it rapidly for its native GUI, CLI interface, and support for AI agents via MCP servers.\n\n```\nbrew install --cask rustyardorg/tap/rustyard\n```\n\n## 3. [Fundamental Analysis](https://git-radar.com/repo/zaserbinomk/fundamental-analysis)\n*zaserbinomk/fundamental-analysis · Python · ★ 204 · +203 this week*\n\nAutomated stock ratio analysis and scoring tool for evaluating financial statements from a CSV.\n\n**Why now:** Gaining traction as a new CLI tool for performing transparent fundamental analysis and peer comparisons on stock data.\n\n## 4. [OpenSkydive](https://git-radar.com/repo/UllrAI/OpenSkydive)\n*UllrAI/OpenSkydive · Swift · ★ 64 · +64 this week*\n\nAn open-source alternative to OpenAI Skydive for macOS, offering on-device speech and screen guidance.\n\n**Why now:** Drawing attention as a new open-source desktop automation tool for macOS with local speech transcription and OpenRouter integration.\n\n## 5. [Qwen4-Max-Astra](https://git-radar.com/repo/chang416/Qwen4-Max-Astra)\n*chang416/Qwen4-Max-Astra · Python · ★ 149 · +149 this week*\n\nAn optimized and uncensored Traditional Chinese Qwen4 model engine tailored for 8 GB VRAM consumer GPUs.\n\n**Why now:** Gaining attention for its recent v2.0 release, which significantly improves decode speed, reduces SSD memory paging, and enhances Traditional Chinese language support on modest hardware.\n\n---\nBrowse everything at [Git Radar](https://git-radar.com). Summaries are written by an AI model, named on each project's page, and checked against the project's README and GitHub data. Share them freely under CC BY 4.0 with a link back.",
+  "ids": [
+    "V3sr/chonk.cpp",
+    "rustyardorg/rustyard",
+    "zaserbinomk/fundamental-analysis",
+    "UllrAI/OpenSkydive",
+    "chang416/Qwen4-Max-Astra"
+  ],
+  "result": "sent to Buttondown with status draft"
+}
