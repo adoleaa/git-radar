@@ -192,9 +192,18 @@ def parse_json(text: str) -> Any:
 
 
 def _json_instructions(tool: dict) -> str:
+    """Ask an OpenAI-compatible provider for plain JSON.
+
+    This path declares no tools, so the answer must not be a tool call. Naming the schema
+    as a tool's input invited exactly that: Groq's gpt-oss-120b would sometimes emit a tool
+    call and Groq would then reject its own model's answer with
+    "Tool choice is none, but model called a tool", wasting the request. The schema is
+    enough on its own, and the instruction now rules the tool call out explicitly.
+    """
     return (
-        f"\n\nReply with ONE JSON object only, no prose and no code fences. It must match this JSON Schema "
-        f"(it is the input of the `{tool['name']}` tool):\n{json.dumps(tool['input_schema'])}"
+        "\n\nReply with ONE JSON object only. No prose, no code fences, and do not make a "
+        "function or tool call: there are no tools here, only this reply. The object must "
+        f"match this JSON Schema:\n{json.dumps(tool['input_schema'])}"
     )
 
 

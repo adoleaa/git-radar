@@ -239,3 +239,12 @@ def test_one_exhausted_model_does_not_sideline_the_providers_others(monkeypatch)
     assert llm.last_used["checker"] == "gemini/gemini-3.1-flash-lite"
     llm.call_tool("checker", "s", "u", TOOL)
     assert used.count("gemini-3.5-flash-lite") == 1  # the spent model is skipped, its sibling still runs
+
+
+def test_the_json_instruction_does_not_invite_a_tool_call():
+    # The OpenAI-compatible path declares no tools, so a model that answers with a tool
+    # call gets its own answer rejected by the provider. Describing the schema as a tool's
+    # input was enough to make Groq's gpt-oss-120b do exactly that.
+    text = llm._json_instructions({"name": "write_entry", "input_schema": {"type": "object"}})
+    assert "tool call" in text, "the instruction must rule a tool call out"
+    assert "`write_entry` tool" not in text, "do not tell the model there is a tool to call"
