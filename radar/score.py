@@ -70,6 +70,12 @@ DEFAULT_FILTERS = {
     "new_owner_max_account_age": 30, # days
     "new_owner_max_repos": 3,
     "extra_spam_terms": [],          # extra words or phrases, case-insensitive
+    # A batch of repos whose star counts match almost exactly, all of whose stars arrived
+    # at once, and none of which anyone discussed anywhere. Organic projects do not turn up
+    # in groups with the same total, so the group itself is the evidence.
+    "cluster_min_repos": 4,          # this many alike is a cluster
+    "cluster_star_window": 4,        # stars within this of each other count as the same
+    "cluster_fresh_ratio": 0.9,      # this much of the stars gained in the last week
 }
 
 
@@ -120,6 +126,47 @@ def is_suspicious(repo: dict, sigs: List[dict], g7: int, base: Optional[str] = N
             and owner_is_new(repo, base, f)):
         return "brand-new owner account with a sudden star spike"
     return None
+
+
+def star_clusters(scored: List[dict], pool: dict, f: dict) -> Dict[str, str]:
+    """Find candidates that arrived as a batch of near-identical repositories.
+
+    Every other check here has a star floor, because a fork ratio or an owner age means
+    little on a repo with nine stars. That leaves a gap: enough stars to rank, too few to
+    be looked at. Bought stars sit in it. What gives a batch away is not any one repo but
+    the shape of the group: twenty repositories that all have seventy-one stars, all gained
+    in the same week, none of them discussed anywhere. Nothing organic looks like that.
+
+    Returns {repo id: reason} for every member of every cluster found.
+    """
+    watch = []
+    for s in scored:
+        stars = s.get("stars") or 0
+        if stars <= 0 or s.get("stars_7d", 0) < f["cluster_fresh_ratio"] * stars:
+            continue  # an established repo's total says nothing about this week
+        if {sig["source"] for sig in pool["signals"].get(s["id"], [])} & {"hackernews", "reddit"}:
+            continue  # somebody actually talked about it
+        watch.append(s)
+
+    watch.sort(key=lambda s: s["stars"])
+    out: Dict[str, str] = {}
+    i = 0
+    while i < len(watch):
+        j = i
+        while j + 1 < len(watch) and watch[j + 1]["stars"] - watch[i]["stars"] <= f["cluster_star_window"]:
+            j += 1
+        group = watch[i:j + 1]
+        if len(group) >= f["cluster_min_repos"]:
+            lo, hi = group[0]["stars"], group[-1]["stars"]
+            span = f"{lo}" if lo == hi else f"{lo} to {hi}"
+            reason = (f"one of {len(group)} new repositories that appeared together with {span} stars each, "
+                      "all gained this week and none discussed anywhere, which is what bought stars look like")
+            for s in group:
+                out[s["id"]] = reason
+            i = j + 1
+        else:
+            i += 1
+    return out
 
 
 def score_one(rid: str, repo: dict, sigs: List[dict], base: str) -> dict:
@@ -199,6 +246,12 @@ def run() -> List[dict]:
             skipped.append({"id": rid, "reason": why})
             continue
         scored.append(s)
+
+    clustered = star_clusters(scored, pool, filters())
+    if clustered:
+        skipped += [{"id": rid, "reason": why} for rid, why in clustered.items()]
+        scored = [s for s in scored if s["id"] not in clustered]
+        log(f"dropped {len(clustered)} repos that arrived as look-alike batches")
 
     scored.sort(key=lambda s: s["score"], reverse=True)
     top = scored[: cfg["score"]["keep_top"]]

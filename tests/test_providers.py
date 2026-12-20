@@ -299,3 +299,47 @@ def test_the_checker_is_given_the_same_signals_as_the_editor(monkeypatch):
     assert "stars_gained_last_7_days: 300" in seen["user"], "the checker can now verify a growth claim"
     assert "hacker_news" in seen["user"], "and a claim about where it was discussed"
     assert "SIGNALS block is not" in seen["system"], "it is told the signals are measured, not untrusted"
+
+
+# --- batches of bought stars -----------------------------------------------------------
+
+def _cand(rid, stars, fresh=None):
+    return {"id": rid, "stars": stars, "stars_7d": stars if fresh is None else fresh, "score": 67.0}
+
+
+def test_a_batch_of_look_alike_repos_is_dropped():
+    from radar.score import star_clusters, DEFAULT_FILTERS
+    # The shape of the real campaign: many repos, 71 or 72 stars each, all gained this week.
+    batch = [_cand(f"burner{i}/id-validator", 71 + (i % 2)) for i in range(20)]
+    out = star_clusters(batch, {"signals": {}}, DEFAULT_FILTERS)
+    assert len(out) == 20
+    assert "bought stars" in out["burner0/id-validator"]
+    assert "71 to 72" in out["burner0/id-validator"]
+
+
+def test_a_few_unrelated_new_repos_are_left_alone():
+    from radar.score import star_clusters, DEFAULT_FILTERS
+    spread = [_cand("a/one", 40), _cand("b/two", 71), _cand("c/three", 140), _cand("d/four", 900)]
+    assert star_clusters(spread, {"signals": {}}, DEFAULT_FILTERS) == {}
+
+
+def test_an_established_repo_is_not_judged_on_its_total():
+    from radar.score import star_clusters, DEFAULT_FILTERS
+    # Four mature projects can sit near each other by coincidence; what matters is whether
+    # the stars all arrived at once.
+    mature = [_cand(f"real{i}/project", 2000 + i, fresh=30) for i in range(6)]
+    assert star_clusters(mature, {"signals": {}}, DEFAULT_FILTERS) == {}
+
+
+def test_a_repo_people_actually_discussed_is_not_in_a_cluster():
+    from radar.score import star_clusters, DEFAULT_FILTERS
+    batch = [_cand(f"burner{i}/thing", 71) for i in range(6)]
+    pool = {"signals": {"burner3/thing": [{"source": "hackernews"}]}}
+    out = star_clusters(batch, pool, DEFAULT_FILTERS)
+    assert "burner3/thing" not in out
+    assert len(out) == 5
+
+
+def test_the_cluster_needs_more_than_a_pair():
+    from radar.score import star_clusters, DEFAULT_FILTERS
+    assert star_clusters([_cand("a/x", 71), _cand("b/y", 72)], {"signals": {}}, DEFAULT_FILTERS) == {}

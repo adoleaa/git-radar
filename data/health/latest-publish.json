@@ -2,92 +2,13 @@
   "date": "2026-12-20",
   "published": [
     {
-      "id": "derviiigustaf-bit/listing-check-nextjs",
-      "score": 67.2
+      "id": "V3sr/chonk.cpp"
     },
     {
-      "id": "glaydxx/event-entry-tablet",
-      "score": 67.2
+      "id": "rustyardorg/rustyard"
     },
     {
-      "id": "FNGames/turnstile-unlock",
-      "score": 67.2
-    },
-    {
-      "id": "joaoruivodesign/hall-door-scan",
-      "score": 67.2
-    },
-    {
-      "id": "JoeyJGarcia/react-stock-check",
-      "score": 67.2
-    },
-    {
-      "id": "AndyDufresne422/rut-validator-chile-js",
-      "score": 67.2
-    },
-    {
-      "id": "luckyundmaui-commits/portfolio-guard-express",
-      "score": 67.1
-    },
-    {
-      "id": "4Guskin4/sacco-meeting-ledger",
-      "score": 67.1
-    },
-    {
-      "id": "abdalrahman-raja/exif-metadata-viewer-forensics",
-      "score": 67.1
-    },
-    {
-      "id": "abderrahmandjedda-alt/name-matching-id-vs-form",
-      "score": 67.1
-    },
-    {
-      "id": "4Lexsss/italian-tax-code-checker",
-      "score": 67.1
-    },
-    {
-      "id": "a4ymvn/mrz-ocr-error-corrector",
-      "score": 67.1
-    },
-    {
-      "id": "anshkumar258090-alt/first-date-checks-vue-demo",
-      "score": 67.1
-    },
-    {
-      "id": "abderrahmandjedda-alt/cpf-cnpj-validator-python",
-      "score": 67.1
-    },
-    {
-      "id": "lenox-edi/wedding-vendor-guide-hugo",
-      "score": 67.1
-    },
-    {
-      "id": "priest735/vendor-check-express",
-      "score": 67.1
-    },
-    {
-      "id": "izackis/ai-image-check-wp-plugin",
-      "score": 67.1
-    },
-    {
-      "id": "osama32895/next-hiring-fraud-notes",
-      "score": 67.1
-    },
-    {
-      "id": "robert-rgbrqw/visitor-check-compose",
-      "score": 67.1
-    },
-    {
-      "id": "ricardobamf/hugo-museum-research",
-      "score": 67.1
-    },
-    {
-      "id": "memeem555/art-check-nextjs",
-      "score": 67.1
-    },
-    {
-      "id": "ademirj93/aadhaar-number-checker",
-      "score": 67.1
+      "id": "zaserbinomk/fundamental-analysis"
     }
   ],
   "rejected": [
@@ -109,7 +30,7 @@
     {
       "id": "12shoaibraza/codice-fiscale-validator-python",
       "by": "fact-checker",
-      "reason": "The entry claims the repository is a computer‑vision and identity‑verification utility, but the README and repository content describe only a Python library for validating Italian tax codes; the computer‑vision claim is unsupported; The why_trending statement links the project to computer‑vision and identity verification, which is not reflected in the README or metadata and appears exaggerated; Th"
+      "reason": "The entry claims the repository is a computer\u2011vision and identity\u2011verification utility, but the README and repository content describe only a Python library for validating Italian tax codes; the computer\u2011vision claim is unsupported; The why_trending statement links the project to computer\u2011vision and identity verification, which is not reflected in the README or metadata and appears exaggerated; Th"
     },
     {
       "id": "Aegi31/aml-name-screening-python",
@@ -120,6 +41,7 @@
   "errors": [],
   "stopped": null,
   "spend_usd": 0.0,
-  "published_total": 25,
-  "runs_today": 2
+  "published_total": 3,
+  "runs_today": 2,
+  "note": "22 entries from a star-buying cluster were removed; the count reflects what is published"
 }

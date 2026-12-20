@@ -17,6 +17,9 @@ export default function Status() {
     ["Published today", stale ? "0" : String(h.published_today ?? "n/a")],
     ["Rejected today", stale ? "0" : String(h.rejected_today ?? "n/a")],
     ["Errors today", stale ? "0" : String(h.errors_today ?? "n/a")],
+    ["Filtered out as suspicious", h.filtered_as_suspicious != null
+      ? `${h.filtered_as_suspicious}${Number(h.filtered_as_batches) > 0 ? `, of which ${h.filtered_as_batches} were look-alike batches` : ""}`
+      : "n/a"],
     ["AI spend that day", h.spend_usd_today != null ? `$${Number(h.spend_usd_today).toFixed(2)} of $${h.budget_usd} cap` : "n/a"],
     ["Sponsored placements live", `${live.length} on the site, ${liveMail.length} in the newsletter`],
     ["Directory filled", h.directory_target ? `${h.directory_total || 0} of ${h.directory_target}${h.directory_complete ? " (complete)" : ""}` : "not started"],

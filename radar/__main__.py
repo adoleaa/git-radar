@@ -12,6 +12,7 @@ def health() -> dict:
     pub = read_json(DATA / "health" / "latest-publish.json", {}) or {}
     spend = read_json(DATA / "health" / f"spend-{today()}.json", {}) or {}
     directory = read_json(DATA / "health" / "directory.json", {}) or {}
+    skipped = (read_json(DATA / "candidates" / "latest.json", {}) or {}).get("skipped") or []
     # The publish report can be days old: the backfill and collect jobs also write this file,
     # and stamping today's date on yesterday's numbers is how a dead pipeline looks healthy.
     # Figures from the daily edition are reported only when they are actually from today.
@@ -25,6 +26,8 @@ def health() -> dict:
         "rejected_today": len(pub.get("rejected", [])) if fresh else 0,
         "errors_today": len(pub.get("errors", [])) if fresh else 0,
         "stopped": pub.get("stopped") if fresh else None,
+        "filtered_as_suspicious": len(skipped),
+        "filtered_as_batches": sum(1 for x in skipped if "bought stars" in (x.get("reason") or "")),
         "spend_usd_today": spend.get("usd", 0.0),
         "budget_usd": config()["agents"]["max_daily_usd"],
         "directory_total": directory.get("total", 0),
