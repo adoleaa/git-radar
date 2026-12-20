@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import { activePromotions, brokenPromotions, type Placement, type Promotion as Promo } from "./promoted";
 import path from "node:path";
+import type { MetricRow } from "./metrics";
 
 const ROOT = path.join(process.cwd(), "..");
 const DATA = path.join(ROOT, "data");
@@ -195,6 +196,10 @@ export function issues(): Issue[] {
     .filter((f) => f.endsWith(".json"))
     .map((f) => ({ ...readJson<Issue>(path.join(dir, f), {} as Issue), slug: f.replace(".json", "") }))
     .sort((a, b) => b.date.localeCompare(a.date)) as (Issue & { slug: string })[];
+}
+
+export function metricRows(): MetricRow[] {
+  return readJson<MetricRow[]>(path.join(DATA, "metrics", "daily.json"), []);
 }
 
 export function health(): Record<string, unknown> {

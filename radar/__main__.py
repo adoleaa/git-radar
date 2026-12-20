@@ -1,8 +1,8 @@
-"""Command line: python -m radar <collect|score|publish|newsletter [daily|weekly]|health|providers [--ping]|backfill [--rebuild]|promoted|all>."""
+"""Command line: python -m radar <collect|score|publish|newsletter [daily|weekly]|metrics|health|providers [--ping]|backfill [--rebuild]|promoted|all>."""
 
 import sys
 
-from radar import backfill, collect, newsletter, promoted, publish, score
+from radar import backfill, collect, metrics, newsletter, promoted, publish, score
 from radar.agents import llm
 from radar.common import DATA, config, log, read_json, today, write_json
 
@@ -86,6 +86,8 @@ def main(argv):
         issue = newsletter.run(argv[2] if len(argv) > 2 else "auto")
         if str(issue.get("result", "")).startswith("not sent"):
             return 1  # the archive is saved either way; a non-zero exit is how GitHub tells you
+    elif cmd == "metrics":
+        metrics.run()  # never fails the job: a missing number is recorded, not fatal
     elif cmd == "health":
         health()
     elif cmd == "providers":

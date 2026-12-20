@@ -89,6 +89,18 @@ Actions tab > enable workflows if asked > run **Daily edition** once with "Run w
 - GitHub emails you when a workflow fails.
 - Everything is tunable in `config/radar.json`: sources, topics, how many entries a day, models, the daily budget, categories and sponsors.
 
+## 7. Measure growth
+
+Three free accounts, about ten minutes each, give the baseline every later growth decision is judged against.
+
+1. **Cloudflare Web Analytics.** Workers & Pages > `git-radar` > Metrics > Web Analytics > Enable. Cloudflare injects the cookie-free beacon at deploy time, so no code changes. The privacy page already describes it.
+2. **Google Search Console.** Add the domain property `git-radar.com`, verify with the DNS TXT record Cloudflare offers to add for you, then submit `https://git-radar.com/sitemap.xml` under Sitemaps.
+3. **Bing Webmaster Tools.** Sign in and import the site from Search Console (one click), or verify by DNS. Bing's index also feeds ChatGPT search and Copilot answers.
+
+Subscriber counts are read from Buttondown by the newsletter workflow (`python -m radar metrics`, using the same `BUTTONDOWN_API_KEY`) and stored one row per day in `data/metrics/daily.json`. `/status/` shows the latest count and the change over seven days. A day the count could not be read is recorded as a gap, never filled with yesterday's number.
+
+Links from the newsletter to git-radar.com carry `utm_source`, `utm_medium` and `utm_campaign`, so Cloudflare's referrer and path reports can tell newsletter visits from search and social. Links to GitHub and sponsors are never tagged.
+
 ## Selling a sponsorship
 
 Everything is in `config/radar.json`, editable in the browser at
