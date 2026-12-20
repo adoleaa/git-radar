@@ -1,0 +1,61 @@
+{
+  "id": "libracoder/kiri",
+  "url": "https://github.com/libracoder/kiri",
+  "owner": "libracoder",
+  "name": "kiri",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/32944039?v=4",
+  "title": "Kiri",
+  "description": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers ",
+  "summary": "A lightweight container runtime written in Rust for macOS, Windows, and Linux that works with standard Docker commands.",
+  "why_trending": "Developers are using Kiri as a fast, low-resource alternative to Docker Desktop that starts containers quickly and sleeps when idle.",
+  "highlights": [
+    "Runs containers using the Docker CLI, Compose, and buildx",
+    "Includes local domains with automatic HTTPS certificates",
+    "Provides a single-command Kubernetes cluster and Linux machines"
+  ],
+  "category": "devops-cloud",
+  "tags": [
+    "containers",
+    "docker",
+    "rust",
+    "kubernetes",
+    "macos",
+    "linux"
+  ],
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "topics": [
+    "containers",
+    "docker",
+    "kubernetes",
+    "linux",
+    "macos",
+    "oci",
+    "windows"
+  ],
+  "homepage": "https://runkiri.com",
+  "install_command": "brew install --cask libracoder/kiri/kiri",
+  "alternatives": [
+    "orbstack/orbstack",
+    "lima-vm/lima"
+  ],
+  "stars": 18529,
+  "stars_7d": 0,
+  "forks": 926,
+  "created_at": "2026-11-02T16:11:30Z",
+  "pushed_at": "2026-12-20T11:23:56Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-11",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

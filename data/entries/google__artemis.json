@@ -1,0 +1,56 @@
+{
+  "id": "google/artemis",
+  "url": "https://github.com/google/artemis",
+  "owner": "google",
+  "name": "artemis",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/1342004?v=4",
+  "title": "Artemis",
+  "description": "ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code.  It also achieves 99%+ success rate on AndroidWorld Benchmark.",
+  "summary": "Artemis turns natural-language instructions into reliable Android automation workflows, integrating with AI coding assistants.",
+  "why_trending": "Developers are exploring Artemis for its native Model Context Protocol server that allows AI assistants to drive real Android devices and collect logs.",
+  "highlights": [
+    "Cross-app automation from natural language instructions",
+    "Model Context Protocol integration for AI IDEs",
+    "Multimodal targeting with element indices and visual fallbacks"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "android",
+    "test-automation",
+    "testing"
+  ],
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "ai-agents",
+    "android",
+    "google",
+    "test-automation",
+    "testing"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [
+    "google-research/android_world"
+  ],
+  "stars": 19233,
+  "stars_7d": 0,
+  "forks": 2195,
+  "created_at": "2026-08-13T17:59:37Z",
+  "pushed_at": "2026-10-01T21:37:15Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 21.0,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-08",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

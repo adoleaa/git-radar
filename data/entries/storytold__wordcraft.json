@@ -1,0 +1,49 @@
+{
+  "id": "storytold/wordcraft",
+  "url": "https://github.com/storytold/wordcraft",
+  "owner": "storytold",
+  "name": "wordcraft",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/76897702?v=4",
+  "title": "WordCraft",
+  "description": "WordCraft: an open-source, clean-room word processor in pure Rust",
+  "summary": "An open-source, modern word processor built in pure Rust that supports docx files and runs natively across platforms and in the browser.",
+  "why_trending": "Developers are exploring WordCraft for its clean-room implementation of a full-featured word processor in pure Rust, complete with MCP and CLI support for agent-driven workflows.",
+  "highlights": [
+    "Reads and writes .docx, .odt, .rtf, .html, .md, .tex, and .txt files",
+    "Runs natively on macOS, Windows, Linux, BSD, and via WebAssembly in the browser",
+    "Includes track changes, citations, tables of contents, and mail merge"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "rust",
+    "word-processor",
+    "docx",
+    "wasm",
+    "mcp"
+  ],
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "topics": [],
+  "homepage": "https://getartcraft.com/apps/wordcraft",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 19534,
+  "stars_7d": 0,
+  "forks": 5405,
+  "created_at": "2026-10-07T08:34:24Z",
+  "pushed_at": "2026-12-20T21:55:21Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

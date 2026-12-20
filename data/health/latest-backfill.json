@@ -2,51 +2,52 @@
   "date": "2026-12-20",
   "added": [
     {
-      "id": "firecrawl/anydoc",
-      "stars": 24060
+      "id": "kingcharleslzy-ai/dsh-purge",
+      "stars": 20577
     },
     {
-      "id": "storytold/pdfcraft",
-      "stars": 24037
+      "id": "Koimsurai/Arke",
+      "stars": 21175
     },
     {
-      "id": "andrewyng/openworker",
-      "stars": 24010
+      "id": "storytold/wordcraft",
+      "stars": 19534
     },
     {
-      "id": "img2threejs/img2threejs",
-      "stars": 23445
+      "id": "anthropics/rattle",
+      "stars": 25376
     },
     {
-      "id": "tangency-labs/solidcraft",
-      "stars": 22303
+      "id": "google/artemis",
+      "stars": 19233
     },
     {
-      "id": "openai/math",
-      "stars": 21701
+      "id": "amosblomqvist/learnharness",
+      "stars": 18637
     },
     {
-      "id": "dataelement/dsh-desktop",
-      "stars": 20914
+      "id": "libracoder/kiri",
+      "stars": 18529
     },
     {
-      "id": "janestreet/agent_skills",
-      "stars": 20736
-    },
-    {
-      "id": "JuneYaooo/rea-video",
-      "stars": 20533
+      "id": "langchain-ai/openwiki",
+      "stars": 18421
     }
   ],
   "rejected": [
     {
-      "id": "twobirdsfly/Hentai-Park",
+      "id": "storytold/filmcraft",
+      "by": "checks",
+      "reason": "text states a number that the data does not support"
+    },
+    {
+      "id": "robbietilton/Compositor",
       "by": "fact-checker",
-      "reason": "The entry lists the category as \"web-frontend\" but the repository primarily targets Android (and other platforms are prototype), which is not supported by the README or metadata."
+      "reason": "The entry's why_trending claim that developers are exploring Compositor for its feature set is not supported by the README, metadata, or SIGNALS data"
     }
   ],
   "errors": [],
   "stopped": null,
-  "directory_total": 35,
-  "remaining": 557
+  "directory_total": 43,
+  "remaining": 547
 }

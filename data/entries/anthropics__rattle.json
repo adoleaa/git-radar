@@ -1,0 +1,57 @@
+{
+  "id": "anthropics/rattle",
+  "url": "https://github.com/anthropics/rattle",
+  "owner": "anthropics",
+  "name": "rattle",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
+  "title": "Rattle",
+  "description": "",
+  "summary": "A Rust-like, dependently-typed programming language designed for end-to-end program verification down to executable machine code.",
+  "why_trending": "Developers are looking at Rattle following its release by Anthropic as a research preview exploring verified software development alongside AI code generation.",
+  "highlights": [
+    "Enables end-to-end formal verification of general-purpose programs",
+    "Includes AnTT, a dependent type theory and proof assistant",
+    "Features a formal model of x86 processors and Linux processes"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "rust",
+    "formal-verification",
+    "dependent-types",
+    "proof-assistant"
+  ],
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 25376,
+  "stars_7d": 25376,
+  "forks": 1929,
+  "created_at": "2026-12-17T15:10:54Z",
+  "pushed_at": "2026-12-17T18:59:46Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 77.0,
+  "first_seen": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 20228
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 25360
+    }
+  ],
+  "kind": "directory",
+  "launch_month": "2026-12",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}
