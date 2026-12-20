@@ -27,7 +27,7 @@
   "homepage": "https://firecrawl.github.io/anydoc/",
   "install_command": "cargo add anydoc",
   "alternatives": [],
-  "stars": 24064,
+  "stars": 24067,
   "stars_7d": 0,
   "forks": 1583,
   "created_at": "2026-08-03T16:36:14Z",
@@ -42,7 +42,7 @@
   "stars_history": [
     {
       "date": "2026-12-20",
-      "stars": 24064
+      "stars": 24067
     }
   ],
   "kind": "directory",

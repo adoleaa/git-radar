@@ -3,9 +3,9 @@
   "candidates": [
     {
       "id": "LEXUGE/robotic",
-      "score": 80.1,
-      "stars": 394,
-      "stars_7d": 394,
+      "score": 82.3,
+      "stars": 575,
+      "stars_7d": 575,
       "age_days": 0,
       "sources": [
         "hackernews"
@@ -14,8 +14,8 @@
         {
           "id": "LEXUGE/robotic",
           "source": "hackernews",
-          "points": 1025,
-          "comments": 423,
+          "points": 1286,
+          "comments": 544,
           "title": "Block Anthropic traffic from your websites",
           "link": "https://news.ycombinator.com/item?id=50976255"
         }
@@ -24,13 +24,13 @@
         "full_name": "LEXUGE/robotic",
         "html_url": "https://github.com/LEXUGE/robotic",
         "description": "Block known Anthropic source networks",
-        "language": "Python",
-        "stargazers_count": 394,
-        "forks_count": 7,
-        "open_issues_count": 2,
-        "subscribers_count": 1,
+        "language": null,
+        "stargazers_count": 575,
+        "forks_count": 26,
+        "open_issues_count": 3,
+        "subscribers_count": 2,
         "created_at": "2026-12-20T11:23:33Z",
-        "pushed_at": "2026-12-20T15:59:32Z",
+        "pushed_at": "2026-12-20T19:27:11Z",
         "homepage": "",
         "topics": [],
         "fork": false,
@@ -69,7 +69,7 @@
         "open_issues_count": 0,
         "subscribers_count": null,
         "created_at": "2026-12-14T20:03:02Z",
-        "pushed_at": "2026-12-19T19:52:57Z",
+        "pushed_at": "2026-12-20T20:09:25Z",
         "homepage": "https://getcheapclaude.dev/",
         "topics": [
           "ai-relay",
@@ -100,8 +100,8 @@
     {
       "id": "getcheap-dev/get-cheap-ai",
       "score": 76.1,
-      "stars": 333,
-      "stars_7d": 333,
+      "stars": 332,
+      "stars_7d": 332,
       "age_days": 6,
       "sources": [
         "github-search"
@@ -118,12 +118,12 @@
         "html_url": "https://github.com/getcheap-dev/get-cheap-ai",
         "description": "AI中转站推荐｜API中转站测评排行榜",
         "language": "Astro",
-        "stargazers_count": 333,
+        "stargazers_count": 332,
         "forks_count": 20,
         "open_issues_count": 0,
         "subscribers_count": null,
         "created_at": "2026-12-14T20:02:52Z",
-        "pushed_at": "2026-12-20T17:42:54Z",
+        "pushed_at": "2026-12-20T19:58:11Z",
         "homepage": "https://getcheapai.dev/",
         "topics": [
           "ai",
@@ -181,7 +181,7 @@
         "open_issues_count": 0,
         "subscribers_count": null,
         "created_at": "2026-12-14T20:02:57Z",
-        "pushed_at": "2026-12-19T19:52:16Z",
+        "pushed_at": "2026-12-20T20:08:46Z",
         "homepage": "https://getcheapgpt.dev/",
         "topics": [
           "ai-relay",
@@ -211,344 +211,59 @@
       }
     },
     {
-      "id": "biomklfasery/stock-market-news",
-      "score": 71.7,
-      "stars": 371,
-      "stars_7d": 371,
-      "age_days": 2,
+      "id": "hitxueliang/cancel-without-pain",
+      "score": 73.1,
+      "stars": 130,
+      "stars_7d": 130,
+      "age_days": 0,
       "sources": [
-        "github-search"
+        "hackernews"
       ],
       "signals": [
         {
-          "id": "biomklfasery/stock-market-news",
-          "source": "github-search",
-          "query": "topic:cli"
-        }
-      ],
-      "repo": {
-        "full_name": "biomklfasery/stock-market-news",
-        "html_url": "https://github.com/biomklfasery/stock-market-news",
-        "description": "stock market news sentiment CLI: keyword-based headline scoring, top positive and negative movers, and a daily digest from a bundled offline feed. Open-source Python, no news API key.",
-        "language": "Python",
-        "stargazers_count": 371,
-        "forks_count": 7,
-        "open_issues_count": 1,
-        "subscribers_count": null,
-        "created_at": "2026-12-18T20:07:57Z",
-        "pushed_at": "2026-12-18T20:08:09Z",
-        "homepage": "https://biomklfasery.github.io/stock-market-news/",
-        "topics": [
-          "ai-stocks",
-          "cli",
-          "dow-jones",
-          "fintech",
-          "hang-seng-index",
-          "investing",
-          "market",
-          "nasdaq",
-          "news",
-          "python",
-          "s-p-500",
-          "stock",
-          "stock-analysis",
-          "stock-market",
-          "stocks",
-          "trading",
-          "us-stocks"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "NOASSERTION",
-        "owner_login": "biomklfasery",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/272184145?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "vunokfertoas/ai-stocks",
-      "score": 71.5,
-      "stars": 353,
-      "stars_7d": 353,
-      "age_days": 2,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
+          "id": "hitxueliang/cancel-without-pain",
+          "source": "hackernews",
+          "points": 123,
+          "comments": 11,
+          "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+          "link": "https://news.ycombinator.com/item?id=50977377"
+        },
         {
-          "id": "vunokfertoas/ai-stocks",
-          "source": "github-search",
-          "query": "topic:cli"
+          "id": "hitxueliang/cancel-without-pain",
+          "source": "hackernews",
+          "points": 123,
+          "comments": 11,
+          "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+          "link": "https://news.ycombinator.com/item?id=50977377"
         }
       ],
       "repo": {
-        "full_name": "vunokfertoas/ai-stocks",
-        "html_url": "https://github.com/vunokfertoas/ai-stocks",
-        "description": "ai stocks ranker: open-source Python CLI scoring NVIDIA, AMD, Broadcom, Microsoft, Meta and other AI names on growth, momentum and valuation with explainable factor scores from a bundled snapshot CSV.",
-        "language": "Python",
-        "stargazers_count": 353,
+        "full_name": "hitxueliang/cancel-without-pain",
+        "html_url": "https://github.com/hitxueliang/cancel-without-pain",
+        "description": "Direct subscription cancellation URLs, hidden downgrade flows & billing support scripts across 50+ US/UK/AU services (no dark-pattern mazes).",
+        "language": null,
+        "stargazers_count": 130,
         "forks_count": 10,
-        "open_issues_count": 1,
-        "subscribers_count": null,
-        "created_at": "2026-12-18T20:08:34Z",
-        "pushed_at": "2026-12-18T20:08:47Z",
-        "homepage": "https://vunokfertoas.github.io/ai-stocks/",
-        "topics": [
-          "ai",
-          "ai-stocks",
-          "cli",
-          "dow-jones",
-          "fintech",
-          "hang-seng-index",
-          "investing",
-          "nasdaq",
-          "python",
-          "s-p-500",
-          "stock-analysis",
-          "stock-market",
-          "stocks",
-          "trading",
-          "us-stocks"
-        ],
+        "open_issues_count": 2,
+        "subscribers_count": 1,
+        "created_at": "2026-12-20T14:36:30Z",
+        "pushed_at": "2026-12-20T14:39:07Z",
+        "homepage": null,
+        "topics": [],
         "fork": false,
         "archived": false,
         "disabled": false,
         "default_branch": "main",
-        "license": "NOASSERTION",
-        "owner_login": "vunokfertoas",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/272185837?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "zeeekh35k/nvidia-stock",
-      "score": 71.4,
-      "stars": 349,
-      "stars_7d": 349,
-      "age_days": 2,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "zeeekh35k/nvidia-stock",
-          "source": "github-search",
-          "query": "topic:cli"
-        }
-      ],
-      "repo": {
-        "full_name": "zeeekh35k/nvidia-stock",
-        "html_url": "https://github.com/zeeekh35k/nvidia-stock",
-        "description": "nvidia stock analyzer: open-source Python CLI that computes NVDA price change, RSI(14), SMA20/50, max drawdown and 30-day momentum from bundled OHLCV data. Works on any OHLCV CSV.",
-        "language": "Python",
-        "stargazers_count": 349,
-        "forks_count": 10,
-        "open_issues_count": 1,
-        "subscribers_count": null,
-        "created_at": "2026-12-18T20:07:16Z",
-        "pushed_at": "2026-12-18T20:09:16Z",
-        "homepage": "https://zeeekh35k.github.io/nvidia-stock/",
-        "topics": [
-          "ai-stocks",
-          "cli",
-          "dow-jones",
-          "fintech",
-          "hang-seng-index",
-          "investing",
-          "nasdaq",
-          "nvidia",
-          "python",
-          "s-p-500",
-          "stock",
-          "stock-analysis",
-          "stock-market",
-          "stocks",
-          "trading",
-          "us-stocks"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "NOASSERTION",
-        "owner_login": "zeeekh35k",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/277678417?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "joranemla/tradingview",
-      "score": 71.3,
-      "stars": 344,
-      "stars_7d": 344,
-      "age_days": 2,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "joranemla/tradingview",
-          "source": "github-search",
-          "query": "topic:cli"
-        }
-      ],
-      "repo": {
-        "full_name": "joranemla/tradingview",
-        "html_url": "https://github.com/joranemla/tradingview",
-        "description": "tradingview-style indicator engine in pure Python: RSI(14), MACD(12,26,9), Bollinger Bands(20,2), ATR(14), SMA/EMA and pivot points on any OHLCV CSV. Open source, no API key.",
-        "language": "Python",
-        "stargazers_count": 344,
-        "forks_count": 9,
-        "open_issues_count": 1,
-        "subscribers_count": null,
-        "created_at": "2026-12-18T20:07:36Z",
-        "pushed_at": "2026-12-18T20:09:39Z",
-        "homepage": "https://joranemla.github.io/tradingview/",
-        "topics": [
-          "ai-stocks",
-          "cli",
-          "dow-jones",
-          "fintech",
-          "hang-seng-index",
-          "investing",
-          "nasdaq",
-          "python",
-          "s-p-500",
-          "stock-analysis",
-          "stock-market",
-          "stocks",
-          "trading",
-          "tradingview",
-          "us-stocks"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "NOASSERTION",
-        "owner_login": "joranemla",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/272134220?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "khang99kl/dow-jones",
-      "score": 71.3,
-      "stars": 344,
-      "stars_7d": 344,
-      "age_days": 2,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "khang99kl/dow-jones",
-          "source": "github-search",
-          "query": "topic:cli"
-        }
-      ],
-      "repo": {
-        "full_name": "khang99kl/dow-jones",
-        "html_url": "https://github.com/khang99kl/dow-jones",
-        "description": "dow jones CLI: open-source Python toolkit for the Dow Jones Industrial Average — 30 components, advancers vs decliners breadth, momentum and index snapshot from one bundled CSV.",
-        "language": "Python",
-        "stargazers_count": 344,
-        "forks_count": 6,
-        "open_issues_count": 1,
-        "subscribers_count": null,
-        "created_at": "2026-12-18T20:06:47Z",
-        "pushed_at": "2026-12-18T20:07:00Z",
-        "homepage": "https://khang99kl.github.io/dow-jones/",
-        "topics": [
-          "ai-stocks",
-          "cli",
-          "dow",
-          "dow-jones",
-          "fintech",
-          "hang-seng-index",
-          "investing",
-          "jones",
-          "nasdaq",
-          "python",
-          "s-p-500",
-          "stock-analysis",
-          "stock-market",
-          "stocks",
-          "trading",
-          "us-stocks"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "NOASSERTION",
-        "owner_login": "khang99kl",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/277680238?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "binkljinokef/tesla-stock",
-      "score": 71.1,
-      "stars": 333,
-      "stars_7d": 333,
-      "age_days": 2,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "binkljinokef/tesla-stock",
-          "source": "github-search",
-          "query": "topic:cli"
-        }
-      ],
-      "repo": {
-        "full_name": "binkljinokef/tesla-stock",
-        "html_url": "https://github.com/binkljinokef/tesla-stock",
-        "description": "tesla stock analysis CLI: open-source Python tool for TSLA price action, RSI(14), SMA20/50, annualised volatility and max drawdown from bundled daily OHLCV data. Works with --csv on any ticker.",
-        "language": "Python",
-        "stargazers_count": 333,
-        "forks_count": 9,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-18T20:07:48Z",
-        "pushed_at": "2026-12-18T20:10:02Z",
-        "homepage": "https://binkljinokef.github.io/tesla-stock/",
-        "topics": [
-          "ai-stocks",
-          "cli",
-          "dow-jones",
-          "fintech",
-          "hang-seng-index",
-          "investing",
-          "nasdaq",
-          "python",
-          "s-p-500",
-          "stock",
-          "stock-analysis",
-          "stock-market",
-          "stocks",
-          "tesla",
-          "trading",
-          "us-stocks"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "NOASSERTION",
-        "owner_login": "binkljinokef",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/272183376?v=4",
+        "license": "MIT",
+        "owner_login": "hitxueliang",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/7477552?v=4",
         "owner_type": "User"
       }
     },
     {
       "id": "openhackai/OpenHack",
       "score": 71.0,
-      "stars": 2653,
+      "stars": 2826,
       "stars_7d": 2560,
       "age_days": 211,
       "sources": [
@@ -577,12 +292,12 @@
         "html_url": "https://github.com/openhackai/OpenHack",
         "description": "The #1 Open Source Pentest Harness",
         "language": "TypeScript",
-        "stargazers_count": 2653,
-        "forks_count": 505,
-        "open_issues_count": 54,
+        "stargazers_count": 2826,
+        "forks_count": 528,
+        "open_issues_count": 55,
         "subscribers_count": 9,
         "created_at": "2026-05-23T06:52:21Z",
-        "pushed_at": "2026-12-20T03:40:21Z",
+        "pushed_at": "2026-12-20T20:43:10Z",
         "homepage": "https://openhack.com",
         "topics": [
           "agents",
@@ -605,120 +320,10 @@
       }
     },
     {
-      "id": "bharinosha/stock-market",
-      "score": 70.2,
-      "stars": 283,
-      "stars_7d": 283,
-      "age_days": 2,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "bharinosha/stock-market",
-          "source": "github-search",
-          "query": "topic:cli"
-        }
-      ],
-      "repo": {
-        "full_name": "bharinosha/stock-market",
-        "html_url": "https://github.com/bharinosha/stock-market",
-        "description": "stock market dashboard in one Python CLI: S&amp;P 500, Nasdaq Composite, Dow Jones Industrial Average, VIX and Hang Seng Index levels plus breadth and sector leaders from a bundled offline CSV.",
-        "language": "Python",
-        "stargazers_count": 283,
-        "forks_count": 8,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-18T20:07:26Z",
-        "pushed_at": "2026-12-18T20:09:25Z",
-        "homepage": "https://bharinosha.github.io/stock-market/",
-        "topics": [
-          "ai-stocks",
-          "cli",
-          "dow-jones",
-          "fintech",
-          "hang-seng-index",
-          "investing",
-          "market",
-          "nasdaq",
-          "python",
-          "s-p-500",
-          "stock",
-          "stock-analysis",
-          "stock-market",
-          "stocks",
-          "trading",
-          "us-stocks"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "NOASSERTION",
-        "owner_login": "bharinosha",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/272133226?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "yyexee/nasdaq",
-      "score": 69.9,
-      "stars": 272,
-      "stars_7d": 272,
-      "age_days": 2,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "yyexee/nasdaq",
-          "source": "github-search",
-          "query": "topic:cli"
-        }
-      ],
-      "repo": {
-        "full_name": "yyexee/nasdaq",
-        "html_url": "https://github.com/yyexee/nasdaq",
-        "description": "nasdaq CLI: open-source Python toolkit that reports Nasdaq Composite (IXIC) and Nasdaq-100 (NDX) levels, advance/decline breadth, 1-day and 30-day change, and the top movers from a bundled daily CSV.",
-        "language": "Python",
-        "stargazers_count": 272,
-        "forks_count": 7,
-        "open_issues_count": 1,
-        "subscribers_count": null,
-        "created_at": "2026-12-18T20:07:02Z",
-        "pushed_at": "2026-12-18T20:07:14Z",
-        "homepage": "https://yyexee.github.io/nasdaq/",
-        "topics": [
-          "ai-stocks",
-          "cli",
-          "dow-jones",
-          "fintech",
-          "hang-seng-index",
-          "investing",
-          "nasdaq",
-          "python",
-          "s-p-500",
-          "stock-analysis",
-          "stock-market",
-          "stocks",
-          "trading",
-          "us-stocks"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "NOASSERTION",
-        "owner_login": "yyexee",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/277675995?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
       "id": "jordanful/supergif",
-      "score": 67.1,
-      "stars": 104,
-      "stars_7d": 104,
+      "score": 68.2,
+      "stars": 118,
+      "stars_7d": 118,
       "age_days": 2,
       "sources": [
         "hackernews"
@@ -727,8 +332,8 @@
         {
           "id": "jordanful/supergif",
           "source": "hackernews",
-          "points": 137,
-          "comments": 34,
+          "points": 158,
+          "comments": 39,
           "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
           "link": "https://news.ycombinator.com/item?id=50950997"
         }
@@ -738,9 +343,9 @@
         "html_url": "https://github.com/jordanful/supergif",
         "description": "A GIF encoder written in Rust. 26–32% smaller files at comparable image quality, using the same GIF89a format since 1989.",
         "language": "HTML",
-        "stargazers_count": 104,
-        "forks_count": 1,
-        "open_issues_count": 1,
+        "stargazers_count": 118,
+        "forks_count": 2,
+        "open_issues_count": 2,
         "subscribers_count": 0,
         "created_at": "2026-12-18T13:02:09Z",
         "pushed_at": "2026-12-20T11:34:51Z",
@@ -757,60 +362,68 @@
       }
     },
     {
-      "id": "hitxueliang/cancel-without-pain",
-      "score": 66.4,
-      "stars": 51,
-      "stars_7d": 51,
-      "age_days": 0,
+      "id": "kamalyes/ransom-guard",
+      "score": 67.9,
+      "stars": 82,
+      "stars_7d": 82,
+      "age_days": 1,
       "sources": [
-        "hackernews"
+        "github-search"
       ],
       "signals": [
         {
-          "id": "hitxueliang/cancel-without-pain",
-          "source": "hackernews",
-          "points": 60,
-          "comments": 4,
-          "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
-          "link": "https://news.ycombinator.com/item?id=50977377"
-        },
-        {
-          "id": "hitxueliang/cancel-without-pain",
-          "source": "hackernews",
-          "points": 60,
-          "comments": 4,
-          "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
-          "link": "https://news.ycombinator.com/item?id=50977377"
+          "id": "kamalyes/ransom-guard",
+          "source": "github-search",
+          "query": "topic:security"
         }
       ],
       "repo": {
-        "full_name": "hitxueliang/cancel-without-pain",
-        "html_url": "https://github.com/hitxueliang/cancel-without-pain",
-        "description": "Direct subscription cancellation URLs, hidden downgrade flows & billing support scripts across 50+ US/UK/AU services (no dark-pattern mazes).",
-        "language": null,
-        "stargazers_count": 51,
-        "forks_count": 4,
-        "open_issues_count": 2,
-        "subscribers_count": 0,
-        "created_at": "2026-12-20T14:36:30Z",
-        "pushed_at": "2026-12-20T14:39:07Z",
+        "full_name": "kamalyes/ransom-guard",
+        "html_url": "https://github.com/kamalyes/ransom-guard",
+        "description": "轻量级终端勒索防护与响应（EDR）：实时进程/网络/文件监控、蜜罐诱饵、本地病毒库与全量哈希（MalwareBazaar）、威胁情报联动与自动处置，支持 Windows / macOS（Rust + egui）",
+        "language": "Rust",
+        "stargazers_count": 82,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-19T07:30:02Z",
+        "pushed_at": "2026-12-20T12:51:47Z",
         "homepage": null,
-        "topics": [],
+        "topics": [
+          "cybersecurity",
+          "edr",
+          "egui",
+          "endpoint-detection-and-response",
+          "endpoint-security",
+          "hids",
+          "incident-response",
+          "macos",
+          "malware-analysis",
+          "malware-hash",
+          "mitre-attack",
+          "ransomware",
+          "ransomware-protection",
+          "rust",
+          "security",
+          "threat-detection",
+          "threat-intelligence",
+          "windows"
+        ],
         "fork": false,
         "archived": false,
         "disabled": false,
-        "default_branch": "main",
+        "default_branch": "master",
         "license": "MIT",
-        "owner_login": "hitxueliang",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/7477552?v=4",
+        "owner_login": "kamalyes",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/40486003?v=4",
         "owner_type": "User"
       }
     },
     {
       "id": "ferdousmikdad/Mikuda",
-      "score": 65.4,
-      "stars": 53,
-      "stars_7d": 53,
+      "score": 65.6,
+      "stars": 55,
+      "stars_7d": 55,
       "age_days": 3,
       "sources": [
         "github-search"
@@ -827,7 +440,7 @@
         "html_url": "https://github.com/ferdousmikdad/Mikuda",
         "description": "Free, open-source OpenAI Skydive alternative for Windows: a desktop voice assistant that clicks and types for you. Works with Claude, Codex (ChatGPT plan), Gemini or a local model. Written in Rust.",
         "language": "Rust",
-        "stargazers_count": 53,
+        "stargazers_count": 55,
         "forks_count": 17,
         "open_issues_count": 0,
         "subscribers_count": null,
@@ -863,6 +476,115 @@
         "license": "MIT",
         "owner_login": "ferdousmikdad",
         "owner_avatar": "https://avatars.githubusercontent.com/u/170911437?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "zhu-j-faceonlive/diffusers.js",
+      "score": 65.1,
+      "stars": 50,
+      "stars_7d": 50,
+      "age_days": 0,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "zhu-j-faceonlive/diffusers.js",
+          "source": "github-search",
+          "query": "topic:machine-learning"
+        }
+      ],
+      "repo": {
+        "full_name": "zhu-j-faceonlive/diffusers.js",
+        "html_url": "https://github.com/zhu-j-faceonlive/diffusers.js",
+        "description": "Diffusers.js: AI image, video and music generation in the browser with WebGPU. Integration guides, runnable examples and a live demo. Unofficial community fork.",
+        "language": "TypeScript",
+        "stargazers_count": 50,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-20T08:08:25Z",
+        "pushed_at": "2026-12-20T08:26:06Z",
+        "homepage": "https://huggingface.co/spaces/Zhu-FaceOnLive/diffusers.js",
+        "topics": [
+          "ai-image-generator",
+          "browser",
+          "client-side",
+          "diffusers",
+          "diffusers-js",
+          "diffusion-models",
+          "flux",
+          "generative-ai",
+          "huggingface",
+          "image-generation",
+          "image-upscaling",
+          "in-browser-ai",
+          "javascript",
+          "machine-learning",
+          "on-device-ai",
+          "text-to-image",
+          "text-to-music",
+          "text-to-video",
+          "typescript",
+          "webgpu"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "owner_login": "zhu-j-faceonlive",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/91896009?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "kareem-g/swooplet",
+      "score": 62.5,
+      "stars": 76,
+      "stars_7d": 76,
+      "age_days": 4,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "kareem-g/swooplet",
+          "source": "github-search",
+          "query": "topic:local-llm"
+        }
+      ],
+      "repo": {
+        "full_name": "kareem-g/swooplet",
+        "html_url": "https://github.com/kareem-g/swooplet",
+        "description": "Say it and your computer does it. A small AI model that sees, hears, clicks, types and draws, on your own machine.",
+        "language": "Rust",
+        "stargazers_count": 76,
+        "forks_count": 5,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-16T19:25:22Z",
+        "pushed_at": "2026-12-20T19:51:47Z",
+        "homepage": "https://huggingface.co/kareemgameel/Swooplet-Omni-2B",
+        "topics": [
+          "computer-use",
+          "linux",
+          "llama-cpp",
+          "local-llm",
+          "macos",
+          "on-device-ai",
+          "rust",
+          "tauri",
+          "voice-control"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "NOASSERTION",
+        "owner_login": "kareem-g",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/66156712?v=4",
         "owner_type": "User"
       }
     },
@@ -922,7 +644,7 @@
     {
       "id": "yashoncode/meetube",
       "score": 61.9,
-      "stars": 709,
+      "stars": 713,
       "stars_7d": 275,
       "age_days": 74,
       "sources": [
@@ -943,12 +665,12 @@
         "html_url": "https://github.com/yashoncode/meetube",
         "description": "MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs and Android Auto.",
         "language": "Java",
-        "stargazers_count": 709,
-        "forks_count": 70,
-        "open_issues_count": 57,
+        "stargazers_count": 713,
+        "forks_count": 71,
+        "open_issues_count": 59,
         "subscribers_count": 9,
         "created_at": "2026-10-07T11:50:27Z",
-        "pushed_at": "2026-12-20T17:20:03Z",
+        "pushed_at": "2026-12-20T21:35:17Z",
         "homepage": "https://meetubeapps.vercel.app/",
         "topics": [
           "ad-free",
@@ -984,8 +706,8 @@
     },
     {
       "id": "shadijhade/glint",
-      "score": 61.7,
-      "stars": 360,
+      "score": 61.1,
+      "stars": 380,
       "stars_7d": 365,
       "age_days": 393,
       "sources": [
@@ -1006,12 +728,12 @@
         "html_url": "https://github.com/shadijhade/glint",
         "description": "A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any drive, a Time Machine for folders, archives that open like folders, tabs, dual pane and a disk-usage map. Pure Rust on GPUI, with ripgrep, fd and pdu.",
         "language": "Rust",
-        "stargazers_count": 360,
-        "forks_count": 28,
-        "open_issues_count": 18,
+        "stargazers_count": 380,
+        "forks_count": 32,
+        "open_issues_count": 21,
         "subscribers_count": 3,
         "created_at": "2025-11-22T12:16:04Z",
-        "pushed_at": "2026-12-20T16:34:29Z",
+        "pushed_at": "2026-12-20T21:17:42Z",
         "homepage": "https://glint.rafd.tech/",
         "topics": [
           "desktop-app",
@@ -1046,7 +768,7 @@
     {
       "id": "debpalash/VoiceStudio",
       "score": 60.0,
-      "stars": 131082,
+      "stars": 131331,
       "stars_7d": 3280,
       "age_days": 255,
       "sources": [
@@ -1058,7 +780,7 @@
           "source": "github-trending",
           "period": "daily",
           "language_filter": "all",
-          "rank": 14,
+          "rank": 13,
           "stars_gained": 656
         },
         {
@@ -1075,10 +797,10 @@
         "html_url": "https://github.com/debpalash/VoiceStudio",
         "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
         "language": "Python",
-        "stargazers_count": 131082,
-        "forks_count": 14783,
+        "stargazers_count": 131331,
+        "forks_count": 14800,
         "open_issues_count": 70,
-        "subscribers_count": 433,
+        "subscribers_count": 434,
         "created_at": "2026-04-09T21:40:26Z",
         "pushed_at": "2026-12-20T16:29:12Z",
         "homepage": "https://voicestudio.sh",
@@ -1116,7 +838,7 @@
     {
       "id": "kalil0321/reverse-api-engineer",
       "score": 59.6,
-      "stars": 6340,
+      "stars": 6406,
       "stars_7d": 1280,
       "age_days": 362,
       "sources": [
@@ -1137,12 +859,12 @@
         "html_url": "https://github.com/kalil0321/reverse-api-engineer",
         "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
         "language": "Python",
-        "stargazers_count": 6340,
-        "forks_count": 647,
-        "open_issues_count": 16,
-        "subscribers_count": 29,
+        "stargazers_count": 6406,
+        "forks_count": 656,
+        "open_issues_count": 17,
+        "subscribers_count": 28,
         "created_at": "2025-12-23T14:04:45Z",
-        "pushed_at": "2026-12-20T16:57:26Z",
+        "pushed_at": "2026-12-20T18:40:26Z",
         "homepage": "https://reverseapi.dev",
         "topics": [],
         "fork": false,
@@ -1158,7 +880,7 @@
     {
       "id": "affaan-m/ECC",
       "score": 59.3,
-      "stars": 325608,
+      "stars": 325711,
       "stars_7d": 2930,
       "age_days": 336,
       "sources": [
@@ -1179,10 +901,10 @@
         "html_url": "https://github.com/affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
         "language": "JavaScript",
-        "stargazers_count": 325608,
-        "forks_count": 47602,
-        "open_issues_count": 191,
-        "subscribers_count": 1584,
+        "stargazers_count": 325711,
+        "forks_count": 47612,
+        "open_issues_count": 198,
+        "subscribers_count": 1585,
         "created_at": "2026-01-18T00:51:51Z",
         "pushed_at": "2026-12-20T15:03:28Z",
         "homepage": "https://ecc.tools",
@@ -1209,7 +931,7 @@
     {
       "id": "mw00/project-maya",
       "score": 59.3,
-      "stars": 4306,
+      "stars": 4317,
       "stars_7d": 388,
       "age_days": 75,
       "sources": [
@@ -1230,12 +952,12 @@
         "html_url": "https://github.com/mw00/project-maya",
         "description": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Mistral 5 Nano (95B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.",
         "language": "C++",
-        "stargazers_count": 4306,
-        "forks_count": 651,
-        "open_issues_count": 471,
+        "stargazers_count": 4317,
+        "forks_count": 653,
+        "open_issues_count": 462,
         "subscribers_count": 24,
         "created_at": "2026-10-06T22:55:13Z",
-        "pushed_at": "2026-12-20T07:46:18Z",
+        "pushed_at": "2026-12-20T20:41:35Z",
         "homepage": "https://huggingface.co/peasantsmith",
         "topics": [
           "anthropic-api",
@@ -1272,7 +994,7 @@
     {
       "id": "abhinavxd/libredesk",
       "score": 59.1,
-      "stars": 5549,
+      "stars": 5568,
       "stars_7d": 1794,
       "age_days": 952,
       "sources": [
@@ -1301,9 +1023,9 @@
         "html_url": "https://github.com/abhinavxd/libredesk",
         "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
         "language": "Go",
-        "stargazers_count": 5549,
+        "stargazers_count": 5568,
         "forks_count": 518,
-        "open_issues_count": 129,
+        "open_issues_count": 130,
         "subscribers_count": 21,
         "created_at": "2024-05-12T12:14:24Z",
         "pushed_at": "2026-12-20T10:04:24Z",
@@ -1341,7 +1063,7 @@
     {
       "id": "koala73/worldmonitor",
       "score": 59.1,
-      "stars": 95852,
+      "stars": 95865,
       "stars_7d": 2563,
       "age_days": 346,
       "sources": [
@@ -1362,12 +1084,12 @@
         "html_url": "https://github.com/koala73/worldmonitor",
         "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
         "language": "TypeScript",
-        "stargazers_count": 95852,
+        "stargazers_count": 95865,
         "forks_count": 14667,
-        "open_issues_count": 395,
-        "subscribers_count": 530,
+        "open_issues_count": 394,
+        "subscribers_count": 531,
         "created_at": "2026-01-08T17:26:06Z",
-        "pushed_at": "2026-12-20T17:33:34Z",
+        "pushed_at": "2026-12-20T20:30:25Z",
         "homepage": "https://www.worldmonitor.app",
         "topics": [
           "agent",
@@ -1397,7 +1119,7 @@
     {
       "id": "flectar/mail",
       "score": 59.0,
-      "stars": 5161,
+      "stars": 5170,
       "stars_7d": 1072,
       "age_days": 108,
       "sources": [
@@ -1418,12 +1140,12 @@
         "html_url": "https://github.com/flectar/mail",
         "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
         "language": "Rust",
-        "stargazers_count": 5161,
+        "stargazers_count": 5170,
         "forks_count": 327,
-        "open_issues_count": 187,
+        "open_issues_count": 200,
         "subscribers_count": 16,
         "created_at": "2026-09-03T00:12:32Z",
-        "pushed_at": "2026-12-20T17:42:51Z",
+        "pushed_at": "2026-12-20T21:47:58Z",
         "homepage": "http://flectar.com/mail/",
         "topics": [
           "android",
@@ -1458,9 +1180,74 @@
       }
     },
     {
+      "id": "deepseek-ai/3FS",
+      "score": 58.7,
+      "stars": 11117,
+      "stars_7d": 332,
+      "age_days": 661,
+      "sources": [
+        "github-trending",
+        "hackernews"
+      ],
+      "signals": [
+        {
+          "id": "deepseek-ai/3FS",
+          "source": "github-trending",
+          "period": "daily",
+          "language_filter": "c++",
+          "rank": 1,
+          "stars_gained": 87
+        },
+        {
+          "id": "deepseek-ai/3FS",
+          "source": "github-trending",
+          "period": "weekly",
+          "language_filter": "c++",
+          "rank": 2,
+          "stars_gained": 332
+        },
+        {
+          "id": "deepseek-ai/3fs",
+          "source": "hackernews",
+          "points": 193,
+          "comments": 42,
+          "title": "3FS: High Performance Distributed Filesystem",
+          "link": "https://news.ycombinator.com/item?id=50979897"
+        }
+      ],
+      "repo": {
+        "full_name": "deepseek-ai/3FS",
+        "html_url": "https://github.com/deepseek-ai/3FS",
+        "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+        "language": "C++",
+        "stargazers_count": 11117,
+        "forks_count": 1230,
+        "open_issues_count": 219,
+        "subscribers_count": 96,
+        "created_at": "2025-02-27T13:36:53Z",
+        "pushed_at": "2026-12-19T13:58:53Z",
+        "homepage": "",
+        "topics": [
+          "ai-infra",
+          "distributed-file-system",
+          "erasure-coding",
+          "kvcache",
+          "rdma"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "vnext",
+        "license": "MIT",
+        "owner_login": "deepseek-ai",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/148330874?v=4",
+        "owner_type": "Organization"
+      }
+    },
+    {
       "id": "mksglu/context-mode",
       "score": 58.6,
-      "stars": 43139,
+      "stars": 43193,
       "stars_7d": 5515,
       "age_days": 300,
       "sources": [
@@ -1489,12 +1276,12 @@
         "html_url": "https://github.com/mksglu/context-mode",
         "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "language": "JavaScript",
-        "stargazers_count": 43139,
-        "forks_count": 2840,
-        "open_issues_count": 35,
-        "subscribers_count": 134,
+        "stargazers_count": 43193,
+        "forks_count": 2843,
+        "open_issues_count": 36,
+        "subscribers_count": 135,
         "created_at": "2026-02-23T05:56:28Z",
-        "pushed_at": "2026-12-20T13:10:56Z",
+        "pushed_at": "2026-12-20T19:17:38Z",
         "homepage": "https://contextmode.ai/engine",
         "topics": [
           "antigravity",
@@ -1531,7 +1318,7 @@
     {
       "id": "AlexsJones/llmfit",
       "score": 58.4,
-      "stars": 41722,
+      "stars": 41730,
       "stars_7d": 1896,
       "age_days": 308,
       "sources": [
@@ -1552,9 +1339,9 @@
         "html_url": "https://github.com/AlexsJones/llmfit",
         "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
         "language": "Rust",
-        "stargazers_count": 41722,
-        "forks_count": 2746,
-        "open_issues_count": 68,
+        "stargazers_count": 41730,
+        "forks_count": 2748,
+        "open_issues_count": 69,
         "subscribers_count": 115,
         "created_at": "2026-02-15T16:11:31Z",
         "pushed_at": "2026-12-20T11:38:36Z",
@@ -1580,7 +1367,7 @@
     {
       "id": "tashfeenahmed/freellmapi",
       "score": 57.8,
-      "stars": 67443,
+      "stars": 67499,
       "stars_7d": 1770,
       "age_days": 243,
       "sources": [
@@ -1601,10 +1388,10 @@
         "html_url": "https://github.com/tashfeenahmed/freellmapi",
         "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
         "language": "TypeScript",
-        "stargazers_count": 67443,
-        "forks_count": 10248,
-        "open_issues_count": 67,
-        "subscribers_count": 415,
+        "stargazers_count": 67499,
+        "forks_count": 10257,
+        "open_issues_count": 72,
+        "subscribers_count": 416,
         "created_at": "2026-04-21T13:38:59Z",
         "pushed_at": "2026-12-20T09:31:57Z",
         "homepage": "https://freellmapi.co",
@@ -1622,7 +1409,7 @@
     {
       "id": "future-agi/future-agi",
       "score": 57.8,
-      "stars": 3641,
+      "stars": 3643,
       "stars_7d": 777,
       "age_days": 241,
       "sources": [
@@ -1643,12 +1430,12 @@
         "html_url": "https://github.com/future-agi/future-agi",
         "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
         "language": "Python",
-        "stargazers_count": 3641,
-        "forks_count": 768,
-        "open_issues_count": 1783,
+        "stargazers_count": 3643,
+        "forks_count": 769,
+        "open_issues_count": 1777,
         "subscribers_count": 14,
         "created_at": "2026-04-23T14:11:31Z",
-        "pushed_at": "2026-12-20T17:43:37Z",
+        "pushed_at": "2026-12-20T21:38:50Z",
         "homepage": "https://futureagi.com",
         "topics": [
           "agent-evaluation",
@@ -1685,7 +1472,7 @@
     {
       "id": "hindsightai/hindsight",
       "score": 57.8,
-      "stars": 75325,
+      "stars": 75360,
       "stars_7d": 4527,
       "age_days": 416,
       "sources": [
@@ -1706,8 +1493,8 @@
         "html_url": "https://github.com/hindsightai/hindsight",
         "description": "Hindsight: Agent Memory That Learns",
         "language": "Python",
-        "stargazers_count": 75325,
-        "forks_count": 9274,
+        "stargazers_count": 75360,
+        "forks_count": 9276,
         "open_issues_count": 186,
         "subscribers_count": 137,
         "created_at": "2025-10-30T11:49:48Z",
@@ -1732,7 +1519,7 @@
     {
       "id": "ardia-browser/ardia",
       "score": 57.7,
-      "stars": 5058,
+      "stars": 5099,
       "stars_7d": 885,
       "age_days": 184,
       "sources": [
@@ -1753,12 +1540,12 @@
         "html_url": "https://github.com/ardia-browser/ardia",
         "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
         "language": "Rust",
-        "stargazers_count": 5058,
-        "forks_count": 660,
-        "open_issues_count": 2249,
+        "stargazers_count": 5099,
+        "forks_count": 665,
+        "open_issues_count": 2199,
         "subscribers_count": 7,
         "created_at": "2026-06-19T19:56:08Z",
-        "pushed_at": "2026-12-20T17:41:05Z",
+        "pushed_at": "2026-12-20T21:47:30Z",
         "homepage": "https://ardia.dev",
         "topics": [
           "arc-alternative",
@@ -1787,7 +1574,7 @@
     {
       "id": "shanraisshan/claude-code-best-practice",
       "score": 57.5,
-      "stars": 74336,
+      "stars": 74396,
       "stars_7d": 4166,
       "age_days": 415,
       "sources": [
@@ -1808,10 +1595,10 @@
         "html_url": "https://github.com/shanraisshan/claude-code-best-practice",
         "description": "from vibe coding to agentic engineering - practice makes claude perfect",
         "language": "HTML",
-        "stargazers_count": 74336,
-        "forks_count": 7202,
+        "stargazers_count": 74396,
+        "forks_count": 7205,
         "open_issues_count": 79,
-        "subscribers_count": 508,
+        "subscribers_count": 510,
         "created_at": "2025-10-31T14:15:28Z",
         "pushed_at": "2026-12-20T06:32:49Z",
         "homepage": "https://linkedin.com/in/shanraisshan",
@@ -1850,7 +1637,7 @@
     {
       "id": "longbridge/nsh",
       "score": 57.5,
-      "stars": 5276,
+      "stars": 5286,
       "stars_7d": 752,
       "age_days": 67,
       "sources": [
@@ -1871,12 +1658,12 @@
         "html_url": "https://github.com/longbridge/nsh",
         "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
         "language": "Rust",
-        "stargazers_count": 5276,
-        "forks_count": 452,
-        "open_issues_count": 70,
+        "stargazers_count": 5286,
+        "forks_count": 453,
+        "open_issues_count": 72,
         "subscribers_count": 12,
         "created_at": "2026-10-14T14:59:36Z",
-        "pushed_at": "2026-12-20T17:30:42Z",
+        "pushed_at": "2026-12-20T21:46:34Z",
         "homepage": "https://nsh.dev",
         "topics": [
           "cross-platform",
@@ -1897,7 +1684,7 @@
     {
       "id": "bookorbit/bookorbit",
       "score": 56.8,
-      "stars": 8624,
+      "stars": 8648,
       "stars_7d": 922,
       "age_days": 225,
       "sources": [
@@ -1918,8 +1705,8 @@
         "html_url": "https://github.com/bookorbit/bookorbit",
         "description": "BookOrbit: Your Reading Space",
         "language": "TypeScript",
-        "stargazers_count": 8624,
-        "forks_count": 652,
+        "stargazers_count": 8648,
+        "forks_count": 656,
         "open_issues_count": 774,
         "subscribers_count": 26,
         "created_at": "2026-05-09T00:04:37Z",
@@ -1951,7 +1738,7 @@
     {
       "id": "yuan278501381/Tools3000",
       "score": 56.7,
-      "stars": 1901,
+      "stars": 1904,
       "stars_7d": 496,
       "age_days": 184,
       "sources": [
@@ -1972,12 +1759,12 @@
         "html_url": "https://github.com/yuan278501381/Tools3000",
         "description": "Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & content search (+ 350 KB MCP), SnapZones & Workspaces, CapsLayer, persistent clipboard, Text Expander, 8-lang offline OCR & 1:1 translate, auto-zoom Studio recorder, Spacebar preview, gestures & <2 MB viewer.",
         "language": "C++",
-        "stargazers_count": 1901,
+        "stargazers_count": 1904,
         "forks_count": 141,
-        "open_issues_count": 54,
+        "open_issues_count": 55,
         "subscribers_count": 6,
         "created_at": "2026-06-19T09:10:22Z",
-        "pushed_at": "2026-12-20T12:26:58Z",
+        "pushed_at": "2026-12-20T21:45:43Z",
         "homepage": "https://tools3000.org/",
         "topics": [
           "clipboard-manager",
@@ -2014,7 +1801,7 @@
     {
       "id": "garrytan/gstack",
       "score": 56.6,
-      "stars": 145106,
+      "stars": 145135,
       "stars_7d": 1361,
       "age_days": 284,
       "sources": [
@@ -2035,12 +1822,12 @@
         "html_url": "https://github.com/garrytan/gstack",
         "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
         "language": "TypeScript",
-        "stargazers_count": 145106,
-        "forks_count": 21478,
-        "open_issues_count": 69,
+        "stargazers_count": 145135,
+        "forks_count": 21476,
+        "open_issues_count": 67,
         "subscribers_count": 757,
         "created_at": "2026-03-11T21:22:45Z",
-        "pushed_at": "2026-12-20T17:18:47Z",
+        "pushed_at": "2026-12-20T21:43:10Z",
         "homepage": "",
         "topics": [
           "agent-skills",
@@ -2062,7 +1849,7 @@
     {
       "id": "HelixDB/helix-foundry",
       "score": 56.6,
-      "stars": 2732,
+      "stars": 2733,
       "stars_7d": 202,
       "age_days": 74,
       "sources": [
@@ -2083,12 +1870,12 @@
         "html_url": "https://github.com/HelixDB/helix-foundry",
         "description": "Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
         "language": "Go",
-        "stargazers_count": 2732,
+        "stargazers_count": 2733,
         "forks_count": 371,
-        "open_issues_count": 54,
+        "open_issues_count": 55,
         "subscribers_count": 13,
         "created_at": "2026-10-07T05:10:45Z",
-        "pushed_at": "2026-12-20T15:24:29Z",
+        "pushed_at": "2026-12-20T20:59:51Z",
         "homepage": "https://foundry.helix-db.com",
         "topics": [
           "ai-agents",
@@ -2113,7 +1900,7 @@
     {
       "id": "langbot-app/LangBot",
       "score": 56.4,
-      "stars": 26264,
+      "stars": 26292,
       "stars_7d": 2531,
       "age_days": 1474,
       "sources": [
@@ -2142,12 +1929,12 @@
         "html_url": "https://github.com/langbot-app/LangBot",
         "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
         "language": "Python",
-        "stargazers_count": 26264,
-        "forks_count": 2453,
-        "open_issues_count": 105,
-        "subscribers_count": 279,
+        "stargazers_count": 26292,
+        "forks_count": 2457,
+        "open_issues_count": 104,
+        "subscribers_count": 280,
         "created_at": "2022-12-07T08:48:02Z",
-        "pushed_at": "2026-12-20T01:54:59Z",
+        "pushed_at": "2026-12-20T18:59:05Z",
         "homepage": "https://space.langbot.app/cloud",
         "topics": [
           "agent",
@@ -2184,7 +1971,7 @@
     {
       "id": "immich-app/immich",
       "score": 56.2,
-      "stars": 122785,
+      "stars": 122898,
       "stars_7d": 3420,
       "age_days": 1781,
       "sources": [
@@ -2213,12 +2000,12 @@
         "html_url": "https://github.com/immich-app/immich",
         "description": "High performance self-hosted photo and video management solution.",
         "language": "TypeScript",
-        "stargazers_count": 122785,
-        "forks_count": 7974,
-        "open_issues_count": 650,
+        "stargazers_count": 122898,
+        "forks_count": 7976,
+        "open_issues_count": 654,
         "subscribers_count": 390,
         "created_at": "2022-02-03T15:56:27Z",
-        "pushed_at": "2026-12-20T17:38:37Z",
+        "pushed_at": "2026-12-20T20:51:38Z",
         "homepage": "https://immich.app",
         "topics": [
           "backup-tool",
@@ -2245,6 +2032,210 @@
         "license": "AGPL-3.0",
         "owner_login": "immich-app",
         "owner_avatar": "https://avatars.githubusercontent.com/u/109746326?v=4",
+        "owner_type": "Organization"
+      }
+    },
+    {
+      "id": "arjun988/blender-skills",
+      "score": 56.1,
+      "stars": 8799,
+      "stars_7d": 1598,
+      "age_days": 168,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "arjun988/blender-skills",
+          "source": "github-trending",
+          "period": "weekly",
+          "language_filter": "typescript",
+          "rank": 15,
+          "stars_gained": 1598
+        }
+      ],
+      "repo": {
+        "full_name": "arjun988/blender-skills",
+        "html_url": "https://github.com/arjun988/blender-skills",
+        "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+        "language": "TypeScript",
+        "stargazers_count": 8799,
+        "forks_count": 737,
+        "open_issues_count": 13,
+        "subscribers_count": 33,
+        "created_at": "2026-07-05T08:36:06Z",
+        "pushed_at": "2026-12-10T16:47:06Z",
+        "homepage": "https://blender-skills.vercel.app",
+        "topics": [
+          "3d-models",
+          "agent",
+          "agent-skills",
+          "blender",
+          "blender-addon",
+          "blender-mcp",
+          "claude-code",
+          "claude-skills",
+          "cursor-ai",
+          "game-development",
+          "mcp"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "arjun988",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/95240136?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "antirez/ds4",
+      "score": 56.0,
+      "stars": 25027,
+      "stars_7d": 1010,
+      "age_days": 228,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "antirez/ds4",
+          "source": "github-trending",
+          "period": "daily",
+          "language_filter": "all",
+          "rank": 6,
+          "stars_gained": 202
+        }
+      ],
+      "repo": {
+        "full_name": "antirez/ds4",
+        "html_url": "https://github.com/antirez/ds4",
+        "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+        "language": "C",
+        "stargazers_count": 25027,
+        "forks_count": 2458,
+        "open_issues_count": 961,
+        "subscribers_count": 176,
+        "created_at": "2026-05-06T17:17:05Z",
+        "pushed_at": "2026-12-19T11:08:59Z",
+        "homepage": "",
+        "topics": [],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "antirez",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/65632?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "1jehuang/jcode",
+      "score": 55.6,
+      "stars": 23013,
+      "stars_7d": 900,
+      "age_days": 349,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "1jehuang/jcode",
+          "source": "github-trending",
+          "period": "daily",
+          "language_filter": "all",
+          "rank": 5,
+          "stars_gained": 180
+        },
+        {
+          "id": "1jehuang/jcode",
+          "source": "github-trending",
+          "period": "daily",
+          "language_filter": "rust",
+          "rank": 1,
+          "stars_gained": 180
+        }
+      ],
+      "repo": {
+        "full_name": "1jehuang/jcode",
+        "html_url": "https://github.com/1jehuang/jcode",
+        "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+        "language": "Rust",
+        "stargazers_count": 23013,
+        "forks_count": 2725,
+        "open_issues_count": 1174,
+        "subscribers_count": 113,
+        "created_at": "2026-01-05T09:43:36Z",
+        "pushed_at": "2026-12-20T21:01:19Z",
+        "homepage": "https://jcode.sh",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "ai-coding-agent",
+          "claude",
+          "cli",
+          "coding-agent",
+          "llm",
+          "mcp",
+          "openai",
+          "rust",
+          "terminal",
+          "tui"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "master",
+        "license": "MIT",
+        "owner_login": "1jehuang",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/94247773?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "google-gemini/gemini-api-cli",
+      "score": 55.6,
+      "stars": 5520,
+      "stars_7d": 645,
+      "age_days": 235,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "google-gemini/gemini-api-cli",
+          "source": "github-trending",
+          "period": "daily",
+          "language_filter": "go",
+          "rank": 1,
+          "stars_gained": 129
+        }
+      ],
+      "repo": {
+        "full_name": "google-gemini/gemini-api-cli",
+        "html_url": "https://github.com/google-gemini/gemini-api-cli",
+        "description": "An (experimental) CLI for the Gemini API",
+        "language": "Go",
+        "stargazers_count": 5520,
+        "forks_count": 398,
+        "open_issues_count": 69,
+        "subscribers_count": 21,
+        "created_at": "2026-04-29T14:54:25Z",
+        "pushed_at": "2026-12-18T19:11:10Z",
+        "homepage": "https://ai.google.dev/gemini-api/docs",
+        "topics": [
+          "gemini",
+          "gemini-api"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "owner_login": "google-gemini",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/161781182?v=4",
         "owner_type": "Organization"
       }
     }
@@ -2407,22 +2398,6 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "Ramesh1Bafna/quant-trading-bot",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "hoangnamtran8980-dotcom/adaway-deployment-pipeline",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "mdkishere33/topaz-video-enhance-ai",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "Shamshah123/invideo-ai-environment",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
       "id": "solarlifesolarservices-web/topaz-video-ai-pipeline",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
@@ -2435,11 +2410,31 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "phoenixaayu05-pixel/spotify-adblock",
+      "id": "Ramesh1Bafna/quant-trading-bot",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "felipemarifelipemari-sudo/xtream-codes-deployment-tool",
+      "id": "HigashkataJosuke/runway-ml-utility",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "mdkishere33/topaz-video-enhance-ai",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "hoangnamtran8980-dotcom/adaway-deployment-pipeline",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "Yvenstech/multi-account-manager",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "Guntitad016/tradingview-config",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "Shamshah123/invideo-ai-environment",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2447,11 +2442,7 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "AmalAljadani/streamlabs-desktop-software",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "chipswithketchup777/ultimate-vocal-remover",
+      "id": "phoenixaayu05-pixel/spotify-adblock",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2464,10 +2455,6 @@
     },
     {
       "id": "brucejain/capo",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "Highdeeplab81/lazygit",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2503,19 +2490,19 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "cache-cli-api/mitmproxy",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
       "id": "Hidayat-claudia/teleport",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "chli04/capstone",
+      "id": "cache-cli-api/mitmproxy",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
       "id": "firehillsnow/strongdm",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "chli04/capstone",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2608,99 +2595,127 @@
     },
     {
       "id": "luckyundmaui-commits/portfolio-guard-express",
-      "reason": "one of 24 new repositories that appeared together with 71 to 75 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+      "reason": "one of 23 new repositories that appeared together with 71 to 72 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
     },
     {
       "id": "abdalrahman-raja/exif-metadata-viewer-forensics",
-      "reason": "one of 24 new repositories that appeared together with 71 to 75 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+      "reason": "one of 23 new repositories that appeared together with 71 to 72 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
     },
     {
       "id": "4Guskin4/sacco-meeting-ledger",
-      "reason": "one of 24 new repositories that appeared together with 71 to 75 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+      "reason": "one of 23 new repositories that appeared together with 71 to 72 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
     },
     {
       "id": "4Lexsss/italian-tax-code-checker",
-      "reason": "one of 24 new repositories that appeared together with 71 to 75 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+      "reason": "one of 23 new repositories that appeared together with 71 to 72 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
     },
     {
       "id": "a4ymvn/mrz-ocr-error-corrector",
-      "reason": "one of 24 new repositories that appeared together with 71 to 75 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+      "reason": "one of 23 new repositories that appeared together with 71 to 72 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
     },
     {
       "id": "anshkumar258090-alt/first-date-checks-vue-demo",
-      "reason": "one of 24 new repositories that appeared together with 71 to 75 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
-    },
-    {
-      "id": "lenox-edi/wedding-vendor-guide-hugo",
-      "reason": "one of 24 new repositories that appeared together with 71 to 75 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
-    },
-    {
-      "id": "priest735/vendor-check-express",
-      "reason": "one of 24 new repositories that appeared together with 71 to 75 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
-    },
-    {
-      "id": "izackis/ai-image-check-wp-plugin",
-      "reason": "one of 24 new repositories that appeared together with 71 to 75 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
-    },
-    {
-      "id": "osama32895/next-hiring-fraud-notes",
-      "reason": "one of 24 new repositories that appeared together with 71 to 75 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
-    },
-    {
-      "id": "playluz755/osint-lab-vue-demo",
-      "reason": "one of 24 new repositories that appeared together with 71 to 75 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
-    },
-    {
-      "id": "ademirj93/aadhaar-number-checker",
-      "reason": "one of 24 new repositories that appeared together with 71 to 75 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
-    },
-    {
-      "id": "abderrahmandjedda-alt/cpf-cnpj-validator-python",
-      "reason": "one of 24 new repositories that appeared together with 71 to 75 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+      "reason": "one of 23 new repositories that appeared together with 71 to 72 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
     },
     {
       "id": "robert-rgbrqw/visitor-check-compose",
-      "reason": "one of 24 new repositories that appeared together with 71 to 75 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+      "reason": "one of 23 new repositories that appeared together with 71 to 72 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "lenox-edi/wedding-vendor-guide-hugo",
+      "reason": "one of 23 new repositories that appeared together with 71 to 72 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "abderrahmandjedda-alt/cpf-cnpj-validator-python",
+      "reason": "one of 23 new repositories that appeared together with 71 to 72 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "playluz755/osint-lab-vue-demo",
+      "reason": "one of 23 new repositories that appeared together with 71 to 72 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "ademirj93/aadhaar-number-checker",
+      "reason": "one of 23 new repositories that appeared together with 71 to 72 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "priest735/vendor-check-express",
+      "reason": "one of 23 new repositories that appeared together with 71 to 72 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "izackis/ai-image-check-wp-plugin",
+      "reason": "one of 23 new repositories that appeared together with 71 to 72 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "osama32895/next-hiring-fraud-notes",
+      "reason": "one of 23 new repositories that appeared together with 71 to 72 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
     },
     {
       "id": "ricardobamf/hugo-museum-research",
-      "reason": "one of 24 new repositories that appeared together with 71 to 75 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+      "reason": "one of 23 new repositories that appeared together with 71 to 72 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
     },
     {
       "id": "memeem555/art-check-nextjs",
-      "reason": "one of 24 new repositories that appeared together with 71 to 75 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+      "reason": "one of 23 new repositories that appeared together with 71 to 72 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
     },
     {
       "id": "8wmakosKmx2/mrz-test-data-generator",
-      "reason": "one of 24 new repositories that appeared together with 71 to 75 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+      "reason": "one of 23 new repositories that appeared together with 71 to 72 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
     },
     {
       "id": "derviiigustaf-bit/listing-check-nextjs",
-      "reason": "one of 24 new repositories that appeared together with 71 to 75 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+      "reason": "one of 23 new repositories that appeared together with 71 to 72 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
     },
     {
       "id": "glaydxx/event-entry-tablet",
-      "reason": "one of 24 new repositories that appeared together with 71 to 75 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+      "reason": "one of 23 new repositories that appeared together with 71 to 72 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
     },
     {
       "id": "FNGames/turnstile-unlock",
-      "reason": "one of 24 new repositories that appeared together with 71 to 75 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+      "reason": "one of 23 new repositories that appeared together with 71 to 72 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
     },
     {
       "id": "joaoruivodesign/hall-door-scan",
-      "reason": "one of 24 new repositories that appeared together with 71 to 75 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
-    },
-    {
-      "id": "JoeyJGarcia/react-stock-check",
-      "reason": "one of 24 new repositories that appeared together with 71 to 75 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+      "reason": "one of 23 new repositories that appeared together with 71 to 72 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
     },
     {
       "id": "AndyDufresne422/rut-validator-chile-js",
-      "reason": "one of 24 new repositories that appeared together with 71 to 75 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+      "reason": "one of 23 new repositories that appeared together with 71 to 72 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
     },
     {
-      "id": "kareem-g/swooplet",
-      "reason": "one of 24 new repositories that appeared together with 71 to 75 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+      "id": "JoeyJGarcia/react-stock-check",
+      "reason": "one of 23 new repositories that appeared together with 71 to 72 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "zeeekh35k/nvidia-stock",
+      "reason": "one of 8 new repositories that appeared together with 394 to 395 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "biomklfasery/stock-market-news",
+      "reason": "one of 8 new repositories that appeared together with 394 to 395 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "vunokfertoas/ai-stocks",
+      "reason": "one of 8 new repositories that appeared together with 394 to 395 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "khang99kl/dow-jones",
+      "reason": "one of 8 new repositories that appeared together with 394 to 395 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "yyexee/nasdaq",
+      "reason": "one of 8 new repositories that appeared together with 394 to 395 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "binkljinokef/tesla-stock",
+      "reason": "one of 8 new repositories that appeared together with 394 to 395 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "joranemla/tradingview",
+      "reason": "one of 8 new repositories that appeared together with 394 to 395 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+    },
+    {
+      "id": "bharinosha/stock-market",
+      "reason": "one of 8 new repositories that appeared together with 394 to 395 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
     }
   ]
 }
