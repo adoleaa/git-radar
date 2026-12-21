@@ -123,7 +123,9 @@ def send(issue: dict) -> str:
     key = os.environ.get("BUTTONDOWN_API_KEY")
     if not key:
         return "not sent: BUTTONDOWN_API_KEY not set"
-    status = os.environ.get("NEWSLETTER_STATUS", "about_to_send")  # use "draft" to review in Buttondown first
+    status = os.environ.get("NEWSLETTER_STATUS", "about_to_send").strip().lower()
+    if status not in ("draft", "about_to_send"):
+        status = "draft"
     live = os.environ.get("NEWSLETTER_LIVE", "").strip().lower() in ("1", "true", "yes")
     headers = {"Authorization": f"Token {key}", "Content-Type": "application/json"}
     if status != "draft":

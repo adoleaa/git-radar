@@ -178,6 +178,17 @@ def test_draft_status_needs_no_confirmation_and_no_danger_header(monkeypatch):
     assert json.loads(seen["body"])["status"] == "draft"
 
 
+def test_unknown_status_falls_back_to_draft_without_live_confirmation(monkeypatch):
+    monkeypatch.setenv("BUTTONDOWN_API_KEY", "k")
+    monkeypatch.setenv("NEWSLETTER_STATUS", "true")
+    monkeypatch.delenv("NEWSLETTER_LIVE", raising=False)
+    seen = {}
+    monkeypatch.setattr(newsletter, "http", lambda url, **kw: seen.update(kw) or b"{}")
+    assert newsletter.send({"subject": "s", "body": "b"}) == "sent to Buttondown with status draft"
+    assert "X-Buttondown-Live-Dangerously" not in seen["headers"]
+    assert json.loads(seen["body"])["status"] == "draft"
+
+
 def test_confirmed_live_send_carries_the_header(monkeypatch):
     monkeypatch.setenv("BUTTONDOWN_API_KEY", "k")
     monkeypatch.delenv("NEWSLETTER_STATUS", raising=False)

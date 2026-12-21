@@ -70,7 +70,7 @@ Cloudflare dashboard > Workers & Pages > Create > Pages > **Direct Upload**, nam
 
 Create a Buttondown newsletter called `git-radar` (or change `newsletter_signup_url` in `config/radar.json` to your newsletter's subscribe URL).
 
-To review each issue in Buttondown before it goes out, add a repository **variable** (not a secret) `NEWSLETTER_STATUS` = `draft`.
+To review each issue in Buttondown before it goes out, add a repository **variable** (not a secret) `NEWSLETTER_STATUS` = `draft`. Only `draft` and `about_to_send` are recognized statuses; any other value safely falls back to `draft`.
 
 To send to subscribers automatically instead, add the variable `NEWSLETTER_LIVE` = `true`. Buttondown requires a confirmation header the first time an API key sends real email, and that confirmation is yours to give, so nothing is emailed until this variable is set. Without either variable the issue is still built and archived on the site, and the run reports that it was not sent.
 
