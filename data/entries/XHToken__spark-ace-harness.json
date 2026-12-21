@@ -1,0 +1,65 @@
+{
+  "id": "XHToken/spark-ace-harness",
+  "url": "https://github.com/XHToken/spark-ace-harness",
+  "owner": "XHToken",
+  "name": "spark-ace-harness",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/314860806?v=4",
+  "title": "SparkACEHarness",
+  "description": "Edge models need edge-native agent harnesses — SparkACEHarness for 1.7B local models: decode guardrails, declarative skills, on-device redaction & OfficeBench.",
+  "summary": "An edge-native agent harness designed to run 1.7B local models efficiently for office workflows and file automation.",
+  "why_trending": "Trending on GitHub with new and rising interest for bringing reliable local agent execution to everyday laptops.",
+  "highlights": [
+    "Runs local office automation workflows on 1.7B models",
+    "Supports macOS Metal and Windows Vulkan acceleration",
+    "Includes declarative skills and on-device redaction"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "agent-harness",
+    "edge-ai",
+    "local-llm",
+    "on-device",
+    "privacy-redaction"
+  ],
+  "language": "JavaScript",
+  "license": "Apache-2.0",
+  "topics": [
+    "agent-harness",
+    "agent-skills",
+    "edge-ai",
+    "llama-cpp",
+    "local-llm",
+    "mcp",
+    "metal",
+    "office-benchmark",
+    "on-device",
+    "privacy-redaction",
+    "sparkllm",
+    "vulkan"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 116,
+  "stars_7d": 116,
+  "forks": 5,
+  "created_at": "2026-12-17T06:21:21Z",
+  "pushed_at": "2026-12-21T01:23:24Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 70.0,
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "stars_history": [
+    {
+      "date": "2026-12-21",
+      "stars": 116
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

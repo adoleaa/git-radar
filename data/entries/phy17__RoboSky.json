@@ -1,0 +1,64 @@
+{
+  "id": "phy17/RoboSky",
+  "url": "https://github.com/phy17/RoboSky",
+  "owner": "phy17",
+  "name": "RoboSky",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/216904319?v=4",
+  "title": "RoboSky",
+  "description": "Real-time streaming multimodal LLM harness for robotics over frozen VLAs, zero-failure support probes, and analytic contact primitives (inspired by Skydive & Opensky)",
+  "summary": "Real-time streaming multimodal LLM harness for controlling robot arms through screen-only observation and keyboard actions.",
+  "why_trending": "Drawing attention for applying screen-based VLM control loops to robotics, letting vision-language models operate simulated robot arms without robot-specific fine-tuning.",
+  "highlights": [
+    "Operates robots via rendered screen observation and key presses",
+    "Compatible with vision-language models using standard action units",
+    "Includes support for Isaac Lab tasks and zero-GPU simulations"
+  ],
+  "category": "science-robotics",
+  "tags": [
+    "embodied-ai",
+    "robotics",
+    "llm-agent",
+    "failure-recovery"
+  ],
+  "language": "Python",
+  "license": "NOASSERTION",
+  "topics": [
+    "embodied-ai",
+    "failure-recovery",
+    "llm-agent",
+    "opensky",
+    "qwen4",
+    "robotics",
+    "skydive",
+    "vla"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 55,
+  "stars_7d": 55,
+  "forks": 3,
+  "created_at": "2026-12-15T11:25:11Z",
+  "pushed_at": "2026-12-16T14:45:59Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 60.6,
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "stars_history": [
+    {
+      "date": "2026-12-20",
+      "stars": 49
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 55
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

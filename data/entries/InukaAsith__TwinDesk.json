@@ -1,0 +1,75 @@
+{
+  "id": "InukaAsith/TwinDesk",
+  "url": "https://github.com/InukaAsith/TwinDesk",
+  "owner": "InukaAsith",
+  "name": "TwinDesk",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/70461117?v=4",
+  "title": "TwinDesk",
+  "description": " All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
+  "summary": "Connects multiple computers and mobile devices into a single desk with shared screens, files, clipboards, and input peripherals.",
+  "why_trending": "Gained attention for offering an open-source, multiplatform alternative to tools like Microsoft Phone Link, KDE Connect, and Synergy across macOS, Windows, Linux, and mobile devices without requiring cloud accounts.",
+  "highlights": [
+    "Share mouse and keyboard across Mac, Windows, and Linux",
+    "End-to-end encrypted local device communication",
+    "Support for file sharing, clipboard sync, and notifications"
+  ],
+  "category": "self-hosted",
+  "tags": [
+    "cross-platform",
+    "file-sharing",
+    "screen-sharing",
+    "productivity",
+    "mouse-sharing"
+  ],
+  "language": "JavaScript",
+  "license": "GPL-3.0",
+  "topics": [
+    "android",
+    "apple-ecosystem",
+    "connect",
+    "electron",
+    "file-sharing",
+    "intel-unison-alternative",
+    "ios",
+    "ios-windows",
+    "kde-connect-alternative",
+    "kvm",
+    "linux",
+    "macbook",
+    "macos",
+    "mouse-sharing",
+    "phone-link-alternative",
+    "productivity",
+    "screen-sharing",
+    "sidecar-alternative",
+    "synergy-alternative",
+    "windows"
+  ],
+  "homepage": "https://twin-desk.vercel.app",
+  "install_command": "",
+  "alternatives": [
+    "KDE/kdeconnect-kde"
+  ],
+  "stars": 7332,
+  "stars_7d": 940,
+  "forks": 635,
+  "created_at": "2026-10-14T01:19:02Z",
+  "pushed_at": "2026-12-20T04:55:59Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 63.2,
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "stars_history": [
+    {
+      "date": "2026-12-21",
+      "stars": 7332
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

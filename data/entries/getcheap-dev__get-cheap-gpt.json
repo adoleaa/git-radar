@@ -1,0 +1,72 @@
+{
+  "id": "getcheap-dev/get-cheap-gpt",
+  "url": "https://github.com/getcheap-dev/get-cheap-gpt",
+  "owner": "getcheap-dev",
+  "name": "get-cheap-gpt",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/369137199?v=4",
+  "title": "Get Cheap GPT",
+  "description": "GPT / Codex 中转测评｜AI中转站七日走势与 API 价格",
+  "summary": "A directory and evaluation platform for tracking API pricing, availability, and performance trends of various GPT and Codex relay providers.",
+  "why_trending": "Gained significant attention as a new and rising resource for developers looking to evaluate and compare third-party AI model relay services.",
+  "highlights": [
+    "Monitors seven-day availability and stability trends for API routes",
+    "Compares input and output pricing per million tokens across providers",
+    "Integrates empirical test data from Folkbench"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "api-monitoring",
+    "llm-api",
+    "openai",
+    "pricing",
+    "astrol"
+  ],
+  "language": "Astro",
+  "license": "MIT",
+  "topics": [
+    "ai-relay",
+    "api-monitoring",
+    "api-pricing",
+    "api-relay",
+    "chatgpt",
+    "codex",
+    "gpt",
+    "gpt-api",
+    "llm",
+    "llm-api",
+    "openai",
+    "openai-api",
+    "ranking",
+    "uptime",
+    "zhongzhuan"
+  ],
+  "homepage": "https://getcheapgpt.dev/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 646,
+  "stars_7d": 646,
+  "forks": 43,
+  "created_at": "2026-12-14T20:02:57Z",
+  "pushed_at": "2026-12-20T20:08:46Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 80.0,
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "stars_history": [
+    {
+      "date": "2026-12-20",
+      "stars": 319
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 646
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "Ajimati/Vitest-Environment-Prisma-Postgres",
+  "url": "https://github.com/Ajimati/Vitest-Environment-Prisma-Postgres",
+  "owner": "Ajimati",
+  "name": "Vitest-Environment-Prisma-Postgres",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/107374962?v=4",
+  "title": "Vitest Environment Prisma Postgres",
+  "description": "Vitest environment for Prisma & PostgreSQL designed for fast integration tests: seed your database once with production-like data, then run each test in a tran…",
+  "summary": "A custom Vitest environment for Prisma and PostgreSQL designed to speed up integration tests by running each test inside an automatically rolled-back transaction.",
+  "why_trending": "Developers are exploring this repository as an efficient way to isolate integration tests without repeatedly reseeding the database.",
+  "highlights": [
+    "Runs each test in an isolated database transaction that rolls back automatically",
+    "Allows seeding the test database once at the beginning of a test run",
+    "Supports real PostgreSQL instances, Docker containers, and cloud databases"
+  ],
+  "category": "backend-databases",
+  "tags": [
+    "vitest",
+    "prisma",
+    "postgresql",
+    "testing",
+    "typescript"
+  ],
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "database",
+    "javascript",
+    "nodejs",
+    "orm",
+    "performance",
+    "postgres",
+    "postgresql",
+    "prisma",
+    "prisma-client",
+    "seed",
+    "seeding",
+    "testing",
+    "transaction",
+    "transactions",
+    "typescript",
+    "vitest"
+  ],
+  "homepage": "",
+  "install_command": "npm install vitest-environment-prisma-postgres --save-dev",
+  "alternatives": [],
+  "stars": 56,
+  "stars_7d": 56,
+  "forks": 0,
+  "created_at": "2026-12-15T13:19:43Z",
+  "pushed_at": "2026-12-19T14:23:53Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 65.7,
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "stars_history": [
+    {
+      "date": "2026-12-21",
+      "stars": 56
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

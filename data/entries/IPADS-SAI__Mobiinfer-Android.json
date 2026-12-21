@@ -1,0 +1,55 @@
+{
+  "id": "IPADS-SAI/Mobiinfer-Android",
+  "url": "https://github.com/IPADS-SAI/Mobiinfer-Android",
+  "owner": "IPADS-SAI",
+  "name": "Mobiinfer-Android",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/228519809?v=4",
+  "title": "MobiInfer Android",
+  "description": "MobiInfer runs 35B-A3B-class MoE models fully on-device on the Qualcomm Hexagon NPU, streaming experts from flash with prefetch scheduling and speculative speculation.",
+  "summary": "Run 35B-class mixture-of-experts models entirely on-device using the Qualcomm Hexagon NPU on Android smartphones.",
+  "why_trending": "Gained traction for enabling large-scale MoE models to run locally on mobile hardware through expert streaming and speculative sampling.",
+  "highlights": [
+    "Qualcomm Hexagon NPU backend integration",
+    "Stream experts from flash with prefetch scheduling",
+    "Support for 35B-A3B MoE models on Snapdragon devices"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "android",
+    "llm",
+    "npu",
+    "c",
+    "qualcomm"
+  ],
+  "language": "C++",
+  "license": "Apache-2.0",
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [
+    "ggml-org/llama.cpp",
+    "mlc-ai/mlc-llm"
+  ],
+  "stars": 673,
+  "stars_7d": 1345,
+  "forks": 74,
+  "created_at": "2026-10-15T04:30:02Z",
+  "pushed_at": "2026-12-21T10:29:36Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 77.0,
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "stars_history": [
+    {
+      "date": "2026-12-21",
+      "stars": 673
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

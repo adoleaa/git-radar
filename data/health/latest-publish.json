@@ -1,135 +1,167 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "published": [
     {
-      "id": "UllrAI/OpenSkydive",
-      "score": 66.5
+      "id": "getcheap-dev/get-cheap-gpt",
+      "score": 80.0
     },
     {
-      "id": "chang416/Qwen4-Max-Astra",
-      "score": 66.4
+      "id": "IPADS-SAI/Mobiinfer-Android",
+      "score": 77.0
     },
     {
-      "id": "yigitkucuk/zerogrep",
-      "score": 66.3
+      "id": "danieldaeschle/rusty-teams",
+      "score": 77.0
     },
     {
-      "id": "Sudhendra/pretrain-index",
+      "id": "hitxueliang/cancel-without-pain",
+      "score": 76.2
+    },
+    {
+      "id": "shellus/phonelink",
+      "score": 75.6
+    },
+    {
+      "id": "yaojingang/AIChat",
+      "score": 71.7
+    },
+    {
+      "id": "openhackai/OpenHack",
+      "score": 71.0
+    },
+    {
+      "id": "XHToken/spark-ace-harness",
+      "score": 70.0
+    },
+    {
+      "id": "zhu-j-faceonlive/diffusers.js",
+      "score": 69.1
+    },
+    {
+      "id": "tonyzedginidze/svgdiagram",
+      "score": 68.9
+    },
+    {
+      "id": "kamalyes/ransom-guard",
+      "score": 68.8
+    },
+    {
+      "id": "ferdousmikdad/Mikuda",
       "score": 66.0
     },
     {
-      "id": "yazinsai/localgpt",
-      "score": 65.6
+      "id": "Ajimati/Vitest-Environment-Prisma-Postgres",
+      "score": 65.7
     },
     {
-      "id": "magnitudedev/magnitude",
-      "score": 64.9
+      "id": "LAMDA-Tabular/TabKit",
+      "score": 65.5
     },
     {
-      "id": "ESP-DECT/esp-dect",
-      "score": 64.8
+      "id": "l0ng-ai/openidea",
+      "score": 64.3
     },
     {
-      "id": "horizon-rust/horizon",
-      "score": 64.7
+      "id": "henjicc/say-it",
+      "score": 64.0
     },
     {
-      "id": "heygen-com/hyperframes",
-      "score": 63.1
+      "id": "InukaAsith/TwinDesk",
+      "score": 63.2
     },
     {
-      "id": "AutonomOps/OpenDevv",
-      "score": 63.0
+      "id": "kareem-g/swooplet",
+      "score": 62.7
     },
     {
-      "id": "stablyai/orca",
-      "score": 62.9
+      "id": "deepseek-ai/3FS",
+      "score": 61.5
     },
     {
-      "id": "DietrichGebert/ponytail",
-      "score": 61.6
+      "id": "NVIDIA/garak",
+      "score": 60.9
     },
     {
-      "id": "GeorgeXie2333/usque-app",
-      "score": 61.3
+      "id": "phy17/RoboSky",
+      "score": 60.6
     },
     {
-      "id": "HKUDS/Vibe-Trading",
-      "score": 61.1
-    },
-    {
-      "id": "tt-a1i/archify",
-      "score": 60.8
-    },
-    {
-      "id": "openai/plugins",
+      "id": "future-agi/future-agi",
       "score": 60.5
     },
     {
-      "id": "sickn33/agentic-awesome-skills",
-      "score": 60.4
-    },
-    {
-      "id": "google-gemini/gemini-skills",
-      "score": 60.3
-    },
-    {
-      "id": "westpoint-io/mimik",
+      "id": "debpalash/VoiceStudio",
       "score": 60.0
     },
     {
-      "id": "cloudflare/security-audit-skill",
-      "score": 59.9
-    },
-    {
-      "id": "NVIDIA/physicsnemo",
-      "score": 59.7
-    },
-    {
-      "id": "spin311/epic-free-games-claim",
+      "id": "mw00/project-maya",
       "score": 59.4
+    },
+    {
+      "id": "ardia-browser/ardia",
+      "score": 59.1
     }
   ],
   "rejected": [
     {
-      "id": "BitterSecurity/Decepticon",
-      "by": "fact-checker",
-      "reason": "The highlight 'LangGraph-powered agent runtime' is not supported by the provided README content, which explicitly states the current runtime is Python-based and mentions a future migration to 'Quantum Agent' and a Rust port, but does not confirm the current runtime is LangGraph-powered."
+      "id": "LEXUGE/robotic",
+      "by": "editor",
+      "reason": "The README content was removed or is missing, making it impossible to verify features or install commands."
     },
     {
-      "id": "yetone/magpie",
+      "id": "getcheap-dev/get-cheap-claude",
       "by": "fact-checker",
-      "reason": "The claim in why_trending that developers are adopting it for seamless sharing is not supported by the README, metadata, or SIGNALS data."
+      "reason": "The claim in \"why_trending\" that developers are looking at it to compare performance, pricing, and stability across different Claude API relay providers is not supported by the README, metadata, or SIGNALS data."
     },
     {
-      "id": "RitOnchain/awesome-free-private-ai",
+      "id": "getcheap-dev/get-cheap-ai",
       "by": "fact-checker",
-      "reason": "The claim in \"why_trending\" that developers are sharing this newly released guide and script is not supported by the README, metadata, or SIGNALS data."
+      "reason": "The summary claims the project is built with Astro, which is not supported by the README, metadata, or SIGNALS; The why_trending statement about developers comparing LLM relay routes, data security, and latency is not supported by any provided source"
     },
     {
-      "id": "mattpocock/skills",
+      "id": "NVIDIA/NOCA",
       "by": "fact-checker",
-      "reason": "The entry's why_trending claim about developers turning to these custom skills for better communication workflows and shared domain language is not supported by the README, metadata, or SIGNALS data."
+      "reason": "The entry's why_trending claim about developers exploring NOCA due to discussions on secure computer-use agent controls and orchestration across multiple VMs is not supported by the README, repository metadata, or the SIGNALS block."
     },
     {
-      "id": "degenview/degenview",
-      "by": "fact-checker",
-      "reason": "The claim that the project gained attention on Hacker News is not supported by the README, metadata, or SIGNALS data."
+      "id": "jordanful/supergif",
+      "by": "checks",
+      "reason": "text states a number that the data does not support"
     },
     {
-      "id": "AienTech/dossier",
-      "by": "fact-checker",
-      "reason": "The 'why_trending' claim regarding Hacker News is not supported by the provided SIGNALS block, which only lists GitHub trending data."
+      "id": "qybaihe/skyphone",
+      "by": "checks",
+      "reason": "text states a number that the data does not support"
     },
     {
-      "id": "QuincyColin9394/coregold-usdt-vcc-deep-sea-general-purpose-robotics-telemetry-procurement-guide",
+      "id": "Matieusz0/Commonplace",
       "by": "fact-checker",
-      "reason": "The project is a crypto virtual credit card (VCC) spam repository promoting a referral link under the guise of a robotics telemetry procurement guide."
+      "reason": "The repository owner in the metadata is 'Matieusz0', but the README links to '0xPD33/commonplace', indicating the entry describes a different project or repository than the one provided.; The entry claims the project is 'Matieusz0/Commonplace', but the README content clearly belongs to '0xPD33/commonplace'."
+    },
+    {
+      "id": "appergb/Qwen4-8G-Turbo",
+      "by": "editor",
+      "reason": "The repository only provides portable binaries or external drive links for downloads rather than a standard package-manager or container installation command."
+    },
+    {
+      "id": "MengTo/Skills",
+      "by": "fact-checker",
+      "reason": "The claim that the repository gained popularity after being shared on Hacker News and social media is not supported by the README, metadata, or SIGNALS data."
+    },
+    {
+      "id": "affaan-m/ECC",
+      "by": "fact-checker",
+      "reason": "The claim in why_trending about developers exploring ECC as a framework to optimize agent performance, security, and research workflows across tools like Claude Code and Cursor is not supported by the provided README, metadata, or SIGNALS data."
+    },
+    {
+      "id": "yashoncode/meetube",
+      "by": "fact-checker",
+      "reason": "The claim that the project gained attention on Hacker News is not supported by the README, metadata, or SIGNALS data; The stated category \"web-frontend\" does not match the project's description as an Android application; The entry mentions \"customized audio features like spatial sound and an integrated equalizer\" as reasons for trending, but these reasons are not corroborated by the provided signa"
     }
   ],
   "errors": [],
   "stopped": null,
   "spend_usd": 0.0,
   "published_total": 25,
-  "runs_today": 3
+  "runs_today": 1
 }

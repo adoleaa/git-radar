@@ -1,0 +1,59 @@
+{
+  "id": "shellus/phonelink",
+  "url": "https://github.com/shellus/phonelink",
+  "owner": "shellus",
+  "name": "phonelink",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/3044880?v=4",
+  "title": "PhoneLink",
+  "description": "用闲置安卓机在浏览器里接打电话、收发短信、切换 BeeSIM。Self-hosted Android calls and SMS over WebRTC.",
+  "summary": "Self-hosted solution to handle calls and SMS from spare Android SIM cards over WebRTC in your browser.",
+  "why_trending": "Spiked in popularity as a self-hosted alternative for routing multiple phone lines and eSIMs to a primary device.",
+  "highlights": [
+    "Real-time voice calls and SMS over WebRTC and WSS",
+    "Remote eSIM switching via Android STK menus",
+    "Self-hosted server with no third-party relay dependencies"
+  ],
+  "category": "self-hosted",
+  "tags": [
+    "android",
+    "webrtc",
+    "esim",
+    "sms",
+    "self-hosted"
+  ],
+  "language": "Java",
+  "license": "MIT",
+  "topics": [
+    "android",
+    "esim",
+    "pwa",
+    "self-hosted",
+    "sms",
+    "webrtc"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 305,
+  "stars_7d": 305,
+  "forks": 56,
+  "created_at": "2026-12-18T23:54:43Z",
+  "pushed_at": "2026-12-21T10:29:08Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 75.6,
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "stars_history": [
+    {
+      "date": "2026-12-21",
+      "stars": 305
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

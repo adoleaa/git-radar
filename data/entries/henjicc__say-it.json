@@ -1,0 +1,77 @@
+{
+  "id": "henjicc/say-it",
+  "url": "https://github.com/henjicc/say-it",
+  "owner": "henjicc",
+  "name": "say-it",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/84775360?v=4",
+  "title": "Say It",
+  "description": "开源免费 AI 语音工具：本地离线/在线听写润色、悬浮球、选区改写、看屏助手与字幕校对 | Free open-source AI voice tool for offline/cloud dictation, polishing, voice rewrite, screen assistant & subtitles",
+  "summary": "Say It is a cross-platform desktop tool that combines voice dictation, AI-powered text polishing, and screen-aware assistance. It supports both local offline models and various online APIs to help users transcribe and edit text efficiently.",
+  "why_trending": "Developers are showing interest in this tool for its ability to integrate local speech-to-text models with AI-driven text refinement in a privacy-focused, desktop-native environment.",
+  "highlights": [
+    "Supports offline dictation using models like FunASR and SenseVoice",
+    "Features mouse-shake activation and screen-aware AI assistance",
+    "Includes built-in tools for subtitle generation and waveform editing"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "rust",
+    "tauri",
+    "speech-to-text",
+    "ai",
+    "dictation",
+    "offline-asr"
+  ],
+  "language": "Rust",
+  "license": "GPL-3.0",
+  "topics": [
+    "ai",
+    "asr",
+    "chinese",
+    "cross-platform",
+    "dictation",
+    "funasr",
+    "local-llm",
+    "macos",
+    "offline-asr",
+    "qwen",
+    "rust",
+    "sensevoice",
+    "speech-to-text",
+    "subtitles",
+    "tauri",
+    "voice-assistant",
+    "voice-input",
+    "voice-typing",
+    "windows"
+  ],
+  "homepage": "https://sayit.henjihenji.com/",
+  "install_command": "",
+  "alternatives": [
+    "openai/whisper",
+    "ggml-org/whisper.cpp",
+    "huggingface/transformers"
+  ],
+  "stars": 528,
+  "stars_7d": 430,
+  "forks": 34,
+  "created_at": "2026-07-01T15:30:22Z",
+  "pushed_at": "2026-12-20T22:11:34Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 64.0,
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "stars_history": [
+    {
+      "date": "2026-12-21",
+      "stars": 528
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.1-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

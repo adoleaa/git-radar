@@ -1,0 +1,66 @@
+{
+  "id": "tonyzedginidze/svgdiagram",
+  "url": "https://github.com/tonyzedginidze/svgdiagram",
+  "owner": "tonyzedginidze",
+  "name": "svgdiagram",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/119799979?v=4",
+  "title": "svgdiagram",
+  "description": "1,073 publication-grade SVG diagram templates your AI agent can render locally from JSON. CLI, stdio MCP server, Agent Skill, and JS SDK.",
+  "summary": "Over a thousand local SVG diagram templates that AI agents can render from JSON. Built for developers and coding agents needing publication-grade visuals.",
+  "why_trending": "Developers are trying it out following its recent release for local, deterministic diagram generation via MCP and CLI.",
+  "highlights": [
+    "Includes over one thousand templates across multiple categories",
+    "Runs locally with zero API keys, network calls, or headless browsers",
+    "Features a stdio MCP server, CLI, Agent Skill, and JavaScript SDK"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "diagrams",
+    "mcp",
+    "svg",
+    "developer-tools"
+  ],
+  "language": "JavaScript",
+  "license": "NOASSERTION",
+  "topics": [
+    "ai-agents",
+    "antigravity",
+    "architecture-diagrams",
+    "claude-code",
+    "codex",
+    "developer-tools",
+    "diagram-as-code",
+    "diagrams",
+    "flowchart",
+    "mcp",
+    "mcp-server",
+    "svg",
+    "templates"
+  ],
+  "homepage": "https://svgdiagram.ai",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 229,
+  "stars_7d": 229,
+  "forks": 15,
+  "created_at": "2026-12-14T22:35:15Z",
+  "pushed_at": "2026-12-14T22:52:20Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 68.9,
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "stars_history": [
+    {
+      "date": "2026-12-21",
+      "stars": 229
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

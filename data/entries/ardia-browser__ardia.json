@@ -1,0 +1,76 @@
+{
+  "id": "ardia-browser/ardia",
+  "url": "https://github.com/ardia-browser/ardia",
+  "owner": "ardia-browser",
+  "name": "ardia",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/355555179?v=4",
+  "title": "Ardia",
+  "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+  "summary": "An open-source Chromium browser built with Rust and GPUI, featuring a collapsible sidebar, split views, and built-in uBlock Origin.",
+  "why_trending": "Gained attention following recent discussions and releases highlighting its custom GPUI-based desktop interface and cross-platform support.",
+  "highlights": [
+    "Collapsible sidebar with pinned tabs and separate profiles",
+    "Split views supporting up to three panes per window",
+    "Built-in uBlock Origin and Chrome Web Store extension support"
+  ],
+  "category": "web-frontend",
+  "tags": [
+    "browser",
+    "chromium",
+    "rust",
+    "gpui",
+    "open-source"
+  ],
+  "language": "Rust",
+  "license": "GPL-3.0",
+  "topics": [
+    "arc-alternative",
+    "browser",
+    "browser-automation",
+    "chromium",
+    "claude-code",
+    "codex",
+    "linux",
+    "macos",
+    "open-source",
+    "sidebar",
+    "ublock-origin",
+    "windows"
+  ],
+  "homepage": "https://ardia.dev",
+  "install_command": "",
+  "alternatives": [
+    "torvalds/linux",
+    "zen-browser/desktop"
+  ],
+  "stars": 5220,
+  "stars_7d": 1090,
+  "forks": 682,
+  "created_at": "2026-06-19T19:56:08Z",
+  "pushed_at": "2026-12-21T12:54:01Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 59.1,
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 4904
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 5099
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 5220
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "openhackai/OpenHack",
+  "url": "https://github.com/openhackai/OpenHack",
+  "owner": "openhackai",
+  "name": "OpenHack",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/244944567?v=4",
+  "title": "OpenHack",
+  "description": "The #1 Open Source Pentest Harness",
+  "summary": "A local AI security scanner for reviewing source code and pentesting authorized running web applications.",
+  "why_trending": "Developers are exploring OpenHack as a local AI security scanner for auditing source code and running pentests in a Docker sandbox.",
+  "highlights": [
+    "Performs source code scans with proof-of-concept generation",
+    "Pentests running web applications inside a Docker sandbox",
+    "Includes a local browser dashboard and terminal interface"
+  ],
+  "category": "security",
+  "tags": [
+    "security",
+    "ai",
+    "agents",
+    "pentest",
+    "cybersecurity",
+    "llm"
+  ],
+  "language": "TypeScript",
+  "license": "AGPL-3.0",
+  "topics": [
+    "agents",
+    "ai",
+    "cybersecurity",
+    "hacking",
+    "llm",
+    "pentest",
+    "sast",
+    "security"
+  ],
+  "homepage": "https://openhack.com",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 3573,
+  "stars_7d": 2555,
+  "forks": 612,
+  "created_at": "2026-05-23T06:52:21Z",
+  "pushed_at": "2026-12-21T12:42:20Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 71.0,
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "stars_history": [
+    {
+      "date": "2026-12-20",
+      "stars": 2826
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 3573
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

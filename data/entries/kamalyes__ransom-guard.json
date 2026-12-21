@@ -1,0 +1,75 @@
+{
+  "id": "kamalyes/ransom-guard",
+  "url": "https://github.com/kamalyes/ransom-guard",
+  "owner": "kamalyes",
+  "name": "ransom-guard",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/40486003?v=4",
+  "title": "RansomGuard",
+  "description": "轻量级终端勒索防护与响应（EDR）：实时进程/网络/文件监控、蜜罐诱饵、本地病毒库与全量哈希（MalwareBazaar）、威胁情报联动与自动处置，支持 Windows / macOS（Rust + egui）",
+  "summary": "A lightweight endpoint ransomware protection and response tool built with Rust and egui for Windows and macOS.",
+  "why_trending": "Gained traction as a new and rising security project on GitHub, providing real-time behavioral detection, honeypot decoys, and automated response capabilities.",
+  "highlights": [
+    "Behavioral detection across process, network, and file dimensions",
+    "Built-in honeypot decoys with automated source tracing",
+    "Single binary with zero runtime dependencies"
+  ],
+  "category": "security",
+  "tags": [
+    "rust",
+    "edr",
+    "cybersecurity",
+    "ransomware-protection",
+    "endpoint-security"
+  ],
+  "language": "Rust",
+  "license": "MIT",
+  "topics": [
+    "cybersecurity",
+    "edr",
+    "egui",
+    "endpoint-detection-and-response",
+    "endpoint-security",
+    "hids",
+    "incident-response",
+    "macos",
+    "malware-analysis",
+    "malware-hash",
+    "mitre-attack",
+    "ransomware",
+    "ransomware-protection",
+    "rust",
+    "security",
+    "threat-detection",
+    "threat-intelligence",
+    "windows"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 95,
+  "stars_7d": 95,
+  "forks": 0,
+  "created_at": "2026-12-19T07:30:02Z",
+  "pushed_at": "2026-12-20T12:51:47Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 68.8,
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "stars_history": [
+    {
+      "date": "2026-12-20",
+      "stars": 82
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 95
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

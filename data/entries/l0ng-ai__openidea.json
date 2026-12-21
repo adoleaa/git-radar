@@ -1,0 +1,72 @@
+{
+  "id": "l0ng-ai/openidea",
+  "url": "https://github.com/l0ng-ai/openidea",
+  "owner": "l0ng-ai",
+  "name": "openidea",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/24760907?v=4",
+  "title": "OpenIDEA",
+  "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
+  "summary": "A cross-platform IDE built with a Rust core that replicates the IntelliJ IDEA user experience. It is designed for developers who want familiar keymaps and tool windows in a native, resource-efficient application.",
+  "why_trending": "Developers are showing interest in this project for its attempt to provide a familiar IntelliJ-style development environment with the performance benefits of a native Rust application.",
+  "highlights": [
+    "Supports over 60 programming languages",
+    "Includes built-in debugger, terminal, and database client",
+    "Extensible via sandboxed WebAssembly plugins"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "ide",
+    "rust",
+    "tauri",
+    "code-editor",
+    "cross-platform"
+  ],
+  "language": "TypeScript",
+  "license": "Apache-2.0",
+  "topics": [
+    "code-editor",
+    "cross-platform",
+    "dap",
+    "database-client",
+    "debugger",
+    "desktop-app",
+    "developer-tools",
+    "git",
+    "http-client",
+    "ide",
+    "intellij",
+    "lsp",
+    "rust",
+    "tauri",
+    "terminal"
+  ],
+  "homepage": "https://openidea.sh",
+  "install_command": "brew install --cask l0ng-ai/tap/openidea",
+  "alternatives": [
+    "JetBrains/intellij-community",
+    "microsoft/vscode",
+    "zed-industries/zed"
+  ],
+  "stars": 16135,
+  "stars_7d": 1488,
+  "forks": 1598,
+  "created_at": "2026-10-21T12:23:14Z",
+  "pushed_at": "2026-12-21T12:42:47Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 64.3,
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "stars_history": [
+    {
+      "date": "2026-12-21",
+      "stars": 16135
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.1-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

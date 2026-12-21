@@ -1,0 +1,76 @@
+{
+  "id": "deepseek-ai/3FS",
+  "url": "https://github.com/deepseek-ai/3FS",
+  "owner": "deepseek-ai",
+  "name": "3FS",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/148330874?v=4",
+  "title": "Fire-Flyer File System (3FS)",
+  "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+  "summary": "A high-performance distributed file system designed for large-scale AI training and inference workloads using modern SSDs and RDMA networks.",
+  "why_trending": "Trending on Hacker News and GitHub as developers explore its erasure coding support, specialized KVCache client, and high-throughput architecture.",
+  "highlights": [
+    "Disaggregated architecture leveraging thousands of SSDs and RDMA networks",
+    "Strong consistency via Chain Replication with Apportioned Queries",
+    "FUSE, USRBIO, and native filesystem interfaces"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "distributed-file-system",
+    "ai-infra",
+    "rdma",
+    "storage",
+    "llm"
+  ],
+  "language": "C++",
+  "license": "MIT",
+  "topics": [
+    "ai-infra",
+    "distributed-file-system",
+    "erasure-coding",
+    "kvcache",
+    "rdma"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [
+    "milvus-io/milvus",
+    "cockroachdb/cockroach"
+  ],
+  "stars": 11372,
+  "stars_7d": 419,
+  "forks": 1250,
+  "created_at": "2025-02-27T13:36:53Z",
+  "pushed_at": "2026-12-21T10:01:44Z",
+  "sources": [
+    "github-trending",
+    "hackernews"
+  ],
+  "discussions": [
+    {
+      "source": "hackernews",
+      "title": "3FS: High Performance Distributed Filesystem",
+      "url": "https://news.ycombinator.com/item?id=50979897"
+    }
+  ],
+  "score": 61.5,
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 10885
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 11117
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 11372
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

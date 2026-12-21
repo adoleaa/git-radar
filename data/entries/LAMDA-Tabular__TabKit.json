@@ -1,0 +1,63 @@
+{
+  "id": "LAMDA-Tabular/TabKit",
+  "url": "https://github.com/LAMDA-Tabular/TabKit",
+  "owner": "LAMDA-Tabular",
+  "name": "TabKit",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/201199480?v=4",
+  "title": "TabKit",
+  "description": "The model-definition framework for tabular foundation models, supporting both training and inference.",
+  "summary": "An open-source PyTorch framework for defining, training, and running tabular foundation models using a common scikit-learn-style interface.",
+  "why_trending": "Developers are exploring the repository for its native PyTorch implementations of dozens of tabular models and variants like TabPFN and TabICL.",
+  "highlights": [
+    "Supports dozens of model variants including TabPFN and TabICL",
+    "Provides a scikit-learn-style interface for classification and regression",
+    "Includes a Trainer for pretraining from scratch and fine-tuning"
+  ],
+  "category": "learning",
+  "tags": [
+    "machine-learning",
+    "pytorch",
+    "structured-data",
+    "tabular-data",
+    "transformers"
+  ],
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "machine-learning",
+    "pytorch",
+    "structured-data",
+    "tabular-data",
+    "tabular-foundation-models",
+    "transformers"
+  ],
+  "homepage": "https://lamda-tabular.github.io/TabKit/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 54,
+  "stars_7d": 54,
+  "forks": 3,
+  "created_at": "2026-12-17T07:21:29Z",
+  "pushed_at": "2026-12-21T11:55:54Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 65.5,
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "stars_history": [
+    {
+      "date": "2026-12-20",
+      "stars": 45
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 54
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "ferdousmikdad/Mikuda",
+  "url": "https://github.com/ferdousmikdad/Mikuda",
+  "owner": "ferdousmikdad",
+  "name": "Mikuda",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/170911437?v=4",
+  "title": "Mikuda",
+  "description": "Free, open-source OpenAI Skydive alternative for Windows: a desktop voice assistant that clicks and types for you. Works with Claude, Codex (ChatGPT plan), Gemini or a local model. Written in Rust.",
+  "summary": "An open-source desktop voice assistant and computer-use agent for Windows that automates tasks using your choice of AI model.",
+  "why_trending": "Gaining attention as a new open-source alternative for voice-controlled computer automation, newly released and tracked for local AI workflows.",
+  "highlights": [
+    "Supports Claude, Codex, Gemini, or local models",
+    "Performs desktop clicks and keystrokes from voice or text commands",
+    "Includes an MCP server so other AI assistants can use screen context"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agent",
+    "desktop-automation",
+    "voice-assistant",
+    "rust",
+    "local-llm",
+    "mcp"
+  ],
+  "language": "Rust",
+  "license": "MIT",
+  "topics": [
+    "ai-agent",
+    "bangla",
+    "chatgpt",
+    "claude",
+    "claude-code",
+    "codex",
+    "computer-use",
+    "desktop-assistant",
+    "desktop-automation",
+    "gemini",
+    "local-llm",
+    "mcp",
+    "mcp-server",
+    "openai-skydive",
+    "rust",
+    "skydive-alternative",
+    "voice-assistant",
+    "voice-control",
+    "whisper",
+    "windows"
+  ],
+  "homepage": "https://mikuda.ferdousmikdad.com/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 59,
+  "stars_7d": 59,
+  "forks": 17,
+  "created_at": "2026-12-17T17:55:02Z",
+  "pushed_at": "2026-12-20T09:55:41Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 66.0,
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "stars_history": [
+    {
+      "date": "2026-12-20",
+      "stars": 55
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 59
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}
