@@ -1,0 +1,60 @@
+{
+  "id": "yihui-dev/awesome-opus5-5-videos",
+  "url": "https://github.com/yihui-dev/awesome-opus5-5-videos",
+  "owner": "yihui-dev",
+  "name": "awesome-opus5-5-videos",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/26054274?v=4",
+  "title": "Awesome Opus 5.5 Videos",
+  "description": "A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly.",
+  "summary": "A curated collection of prompts and viral videos generated using Claude Opus 5.5, aimed at developers and creators exploring AI-driven animation.",
+  "why_trending": "Developers are exploring this collection to examine prompts and code-based animations created using Claude Opus 5.5.",
+  "highlights": [
+    "Includes hundreds of prompts for animations, games, and 3D scenes",
+    "Links each entry to the creator's original post",
+    "Provides data files and documentation for prompt usage"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "ai-video",
+    "prompts",
+    "claude",
+    "threejs",
+    "creative-coding",
+    "motion-graphics"
+  ],
+  "language": null,
+  "license": "MIT",
+  "topics": [
+    "ai-video",
+    "awesome",
+    "awesome-list",
+    "claude",
+    "claude-opus",
+    "creative-coding",
+    "motion-graphics",
+    "prompts",
+    "threejs"
+  ],
+  "homepage": "https://skillry.dev/ai-videos/opus-5-5",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 18042,
+  "stars_7d": 0,
+  "forks": 1957,
+  "created_at": "2026-09-27T06:19:36Z",
+  "pushed_at": "2026-12-19T14:09:20Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-09",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

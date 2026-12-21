@@ -1,0 +1,58 @@
+{
+  "id": "storytold/lightcraft",
+  "url": "https://github.com/storytold/lightcraft",
+  "owner": "storytold",
+  "name": "lightcraft",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/76897702?v=4",
+  "title": "LightCraft",
+  "description": "LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust",
+  "summary": "An open-source non-destructive photo editor and raw developer written from scratch in pure Rust.",
+  "why_trending": "Developers are exploring LightCraft for its scene-referred, 32-bit float pipeline and cross-platform native support.",
+  "highlights": [
+    "Scene-referred 32-bit float processing pipeline",
+    "Local tone mapping and OkLCh-based color adjustments",
+    "Cross-platform support for macOS, Windows, Linux, and Web"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "rust",
+    "photography",
+    "raw-editor",
+    "image-processing",
+    "desktop"
+  ],
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "topics": [
+    "art",
+    "photography",
+    "raw",
+    "raw-editor",
+    "raw-processing",
+    "rust"
+  ],
+  "homepage": "https://getartcraft.com/apps/lightcraft",
+  "install_command": "",
+  "alternatives": [
+    "darktable-org/darktable"
+  ],
+  "stars": 17123,
+  "stars_7d": 0,
+  "forks": 6383,
+  "created_at": "2026-09-30T14:09:27Z",
+  "pushed_at": "2026-12-21T06:19:44Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-09",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

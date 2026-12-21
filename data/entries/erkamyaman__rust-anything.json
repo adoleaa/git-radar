@@ -1,0 +1,70 @@
+{
+  "id": "erkamyaman/rust-anything",
+  "url": "https://github.com/erkamyaman/rust-anything",
+  "owner": "erkamyaman",
+  "name": "rust-anything",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/88717125?v=4",
+  "title": "Rust Anything",
+  "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+  "summary": "A CLI tool to record program behavior and verify Rust ports against the original implementation.",
+  "why_trending": "It provides systematic recording, replay, and validation tools to help developers safely migrate codebases to Rust piece by piece.",
+  "highlights": [
+    "Record application inputs and replay them against Rust ports",
+    "Analyze projects to identify high-impact migration candidates",
+    "Gate verification using behavioral checks and test runs"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "rust",
+    "code-migration",
+    "cli",
+    "testing",
+    "refactoring"
+  ],
+  "language": "Rust",
+  "license": "MIT",
+  "topics": [
+    "agent-skills",
+    "claude-code",
+    "cli",
+    "code-migration",
+    "codex",
+    "ffi",
+    "golang",
+    "java",
+    "javascript",
+    "mcp",
+    "migration",
+    "napi",
+    "performance",
+    "porting",
+    "pyo3",
+    "python",
+    "rea",
+    "rewrite",
+    "rust",
+    "typescript"
+  ],
+  "homepage": "https://rustanything.ai",
+  "install_command": "cargo install rust-anything",
+  "alternatives": [],
+  "stars": 17781,
+  "stars_7d": 0,
+  "forks": 1501,
+  "created_at": "2026-11-16T12:10:36Z",
+  "pushed_at": "2026-12-21T04:49:15Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-11",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

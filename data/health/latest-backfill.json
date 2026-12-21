@@ -1,53 +1,53 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "added": [
     {
-      "id": "kingcharleslzy-ai/dsh-purge",
-      "stars": 20577
+      "id": "openbot-hub/openbot",
+      "stars": 18448
     },
     {
-      "id": "Koimsurai/Arke",
-      "stars": 21175
+      "id": "FlashML-org/FreeToken",
+      "stars": 18121
     },
     {
-      "id": "storytold/wordcraft",
-      "stars": 19534
+      "id": "yihui-dev/awesome-opus5-5-videos",
+      "stars": 18042
     },
     {
-      "id": "anthropics/rattle",
-      "stars": 25376
+      "id": "kajisho5/ffmpeg-skill",
+      "stars": 18195
     },
     {
-      "id": "google/artemis",
-      "stars": 19233
+      "id": "elayadesign/ai-design-skills",
+      "stars": 17818
     },
     {
-      "id": "amosblomqvist/learnharness",
-      "stars": 18637
+      "id": "erkamyaman/rust-anything",
+      "stars": 17781
     },
     {
-      "id": "libracoder/kiri",
-      "stars": 18529
+      "id": "storytold/lightcraft",
+      "stars": 17123
     },
     {
-      "id": "langchain-ai/openwiki",
-      "stars": 18421
+      "id": "tiann/iDroid",
+      "stars": 17831
     }
   ],
   "rejected": [
     {
-      "id": "storytold/filmcraft",
+      "id": "ersinkoc/phonebox",
       "by": "checks",
       "reason": "text states a number that the data does not support"
     },
     {
-      "id": "robbietilton/Compositor",
-      "by": "fact-checker",
-      "reason": "The entry's why_trending claim that developers are exploring Compositor for its feature set is not supported by the README, metadata, or SIGNALS data"
+      "id": "seedds/nxnative",
+      "by": "editor",
+      "reason": "Tool for running console games, touches on piracy/console emulation legality depending on context, and violates guidelines regarding copyright-sensitive gaming tools."
     }
   ],
   "errors": [],
   "stopped": null,
-  "directory_total": 43,
-  "remaining": 547
+  "directory_total": 51,
+  "remaining": 537
 }
