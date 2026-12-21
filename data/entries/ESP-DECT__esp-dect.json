@@ -27,7 +27,7 @@
   "homepage": "",
   "install_command": "pip install numpy pyserial",
   "alternatives": [],
-  "stars": 194,
+  "stars": 195,
   "stars_7d": 77,
   "forks": 2,
   "created_at": "2026-12-20T02:32:18Z",
@@ -57,7 +57,7 @@
     },
     {
       "date": "2026-12-21",
-      "stars": 194
+      "stars": 195
     }
   ],
   "written_by": {
