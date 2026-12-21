@@ -15,5 +15,5 @@
     "openai/plugins",
     "horizon-rust/horizon"
   ],
-  "result": "not sent: this would email your subscribers immediately. Set the repository variable NEWSLETTER_LIVE to true to confirm, or NEWSLETTER_STATUS to draft to review each issue in Buttondown first"
+  "result": "sent to Buttondown with status draft"
 }
