@@ -31,7 +31,7 @@
     "sgl-project/sglang",
     "NVIDIA/TensorRT-LLM"
   ],
-  "stars": 28174,
+  "stars": 28178,
   "stars_7d": 0,
   "forks": 3527,
   "created_at": "2026-10-16T07:47:23Z",
@@ -42,7 +42,7 @@
   "discussions": [],
   "score": 37.0,
   "first_seen": "2026-12-19",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -51,6 +51,10 @@
     {
       "date": "2026-12-20",
       "stars": 28174
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 28178
     }
   ],
   "kind": "directory",

@@ -50,7 +50,7 @@
   "alternatives": [
     "remotion-dev/remotion"
   ],
-  "stars": 110983,
+  "stars": 111173,
   "stars_7d": 11687,
   "forks": 10354,
   "created_at": "2026-03-10T01:51:06Z",
@@ -61,7 +61,7 @@
   "discussions": [],
   "score": 63.1,
   "first_seen": "2026-12-20",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -70,6 +70,10 @@
     {
       "date": "2026-12-20",
       "stars": 110983
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 111173
     }
   ],
   "written_by": {

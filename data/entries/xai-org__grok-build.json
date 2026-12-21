@@ -29,7 +29,7 @@
   "alternatives": [
     "Aider-AI/aider"
   ],
-  "stars": 28334,
+  "stars": 28342,
   "stars_7d": 0,
   "forks": 5309,
   "created_at": "2026-07-14T20:04:23Z",
@@ -40,7 +40,7 @@
   "discussions": [],
   "score": 21.0,
   "first_seen": "2026-12-19",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -49,6 +49,10 @@
     {
       "date": "2026-12-20",
       "stars": 28334
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 28342
     }
   ],
   "kind": "directory",

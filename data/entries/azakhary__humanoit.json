@@ -30,7 +30,7 @@
     "makehumancommunity/makehuman",
     "KhronosGroup/glTF"
   ],
-  "stars": 5360,
+  "stars": 5616,
   "stars_7d": 3899,
   "forks": 593,
   "created_at": "2026-12-15T16:09:30Z",
@@ -41,7 +41,7 @@
   "discussions": [],
   "score": 82.0,
   "first_seen": "2026-12-19",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -50,6 +50,10 @@
     {
       "date": "2026-12-20",
       "stars": 5360
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 5616
     }
   ],
   "written_by": {
