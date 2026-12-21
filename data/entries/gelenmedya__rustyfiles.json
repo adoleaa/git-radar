@@ -48,7 +48,7 @@
   "homepage": "https://rustyfiles.com",
   "install_command": "",
   "alternatives": [],
-  "stars": 17590,
+  "stars": 17700,
   "stars_7d": 0,
   "forks": 1041,
   "created_at": "2026-11-07T19:58:59Z",
@@ -60,7 +60,12 @@
   "score": 37.0,
   "first_seen": "2026-12-21",
   "last_updated": "2026-12-21",
-  "stars_history": [],
+  "stars_history": [
+    {
+      "date": "2026-12-21",
+      "stars": 17700
+    }
+  ],
   "kind": "directory",
   "launch_month": "2026-11",
   "written_by": {
