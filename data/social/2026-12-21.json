@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-21",
+  "mode": "review",
+  "posts": [
+    [
+      "Git Radar, Mon 21 Dec 2026. Three projects from today's edition of the open-source repos developers are starting to use.\n\nThe full edition: ",
+      {
+        "link": "git-radar.com",
+        "url": "https://git-radar.com/?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-21"
+      },
+      "\n\n#opensource"
+    ],
+    [
+      "1/3 getcheap-dev/get-cheap-gpt · Astro",
+      "\n\n",
+      "A directory and evaluation platform for tracking API pricing, availability, and performance trends of various GPT and Codex relay providers.",
+      "\n\n",
+      {
+        "link": "git-radar.com/repo/getcheap-dev/get-cheap-gpt",
+        "url": "https://git-radar.com/repo/getcheap-dev/get-cheap-gpt?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-21"
+      }
+    ],
+    [
+      "2/3 IPADS-SAI/Mobiinfer-Android · C++",
+      "\n\n",
+      "Run 35B-class mixture-of-experts models entirely on-device using the Qualcomm Hexagon NPU on Android smartphones.",
+      "\n\n",
+      {
+        "link": "git-radar.com/repo/IPADS-SAI/Mobiinfer-Android",
+        "url": "https://git-radar.com/repo/IPADS-SAI/Mobiinfer-Android?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-21"
+      }
+    ],
+    [
+      "3/3 danieldaeschle/rusty-teams · Rust",
+      "\n\n",
+      "A fast, native Microsoft Teams client built in Rust using GPUI, designed for Windows, Linux, and macOS.",
+      "\n\n",
+      {
+        "link": "git-radar.com/repo/danieldaeschle/rusty-teams",
+        "url": "https://git-radar.com/repo/danieldaeschle/rusty-teams?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-21"
+      }
+    ],
+    [
+      "Each summary is written by an AI model and checked against the project's README and GitHub data before it is published. One email a morning: ",
+      {
+        "link": "git-radar.com/newsletter",
+        "url": "https://git-radar.com/newsletter?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-21"
+      }
+    ]
+  ],
+  "ids": [
+    "getcheap-dev/get-cheap-gpt",
+    "IPADS-SAI/Mobiinfer-Android",
+    "danieldaeschle/rusty-teams"
+  ],
+  "warnings": [],
+  "review": {
+    "issue": 3
+  }
+}
