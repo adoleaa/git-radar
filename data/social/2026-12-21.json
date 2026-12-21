@@ -55,6 +55,7 @@
   ],
   "warnings": [],
   "review": {
-    "issue": 3
+    "issue": 3,
+    "skipped": true
   }
 }
