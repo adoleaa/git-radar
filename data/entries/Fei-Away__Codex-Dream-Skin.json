@@ -1,0 +1,48 @@
+{
+  "id": "Fei-Away/Codex-Dream-Skin",
+  "url": "https://github.com/Fei-Away/Codex-Dream-Skin",
+  "owner": "Fei-Away",
+  "name": "Codex-Dream-Skin",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/100042407?v=4",
+  "title": "Codex Dream Skin",
+  "description": "Codex Dream Skin",
+  "summary": "A skin management tool for the Codex desktop app that lets you customize wallpapers and themes while keeping native controls intact.",
+  "why_trending": "Developers are using it to customize their desktop workspace aesthetics with a dedicated theme gallery and online editing studio.",
+  "highlights": [
+    "Native theme library and management for macOS and Windows",
+    "Online studio for tuning wallpapers and safe CSS",
+    "Unofficial skinning without modifying internal application files"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "desktop",
+    "customization",
+    "theme",
+    "ui"
+  ],
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [],
+  "homepage": "https://www.dreamskin.cc",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 15608,
+  "stars_7d": 0,
+  "forks": 1407,
+  "created_at": "2026-07-15T12:34:51Z",
+  "pushed_at": "2026-12-19T10:05:28Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 31.0,
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-07",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

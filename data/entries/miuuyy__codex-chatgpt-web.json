@@ -1,0 +1,60 @@
+{
+  "id": "miuuyy/codex-chatgpt-web",
+  "url": "https://github.com/miuuyy/codex-chatgpt-web",
+  "owner": "miuuyy",
+  "name": "codex-chatgpt-web",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/147659719?v=4",
+  "title": "Codex ChatGPT Web",
+  "description": "Use ChatGPT Web (including Pro) as a native model in Codex — with context, tools, streaming and images, without using Codex quota.",
+  "summary": "A launcher that lets Codex use ChatGPT Web models, including Pro, with context, tool integration and streaming, without consuming Codex quota.",
+  "why_trending": "It enables native Codex tasks to run on the latest ChatGPT Web models through a built‑in browser and MCP tunnel.",
+  "highlights": [
+    "Runs ChatGPT Web models inside Codex",
+    "Full harness mode links tool calls to Codex tasks",
+    "Cross‑platform installer with embedded browser"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "chatgpt",
+    "codex",
+    "web-model",
+    "typescript",
+    "mcp"
+  ],
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "chatgpt",
+    "chatgpt-pro",
+    "codex",
+    "free-ai",
+    "mcp",
+    "openai",
+    "playwright",
+    "quickstart",
+    "responses-api",
+    "typescript"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 16264,
+  "stars_7d": 0,
+  "forks": 1250,
+  "created_at": "2026-07-26T13:04:44Z",
+  "pushed_at": "2026-12-07T11:43:19Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 27.0,
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-07",
+  "written_by": {
+    "editor": "groq/openai/gpt-oss-120b",
+    "checker": "gemini/gemini-3.5-flash-lite"
+  }
+}

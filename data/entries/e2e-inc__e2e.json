@@ -1,0 +1,70 @@
+{
+  "id": "e2e-inc/e2e",
+  "url": "https://github.com/e2e-inc/e2e",
+  "owner": "e2e-inc",
+  "name": "e2e",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/252887899?v=4",
+  "title": "e2e",
+  "description": "e2e (e2e.com) is an open source testing framework for web, mobile and desktop. Use precise locators, plain-language steps, or mix both in one test.",
+  "summary": "An open-source testing framework for web and mobile applications that combines natural language agent steps with precise locators.",
+  "why_trending": "Developers use e2e to build end-to-end tests that mix agent-driven actions with standard assertions, supporting deterministic CI execution through action caching.",
+  "highlights": [
+    "Mix plain-language steps and precise locators in tests",
+    "Record agent actions to replay tests in CI without model calls",
+    "Includes an MCP server for live app sessions with coding agents"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "e2e-testing",
+    "ai-testing",
+    "automation",
+    "playwright",
+    "mobile-testing"
+  ],
+  "language": "TypeScript",
+  "license": "Apache-2.0",
+  "topics": [
+    "agentic-testing",
+    "ai-testing",
+    "automation-testing",
+    "e2e",
+    "e2e-testing",
+    "end-to-end-testing",
+    "mobile",
+    "mobile-testing",
+    "playwright",
+    "qa",
+    "test-automation",
+    "testing",
+    "testing-framework",
+    "testing-tools",
+    "ui-testing",
+    "web"
+  ],
+  "homepage": "https://e2e.com",
+  "install_command": "npx e2e init",
+  "alternatives": [
+    "microsoft/playwright",
+    "puppeteer/puppeteer",
+    "cypress-io/cypress"
+  ],
+  "stars": 15263,
+  "stars_7d": 0,
+  "forks": 893,
+  "created_at": "2026-07-22T09:29:04Z",
+  "pushed_at": "2026-12-21T15:22:26Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 31.0,
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-07",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "CopilotKit/OpenBot",
+  "url": "https://github.com/CopilotKit/OpenBot",
+  "owner": "CopilotKit",
+  "name": "OpenBot",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/131273140?v=4",
+  "title": "OpenBot",
+  "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+  "summary": "A modular, self-hostable workspace for AI coworkers and agents, designed for developers and teams.",
+  "why_trending": "It provides a self-hostable workspace that lets developers integrate custom AI models, agents, and MCP tools into a unified platform.",
+  "highlights": [
+    "Supports multiple models like OpenAI, Claude, and Gemini",
+    "Connects existing agents through the AG-UI protocol",
+    "Provides enterprise workspace features and team governance"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "self-hosted",
+    "generative-ui",
+    "browser-automation"
+  ],
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "ag-ui",
+    "agent-governance",
+    "ai-agents",
+    "browser-automation",
+    "copilotkit",
+    "generative-ui",
+    "mcp"
+  ],
+  "homepage": "https://open.bot",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 16643,
+  "stars_7d": 0,
+  "forks": 2124,
+  "created_at": "2026-08-17T00:44:59Z",
+  "pushed_at": "2026-12-21T15:53:01Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 31.0,
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-08",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

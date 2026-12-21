@@ -1,0 +1,60 @@
+{
+  "id": "peach-mitao/peach",
+  "url": "https://github.com/peach-mitao/peach",
+  "owner": "peach-mitao",
+  "name": "peach",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/335372553?v=4",
+  "title": "Peach",
+  "description": "Peach: Local-first video metadata scraper and media manager.",
+  "summary": "Peach is a local-first media manager designed to organize video libraries, scrape metadata, and handle playback across local and cloud storage.",
+  "why_trending": "Developers are using Peach to consolidate fragmented media collections into a unified, searchable library with AI-powered natural language search and automated metadata scraping.",
+  "highlights": [
+    "Scrapes metadata and fills details from multiple sources while preserving user edits",
+    "Integrates with AI services for natural language library search and tag suggestions",
+    "Supports local, SMB, and cloud drive libraries with built-in download management"
+  ],
+  "category": "self-hosted",
+  "tags": [
+    "media-manager",
+    "self-hosted",
+    "video-player",
+    "metadata-scraper",
+    "local-first"
+  ],
+  "language": "Python",
+  "license": "AGPL-3.0",
+  "topics": [
+    "local-first",
+    "media-library",
+    "media-manager",
+    "python",
+    "react",
+    "self-hosted",
+    "video-player"
+  ],
+  "homepage": "https://peach.video",
+  "install_command": "",
+  "alternatives": [
+    "jellyfin/jellyfin",
+    "Stremio/stremio-shell"
+  ],
+  "stars": 16133,
+  "stars_7d": 0,
+  "forks": 1864,
+  "created_at": "2026-08-19T19:48:30Z",
+  "pushed_at": "2026-12-21T01:47:09Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 31.0,
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-08",
+  "written_by": {
+    "editor": "gemini/gemini-3.1-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

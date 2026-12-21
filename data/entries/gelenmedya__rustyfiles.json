@@ -1,0 +1,70 @@
+{
+  "id": "gelenmedya/rustyfiles",
+  "url": "https://github.com/gelenmedya/rustyfiles",
+  "owner": "gelenmedya",
+  "name": "rustyfiles",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/193025872?v=4",
+  "title": "Rustyfiles",
+  "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+  "summary": "A fast file manager for Windows and macOS written in Rust, featuring tabs, dual panes, and archive support.",
+  "why_trending": "It provides a responsive file manager written from scratch in Rust designed to handle large directories and slow disks without freezing.",
+  "highlights": [
+    "Supports tabs and dual panes",
+    "Opens archives like folders",
+    "Quick Look-style previews"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "file-manager",
+    "rust",
+    "desktop-app",
+    "windows",
+    "macos"
+  ],
+  "language": "Rust",
+  "license": "MIT",
+  "topics": [
+    "archive-manager",
+    "desktop-app",
+    "dual-pane",
+    "explorer-alternative",
+    "file-browser",
+    "file-explorer",
+    "file-manager",
+    "fluent-design",
+    "gpu-accelerated",
+    "gpui",
+    "macos",
+    "mica",
+    "productivity",
+    "quick-look",
+    "rust",
+    "rust-gui",
+    "tabs",
+    "windows",
+    "windows-11",
+    "windows-explorer"
+  ],
+  "homepage": "https://rustyfiles.com",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 17590,
+  "stars_7d": 0,
+  "forks": 1041,
+  "created_at": "2026-11-07T19:58:59Z",
+  "pushed_at": "2026-12-21T15:49:59Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-11",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

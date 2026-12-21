@@ -1,0 +1,54 @@
+{
+  "id": "yc-software/qm",
+  "url": "https://github.com/yc-software/qm",
+  "owner": "yc-software",
+  "name": "qm",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/153323858?v=4",
+  "title": "QM",
+  "description": "Multiplayer agent harness for teams",
+  "summary": "Multiplayer agent harness for teams in Slack and on the web, letting you self-host always-on agents in your own infrastructure.",
+  "why_trending": "Developers are exploring QM for its self-hosted agent harness that provides isolated scopes, sandboxed code execution, and Postgres persistence for team environments.",
+  "highlights": [
+    "Integrates with Slack and a built-in web application",
+    "Runs isolated per-scope sandboxes with dedicated memory and files",
+    "Supports custom tools, skills, and background cron or webhook automation"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai",
+    "assistant",
+    "harness",
+    "typescript",
+    "slack"
+  ],
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "ai",
+    "assistant",
+    "harness",
+    "qm"
+  ],
+  "homepage": "https://labs.ycombinator.com/qm",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 16688,
+  "stars_7d": 0,
+  "forks": 2068,
+  "created_at": "2026-07-29T20:03:08Z",
+  "pushed_at": "2026-12-21T15:51:59Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 31.0,
+  "first_seen": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-07",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

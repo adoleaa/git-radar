@@ -2,52 +2,51 @@
   "date": "2026-12-21",
   "added": [
     {
-      "id": "openbot-hub/openbot",
-      "stars": 18448
+      "id": "yc-software/qm",
+      "stars": 16688
     },
     {
-      "id": "FlashML-org/FreeToken",
-      "stars": 18121
+      "id": "CopilotKit/OpenBot",
+      "stars": 16643
     },
     {
-      "id": "yihui-dev/awesome-opus5-5-videos",
-      "stars": 18042
+      "id": "miuuyy/codex-chatgpt-web",
+      "stars": 16264
     },
     {
-      "id": "kajisho5/ffmpeg-skill",
-      "stars": 18195
+      "id": "peach-mitao/peach",
+      "stars": 16133
     },
     {
-      "id": "elayadesign/ai-design-skills",
-      "stars": 17818
+      "id": "gelenmedya/rustyfiles",
+      "stars": 17590
     },
     {
-      "id": "erkamyaman/rust-anything",
-      "stars": 17781
+      "id": "cdyforever/how-to-live-better",
+      "stars": 15639
     },
     {
-      "id": "storytold/lightcraft",
-      "stars": 17123
+      "id": "Fei-Away/Codex-Dream-Skin",
+      "stars": 15608
     },
     {
-      "id": "tiann/iDroid",
-      "stars": 17831
+      "id": "genspark-ai/genoffice",
+      "stars": 15588
+    },
+    {
+      "id": "e2e-inc/e2e",
+      "stars": 15263
     }
   ],
   "rejected": [
     {
-      "id": "ersinkoc/phonebox",
-      "by": "checks",
-      "reason": "text states a number that the data does not support"
-    },
-    {
-      "id": "seedds/nxnative",
-      "by": "editor",
-      "reason": "Tool for running console games, touches on piracy/console emulation legality depending on context, and violates guidelines regarding copyright-sensitive gaming tools."
+      "id": "gamedev-skills/awesome-gamedev-agent-skills",
+      "by": "fact-checker",
+      "reason": "The entry's claim in 'why_trending' that developers use it to give AI agents specialized knowledge for building games across engines is not supported by the README, metadata, or SIGNALS data. No evidence of trending usage or popularity trends is provided."
     }
   ],
   "errors": [],
   "stopped": null,
-  "directory_total": 51,
-  "remaining": 537
+  "directory_total": 60,
+  "remaining": 522
 }
