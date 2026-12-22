@@ -1,0 +1,72 @@
+{
+  "id": "FareedKhan-dev/kimi-k3-in-c",
+  "url": "https://github.com/FareedKhan-dev/kimi-k3-in-c",
+  "owner": "FareedKhan-dev",
+  "name": "kimi-k3-in-c",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/63067900?v=4",
+  "title": "Kimi K3 in C",
+  "description": "A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.",
+  "summary": "Run a 2.78-trillion-parameter model on a single CPU using portable C99 with zero external dependencies.",
+  "why_trending": "Developers are discussing this implementation for its ability to run large language model inference using minimal memory without BLAS, frameworks, or GPUs.",
+  "highlights": [
+    "Runs on standard CPUs with portable C99",
+    "No BLAS, frameworks, or GPUs required",
+    "Operates within a low memory footprint"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "c99",
+    "llm",
+    "cpu-inference",
+    "zero-dependencies",
+    "machine-learning"
+  ],
+  "language": "C",
+  "license": "Apache-2.0",
+  "topics": [
+    "avx2",
+    "c99",
+    "cpu-inference",
+    "deep-learning",
+    "from-scratch",
+    "inference-engine",
+    "kimi-k3",
+    "linear-attention",
+    "llm",
+    "llm-inference",
+    "machine-learning",
+    "memory-efficient",
+    "mixture-of-experts",
+    "moe",
+    "mxfp4",
+    "quantization",
+    "simd",
+    "systems-programming",
+    "transformer",
+    "zero-dependencies"
+  ],
+  "homepage": "https://medium.com/@fareedkhandev/building-kimi-k3-in-c-to-run-a-2-8t-model-on-consumer-hardware-a5792cbf3b59",
+  "install_command": "",
+  "alternatives": [
+    "ggml-org/llama.cpp"
+  ],
+  "stars": 13440,
+  "stars_7d": 0,
+  "forks": 2087,
+  "created_at": "2026-08-01T09:29:38Z",
+  "pushed_at": "2026-11-16T10:23:21Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 21.0,
+  "first_seen": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-08",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

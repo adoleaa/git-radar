@@ -1,0 +1,68 @@
+{
+  "id": "rokartur/rscode",
+  "url": "https://github.com/rokartur/rscode",
+  "owner": "rokartur",
+  "name": "rscode",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/79342641?v=4",
+  "title": "RSCode",
+  "description": "Visual Studio Code, rebuilt in Rust",
+  "summary": "Visual Studio Code rebuilt in Rust to use existing VS Code settings, shortcuts, and extensions on macOS, Linux, and Windows.",
+  "why_trending": "Built to recreate Visual Studio Code in Rust, providing compatibility with existing extensions, settings, and shortcuts across major operating systems.",
+  "highlights": [
+    "Compatible with existing VS Code settings and shortcuts",
+    "Runs unmodified VS Code extensions",
+    "Available for macOS, Linux, and Windows"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "rust",
+    "editor",
+    "vscode",
+    "development"
+  ],
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "topics": [],
+  "homepage": "https://rscode.app",
+  "install_command": "",
+  "alternatives": [
+    "zed-industries/zed",
+    "microsoft/vscode"
+  ],
+  "stars": 14787,
+  "stars_7d": 0,
+  "forks": 916,
+  "created_at": "2026-11-25T10:08:13Z",
+  "pushed_at": "2026-12-22T14:19:16Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 42.0,
+  "first_seen": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 13775
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 14141
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 14498
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 14774
+    }
+  ],
+  "kind": "directory",
+  "launch_month": "2026-11",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

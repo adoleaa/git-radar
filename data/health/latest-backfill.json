@@ -2,49 +2,54 @@
   "date": "2026-12-22",
   "added": [
     {
-      "id": "dsh-market/dsh-market",
-      "stars": 15225
+      "id": "rokartur/rscode",
+      "stars": 14787
     },
     {
-      "id": "pengchujin/aerial-tv",
-      "stars": 15172
+      "id": "TencentCloud/Octop",
+      "stars": 13804
     },
     {
-      "id": "Minireel/HGhub",
-      "stars": 15181
+      "id": "RinDig/icm-architect",
+      "stars": 14664
     },
     {
-      "id": "skuza-oss/vodka",
-      "stars": 17288
+      "id": "FareedKhan-dev/kimi-k3-in-c",
+      "stars": 13440
     },
     {
-      "id": "shihabal3amri/DiPlay",
-      "stars": 14850
+      "id": "hydra-db/hydradb",
+      "stars": 13158
     },
     {
-      "id": "openai/codex-security",
-      "stars": 14836
-    },
-    {
-      "id": "pollen-robotics/microduck",
-      "stars": 14588
-    },
-    {
-      "id": "petergyang/no-ai-slop",
-      "stars": 14363
-    },
-    {
-      "id": "jakubkrehel/skills",
-      "stars": 14400
-    },
-    {
-      "id": "Jakeschincariol/instagram-agent-skill",
-      "stars": 14008
+      "id": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+      "stars": 13096
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "id": "microsoft/FreeHand",
+      "by": "fact-checker",
+      "reason": "The claim in 'why_trending' that developers are exploring FreeHand for its minimalist approach is not supported by the README, metadata, or SIGNALS data."
+    },
+    {
+      "id": "patch-gg/pixelfx",
+      "by": "checks",
+      "reason": "text states a number that the data does not support"
+    },
+    {
+      "id": "AhmadHassan-BTed/Turnitout-Humanizer",
+      "by": "filters",
+      "reason": "filler topics typical of download lures: ai-humanizer-crack, ai-humanizer-free, plagiarism-checker-free"
+    },
+    {
+      "id": "RoutineMiku/apkstart",
+      "by": "fact-checker",
+      "reason": "The SIGNALS block contains a future launch date (2026-10), which is logically impossible for a repository that is 54 days old.; The entry claims 'Continuous bidirectional file synchronization between host and guest storage', which is supported by the README, but the SIGNALS block provided is inconsistent and contains invalid data, making the entry's context unreliable."
+    }
+  ],
   "errors": [],
   "stopped": null,
-  "directory_total": 70,
-  "remaining": 512
+  "directory_total": 76,
+  "remaining": 498
 }

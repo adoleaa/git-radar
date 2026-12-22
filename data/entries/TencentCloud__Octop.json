@@ -1,0 +1,59 @@
+{
+  "id": "TencentCloud/Octop",
+  "url": "https://github.com/TencentCloud/Octop",
+  "owner": "TencentCloud",
+  "name": "Octop",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/20101770?v=4",
+  "title": "Octop",
+  "description": "A smarter, self-hosted AI assistant — multi-user, multi-agent.",
+  "summary": "A self-hosted, multi-user, multi-agent AI assistant platform designed for individuals, families, and teams.",
+  "why_trending": "It provides a self-hosted platform featuring a single-process startup that combines a web dashboard, CLI, multiple IM integrations, and local-first data storage.",
+  "highlights": [
+    "Multi-agent architecture with a built-in expert library and agent teams",
+    "Integrates with messaging platforms like Telegram, Discord, and WeChat",
+    "Supports secure local execution with PII redaction and portable memory"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agent",
+    "self-hosted",
+    "local-first",
+    "multi-agent",
+    "python"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "agent",
+    "agentic-ai",
+    "ai",
+    "ai-agent",
+    "ai-agents",
+    "local-first",
+    "long-term-memory"
+  ],
+  "homepage": "https://octop.cloud",
+  "install_command": "",
+  "alternatives": [
+    "langgenius/dify"
+  ],
+  "stars": 13804,
+  "stars_7d": 0,
+  "forks": 1954,
+  "created_at": "2026-07-08T12:54:20Z",
+  "pushed_at": "2026-12-22T09:14:50Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 31.0,
+  "first_seen": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-07",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

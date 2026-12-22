@@ -1,0 +1,53 @@
+{
+  "id": "hydra-db/hydradb",
+  "url": "https://github.com/hydra-db/hydradb",
+  "owner": "hydra-db",
+  "name": "hydradb",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/244433600?v=4",
+  "title": "HydraDB",
+  "description": "HydraDB - fast graph database on object storage",
+  "summary": "An object-store-native distributed graph database written in Rust for developers building applications with graph data.",
+  "why_trending": "Developers are exploring HydraDB for its object-store-native architecture that decouples durable graph storage on S3-compatible systems from disposable memory and SSD caches.",
+  "highlights": [
+    "Object-store-native graph storage on S3-compatible systems via SlateDB",
+    "OpenCypher queries and Neo4j-compatible Bolt protocol support",
+    "Independent query and indexing compute tiers with local caching"
+  ],
+  "category": "backend-databases",
+  "tags": [
+    "rust",
+    "graph-database",
+    "opencypher",
+    "s3",
+    "distributed-database"
+  ],
+  "language": "Rust",
+  "license": "NOASSERTION",
+  "topics": [],
+  "homepage": "https://hydradb.com",
+  "install_command": "",
+  "alternatives": [
+    "neo4j/neo4j",
+    "FalkorDB/FalkorDB",
+    "surrealdb/surrealdb"
+  ],
+  "stars": 13158,
+  "stars_7d": 0,
+  "forks": 5321,
+  "created_at": "2026-07-03T05:34:15Z",
+  "pushed_at": "2026-12-18T19:16:26Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 26.0,
+  "first_seen": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-07",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

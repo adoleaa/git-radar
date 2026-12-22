@@ -1,0 +1,70 @@
+{
+  "id": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+  "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+  "owner": "Ryze-AI-Adgent",
+  "name": "open-seo-mcp-claude-skills",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/239315082?v=4",
+  "title": "Open SEO MCP Skills",
+  "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
+  "summary": "A collection of Model Context Protocol skills for Claude that enable SEO audits, keyword research, and rank tracking using real data from Google Search Console and GA4.",
+  "why_trending": "This project integrates live SEO and analytics data directly into Claude, allowing users to perform audits and research using their own Search Console and GA4 properties instead of relying on estimated third-party metrics.",
+  "highlights": [
+    "Performs site audits and rank tracking using real Google Search Console data",
+    "Analyzes AI-driven traffic referrals via GA4 integration",
+    "Generates content briefs and competitor gap analysis using DataForSEO"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-seo",
+    "claude",
+    "mcp",
+    "seo",
+    "analytics"
+  ],
+  "language": "Shell",
+  "license": "MIT",
+  "topics": [
+    "ai-seo",
+    "ai-visibility",
+    "backlinks",
+    "claude",
+    "claude-code",
+    "claude-skills",
+    "dataforseo",
+    "generative-engine-optimization",
+    "geo",
+    "geo-mcp",
+    "keyword-research",
+    "llm-seo",
+    "mcp",
+    "mcp-server",
+    "open-source-seo",
+    "rank-tracking",
+    "seo",
+    "seo-audit",
+    "seo-mcp",
+    "seo-mcp-server"
+  ],
+  "homepage": "https://www.get-ryze.ai/how-to-connect-claude-to-google-meta-ads-mcp",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 13096,
+  "stars_7d": 0,
+  "forks": 432,
+  "created_at": "2026-08-29T23:37:01Z",
+  "pushed_at": "2026-12-03T00:16:30Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 27.0,
+  "first_seen": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-08",
+  "written_by": {
+    "editor": "gemini/gemini-3.1-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "RinDig/icm-architect",
+  "url": "https://github.com/RinDig/icm-architect",
+  "owner": "RinDig",
+  "name": "icm-architect",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/173111614?v=4",
+  "title": "icm-architect",
+  "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+  "summary": "An agent skill that designs any process or idea into an Interpretable Context Methodology workspace folder structure.",
+  "why_trending": "Developers are exploring this skill to replace multi-agent orchestration code with structured folder hierarchies and plain markdown files.",
+  "highlights": [
+    "Builds workspaces from process descriptions or restructures existing folders",
+    "Uses sequences, shelves, and catalogs instead of complex agent code",
+    "Compatible with Codex, Gemini CLI, Claude Code, and other agent clients"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "agent-skills",
+    "context-management",
+    "folder-structure",
+    "python"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 14664,
+  "stars_7d": 0,
+  "forks": 1218,
+  "created_at": "2026-07-18T14:11:04Z",
+  "pushed_at": "2026-10-24T02:19:43Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 21.0,
+  "first_seen": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 13584
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 14017
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 14497
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 14592
+    }
+  ],
+  "kind": "directory",
+  "launch_month": "2026-07",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}
