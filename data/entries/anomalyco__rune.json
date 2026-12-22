@@ -1,0 +1,56 @@
+{
+  "id": "anomalyco/rune",
+  "url": "https://github.com/anomalyco/rune",
+  "owner": "anomalyco",
+  "name": "rune",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/66570915?v=4",
+  "title": "Rune",
+  "description": "Rune: Native UI framework",
+  "summary": "A native GPU-rendered Rust UI framework designed for cross-platform applications and headless AI agent workflows.",
+  "why_trending": "It is trending on GitHub for offering native GPU rendering in Rust alongside headless execution capabilities that let coding agents render output and drive interfaces.",
+  "highlights": [
+    "Native GPU-rendered UI framework written in Rust",
+    "Headless execution mode for AI agent verification and scripted input",
+    "Includes a cross-platform CLI for scaffolding, hot-reload, and bundling"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "rust",
+    "ui-framework",
+    "gpu",
+    "cross-platform",
+    "ai-agents"
+  ],
+  "language": "Rust",
+  "license": "MIT",
+  "topics": [],
+  "homepage": "",
+  "install_command": "cargo install --git https://github.com/anomalyco/rune --rev <dev rev> rune-cli",
+  "alternatives": [
+    "iced-rs/iced",
+    "emilk/egui",
+    "DioxusLabs/dioxus"
+  ],
+  "stars": 13876,
+  "stars_7d": 3009,
+  "forks": 618,
+  "created_at": "2026-10-22T05:51:40Z",
+  "pushed_at": "2026-12-22T12:37:52Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 69.3,
+  "first_seen": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "stars_history": [
+    {
+      "date": "2026-12-22",
+      "stars": 13876
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+    "by": "editor",
+    "reason": "Appears to be a fictional or sci-fi joke project (macOS 27.3 on Snapdragon 8 Gen 5 for a device that does not exist with such specs yet), thus not suitable for a reliable open source directory."
+  },
+  {
+    "id": "brijr/gui",
+    "by": "fact-checker",
+    "reason": "The claim that developers are exploring the app following discussions on Hacker News is not supported by the README, metadata, or SIGNALS data."
+  },
+  {
+    "id": "AliceArchiveX/CausalElastic-750B",
+    "by": "fact-checker",
+    "reason": "The claim in \"why_trending\" that developers are discussing its capability to run a massive 748B model locally is not supported by the README, repository metadata, or the SIGNALS block."
+  },
+  {
+    "id": "shadijhade/glint",
+    "by": "fact-checker",
+    "reason": "The 'why_trending' section claims the project gained traction on Hacker News, but there is no evidence in the provided SIGNALS block to support this claim."
+  },
+  {
+    "id": "HiveForensics-AI/knolo-core",
+    "by": "fact-checker",
+    "reason": "The entry claims the project gained traction on Hacker News, but there is no evidence in the README, metadata, or SIGNALS supporting Hacker News activity."
+  },
+  {
+    "id": "bohr109/cs329z-learning-notes",
+    "by": "fact-checker",
+    "reason": "The 'why_trending' claim mentions Hacker News, but there is no evidence in the SIGNALS block or README to support this specific source of traffic."
+  },
+  {
+    "id": "ZhuLinsen/daily_stock_analysis",
+    "by": "fact-checker",
+    "reason": "The 'why_trending' section claims the project was 'Featured on Hacker News', but there is no evidence of this in the provided signals or README.; The 'highlights' section claims support for 'US, A-shares, Hong Kong, and ETFs', which is accurate, but it omits the other markets explicitly listed in the README (Japan, Korea, Taiwan, Australia), making the summary incomplete relative to the project's "
+  },
+  {
+    "id": "DayuanJiang/PecoFence",
+    "by": "fact-checker",
+    "reason": "The claim that the project gained significant attention on Hacker News is not supported by the README, metadata, or SIGNALS data."
+  },
+  {
+    "id": "longbridge/nsh",
+    "by": "fact-checker",
+    "reason": "The entry claims the project \"gained attention on Hacker News\" which is not supported by the README, metadata, or SIGNALS data."
+  },
+  {
+    "id": "1jehuang/jcode",
+    "by": "fact-checker",
+    "reason": "The claim that the project gained traction on Hacker News is not supported by the README, metadata, or SIGNALS data; The reason given for trending (focus on low memory usage and fast startup times) is not directly supported by the provided evidence"
+  }
+]

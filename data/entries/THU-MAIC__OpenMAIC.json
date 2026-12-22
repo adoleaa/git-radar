@@ -1,0 +1,52 @@
+{
+  "id": "THU-MAIC/OpenMAIC",
+  "url": "https://github.com/THU-MAIC/OpenMAIC",
+  "owner": "THU-MAIC",
+  "name": "OpenMAIC",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/163809488?v=4",
+  "title": "OpenMAIC",
+  "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
+  "summary": "An open multi-agent interactive classroom built with Next.js and TypeScript, designed to provide immersive AI-guided learning experiences.",
+  "why_trending": "Developers are exploring OpenMAIC following recent updates introducing a four-stage project-based learning classroom, whiteboard explanations, and agent-driven programming projects.",
+  "highlights": [
+    "Four-stage project-based learning classroom with AI mentors",
+    "Offline sandbox for running generated programming projects",
+    "Built with Next.js, React, and TypeScript"
+  ],
+  "category": "learning",
+  "tags": [
+    "ai-agents",
+    "education",
+    "typescript",
+    "nextjs",
+    "react"
+  ],
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 48654,
+  "stars_7d": 1510,
+  "forks": 7443,
+  "created_at": "2026-03-11T10:13:16Z",
+  "pushed_at": "2026-12-22T12:37:55Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 57.3,
+  "first_seen": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "stars_history": [
+    {
+      "date": "2026-12-22",
+      "stars": 48654
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

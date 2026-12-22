@@ -1,0 +1,66 @@
+{
+  "id": "JoasASantos/artex-arsenal-kit",
+  "url": "https://github.com/JoasASantos/artex-arsenal-kit",
+  "owner": "JoasASantos",
+  "name": "artex-arsenal-kit",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/34966120?v=4",
+  "title": "Artex Arsenal Kit",
+  "description": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
+  "summary": "An upgrade kit for the ARTEX offensive security platform, providing skills, custom tools, MCP presets, and hardening rules.",
+  "why_trending": "Trending as a newly released community extension and MCP preset pack for the ARTEX security platform.",
+  "highlights": [
+    "Includes 29 pre-configured offensive skills",
+    "Provides 12 MCP presets and custom tools",
+    "Features cross-platform installers for Windows, macOS, and Linux"
+  ],
+  "category": "security",
+  "tags": [
+    "security",
+    "pentest",
+    "red-team",
+    "mcp",
+    "python"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "ai-redteam",
+    "artex",
+    "bugbounty",
+    "mcp",
+    "offensive-security",
+    "pentest",
+    "red-team",
+    "reverse-engineering",
+    "security-tools"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 530,
+  "stars_7d": 530,
+  "forks": 207,
+  "created_at": "2026-12-18T00:46:49Z",
+  "pushed_at": "2026-12-21T12:32:58Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 78.8,
+  "first_seen": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "stars_history": [
+    {
+      "date": "2026-12-21",
+      "stars": 433
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 530
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "zhu-j-faceonlive/Chotu-TTS",
+  "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
+  "owner": "zhu-j-faceonlive",
+  "name": "Chotu-TTS",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/91896009?v=4",
+  "title": "Chotu-TTS",
+  "description": "One-megabyte streaming text-to-speech (TTS). Runs ~100x real time on a single CPU core, offline, in Python or in the browser via ONNX + WebAssembly. Built for LLM voice agents and edge devices.",
+  "summary": "A compact one-megabyte streaming text-to-speech model designed for offline use, edge devices, and LLM voice agents.",
+  "why_trending": "The repository is gaining traction for offering a lightweight TTS solution that runs locally via ONNX and WebAssembly without needing a GPU.",
+  "highlights": [
+    "One-megabyte quantized ONNX model size",
+    "Runs offline in Python and the browser via WebAssembly",
+    "Streaming audio generation for real-time voice agents"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "text-to-speech",
+    "onnx",
+    "webassembly",
+    "edge-ai",
+    "llm",
+    "python"
+  ],
+  "language": "JavaScript",
+  "license": "Apache-2.0",
+  "topics": [
+    "browser-tts",
+    "edge-ai",
+    "javascript",
+    "llm",
+    "offline",
+    "on-device-ai",
+    "onnx",
+    "onnxruntime",
+    "openai-compatible",
+    "python",
+    "real-time",
+    "speech-synthesis",
+    "streaming-tts",
+    "text-to-speech",
+    "tinyml",
+    "tts",
+    "voice-agent",
+    "voice-assistant",
+    "wasm",
+    "webassembly"
+  ],
+  "homepage": "https://huggingface.co/spaces/Zhu-FaceOnLive/Chotu-TTS",
+  "install_command": "pip install -r requirements.txt",
+  "alternatives": [],
+  "stars": 253,
+  "stars_7d": 253,
+  "forks": 5,
+  "created_at": "2026-12-20T07:33:18Z",
+  "pushed_at": "2026-12-20T07:37:36Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 74.5,
+  "first_seen": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "stars_history": [
+    {
+      "date": "2026-12-22",
+      "stars": 253
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

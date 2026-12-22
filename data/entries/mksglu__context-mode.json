@@ -1,0 +1,85 @@
+{
+  "id": "mksglu/context-mode",
+  "url": "https://github.com/mksglu/context-mode",
+  "owner": "mksglu",
+  "name": "context-mode",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/6067714?v=4",
+  "title": "Context Mode",
+  "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+  "summary": "A free, local plugin that keeps tool output out of your coding agent's context window using local sandboxes and SQLite FTS5 search.",
+  "why_trending": "Gained significant developer attention following discussions on Hacker News regarding its ability to dramatically reduce token consumption in coding agents like Claude Code.",
+  "highlights": [
+    "Runs fully locally with zero telemetry",
+    "Stores project indices in SQLite databases",
+    "Supports multiple popular coding agents"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "claude-code",
+    "llm",
+    "sqlite",
+    "developer-tools"
+  ],
+  "language": "JavaScript",
+  "license": "NOASSERTION",
+  "topics": [
+    "antigravity",
+    "claude",
+    "claude-code",
+    "claude-code-hooks",
+    "claude-code-plugins",
+    "claude-code-skill",
+    "codex",
+    "codex-cli",
+    "context-mode",
+    "copilot",
+    "cursor-plugin",
+    "kiro",
+    "mcp",
+    "mcp-server",
+    "mcp-tools",
+    "openclaw",
+    "opencode",
+    "pi-agent",
+    "skills",
+    "zed-extension"
+  ],
+  "homepage": "https://contextmode.ai/engine",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 43833,
+  "stars_7d": 3543,
+  "forks": 2887,
+  "created_at": "2026-02-23T05:56:28Z",
+  "pushed_at": "2026-12-22T09:10:53Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 56.3,
+  "first_seen": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 42858
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 43193
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 43656
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 43833
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

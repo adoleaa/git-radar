@@ -1,0 +1,69 @@
+{
+  "id": "t8y2/motty",
+  "url": "https://github.com/t8y2/motty",
+  "owner": "t8y2",
+  "name": "motty",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/77960507?v=4",
+  "title": "Motty",
+  "description": "SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.",
+  "summary": "A native Go desktop SSH client combining terminal, SFTP, port forwarding, VNC/RDP, and an AI assistant in a single window.",
+  "why_trending": "Gained nearly a thousand stars over the past week as developers sought a unified native remote management client.",
+  "highlights": [
+    "Supports SSH, SFTP, VNC, and RDP in one native window",
+    "Built-in port forwarding with local, remote, and SOCKS5 tunnels",
+    "AES-256-GCM vault with system secret store integration"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "ssh",
+    "sftp",
+    "terminal",
+    "golang",
+    "vnc",
+    "rdp"
+  ],
+  "language": "Go",
+  "license": "Apache-2.0",
+  "topics": [
+    "ai-assistant",
+    "golang",
+    "native",
+    "port-forwarding",
+    "rdp",
+    "sftp",
+    "ssh",
+    "ssh-client",
+    "terminal",
+    "viva",
+    "vnc"
+  ],
+  "homepage": "https://motty.page",
+  "install_command": "",
+  "alternatives": [
+    "wezterm/wezterm",
+    "debauchee/barrier",
+    "electerm/electerm"
+  ],
+  "stars": 5232,
+  "stars_7d": 973,
+  "forks": 483,
+  "created_at": "2026-10-22T09:56:24Z",
+  "pushed_at": "2026-12-22T11:44:08Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 64.2,
+  "first_seen": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "stars_history": [
+    {
+      "date": "2026-12-22",
+      "stars": 5232
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

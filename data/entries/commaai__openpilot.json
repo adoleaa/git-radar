@@ -1,0 +1,67 @@
+{
+  "id": "commaai/openpilot",
+  "url": "https://github.com/commaai/openpilot",
+  "owner": "commaai",
+  "name": "openpilot",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/16128714?v=4",
+  "title": "openpilot",
+  "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+  "summary": "An operating system for robotics that upgrades the driver assistance system in hundreds of supported car models.",
+  "why_trending": "The project gained significant attention from developers following recent discussions and updates around its driver assistance platform.",
+  "highlights": [
+    "Upgrades driver assistance systems in over 325 supported cars",
+    "Observes ISO26262 safety guidelines",
+    "Includes software-in-the-loop tests running on every commit"
+  ],
+  "category": "science-robotics",
+  "tags": [
+    "robotics",
+    "driver-assistance",
+    "operating-system",
+    "automotive"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "advanced-driver-assistance-systems",
+    "driver-assistance-systems",
+    "robotics"
+  ],
+  "homepage": "https://comma.ai/openpilot",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 66508,
+  "stars_7d": 2104,
+  "forks": 11686,
+  "created_at": "2016-11-24T01:33:30Z",
+  "pushed_at": "2026-12-22T10:58:39Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 54.5,
+  "first_seen": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 66158
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 66367
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 66469
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 66508
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

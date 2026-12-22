@@ -1,0 +1,85 @@
+{
+  "id": "shanraisshan/claude-code-best-practice",
+  "url": "https://github.com/shanraisshan/claude-code-best-practice",
+  "owner": "shanraisshan",
+  "name": "claude-code-best-practice",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/11731897?v=4",
+  "title": "Claude Code Best Practice",
+  "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+  "summary": "A collection of best practices, configurations, and workflows for Claude Code, designed for developers using agentic coding.",
+  "why_trending": "Developers are exploring this repository to adopt structured workflows, custom subagents, and memory patterns for Claude Code.",
+  "highlights": [
+    "Custom subagents and commands configuration",
+    "Orchestration workflows and hooks setup",
+    "Memory and context window management practices"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "claude-code",
+    "agentic-coding",
+    "best-practices",
+    "workflow"
+  ],
+  "language": "HTML",
+  "license": "MIT",
+  "topics": [
+    "agentic-ai",
+    "agentic-coding",
+    "agentic-engineering",
+    "agentic-workflow",
+    "ai",
+    "ai-agents",
+    "anthropic",
+    "best-practices",
+    "boris",
+    "claude",
+    "claude-ai",
+    "claude-code",
+    "claude-code-agents",
+    "claude-code-best-practices",
+    "claude-code-commands",
+    "claude-code-skills",
+    "context-engineering",
+    "pakistan",
+    "pakistani-developer",
+    "vibe-coding"
+  ],
+  "homepage": "https://linkedin.com/in/shanraisshan",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 75005,
+  "stars_7d": 4857,
+  "forks": 7260,
+  "created_at": "2025-10-31T14:15:28Z",
+  "pushed_at": "2026-12-22T06:32:15Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 58.2,
+  "first_seen": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 74061
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 74396
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 74805
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 75005
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

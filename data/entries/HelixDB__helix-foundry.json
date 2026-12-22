@@ -1,0 +1,73 @@
+{
+  "id": "HelixDB/helix-foundry",
+  "url": "https://github.com/HelixDB/helix-foundry",
+  "owner": "HelixDB",
+  "name": "helix-foundry",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/189895202?v=4",
+  "title": "Helix Foundry",
+  "description": "Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
+  "summary": "An open-source AI knowledge graph builder that connects company data and documents into a unified ontology.",
+  "why_trending": "Developers are exploring Helix Foundry as a self-hosted alternative to enterprise ontology builders for AI agents and data integration.",
+  "highlights": [
+    "Connects databases, SaaS tools, and documents into a single graph",
+    "Agent-driven ontology drafting and data loading",
+    "Includes built-in support for local AI models and vector search"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "knowledge-graph",
+    "data-integration",
+    "graph-database",
+    "golang"
+  ],
+  "language": "Go",
+  "license": "Apache-2.0",
+  "topics": [
+    "ai-agents",
+    "data-integration",
+    "golang",
+    "graph-database",
+    "helixdb",
+    "knowledge-graph",
+    "nextjs",
+    "ontology"
+  ],
+  "homepage": "https://foundry.helix-db.com",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 2798,
+  "stars_7d": 182,
+  "forks": 381,
+  "created_at": "2026-10-07T05:10:45Z",
+  "pushed_at": "2026-12-22T11:41:25Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 56.1,
+  "first_seen": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 2727
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 2733
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 2770
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 2798
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

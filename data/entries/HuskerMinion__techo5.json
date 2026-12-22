@@ -1,0 +1,82 @@
+{
+  "id": "HuskerMinion/techo5",
+  "url": "https://github.com/HuskerMinion/techo5",
+  "owner": "HuskerMinion",
+  "name": "techo5",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/28571744?v=4",
+  "title": "Techo5",
+  "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+  "summary": "Open firmware for Amazon Echo devices replacing Fire OS and Alexa with Alpine Linux and Home Assistant support.",
+  "why_trending": "Trending on GitHub as developers adopt it to repurpose Amazon smart displays into local, private voice satellites.",
+  "highlights": [
+    "Replaces Fire OS and Alexa with Alpine Linux",
+    "Local voice satellite for Home Assistant",
+    "Supports on-device wake words and A/B over-the-air updates"
+  ],
+  "category": "self-hosted",
+  "tags": [
+    "alpine-linux",
+    "home-assistant",
+    "firmware",
+    "voice-assistant",
+    "privacy"
+  ],
+  "language": "Go",
+  "license": "MIT",
+  "topics": [
+    "alexa-alternative",
+    "alpine-linux",
+    "checkers",
+    "cronos",
+    "echo-show",
+    "echo-show-5",
+    "esphome",
+    "firmware",
+    "home-assistant",
+    "linux",
+    "local-first",
+    "microwakeword",
+    "mt8163",
+    "ota-updates",
+    "privacy",
+    "voice-assistant",
+    "wake-word"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 1880,
+  "stars_7d": 454,
+  "forks": 231,
+  "created_at": "2026-09-14T23:30:01Z",
+  "pushed_at": "2026-12-22T12:17:37Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 56.0,
+  "first_seen": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 1276
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 1471
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 1678
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 1880
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

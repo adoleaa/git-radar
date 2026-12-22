@@ -1,0 +1,74 @@
+{
+  "id": "grapedjuice/ytm-rs",
+  "url": "https://github.com/grapedjuice/ytm-rs",
+  "owner": "grapedjuice",
+  "name": "ytm-rs",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/82706397?v=4",
+  "title": "Aeri",
+  "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
+  "summary": "A fast, native YouTube Music desktop client built in Rust using egui and rodio. It avoids Electron for lightweight resource usage.",
+  "why_trending": "Gaining attention on Hacker News and GitHub as developers look for lightweight, non-Electron alternatives to standard desktop music players.",
+  "highlights": [
+    "Uses around 130 MB of memory during playback",
+    "Supports synced karaoke lyrics and multiple themes",
+    "Features built-in 10-band equalizer and Chromecast support"
+  ],
+  "category": "web-frontend",
+  "tags": [
+    "rust",
+    "youtube-music",
+    "desktop-app",
+    "egui",
+    "audio-player"
+  ],
+  "language": "Rust",
+  "license": "GPL-3.0",
+  "topics": [
+    "cross-platform",
+    "desktop-app",
+    "discord-rich-presence",
+    "egui",
+    "electron-alternative",
+    "lastfm",
+    "linux",
+    "lyrics",
+    "macos",
+    "music-player",
+    "native-app",
+    "rodio",
+    "rust",
+    "rust-gui",
+    "synced-lyrics",
+    "windows",
+    "youtube-music",
+    "youtube-music-client",
+    "youtube-music-desktop"
+  ],
+  "homepage": "http://aerimusic.app/",
+  "install_command": "",
+  "alternatives": [
+    "pear-devs/pear-desktop"
+  ],
+  "stars": 5985,
+  "stars_7d": 1720,
+  "forks": 526,
+  "created_at": "2026-10-06T21:39:16Z",
+  "pushed_at": "2026-12-22T07:36:15Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 68.3,
+  "first_seen": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "stars_history": [
+    {
+      "date": "2026-12-22",
+      "stars": 5985
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

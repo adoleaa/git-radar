@@ -49,7 +49,7 @@
   "homepage": "https://rustyard.store/",
   "install_command": "brew install --cask rustyardorg/tap/rustyard",
   "alternatives": [],
-  "stars": 1117,
+  "stars": 1146,
   "stars_7d": 759,
   "forks": 65,
   "created_at": "2026-12-14T13:17:13Z",
@@ -76,7 +76,7 @@
     },
     {
       "date": "2026-12-22",
-      "stars": 1117
+      "stars": 1146
     }
   ],
   "written_by": {

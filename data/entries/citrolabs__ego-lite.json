@@ -1,0 +1,64 @@
+{
+  "id": "citrolabs/ego-lite",
+  "url": "https://github.com/citrolabs/ego-lite",
+  "owner": "citrolabs",
+  "name": "ego-lite",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/234319236?v=4",
+  "title": "Ego Lite",
+  "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
+  "summary": "A browser designed for AI agents to run web automation tasks in isolated spaces while you continue browsing.",
+  "why_trending": "Developers are exploring Ego Lite as a way to let AI agents execute browser tasks using shared browser profiles without interrupting user sessions.",
+  "highlights": [
+    "Isolated workspaces for running parallel agent tasks",
+    "JavaScript-based integration for direct agent control",
+    "Migration support for existing browser data and logins"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "browser-automation",
+    "automation",
+    "claude-code"
+  ],
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "agent-skills",
+    "ai-agent",
+    "automation",
+    "browser",
+    "browser-automation",
+    "claude-code",
+    "codex",
+    "hermes-agent",
+    "skills",
+    "skills-sh"
+  ],
+  "homepage": "https://lite.ego.app",
+  "install_command": "npx skills add citrolabs/ego-lite",
+  "alternatives": [
+    "browser-use/browser-use"
+  ],
+  "stars": 29261,
+  "stars_7d": 1286,
+  "forks": 1662,
+  "created_at": "2026-04-16T12:51:09Z",
+  "pushed_at": "2026-12-22T07:47:25Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 57.0,
+  "first_seen": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "stars_history": [
+    {
+      "date": "2026-12-22",
+      "stars": 29261
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

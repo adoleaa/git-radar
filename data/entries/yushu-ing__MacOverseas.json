@@ -1,0 +1,73 @@
+{
+  "id": "yushu-ing/MacOverseas",
+  "url": "https://github.com/yushu-ing/MacOverseas",
+  "owner": "yushu-ing",
+  "name": "MacOverseas",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/362967112?v=4",
+  "title": "MacOverseas",
+  "description": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)",
+  "summary": "A native macOS app to diagnose and unlock regional Apple ecosystem features like Apple Intelligence, Siri LLM bridges, and Apple News.",
+  "why_trending": "Gained significant attention on GitHub for offering a streamlined GUI tool to unlock regional macOS capabilities without completely disabling SIP.",
+  "highlights": [
+    "Unlocks Apple Intelligence and Siri LLM bridges on supported Macs",
+    "Enables global Apple Maps, Apple News, and iCloud Private Relay",
+    "Includes a network purity check and security rollback utilities"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "macos",
+    "swift",
+    "apple-intelligence",
+    "siri",
+    "llm"
+  ],
+  "language": "Swift",
+  "license": "GPL-3.0",
+  "topics": [
+    "appkit",
+    "apple-intelligence",
+    "apple-maps",
+    "apple-news",
+    "apple-silicon",
+    "cat-app",
+    "chatgpt",
+    "claude",
+    "deepseek",
+    "gemini",
+    "icloud-private-relay",
+    "liquid-glass",
+    "llm",
+    "macos",
+    "macos-app",
+    "macos-utility",
+    "qwen",
+    "siri",
+    "swift",
+    "unlock"
+  ],
+  "homepage": "https://yushu-ing.github.io/MacOverseas/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 1356,
+  "stars_7d": 1356,
+  "forks": 103,
+  "created_at": "2026-12-16T07:40:07Z",
+  "pushed_at": "2026-12-22T06:15:36Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 82.0,
+  "first_seen": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "stars_history": [
+    {
+      "date": "2026-12-22",
+      "stars": 1356
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}
