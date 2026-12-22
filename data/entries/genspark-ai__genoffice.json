@@ -49,7 +49,7 @@
   "homepage": "https://genoffice.ai/",
   "install_command": "",
   "alternatives": [],
-  "stars": 15596,
+  "stars": 15607,
   "stars_7d": 0,
   "forks": 2069,
   "created_at": "2026-07-31T09:40:58Z",
@@ -60,11 +60,15 @@
   "discussions": [],
   "score": 31.0,
   "first_seen": "2026-12-21",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "stars_history": [
     {
       "date": "2026-12-21",
       "stars": 15596
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 15607
     }
   ],
   "kind": "directory",

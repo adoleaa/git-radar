@@ -42,7 +42,7 @@
     "openscad/openscad",
     "blender/blender"
   ],
-  "stars": 2800,
+  "stars": 2818,
   "stars_7d": 861,
   "forks": 77,
   "created_at": "2026-12-18T20:56:48Z",
@@ -53,7 +53,7 @@
   "discussions": [],
   "score": 81.7,
   "first_seen": "2026-12-19",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -66,6 +66,10 @@
     {
       "date": "2026-12-21",
       "stars": 2800
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 2818
     }
   ],
   "written_by": {

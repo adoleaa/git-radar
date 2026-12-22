@@ -43,7 +43,7 @@
     "keycloak/keycloak",
     "zitadel/zitadel"
   ],
-  "stars": 923,
+  "stars": 828,
   "stars_7d": 819,
   "forks": 38,
   "created_at": "2026-12-16T08:59:17Z",
@@ -54,7 +54,7 @@
   "discussions": [],
   "score": 81.4,
   "first_seen": "2026-12-19",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -67,6 +67,10 @@
     {
       "date": "2026-12-21",
       "stars": 923
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 828
     }
   ],
   "written_by": {
