@@ -1,0 +1,75 @@
+{
+  "id": "elie222/rakazo",
+  "url": "https://github.com/elie222/rakazo",
+  "owner": "elie222",
+  "name": "rakazo",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/3090527?v=4",
+  "title": "Rakazo",
+  "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
+  "summary": "An open-source, self-hosted AI agent platform where each bot gets its own memory, routines, and computer environment.",
+  "why_trending": "Developers are exploring Rakazo as a self-hosted alternative to Grok Bot that supports custom models, browser use, sandboxed execution, and multi-bot collaboration.",
+  "highlights": [
+    "Individual sandboxed computers with browsers and terminals for each bot",
+    "Scheduled routines, webhooks, and delegation to subagents",
+    "Integrations with thousands of apps plus Model Context Protocol support"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "ai-assistant",
+    "self-hosted",
+    "llm",
+    "typescript"
+  ],
+  "language": "TypeScript",
+  "license": "Apache-2.0",
+  "topics": [
+    "ai-agents",
+    "ai-assistant",
+    "autonomous-agents",
+    "chatgpt",
+    "claude",
+    "docker",
+    "electron",
+    "exact",
+    "expo",
+    "grok",
+    "grok-bot",
+    "grok-bot-alternative",
+    "hermes-agent",
+    "llm",
+    "mcp",
+    "open-source",
+    "openclaw-alternative",
+    "personal-assistant",
+    "self-hosted",
+    "typescript"
+  ],
+  "homepage": "https://rakazo.com",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 12414,
+  "stars_7d": 0,
+  "forks": 2219,
+  "created_at": "2026-08-13T06:28:56Z",
+  "pushed_at": "2026-12-22T23:34:24Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 31.0,
+  "first_seen": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "stars_history": [
+    {
+      "date": "2026-12-22",
+      "stars": 12414
+    }
+  ],
+  "kind": "directory",
+  "launch_month": "2026-08",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

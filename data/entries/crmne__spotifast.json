@@ -1,0 +1,68 @@
+{
+  "id": "crmne/spotifast",
+  "url": "https://github.com/crmne/spotifast",
+  "owner": "crmne",
+  "name": "spotifast",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/106617?v=4",
+  "title": "Spotifast",
+  "description": "Spotify, native and fast. One lightweight Rust app for your whole library, local playback, and Spotify Connect on Linux, macOS, and Windows.",
+  "summary": "A lightweight, native Spotify client built in Rust for Linux, macOS, and Windows with local playback and Spotify Connect support.",
+  "why_trending": "Developers are using Spotifast as a fast desktop Spotify client written in Rust that avoids browser engines and features local playback, visualizers, and a Winamp mini player mode.",
+  "highlights": [
+    "Written in Rust using egui with no browser engine required",
+    "Supports Spotify Connect, local files, and lyrics integration",
+    "Includes Winamp mini player skins and MilkDrop visuals"
+  ],
+  "category": "other",
+  "tags": [
+    "rust",
+    "spotify",
+    "desktop",
+    "audio",
+    "gui"
+  ],
+  "language": "Rust",
+  "license": "MIT",
+  "topics": [
+    "audio",
+    "cross-platform",
+    "desktop-app",
+    "egui",
+    "gui",
+    "librespot",
+    "linux",
+    "macos",
+    "mpris",
+    "music",
+    "music-player",
+    "rust",
+    "spotify",
+    "spotify-client",
+    "spotify-connect",
+    "windows"
+  ],
+  "homepage": "https://spotifast.rocks/",
+  "install_command": "",
+  "alternatives": [
+    "librespot-org/librespot"
+  ],
+  "stars": 12444,
+  "stars_7d": 0,
+  "forks": 819,
+  "created_at": "2026-08-27T12:46:32Z",
+  "pushed_at": "2026-12-22T12:03:06Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 31.0,
+  "first_seen": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-08",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

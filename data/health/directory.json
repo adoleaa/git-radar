@@ -1,8 +1,8 @@
 {
   "last_run": "2026-12-22",
-  "total": 76,
+  "total": 84,
   "target": 200,
-  "remaining_candidates": 488,
+  "remaining_candidates": 478,
   "window_from": "2026-06-19",
   "complete": false,
   "rejected": [
@@ -10,7 +10,9 @@
     "BaaRai/ARTEX",
     "DuarteSantos8/openGym",
     "Ebony-Vinyl/dsh-our-free-model",
+    "KKKKhazix/AIHOT",
     "KnifeLemon/Filee",
+    "MDX-Tom/gpt-instruct",
     "NandhaKishorM/laya",
     "RoutineMiku/apkstart",
     "Vincentwei1021/video-shotcraft",

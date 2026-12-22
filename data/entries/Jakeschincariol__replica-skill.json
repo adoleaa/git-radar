@@ -1,0 +1,59 @@
+{
+  "id": "Jakeschincariol/replica-skill",
+  "url": "https://github.com/Jakeschincariol/replica-skill",
+  "owner": "Jakeschincariol",
+  "name": "replica-skill",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/196724947?v=4",
+  "title": "Replica Skill",
+  "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
+  "summary": "A collection of Claude skills designed to reverse-engineer, rebuild, test, and brand application clones clean-room style.",
+  "why_trending": "Developers use these skills to systematically map, build, test, and deploy feature-complete clones of existing applications using Claude.",
+  "highlights": [
+    "Includes eleven specialized skills for reverse-engineering and building apps",
+    "Performs clean-room feature rebuilding without copying source code",
+    "Bundles standard-library Python tools for diffing, parity scoring, and review analysis"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "agent",
+    "claude",
+    "reverse-engineering",
+    "app-clone",
+    "python"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "agent",
+    "agent-skills",
+    "app-clone",
+    "claude",
+    "claude-code",
+    "claude-skills",
+    "indie-hacker",
+    "reverse-engineering",
+    "saas"
+  ],
+  "homepage": "https://opusjake.ai",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 12773,
+  "stars_7d": 0,
+  "forks": 2331,
+  "created_at": "2026-10-03T12:07:49Z",
+  "pushed_at": "2026-10-03T12:07:53Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 27.0,
+  "first_seen": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

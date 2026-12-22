@@ -1,0 +1,58 @@
+{
+  "id": "storytold/vectorcraft",
+  "url": "https://github.com/storytold/vectorcraft",
+  "owner": "storytold",
+  "name": "vectorcraft",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/76897702?v=4",
+  "title": "VectorCraft",
+  "description": "VectorCraft: An open-source vector art tool written from scratch in pure Rust",
+  "summary": "An open-source vector illustration and art application built entirely in Rust, running natively across multiple desktop operating systems and in the browser via WebAssembly.",
+  "why_trending": "Developers are exploring VectorCraft for its pure Rust vector graphics workflow, which includes features like live blends, perspective grids, 3D revolve tools, and an MCP server for agents.",
+  "highlights": [
+    "Runs natively on macOS, Windows, Linux, FreeBSD, and the web via WebAssembly",
+    "Includes tools for live blends, Bézier editing, 3D revolve, and dimensioning",
+    "Provides a command API and MCP server for agent integrations"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "rust",
+    "svg",
+    "vector-graphics",
+    "vector-editor",
+    "graphics"
+  ],
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "topics": [
+    "art",
+    "rust",
+    "rust-lang",
+    "svg",
+    "svg-editor",
+    "vector-graphics"
+  ],
+  "homepage": "https://getartcraft.com/apps/vectorcraft",
+  "install_command": "",
+  "alternatives": [
+    "inkscape/inkscape"
+  ],
+  "stars": 12705,
+  "stars_7d": 0,
+  "forks": 5902,
+  "created_at": "2026-09-30T13:43:03Z",
+  "pushed_at": "2026-12-22T23:23:28Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-09",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

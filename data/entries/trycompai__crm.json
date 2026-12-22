@@ -1,0 +1,49 @@
+{
+  "id": "trycompai/crm",
+  "url": "https://github.com/trycompai/crm",
+  "owner": "trycompai",
+  "name": "crm",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/195194844?v=4",
+  "title": "Comp AI CRM",
+  "description": "Comp AI CRM is an open source, CRM designed for AI agents. Agentic-first CRM.",
+  "summary": "An open source CRM designed for AI agents, where the agent maintains records and runs on its own schedule.",
+  "why_trending": "Developers are exploring it for its agent-first architecture built on durable execution frameworks.",
+  "highlights": [
+    "Built on Vercel's eve framework for durable agent sessions",
+    "Autonomous task queue using row-level locking",
+    "Sandboxed execution with restricted egress"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "crm",
+    "ai-agents",
+    "typescript",
+    "bun",
+    "postgres"
+  ],
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [],
+  "homepage": "https://trycrm.ai",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 12510,
+  "stars_7d": 0,
+  "forks": 1866,
+  "created_at": "2026-07-31T21:38:51Z",
+  "pushed_at": "2026-11-01T22:51:10Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 21.0,
+  "first_seen": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-07",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "MiniMax-AI/MiniMax-H3",
+  "url": "https://github.com/MiniMax-AI/MiniMax-H3",
+  "owner": "MiniMax-AI",
+  "name": "MiniMax-H3",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/194880281?v=4",
+  "title": "MiniMax-H3",
+  "description": "",
+  "summary": "An omni-modal generative system capable of unified multimodal context understanding and video generation with native stereo audio.",
+  "why_trending": "Developers are exploring MiniMax H3 for its omni-modal generative capabilities supporting text, image, video, and audio contexts alongside bundled prompt-writing agent skills.",
+  "highlights": [
+    "Supports video generation with native 32 kHz stereo audio up to 2K resolution",
+    "Handles input specifications ranging from 4 to 15 seconds in duration",
+    "Includes bundled skills and reference guides for agent harnesses"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "video-generation",
+    "multimodal",
+    "audio",
+    "ai",
+    "generative-ai"
+  ],
+  "language": "Python",
+  "license": null,
+  "topics": [],
+  "homepage": "",
+  "install_command": "npx skills add https://github.com/MiniMax-AI/MiniMax-H3 --skill h3-prompt-writing",
+  "alternatives": [],
+  "stars": 12905,
+  "stars_7d": 0,
+  "forks": 1006,
+  "created_at": "2026-07-30T08:41:09Z",
+  "pushed_at": "2026-10-28T10:13:58Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 11.0,
+  "first_seen": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-07",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "Jakeschincariol/day-trader-skill",
+  "url": "https://github.com/Jakeschincariol/day-trader-skill",
+  "owner": "Jakeschincariol",
+  "name": "day-trader-skill",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/196724947?v=4",
+  "title": "Day Trader Skill",
+  "description": "11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar.",
+  "summary": "Eleven Claude skills designed for day traders to scan charts, track news, time entries, and simulate outcomes using Python and public data.",
+  "why_trending": "Developers are exploring this project for its collection of Claude-powered tools that handle chart scanning, risk management, and trade simulation without requiring API keys.",
+  "highlights": [
+    "Scans thousands of charts for opening-range breakouts and other setups",
+    "Simulates thousands of sessions and past trade outcomes before execution",
+    "Integrates Python scripts with Claude to manage risk and position sizes"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "claude",
+    "day-trading",
+    "backtesting",
+    "stock-market",
+    "python"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "backtesting",
+    "claude",
+    "claude-skills",
+    "day-trading",
+    "stock-market"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 13022,
+  "stars_7d": 0,
+  "forks": 3179,
+  "created_at": "2026-10-20T14:17:54Z",
+  "pushed_at": "2026-10-20T14:18:00Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 27.0,
+  "first_seen": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}
