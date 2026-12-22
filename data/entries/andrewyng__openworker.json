@@ -27,7 +27,7 @@
   "homepage": "http://openworker.com",
   "install_command": "npm install @openworkerai/harness-sdk",
   "alternatives": [],
-  "stars": 24115,
+  "stars": 24120,
   "stars_7d": 0,
   "forks": 3397,
   "created_at": "2026-07-20T01:52:32Z",
@@ -50,7 +50,7 @@
     },
     {
       "date": "2026-12-22",
-      "stars": 24115
+      "stars": 24120
     }
   ],
   "kind": "directory",
