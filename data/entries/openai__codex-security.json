@@ -1,0 +1,65 @@
+{
+  "id": "openai/codex-security",
+  "url": "https://github.com/openai/codex-security",
+  "owner": "openai",
+  "name": "codex-security",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
+  "title": "Codex Security",
+  "description": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
+  "summary": "An application security harness for finding, validating, and fixing vulnerabilities through a CLI or TypeScript SDK.",
+  "why_trending": "It provides a toolset for developers to run security scans, validate findings, and build workflows across multiple inference providers.",
+  "highlights": [
+    "Find, validate, and fix security vulnerabilities",
+    "Run terminal scans or use the TypeScript SDK",
+    "Support for multiple inference providers including Bedrock and OpenRouter"
+  ],
+  "category": "security",
+  "tags": [
+    "security",
+    "cli",
+    "typescript",
+    "devsecops",
+    "vulnerability-scanning"
+  ],
+  "language": "TypeScript",
+  "license": "Apache-2.0",
+  "topics": [
+    "ai-security",
+    "application-security",
+    "cli",
+    "code-scanning",
+    "codex",
+    "codex-security",
+    "cybersecurity",
+    "devsecops",
+    "nodejs",
+    "npm",
+    "openai",
+    "sdk",
+    "security",
+    "typescript",
+    "vulnerability-scanning"
+  ],
+  "homepage": "https://developers.openai.com/codex/security",
+  "install_command": "npm install --global @openai/codex-security",
+  "alternatives": [],
+  "stars": 14836,
+  "stars_7d": 0,
+  "forks": 1220,
+  "created_at": "2026-07-13T22:00:13Z",
+  "pushed_at": "2026-12-22T00:52:07Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 31.0,
+  "first_seen": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-07",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

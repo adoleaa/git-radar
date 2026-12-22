@@ -1,0 +1,48 @@
+{
+  "id": "shihabal3amri/DiPlay",
+  "url": "https://github.com/shihabal3amri/DiPlay",
+  "owner": "shihabal3amri",
+  "name": "DiPlay",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/42039842?v=4",
+  "title": "DiPlay",
+  "description": "Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview.",
+  "summary": "Independent CarPlay receiver app for compatible Android head units, supporting both wired and wireless connections.",
+  "why_trending": "Developers are looking at DiPlay for its independent implementation of wired and wireless CarPlay support on specific Android-based car head units without requiring external dongles.",
+  "highlights": [
+    "Supports wired USB and wireless CarPlay connections",
+    "Includes local diagnostic export and error reporting",
+    "Offers customizable resolution, frame rate, and display options"
+  ],
+  "category": "self-hosted",
+  "tags": [
+    "carplay",
+    "android",
+    "kotlin",
+    "automotive"
+  ],
+  "language": "Kotlin",
+  "license": "GPL-3.0",
+  "topics": [],
+  "homepage": "https://shihabal3amri.github.io/DiPlay/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 14850,
+  "stars_7d": 0,
+  "forks": 1904,
+  "created_at": "2026-09-24T15:36:38Z",
+  "pushed_at": "2026-12-21T22:31:51Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-09",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

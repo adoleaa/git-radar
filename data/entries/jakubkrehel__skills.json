@@ -1,0 +1,48 @@
+{
+  "id": "jakubkrehel/skills",
+  "url": "https://github.com/jakubkrehel/skills",
+  "owner": "jakubkrehel",
+  "name": "skills",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/87530089?v=4",
+  "title": "Skills",
+  "description": "A collection of agent skills that help you build great interfaces.",
+  "summary": "A collection of agent skills for developers to build and review user interfaces, covering typography, motion, and accessibility.",
+  "why_trending": "It provides structured agent instructions for tasks like interface reviews, motion design, and accessibility audits.",
+  "highlights": [
+    "Reviews interfaces across accessibility, layout, and motion",
+    "Builds UI components from Figma files or design images",
+    "Audits applications across various viewports"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "ui-design",
+    "accessibility",
+    "frontend"
+  ],
+  "language": "Markdown",
+  "license": "MIT",
+  "topics": [],
+  "homepage": "https://interfaces.dev/magazine/skills",
+  "install_command": "npx skills add jakubkrehel/skills",
+  "alternatives": [],
+  "stars": 14400,
+  "stars_7d": 0,
+  "forks": 576,
+  "created_at": "2026-07-10T08:58:36Z",
+  "pushed_at": "2026-12-19T15:30:32Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 31.0,
+  "first_seen": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-07",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

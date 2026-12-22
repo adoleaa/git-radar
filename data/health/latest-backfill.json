@@ -1,52 +1,50 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "added": [
     {
-      "id": "yc-software/qm",
-      "stars": 16688
+      "id": "dsh-market/dsh-market",
+      "stars": 15225
     },
     {
-      "id": "CopilotKit/OpenBot",
-      "stars": 16643
+      "id": "pengchujin/aerial-tv",
+      "stars": 15172
     },
     {
-      "id": "miuuyy/codex-chatgpt-web",
-      "stars": 16264
+      "id": "Minireel/HGhub",
+      "stars": 15181
     },
     {
-      "id": "peach-mitao/peach",
-      "stars": 16133
+      "id": "skuza-oss/vodka",
+      "stars": 17288
     },
     {
-      "id": "gelenmedya/rustyfiles",
-      "stars": 17590
+      "id": "shihabal3amri/DiPlay",
+      "stars": 14850
     },
     {
-      "id": "cdyforever/how-to-live-better",
-      "stars": 15639
+      "id": "openai/codex-security",
+      "stars": 14836
     },
     {
-      "id": "Fei-Away/Codex-Dream-Skin",
-      "stars": 15608
+      "id": "pollen-robotics/microduck",
+      "stars": 14588
     },
     {
-      "id": "genspark-ai/genoffice",
-      "stars": 15588
+      "id": "petergyang/no-ai-slop",
+      "stars": 14363
     },
     {
-      "id": "e2e-inc/e2e",
-      "stars": 15263
+      "id": "jakubkrehel/skills",
+      "stars": 14400
+    },
+    {
+      "id": "Jakeschincariol/instagram-agent-skill",
+      "stars": 14008
     }
   ],
-  "rejected": [
-    {
-      "id": "gamedev-skills/awesome-gamedev-agent-skills",
-      "by": "fact-checker",
-      "reason": "The entry's claim in 'why_trending' that developers use it to give AI agents specialized knowledge for building games across engines is not supported by the README, metadata, or SIGNALS data. No evidence of trending usage or popularity trends is provided."
-    }
-  ],
+  "rejected": [],
   "errors": [],
   "stopped": null,
-  "directory_total": 60,
-  "remaining": 522
+  "directory_total": 70,
+  "remaining": 512
 }

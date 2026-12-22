@@ -1,0 +1,48 @@
+{
+  "id": "pollen-robotics/microduck",
+  "url": "https://github.com/pollen-robotics/microduck",
+  "owner": "pollen-robotics",
+  "name": "microduck",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/19241070?v=4",
+  "title": "Microduck",
+  "description": "A Tiny biped duck robot 🦆",
+  "summary": "A tiny biped robot controlled by reinforcement learning policies running in Rust.",
+  "why_trending": "Developers are exploring its 50 Hz control loop, daemons on a Rockchip board, and sim2real reinforcement learning policies.",
+  "highlights": [
+    "Runs a 50 Hz control loop driving fifteen servos from neural policies",
+    "Supports walking, rolling, and picking up objects using a gamepad",
+    "Includes a simulated duck running real daemons against a body in MuJoCo"
+  ],
+  "category": "science-robotics",
+  "tags": [
+    "robotics",
+    "rust",
+    "reinforcement-learning",
+    "mujoco"
+  ],
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "topics": [],
+  "homepage": "https://pollen-robotics.com/microduck",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 14588,
+  "stars_7d": 0,
+  "forks": 1892,
+  "created_at": "2026-07-29T07:52:16Z",
+  "pushed_at": "2026-12-21T15:46:21Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 31.0,
+  "first_seen": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-07",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

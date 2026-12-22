@@ -1,0 +1,49 @@
+{
+  "id": "petergyang/no-ai-slop",
+  "url": "https://github.com/petergyang/no-ai-slop",
+  "owner": "petergyang",
+  "name": "no-ai-slop",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/2383268?v=4",
+  "title": "No AI Slop",
+  "description": "Removes 20+ patterns of AI slop from any piece of writing.",
+  "summary": "Removes over 20 common patterns of AI-generated writing from any text while preserving your personal voice.",
+  "why_trending": "It provides a reusable skill for AI coding agents and assistants to clean up repetitive stylistic clichés and predictable phrasing in writing.",
+  "highlights": [
+    "Removes binary contrasts, throat-clearing openers, and faux-insight setups",
+    "Detects specific slop patterns in existing writing",
+    "Installs globally into coding agents and assistants via package managers"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "ai",
+    "writing",
+    "editing",
+    "agent",
+    "openai"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [],
+  "homepage": "https://creatoreconomy.so/p/use-my-no-ai-slop-skill-to-remove-20-ai-slop-patterns",
+  "install_command": "npx skills add petergyang/no-ai-slop --skill no-ai-slop --global --yes",
+  "alternatives": [],
+  "stars": 14363,
+  "stars_7d": 0,
+  "forks": 1020,
+  "created_at": "2026-07-07T05:05:58Z",
+  "pushed_at": "2026-09-02T04:19:00Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 21.0,
+  "first_seen": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-07",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}
