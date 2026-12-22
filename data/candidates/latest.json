@@ -27,7 +27,7 @@
         "open_issues_count": 1,
         "subscribers_count": null,
         "created_at": "2026-12-17T17:24:49Z",
-        "pushed_at": "2026-12-20T10:39:36Z",
+        "pushed_at": "2026-12-22T22:54:05Z",
         "homepage": "https://agentskill.sh/@chen9965/skillblock",
         "topics": [
           "adblock",
@@ -62,10 +62,400 @@
       }
     },
     {
+      "id": "khang99kl/orca",
+      "score": 73.6,
+      "stars": 513,
+      "stars_7d": 513,
+      "age_days": 4,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "khang99kl/orca",
+          "source": "github-search",
+          "query": "topic:ai-agents"
+        }
+      ],
+      "repo": {
+        "full_name": "khang99kl/orca",
+        "html_url": "https://github.com/khang99kl/orca",
+        "description": "orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view.",
+        "language": "Python",
+        "stargazers_count": 513,
+        "forks_count": 8,
+        "open_issues_count": 1,
+        "subscribers_count": null,
+        "created_at": "2026-12-18T20:06:47Z",
+        "pushed_at": "2026-12-22T05:21:24Z",
+        "homepage": "https://khang99kl.github.io/orca/",
+        "topics": [
+          "agent-ide",
+          "ai-agents",
+          "automation",
+          "bot-fleet",
+          "claude-code",
+          "codex",
+          "grok",
+          "orca"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "NOASSERTION",
+        "owner_login": "khang99kl",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/277680238?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "vunokfertoas/artex",
+      "score": 73.6,
+      "stars": 513,
+      "stars_7d": 513,
+      "age_days": 4,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "vunokfertoas/artex",
+          "source": "github-search",
+          "query": "topic:mcp"
+        },
+        {
+          "id": "vunokfertoas/artex",
+          "source": "github-search",
+          "query": "topic:self-hosted"
+        }
+      ],
+      "repo": {
+        "full_name": "vunokfertoas/artex",
+        "html_url": "https://github.com/vunokfertoas/artex",
+        "description": "artex: an AI autonomous penetration-testing system — self-hosted, model-agnostic, MCP tool ecosystem, evidence-driven finding reports, one-click Docker deploy.",
+        "language": "Python",
+        "stargazers_count": 513,
+        "forks_count": 10,
+        "open_issues_count": 1,
+        "subscribers_count": null,
+        "created_at": "2026-12-18T20:08:34Z",
+        "pushed_at": "2026-12-22T05:21:02Z",
+        "homepage": "https://vunokfertoas.github.io/artex/",
+        "topics": [
+          "ai-pentest",
+          "artex",
+          "autonomous-agents",
+          "docker",
+          "golang",
+          "mcp",
+          "penetration-testing",
+          "self-hosted"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "NOASSERTION",
+        "owner_login": "vunokfertoas",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/272185837?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "binkljinokef/rea",
+      "score": 73.5,
+      "stars": 500,
+      "stars_7d": 500,
+      "age_days": 4,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "binkljinokef/rea",
+          "source": "github-search",
+          "query": "topic:mcp"
+        },
+        {
+          "id": "binkljinokef/rea",
+          "source": "github-search",
+          "query": "topic:cli"
+        },
+        {
+          "id": "binkljinokef/rea",
+          "source": "github-search",
+          "query": "topic:security"
+        }
+      ],
+      "repo": {
+        "full_name": "binkljinokef/rea",
+        "html_url": "https://github.com/binkljinokef/rea",
+        "description": "rea: reverse engineer anything — from app behavior to native binaries, with claude-code / dsh / mcp / cli integration, Android / Linux / Windows / macOS support and one-click reverse reports.",
+        "language": "Python",
+        "stargazers_count": 500,
+        "forks_count": 11,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-18T20:07:48Z",
+        "pushed_at": "2026-12-22T05:21:43Z",
+        "homepage": "https://binkljinokef.github.io/rea/",
+        "topics": [
+          "agent-skills",
+          "claude-code",
+          "cli",
+          "dsh-plugin",
+          "mcp",
+          "rea",
+          "reverse-engineering",
+          "security"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "NOASSERTION",
+        "owner_login": "binkljinokef",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/272183376?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "zeeekh35k/skills",
+      "score": 73.4,
+      "stars": 492,
+      "stars_7d": 492,
+      "age_days": 4,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "zeeekh35k/skills",
+          "source": "github-search",
+          "query": "topic:developer-tools"
+        }
+      ],
+      "repo": {
+        "full_name": "zeeekh35k/skills",
+        "html_url": "https://github.com/zeeekh35k/skills",
+        "description": "skills: a collection of engineer skills organized per the .agents directory convention — out-of-the-box, copy-paste ready, covering code, review, debug and release.",
+        "language": "Python",
+        "stargazers_count": 492,
+        "forks_count": 10,
+        "open_issues_count": 1,
+        "subscribers_count": null,
+        "created_at": "2026-12-18T20:07:16Z",
+        "pushed_at": "2026-12-22T05:21:34Z",
+        "homepage": "https://zeeekh35k.github.io/skills/",
+        "topics": [
+          "agents",
+          "claude-code",
+          "codex",
+          "developer-tools",
+          "prompt",
+          "prompt-engineering",
+          "shell",
+          "skills"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "NOASSERTION",
+        "owner_login": "zeeekh35k",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/277678417?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "bharinosha/t3code",
+      "score": 73.0,
+      "stars": 460,
+      "stars_7d": 460,
+      "age_days": 4,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "bharinosha/t3code",
+          "source": "github-search",
+          "query": "topic:ai-agents"
+        }
+      ],
+      "repo": {
+        "full_name": "bharinosha/t3code",
+        "html_url": "https://github.com/bharinosha/t3code",
+        "description": "t3code: control Claude Code / Codex from your phone or any computer — cloud terminal + scan-to-pair, take over a running session in 30 seconds.",
+        "language": "Python",
+        "stargazers_count": 460,
+        "forks_count": 8,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-18T20:07:26Z",
+        "pushed_at": "2026-12-22T05:20:25Z",
+        "homepage": "https://bharinosha.github.io/t3code/",
+        "topics": [
+          "ai-agents",
+          "claude-code",
+          "codex",
+          "mobile",
+          "remote-control",
+          "t3code",
+          "terminal",
+          "typescript"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "NOASSERTION",
+        "owner_login": "bharinosha",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/272133226?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "biomklfasery/decepticon",
+      "score": 72.1,
+      "stars": 394,
+      "stars_7d": 394,
+      "age_days": 4,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "biomklfasery/decepticon",
+          "source": "github-search",
+          "query": "topic:llm"
+        }
+      ],
+      "repo": {
+        "full_name": "biomklfasery/decepticon",
+        "html_url": "https://github.com/biomklfasery/decepticon",
+        "description": "decepticon: an autonomous AI red-team agent that orchestrates the full pentest workflow with LangGraph — planning, recon, verification and a reviewable evidence chain.",
+        "language": "Python",
+        "stargazers_count": 394,
+        "forks_count": 7,
+        "open_issues_count": 1,
+        "subscribers_count": null,
+        "created_at": "2026-12-18T20:07:57Z",
+        "pushed_at": "2026-12-22T05:20:51Z",
+        "homepage": "https://biomklfasery.github.io/decepticon/",
+        "topics": [
+          "ai-agent",
+          "autonomous",
+          "cybersecurity",
+          "decepticon",
+          "langgraph",
+          "llm",
+          "pentest",
+          "red-team"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "NOASSERTION",
+        "owner_login": "biomklfasery",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/272184145?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "joranemla/tailremote",
+      "score": 72.1,
+      "stars": 394,
+      "stars_7d": 394,
+      "age_days": 4,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "joranemla/tailremote",
+          "source": "github-search",
+          "query": "topic:self-hosted"
+        }
+      ],
+      "repo": {
+        "full_name": "joranemla/tailremote",
+        "html_url": "https://github.com/joranemla/tailremote",
+        "description": "tailremote: 0.5MB ultra-low-latency remote desktop with Tailscale mesh, HEVC encoding and WebRTC transport, plus virtual display support for headless machines.",
+        "language": "Python",
+        "stargazers_count": 394,
+        "forks_count": 9,
+        "open_issues_count": 1,
+        "subscribers_count": null,
+        "created_at": "2026-12-18T20:07:36Z",
+        "pushed_at": "2026-12-22T05:20:35Z",
+        "homepage": "https://joranemla.github.io/tailremote/",
+        "topics": [
+          "c",
+          "hevc",
+          "low-latency",
+          "remote-desktop",
+          "self-hosted",
+          "tailremote",
+          "tailscale",
+          "webrtc"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "NOASSERTION",
+        "owner_login": "joranemla",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/272134220?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "21ar/open-ui",
+      "score": 72.0,
+      "stars": 2656,
+      "stars_7d": 2656,
+      "age_days": 1,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "21ar/open-ui",
+          "source": "github-search",
+          "query": "new"
+        }
+      ],
+      "repo": {
+        "full_name": "21ar/open-ui",
+        "html_url": "https://github.com/21ar/open-ui",
+        "description": null,
+        "language": "Swift",
+        "stargazers_count": 2656,
+        "forks_count": 301,
+        "open_issues_count": 2,
+        "subscribers_count": null,
+        "created_at": "2026-12-21T06:15:06Z",
+        "pushed_at": "2026-12-22T06:04:38Z",
+        "homepage": null,
+        "topics": [],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": null,
+        "owner_login": "21ar",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/77522916?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
       "id": "casoukmilert/strata",
-      "score": 68.4,
-      "stars": 208,
-      "stars_7d": 208,
+      "score": 70.4,
+      "stars": 293,
+      "stars_7d": 293,
       "age_days": 5,
       "sources": [
         "github-search"
@@ -82,7 +472,7 @@
         "html_url": "https://github.com/casoukmilert/strata",
         "description": "strata runs big AI models on consumer hardware with a one-click install for Windows, Linux and Mac, an auto-tuned inference runtime and local inference.",
         "language": "Python",
-        "stargazers_count": 208,
+        "stargazers_count": 293,
         "forks_count": 16,
         "open_issues_count": 0,
         "subscribers_count": null,
@@ -107,10 +497,60 @@
       }
     },
     {
+      "id": "khang99kl/ai-pentest",
+      "score": 68.1,
+      "stars": 200,
+      "stars_7d": 200,
+      "age_days": 0,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "khang99kl/ai-pentest",
+          "source": "github-search",
+          "query": "topic:cli"
+        }
+      ],
+      "repo": {
+        "full_name": "khang99kl/ai-pentest",
+        "html_url": "https://github.com/khang99kl/ai-pentest",
+        "description": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
+        "language": "Python",
+        "stargazers_count": 200,
+        "forks_count": 12,
+        "open_issues_count": 2,
+        "subscribers_count": null,
+        "created_at": "2026-12-22T00:14:01Z",
+        "pushed_at": "2026-12-22T03:42:54Z",
+        "homepage": "https://khang99kl.github.io/ai-pentest/",
+        "topics": [
+          "ai-pentest",
+          "ai-security",
+          "cli",
+          "owasp",
+          "penetration-testing",
+          "python",
+          "security-audit",
+          "security-tools",
+          "vulnerability-scanner",
+          "web-security"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "NOASSERTION",
+        "owner_login": "khang99kl",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/277680238?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
       "id": "Limbo0x01/osm",
-      "score": 67.8,
-      "stars": 80,
-      "stars_7d": 80,
+      "score": 68.0,
+      "stars": 83,
+      "stars_7d": 83,
       "age_days": 1,
       "sources": [
         "github-search"
@@ -132,7 +572,7 @@
         "html_url": "https://github.com/Limbo0x01/osm",
         "description": "The terminal AI agent for bug bounty, pentesting and CTF. Sandboxed commands, any model (local or API), flags proven from real output, learns from its wins. Pure Go, zero dependencies.",
         "language": "Go",
-        "stargazers_count": 80,
+        "stargazers_count": 83,
         "forks_count": 10,
         "open_issues_count": 0,
         "subscribers_count": null,
@@ -170,154 +610,51 @@
       }
     },
     {
-      "id": "Toolbloxindex/ROUTEKEY",
-      "score": 67.3,
-      "stars": 74,
-      "stars_7d": 74,
-      "age_days": 3,
+      "id": "hawerjamon/ai-character",
+      "score": 67.4,
+      "stars": 176,
+      "stars_7d": 176,
+      "age_days": 2,
       "sources": [
         "github-search"
       ],
       "signals": [
         {
-          "id": "Toolbloxindex/ROUTEKEY",
+          "id": "hawerjamon/ai-character",
           "source": "github-search",
-          "query": "topic:computer-vision"
+          "query": "topic:cli"
         }
       ],
       "repo": {
-        "full_name": "Toolbloxindex/ROUTEKEY",
-        "html_url": "https://github.com/Toolbloxindex/ROUTEKEY",
-        "description": "Global GPS-free driving video geolocation from OpenStreetMap road geometry.",
+        "full_name": "hawerjamon/ai-character",
+        "html_url": "https://github.com/hawerjamon/ai-character",
+        "description": "Design an ai character card (name, traits, voice, scenario) and export roleplay prompts with the AI Character CLI. Try the live card preview, validator and JSON export.",
         "language": "Python",
-        "stargazers_count": 74,
-        "forks_count": 9,
-        "open_issues_count": 0,
+        "stargazers_count": 176,
+        "forks_count": 7,
+        "open_issues_count": 1,
         "subscribers_count": null,
-        "created_at": "2026-12-19T19:38:31Z",
-        "pushed_at": "2026-12-21T03:28:27Z",
-        "homepage": "https://www.tomdco.com/projects/routekey",
+        "created_at": "2026-12-20T20:59:37Z",
+        "pushed_at": "2026-12-22T03:43:09Z",
+        "homepage": "https://hawerjamon.github.io/ai-character/",
         "topics": [
-          "computer-vision",
-          "dashcam",
-          "geoint",
-          "geolocation",
-          "openstreetmap",
-          "osint",
-          "privacy",
+          "ai",
+          "ai-tools",
+          "automation",
+          "character",
+          "cli",
+          "developer-tools",
+          "open-source",
           "python",
-          "pytorch",
-          "rust",
-          "spatial-privacy",
-          "visual-odometry"
+          "tools"
         ],
         "fork": false,
         "archived": false,
         "disabled": false,
         "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "Toolbloxindex",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/130717248?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "ademirj93/aadhaar-number-checker",
-      "score": 67.1,
-      "stars": 71,
-      "stars_7d": 71,
-      "age_days": 4,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "ademirj93/aadhaar-number-checker",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "ademirj93/aadhaar-number-checker",
-        "html_url": "https://github.com/ademirj93/aadhaar-number-checker",
-        "description": "Aadhaar number format and Verhoeff checksum validator (runs in your browser). FaceOnLive on-device face recognition, liveness detection and ID verification SDK example across platforms for identity verification. Source code, setup steps and integration notes.",
-        "language": "JavaScript",
-        "stargazers_count": 71,
-        "forks_count": 64,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-18T15:01:12Z",
-        "pushed_at": "2026-12-22T01:57:18Z",
-        "homepage": null,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition",
-          "face-sdk",
-          "faceonlive",
-          "identity-verification",
-          "liveness-detection",
-          "sample-code",
-          "sdk"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "ademirj93",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/71949197?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "AndyDufresne422/rut-validator-chile-js",
-      "score": 67.1,
-      "stars": 71,
-      "stars_7d": 71,
-      "age_days": 4,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "AndyDufresne422/rut-validator-chile-js",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "AndyDufresne422/rut-validator-chile-js",
-        "html_url": "https://github.com/AndyDufresne422/rut-validator-chile-js",
-        "description": "Chilean RUT validator and formatter. Validate a Chilean RUT, work out its check digit, and format it the way people expect to see it. FaceOnLive face recognition and liveness across platforms for identity verification.",
-        "language": "JavaScript",
-        "stargazers_count": 71,
-        "forks_count": 63,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-18T15:38:43Z",
-        "pushed_at": "2026-12-22T01:57:35Z",
-        "homepage": null,
-        "topics": [
-          "biometrics",
-          "computer-vision",
-          "cross-platform",
-          "face-recognition",
-          "face-sdk",
-          "faceonlive",
-          "identity-verification",
-          "liveness-detection",
-          "sample-code",
-          "sdk"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "AndyDufresne422",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/46950773?v=4",
+        "license": "NOASSERTION",
+        "owner_login": "hawerjamon",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/272184939?v=4",
         "owner_type": "User"
       }
     },
@@ -417,9 +754,9 @@
     },
     {
       "id": "day50-dev/unrefuse",
-      "score": 63.7,
-      "stars": 59,
-      "stars_7d": 59,
+      "score": 64.0,
+      "stars": 62,
+      "stars_7d": 62,
       "age_days": 0,
       "sources": [
         "hackernews"
@@ -428,16 +765,16 @@
         {
           "id": "day50-dev/unrefuse",
           "source": "hackernews",
-          "points": 133,
-          "comments": 23,
+          "points": 136,
+          "comments": 24,
           "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
           "link": "https://news.ycombinator.com/item?id=51001491"
         },
         {
           "id": "day50-dev/unrefuse",
           "source": "hackernews",
-          "points": 133,
-          "comments": 23,
+          "points": 136,
+          "comments": 24,
           "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
           "link": "https://news.ycombinator.com/item?id=51001491"
         }
@@ -447,7 +784,7 @@
         "html_url": "https://github.com/day50-dev/unrefuse",
         "description": "Pi, Claude Code and OpenCode plugin that automates switching when you hit refusals, with an optional confirmation. ",
         "language": "TypeScript",
-        "stargazers_count": 59,
+        "stargazers_count": 62,
         "forks_count": 1,
         "open_issues_count": 0,
         "subscribers_count": 1,
@@ -466,9 +803,60 @@
       }
     },
     {
+      "id": "Jakubantalik/transitions.dev",
+      "score": 55.2,
+      "stars": 7432,
+      "stars_7d": 1490,
+      "age_days": 245,
+      "sources": [
+        "github-trending"
+      ],
+      "signals": [
+        {
+          "id": "Jakubantalik/transitions.dev",
+          "source": "github-trending",
+          "period": "daily",
+          "language_filter": "all",
+          "rank": 17,
+          "stars_gained": 298
+        }
+      ],
+      "repo": {
+        "full_name": "Jakubantalik/transitions.dev",
+        "html_url": "https://github.com/Jakubantalik/transitions.dev",
+        "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+        "language": "HTML",
+        "stargazers_count": 7432,
+        "forks_count": 355,
+        "open_issues_count": 22,
+        "subscribers_count": 17,
+        "created_at": "2026-04-21T21:01:08Z",
+        "pushed_at": "2026-12-22T23:05:35Z",
+        "homepage": "https://transitions.dev/",
+        "topics": [
+          "design",
+          "motion",
+          "motionskill",
+          "product",
+          "skill",
+          "ui-design",
+          "ux",
+          "ux-design"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "NOASSERTION",
+        "owner_login": "Jakubantalik",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/14873517?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
       "id": "pbakaus/impeccable",
       "score": 54.8,
-      "stars": 129683,
+      "stars": 129731,
       "stars_7d": 2410,
       "age_days": 401,
       "sources": [
@@ -489,12 +877,12 @@
         "html_url": "https://github.com/pbakaus/impeccable",
         "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
         "language": "Rust",
-        "stargazers_count": 129683,
+        "stargazers_count": 129731,
         "forks_count": 7932,
-        "open_issues_count": 80,
+        "open_issues_count": 81,
         "subscribers_count": 218,
         "created_at": "2025-11-16T01:52:04Z",
-        "pushed_at": "2026-12-22T19:38:45Z",
+        "pushed_at": "2026-12-22T20:15:44Z",
         "homepage": "https://impeccable.style",
         "topics": [
           "agent-skills",
@@ -516,7 +904,7 @@
     {
       "id": "sirkirby/unifi-mcp",
       "score": 54.4,
-      "stars": 1448,
+      "stars": 1453,
       "stars_7d": 525,
       "age_days": 610,
       "sources": [
@@ -537,12 +925,12 @@
         "html_url": "https://github.com/sirkirby/unifi-mcp",
         "description": "MCP servers & Graph API for the UniFi suite of applications, Network, Protect, and Access",
         "language": "Python",
-        "stargazers_count": 1448,
+        "stargazers_count": 1453,
         "forks_count": 199,
         "open_issues_count": 27,
         "subscribers_count": 6,
         "created_at": "2025-04-21T18:41:43Z",
-        "pushed_at": "2026-12-22T11:02:13Z",
+        "pushed_at": "2026-12-22T22:30:45Z",
         "homepage": "https://unifimcp.com/",
         "topics": [
           "agentic-ai",
@@ -567,7 +955,7 @@
     {
       "id": "MDX-Tom/gpt-instruct",
       "score": 54.4,
-      "stars": 13053,
+      "stars": 13057,
       "stars_7d": 630,
       "age_days": 164,
       "sources": [
@@ -588,8 +976,8 @@
         "html_url": "https://github.com/MDX-Tom/gpt-instruct",
         "description": "A Codex jailbreak prompt and test pack for gpt. 针对 gpt 系列的 Codex 破甲提示词与测试包。",
         "language": "Python",
-        "stargazers_count": 13053,
-        "forks_count": 1652,
+        "stargazers_count": 13057,
+        "forks_count": 1653,
         "open_issues_count": 40,
         "subscribers_count": 51,
         "created_at": "2026-07-11T09:44:24Z",
@@ -609,7 +997,7 @@
     {
       "id": "Javis603/token-monitor",
       "score": 54.4,
-      "stars": 4891,
+      "stars": 4893,
       "stars_7d": 499,
       "age_days": 217,
       "sources": [
@@ -630,8 +1018,8 @@
         "html_url": "https://github.com/Javis603/token-monitor",
         "description": "Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 59+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.",
         "language": "JavaScript",
-        "stargazers_count": 4891,
-        "forks_count": 466,
+        "stargazers_count": 4893,
+        "forks_count": 467,
         "open_issues_count": 168,
         "subscribers_count": 7,
         "created_at": "2026-05-19T09:33:54Z",
@@ -672,7 +1060,7 @@
     {
       "id": "clash-verge-rev/clash-verge-rev",
       "score": 54.3,
-      "stars": 166764,
+      "stars": 166766,
       "stars_7d": 2193,
       "age_days": 1127,
       "sources": [
@@ -693,7 +1081,7 @@
         "html_url": "https://github.com/clash-verge-rev/clash-verge-rev",
         "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
         "language": "Rust",
-        "stargazers_count": 166764,
+        "stargazers_count": 166766,
         "forks_count": 11914,
         "open_issues_count": 612,
         "subscribers_count": 410,
@@ -723,7 +1111,7 @@
     {
       "id": "hacksider/Deep-Live-Cam",
       "score": 54.2,
-      "stars": 100541,
+      "stars": 100613,
       "stars_7d": 2060,
       "age_days": 1185,
       "sources": [
@@ -752,8 +1140,8 @@
         "html_url": "https://github.com/hacksider/Deep-Live-Cam",
         "description": "real time face swap and one-click video deepfake with only a single image",
         "language": "Python",
-        "stargazers_count": 100541,
-        "forks_count": 14732,
+        "stargazers_count": 100613,
+        "forks_count": 14733,
         "open_issues_count": 54,
         "subscribers_count": 571,
         "created_at": "2023-09-24T13:19:31Z",
@@ -792,7 +1180,7 @@
     {
       "id": "can1357/oh-my-pi",
       "score": 54.2,
-      "stars": 41796,
+      "stars": 41810,
       "stars_7d": 680,
       "age_days": 356,
       "sources": [
@@ -813,12 +1201,12 @@
         "html_url": "https://github.com/can1357/oh-my-pi",
         "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
         "language": "TypeScript",
-        "stargazers_count": 41796,
-        "forks_count": 5006,
-        "open_issues_count": 2125,
+        "stargazers_count": 41810,
+        "forks_count": 5008,
+        "open_issues_count": 2141,
         "subscribers_count": 105,
         "created_at": "2025-12-31T14:01:28Z",
-        "pushed_at": "2026-12-22T19:04:02Z",
+        "pushed_at": "2026-12-22T22:57:06Z",
         "homepage": "https://omp.sh",
         "topics": [
           "ai-agent",
@@ -850,7 +1238,7 @@
     {
       "id": "abhinavxd/libredesk",
       "score": 54.2,
-      "stars": 5698,
+      "stars": 5700,
       "stars_7d": 1010,
       "age_days": 954,
       "sources": [
@@ -871,12 +1259,12 @@
         "html_url": "https://github.com/abhinavxd/libredesk",
         "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
         "language": "Go",
-        "stargazers_count": 5698,
+        "stargazers_count": 5700,
         "forks_count": 533,
         "open_issues_count": 130,
         "subscribers_count": 21,
         "created_at": "2024-05-12T12:14:24Z",
-        "pushed_at": "2026-12-22T19:35:37Z",
+        "pushed_at": "2026-12-22T20:19:19Z",
         "homepage": "https://libredesk.io",
         "topics": [
           "ai-agent",
@@ -911,7 +1299,7 @@
     {
       "id": "nextlevelbuilder/ui-ux-pro-max-skill",
       "score": 54.1,
-      "stars": 167121,
+      "stars": 167263,
       "stars_7d": 2075,
       "age_days": 387,
       "sources": [
@@ -940,12 +1328,12 @@
         "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
         "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
         "language": "Python",
-        "stargazers_count": 167121,
-        "forks_count": 17489,
-        "open_issues_count": 102,
-        "subscribers_count": 628,
+        "stargazers_count": 167263,
+        "forks_count": 17497,
+        "open_issues_count": 101,
+        "subscribers_count": 629,
         "created_at": "2025-11-30T11:36:31Z",
-        "pushed_at": "2026-12-22T19:04:43Z",
+        "pushed_at": "2026-12-22T22:04:45Z",
         "homepage": "https://www.uupm.cc/",
         "topics": [
           "ai-skills",
@@ -981,7 +1369,7 @@
     {
       "id": "immich-app/immich",
       "score": 54.1,
-      "stars": 123591,
+      "stars": 123609,
       "stars_7d": 2024,
       "age_days": 1783,
       "sources": [
@@ -1010,12 +1398,12 @@
         "html_url": "https://github.com/immich-app/immich",
         "description": "High performance self-hosted photo and video management solution.",
         "language": "TypeScript",
-        "stargazers_count": 123591,
-        "forks_count": 8040,
-        "open_issues_count": 629,
+        "stargazers_count": 123609,
+        "forks_count": 8044,
+        "open_issues_count": 626,
         "subscribers_count": 420,
         "created_at": "2022-02-03T15:56:27Z",
-        "pushed_at": "2026-12-22T19:53:39Z",
+        "pushed_at": "2026-12-22T22:59:09Z",
         "homepage": "https://immich.app",
         "topics": [
           "backup-tool",
@@ -1048,7 +1436,7 @@
     {
       "id": "yikart/AiToEarn",
       "score": 54.0,
-      "stars": 30894,
+      "stars": 30900,
       "stars_7d": 1651,
       "age_days": 666,
       "sources": [
@@ -1069,8 +1457,8 @@
         "html_url": "https://github.com/yikart/AiToEarn",
         "description": "Let's use AI to Earn!",
         "language": "TypeScript",
-        "stargazers_count": 30894,
-        "forks_count": 5285,
+        "stargazers_count": 30900,
+        "forks_count": 5286,
         "open_issues_count": 10,
         "subscribers_count": 895,
         "created_at": "2025-02-24T08:03:24Z",
@@ -1107,7 +1495,7 @@
     {
       "id": "monid-ai/monid",
       "score": 54.0,
-      "stars": 6076,
+      "stars": 6079,
       "stars_7d": 486,
       "age_days": 118,
       "sources": [
@@ -1128,7 +1516,7 @@
         "html_url": "https://github.com/monid-ai/monid",
         "description": "Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8",
         "language": "TypeScript",
-        "stargazers_count": 6076,
+        "stargazers_count": 6079,
         "forks_count": 834,
         "open_issues_count": 262,
         "subscribers_count": 128,
@@ -1150,9 +1538,70 @@
       }
     },
     {
+      "id": "anomalyco/blood",
+      "score": 53.7,
+      "stars": 3587,
+      "stars_7d": 0,
+      "age_days": 10,
+      "sources": [
+        "github-search",
+        "hackernews"
+      ],
+      "signals": [
+        {
+          "id": "anomalyco/blood",
+          "source": "github-search",
+          "query": "new"
+        },
+        {
+          "id": "anomalyco/blood",
+          "source": "github-search",
+          "query": "topic:cli"
+        },
+        {
+          "id": "anomalyco/blood",
+          "source": "hackernews",
+          "points": 234,
+          "comments": 115,
+          "title": "Blood – Programming Language",
+          "link": "https://news.ycombinator.com/item?id=51013015"
+        }
+      ],
+      "repo": {
+        "full_name": "anomalyco/blood",
+        "html_url": "https://github.com/anomalyco/blood",
+        "description": "A stupidly fast language for building anything.",
+        "language": "C",
+        "stargazers_count": 3587,
+        "forks_count": 65,
+        "open_issues_count": 303,
+        "subscribers_count": null,
+        "created_at": "2026-12-12T01:26:58Z",
+        "pushed_at": "2026-12-22T23:20:24Z",
+        "homepage": "https://blood-lang.org",
+        "topics": [
+          "algebraic-effects",
+          "blood",
+          "cli",
+          "compiler",
+          "programming-language",
+          "refinement-types",
+          "systems-programming"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "dev",
+        "license": "MIT",
+        "owner_login": "anomalyco",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/66570915?v=4",
+        "owner_type": "Organization"
+      }
+    },
+    {
       "id": "elie222/rakazo",
       "score": 53.6,
-      "stars": 12404,
+      "stars": 12414,
       "stars_7d": 510,
       "age_days": 131,
       "sources": [
@@ -1173,12 +1622,12 @@
         "html_url": "https://github.com/elie222/rakazo",
         "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
         "language": "TypeScript",
-        "stargazers_count": 12404,
-        "forks_count": 2218,
-        "open_issues_count": 676,
+        "stargazers_count": 12414,
+        "forks_count": 2219,
+        "open_issues_count": 680,
         "subscribers_count": 48,
         "created_at": "2026-08-13T06:28:56Z",
-        "pushed_at": "2026-12-22T19:53:16Z",
+        "pushed_at": "2026-12-22T23:19:55Z",
         "homepage": "https://rakazo.com",
         "topics": [
           "ai-agents",
@@ -1215,7 +1664,7 @@
     {
       "id": "vercel-labs/skills",
       "score": 53.6,
-      "stars": 44693,
+      "stars": 44706,
       "stars_7d": 585,
       "age_days": 342,
       "sources": [
@@ -1236,9 +1685,9 @@
         "html_url": "https://github.com/vercel-labs/skills",
         "description": "The open agent skills tool - npx skills",
         "language": "TypeScript",
-        "stargazers_count": 44693,
-        "forks_count": 4048,
-        "open_issues_count": 756,
+        "stargazers_count": 44706,
+        "forks_count": 4052,
+        "open_issues_count": 760,
         "subscribers_count": 152,
         "created_at": "2026-01-14T21:31:18Z",
         "pushed_at": "2026-12-22T08:06:07Z",
@@ -1257,7 +1706,7 @@
     {
       "id": "hxreborn/morphe-patches",
       "score": 53.6,
-      "stars": 850,
+      "stars": 855,
       "stars_7d": 230,
       "age_days": 158,
       "sources": [
@@ -1278,12 +1727,12 @@
         "html_url": "https://github.com/hxreborn/morphe-patches",
         "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
         "language": "Java",
-        "stargazers_count": 850,
+        "stargazers_count": 855,
         "forks_count": 48,
         "open_issues_count": 32,
         "subscribers_count": 9,
         "created_at": "2026-07-17T07:16:52Z",
-        "pushed_at": "2026-12-22T19:32:47Z",
+        "pushed_at": "2026-12-22T23:05:39Z",
         "homepage": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
         "topics": [
           "adblock",
@@ -1314,7 +1763,7 @@
     {
       "id": "google/skills",
       "score": 53.5,
-      "stars": 26654,
+      "stars": 26705,
       "stars_7d": 545,
       "age_days": 266,
       "sources": [
@@ -1343,7 +1792,7 @@
         "html_url": "https://github.com/google/skills",
         "description": "Agent Skills for Google products and technologies",
         "language": "Python",
-        "stargazers_count": 26654,
+        "stargazers_count": 26705,
         "forks_count": 2230,
         "open_issues_count": 57,
         "subscribers_count": 166,
@@ -1368,7 +1817,7 @@
     {
       "id": "davidondrej/cloudroom",
       "score": 53.2,
-      "stars": 2900,
+      "stars": 2901,
       "stars_7d": 342,
       "age_days": 96,
       "sources": [
@@ -1389,9 +1838,9 @@
         "html_url": "https://github.com/davidondrej/cloudroom",
         "description": "Cloud agents for any harness. Claude Code, Codex, Pi, and OpenCode run in isolated sandboxes, and live sessions move between your Mac and the cloud.",
         "language": "TypeScript",
-        "stargazers_count": 2900,
-        "forks_count": 433,
-        "open_issues_count": 139,
+        "stargazers_count": 2901,
+        "forks_count": 434,
+        "open_issues_count": 141,
         "subscribers_count": 17,
         "created_at": "2026-09-17T18:56:56Z",
         "pushed_at": "2026-12-22T12:42:57Z",
@@ -1428,7 +1877,7 @@
     {
       "id": "earendil-works/pi",
       "score": 53.1,
-      "stars": 128469,
+      "stars": 128504,
       "stars_7d": 1550,
       "age_days": 500,
       "sources": [
@@ -1457,12 +1906,12 @@
         "html_url": "https://github.com/earendil-works/pi",
         "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
         "language": "TypeScript",
-        "stargazers_count": 128469,
-        "forks_count": 16704,
+        "stargazers_count": 128504,
+        "forks_count": 16713,
         "open_issues_count": 340,
-        "subscribers_count": 360,
+        "subscribers_count": 361,
         "created_at": "2025-08-09T14:03:50Z",
-        "pushed_at": "2026-12-22T18:53:43Z",
+        "pushed_at": "2026-12-22T22:36:35Z",
         "homepage": "",
         "topics": [],
         "fork": false,
@@ -1478,7 +1927,7 @@
     {
       "id": "mbillow/localthings",
       "score": 53.0,
-      "stars": 1993,
+      "stars": 1996,
       "stars_7d": 295,
       "age_days": 175,
       "sources": [
@@ -1499,12 +1948,12 @@
         "html_url": "https://github.com/mbillow/localthings",
         "description": "Control your Samsung appliances from Home Assistant over your home network, with no cloud account.",
         "language": "Python",
-        "stargazers_count": 1993,
+        "stargazers_count": 1996,
         "forks_count": 221,
-        "open_issues_count": 133,
+        "open_issues_count": 135,
         "subscribers_count": 9,
         "created_at": "2026-06-30T21:30:14Z",
-        "pushed_at": "2026-12-22T18:15:07Z",
+        "pushed_at": "2026-12-22T21:24:57Z",
         "homepage": "",
         "topics": [
           "coap-protocol",
@@ -1531,7 +1980,7 @@
     {
       "id": "unitycatalog/unitycatalog",
       "score": 53.0,
-      "stars": 4382,
+      "stars": 4383,
       "stars_7d": 755,
       "age_days": 922,
       "sources": [
@@ -1552,12 +2001,12 @@
         "html_url": "https://github.com/unitycatalog/unitycatalog",
         "description": "Open, Multi-modal Catalog for Data & AI",
         "language": "Java",
-        "stargazers_count": 4382,
+        "stargazers_count": 4383,
         "forks_count": 806,
-        "open_issues_count": 582,
+        "open_issues_count": 579,
         "subscribers_count": 52,
         "created_at": "2024-06-13T14:39:25Z",
-        "pushed_at": "2026-12-22T00:56:32Z",
+        "pushed_at": "2026-12-22T21:19:58Z",
         "homepage": "https://unitycatalog.io/",
         "topics": [
           "apache-iceberg",
@@ -1580,7 +2029,7 @@
     {
       "id": "incoai/splash",
       "score": 52.8,
-      "stars": 4749,
+      "stars": 4758,
       "stars_7d": 360,
       "age_days": 95,
       "sources": [
@@ -1601,10 +2050,10 @@
         "html_url": "https://github.com/incoai/splash",
         "description": "A local inference engine for Apple silicon, built around the model.",
         "language": "C++",
-        "stargazers_count": 4749,
-        "forks_count": 507,
-        "open_issues_count": 356,
-        "subscribers_count": 33,
+        "stargazers_count": 4758,
+        "forks_count": 508,
+        "open_issues_count": 368,
+        "subscribers_count": 32,
         "created_at": "2026-09-18T20:01:48Z",
         "pushed_at": "2026-12-21T09:04:59Z",
         "homepage": "https://inco.ai/blog/splash/",
@@ -1660,10 +2109,10 @@
         "language": "Java",
         "stargazers_count": 1151,
         "forks_count": 156,
-        "open_issues_count": 15,
+        "open_issues_count": 14,
         "subscribers_count": 11,
         "created_at": "2026-06-23T05:02:07Z",
-        "pushed_at": "2026-12-21T22:18:45Z",
+        "pushed_at": "2026-12-22T23:08:45Z",
         "homepage": "https://abdurazaaqmohammed.github.io/mpmanager",
         "topics": [
           "android-filemanager",
@@ -1681,510 +2130,6 @@
         "owner_avatar": "https://avatars.githubusercontent.com/u/56937889?v=4",
         "owner_type": "User"
       }
-    },
-    {
-      "id": "betterleaks/betterleaks",
-      "score": 52.3,
-      "stars": 3658,
-      "stars_7d": 306,
-      "age_days": 322,
-      "sources": [
-        "github-trending"
-      ],
-      "signals": [
-        {
-          "id": "betterleaks/betterleaks",
-          "source": "github-trending",
-          "period": "weekly",
-          "language_filter": "go",
-          "rank": 7,
-          "stars_gained": 306
-        }
-      ],
-      "repo": {
-        "full_name": "betterleaks/betterleaks",
-        "html_url": "https://github.com/betterleaks/betterleaks",
-        "description": "Find leaked secrets everywhere.",
-        "language": "Go",
-        "stargazers_count": 3658,
-        "forks_count": 283,
-        "open_issues_count": 227,
-        "subscribers_count": 9,
-        "created_at": "2026-02-03T18:21:41Z",
-        "pushed_at": "2026-12-22T17:57:41Z",
-        "homepage": "https://betterleaks.com",
-        "topics": [],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "betterleaks",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/249348939?v=4",
-        "owner_type": "Organization"
-      }
-    },
-    {
-      "id": "maboloshi/github-chinese",
-      "score": 52.2,
-      "stars": 41982,
-      "stars_7d": 1114,
-      "age_days": 1912,
-      "sources": [
-        "github-trending"
-      ],
-      "signals": [
-        {
-          "id": "maboloshi/github-chinese",
-          "source": "github-trending",
-          "period": "weekly",
-          "language_filter": "javascript",
-          "rank": 6,
-          "stars_gained": 1114
-        }
-      ],
-      "repo": {
-        "full_name": "maboloshi/github-chinese",
-        "html_url": "https://github.com/maboloshi/github-chinese",
-        "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
-        "language": "JavaScript",
-        "stargazers_count": 41982,
-        "forks_count": 2286,
-        "open_issues_count": 75,
-        "subscribers_count": 161,
-        "created_at": "2021-09-27T08:47:55Z",
-        "pushed_at": "2026-12-22T07:10:16Z",
-        "homepage": "https://maboloshi.github.io/github-chinese/",
-        "topics": [
-          "github",
-          "greasyfork",
-          "macaque",
-          "tampermonkey",
-          "userscript",
-          "violentmonkey"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "gh-pages",
-        "license": "GPL-3.0",
-        "owner_login": "maboloshi",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/7850715?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "aquasecurity/trivy",
-      "score": 52.1,
-      "stars": 41290,
-      "stars_7d": 1086,
-      "age_days": 2812,
-      "sources": [
-        "github-trending"
-      ],
-      "signals": [
-        {
-          "id": "aquasecurity/trivy",
-          "source": "github-trending",
-          "period": "weekly",
-          "language_filter": "go",
-          "rank": 1,
-          "stars_gained": 1086
-        }
-      ],
-      "repo": {
-        "full_name": "aquasecurity/trivy",
-        "html_url": "https://github.com/aquasecurity/trivy",
-        "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-        "language": "Go",
-        "stargazers_count": 41290,
-        "forks_count": 1114,
-        "open_issues_count": 401,
-        "subscribers_count": 232,
-        "created_at": "2019-04-11T01:01:07Z",
-        "pushed_at": "2026-12-22T11:50:42Z",
-        "homepage": "https://trivy.dev",
-        "topics": [
-          "containers",
-          "devsecops",
-          "docker",
-          "go",
-          "golang",
-          "hacktoberfest",
-          "iac",
-          "infrastructure-as-code",
-          "kubernetes",
-          "misconfiguration",
-          "security",
-          "security-tools",
-          "vulnerability",
-          "vulnerability-detection",
-          "vulnerability-scanners"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "Apache-2.0",
-        "owner_login": "aquasecurity",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/12783832?v=4",
-        "owner_type": "Organization"
-      }
-    },
-    {
-      "id": "avelino/awesome-go",
-      "score": 52.0,
-      "stars": 201187,
-      "stars_7d": 1175,
-      "age_days": 4552,
-      "sources": [
-        "github-trending"
-      ],
-      "signals": [
-        {
-          "id": "avelino/awesome-go",
-          "source": "github-trending",
-          "period": "daily",
-          "language_filter": "go",
-          "rank": 16,
-          "stars_gained": 235
-        }
-      ],
-      "repo": {
-        "full_name": "avelino/awesome-go",
-        "html_url": "https://github.com/avelino/awesome-go",
-        "description": "A curated list of awesome Go frameworks, libraries and software",
-        "language": "Go",
-        "stargazers_count": 201187,
-        "forks_count": 13896,
-        "open_issues_count": 74,
-        "subscribers_count": 2848,
-        "created_at": "2014-07-06T13:42:15Z",
-        "pushed_at": "2026-12-22T13:17:35Z",
-        "homepage": "https://awesome-go.com",
-        "topics": [
-          "awesome",
-          "awesome-list",
-          "go",
-          "golang",
-          "golang-library",
-          "hacktoberfest"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "avelino",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/31996?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "trycua/cua",
-      "score": 51.7,
-      "stars": 36804,
-      "stars_7d": 970,
-      "age_days": 690,
-      "sources": [
-        "github-trending"
-      ],
-      "signals": [
-        {
-          "id": "trycua/cua",
-          "source": "github-trending",
-          "period": "daily",
-          "language_filter": "rust",
-          "rank": 7,
-          "stars_gained": 135
-        },
-        {
-          "id": "trycua/cua",
-          "source": "github-trending",
-          "period": "weekly",
-          "language_filter": "rust",
-          "rank": 12,
-          "stars_gained": 970
-        }
-      ],
-      "repo": {
-        "full_name": "trycua/cua",
-        "html_url": "https://github.com/trycua/cua",
-        "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
-        "language": "Rust",
-        "stargazers_count": 36804,
-        "forks_count": 2794,
-        "open_issues_count": 1666,
-        "subscribers_count": 102,
-        "created_at": "2025-01-31T15:02:49Z",
-        "pushed_at": "2026-12-22T19:52:54Z",
-        "homepage": "https://cua.ai",
-        "topics": [
-          "agent",
-          "ai-agent",
-          "apple",
-          "computer-use",
-          "computer-use-agent",
-          "containerization",
-          "cua",
-          "desktop-automation",
-          "hacktoberfest",
-          "lume",
-          "macos",
-          "manus",
-          "operator",
-          "swift",
-          "virtualization",
-          "virtualization-framework",
-          "windows",
-          "windows-sandbox"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "trycua",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/191107687?v=4",
-        "owner_type": "Organization"
-      }
-    },
-    {
-      "id": "fabio-rovai/open-ontologies",
-      "score": 51.7,
-      "stars": 3535,
-      "stars_7d": 269,
-      "age_days": 288,
-      "sources": [
-        "github-trending"
-      ],
-      "signals": [
-        {
-          "id": "fabio-rovai/open-ontologies",
-          "source": "github-trending",
-          "period": "daily",
-          "language_filter": "rust",
-          "rank": 17,
-          "stars_gained": 113
-        },
-        {
-          "id": "fabio-rovai/open-ontologies",
-          "source": "github-trending",
-          "period": "weekly",
-          "language_filter": "rust",
-          "rank": 10,
-          "stars_gained": 269
-        }
-      ],
-      "repo": {
-        "full_name": "fabio-rovai/open-ontologies",
-        "html_url": "https://github.com/fabio-rovai/open-ontologies",
-        "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
-        "language": "Rust",
-        "stargazers_count": 3535,
-        "forks_count": 399,
-        "open_issues_count": 18,
-        "subscribers_count": 24,
-        "created_at": "2026-03-09T09:08:58Z",
-        "pushed_at": "2026-12-21T21:51:31Z",
-        "homepage": "https://tesseractsemantics.com",
-        "topics": [
-          "ai-native",
-          "description-logics",
-          "formal-verification",
-          "infrastructure-as-code",
-          "isabelle-language",
-          "knowledge-graph",
-          "lean",
-          "lean4",
-          "mcp",
-          "mcp-server",
-          "ontology",
-          "owl",
-          "owl2",
-          "reasoning",
-          "rust",
-          "shacl",
-          "sparql",
-          "theorem-proving"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "fabio-rovai",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/146086869?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "usestrix/strix",
-      "score": 51.6,
-      "stars": 81706,
-      "stars_7d": 1030,
-      "age_days": 504,
-      "sources": [
-        "github-trending"
-      ],
-      "signals": [
-        {
-          "id": "usestrix/strix",
-          "source": "github-trending",
-          "period": "daily",
-          "language_filter": "python",
-          "rank": 17,
-          "stars_gained": 206
-        }
-      ],
-      "repo": {
-        "full_name": "usestrix/strix",
-        "html_url": "https://github.com/usestrix/strix",
-        "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
-        "language": "Python",
-        "stargazers_count": 81706,
-        "forks_count": 9588,
-        "open_issues_count": 775,
-        "subscribers_count": 318,
-        "created_at": "2025-08-05T21:28:30Z",
-        "pushed_at": "2026-12-22T19:20:28Z",
-        "homepage": "https://strix.ai",
-        "topics": [
-          "agents",
-          "ai-hacking",
-          "ai-penetration-testing",
-          "ai-pentesting",
-          "ai-security",
-          "artificial-intelligence",
-          "bug-bounty",
-          "code-quality",
-          "ctf-tools",
-          "cybersecurity",
-          "cybersecurity-tools",
-          "ethical-hacking",
-          "hacking",
-          "llm-security",
-          "offensive-security",
-          "penetration-testing",
-          "pentesting-tools",
-          "red-teaming",
-          "security",
-          "security-automation"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "Apache-2.0",
-        "owner_login": "usestrix",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/187630752?v=4",
-        "owner_type": "Organization"
-      }
-    },
-    {
-      "id": "colbymchenry/codegraph",
-      "score": 51.5,
-      "stars": 80849,
-      "stars_7d": 1000,
-      "age_days": 338,
-      "sources": [
-        "github-trending"
-      ],
-      "signals": [
-        {
-          "id": "colbymchenry/codegraph",
-          "source": "github-trending",
-          "period": "daily",
-          "language_filter": "typescript",
-          "rank": 19,
-          "stars_gained": 200
-        }
-      ],
-      "repo": {
-        "full_name": "colbymchenry/codegraph",
-        "html_url": "https://github.com/colbymchenry/codegraph",
-        "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local",
-        "language": "TypeScript",
-        "stargazers_count": 80849,
-        "forks_count": 5394,
-        "open_issues_count": 389,
-        "subscribers_count": 173,
-        "created_at": "2026-01-18T21:45:37Z",
-        "pushed_at": "2026-12-13T02:27:45Z",
-        "homepage": "https://colbymchenry.github.io/codegraph/",
-        "topics": [],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "colbymchenry",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/18431132?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "tianma-if/edgeever",
-      "score": 51.2,
-      "stars": 4601,
-      "stars_7d": 250,
-      "age_days": 179,
-      "sources": [
-        "github-trending"
-      ],
-      "signals": [
-        {
-          "id": "tianma-if/edgeever",
-          "source": "github-trending",
-          "period": "daily",
-          "language_filter": "typescript",
-          "rank": 7,
-          "stars_gained": 50
-        }
-      ],
-      "repo": {
-        "full_name": "tianma-if/edgeever",
-        "html_url": "https://github.com/tianma-if/edgeever",
-        "description": "AI-native note-taking app & Notion/Obsidian/Evernote alternative. Instant all-platform sync, rich notes (tables, whiteboards, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.",
-        "language": "TypeScript",
-        "stargazers_count": 4601,
-        "forks_count": 2450,
-        "open_issues_count": 131,
-        "subscribers_count": 8,
-        "created_at": "2026-06-26T06:59:58Z",
-        "pushed_at": "2026-12-22T17:35:06Z",
-        "homepage": "https://edgeever.org",
-        "topics": [
-          "ai-agent",
-          "cloudflare",
-          "cloudflare-workers",
-          "diagrams",
-          "docker",
-          "evernote",
-          "evernote-alternative",
-          "knowledge-base",
-          "markdown",
-          "mcp",
-          "mindmap",
-          "note-taking",
-          "notion-alternative",
-          "obsidian",
-          "obsidian-alternative",
-          "offline-first",
-          "pkm",
-          "second-brain",
-          "self-hosted",
-          "web-clipper"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "AGPL-3.0",
-        "owner_login": "tianma-if",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/5895871?v=4",
-        "owner_type": "User"
-      }
     }
   ],
   "skipped": [
@@ -2197,11 +2142,11 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "clipy-recorder/claude-code-screen-recorder",
+      "id": "meka-im/google-trends-for-agent",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "meka-im/google-trends-for-agent",
+      "id": "clipy-recorder/claude-code-screen-recorder",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2210,6 +2155,10 @@
     },
     {
       "id": "spytensor/muster",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "yyexee/ai-stock-screener",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2289,11 +2238,11 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "mehmetdong/prodad-adorage-3",
+      "id": "High-repo-hub/movavi-slideshow-maker-2025",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "High-repo-hub/movavi-slideshow-maker-2025",
+      "id": "mehmetdong/prodad-adorage-3",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2325,15 +2274,15 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
+      "id": "Ramesh1Bafna/quant-trading-bot",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
       "id": "vtu28174-annu/hello-screen-bypass",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
       "id": "BMH-Dev/poker-bot",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "Ramesh1Bafna/quant-trading-bot",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2365,11 +2314,11 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "douglassantos9751-cloud/openiv-modding-tool",
+      "id": "AmalAljadani/streamlabs-desktop-software",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "Shamshah123/invideo-ai-environment",
+      "id": "douglassantos9751-cloud/openiv-modding-tool",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2577,19 +2526,15 @@
       "reason": "one of 13 new repositories that appeared together with 66 to 70 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
     },
     {
-      "id": "jayuplas/sim-activation-ui",
-      "reason": "one of 13 new repositories that appeared together with 66 to 70 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
-    },
-    {
       "id": "malicksdossos-eng/agm-registration-booth",
       "reason": "one of 13 new repositories that appeared together with 66 to 70 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
     },
     {
-      "id": "AirtonRaphael/eye-blink-counter-js",
+      "id": "jayuplas/sim-activation-ui",
       "reason": "one of 13 new repositories that appeared together with 66 to 70 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
     },
     {
-      "id": "joaoruivodesign/hall-door-scan",
+      "id": "AirtonRaphael/eye-blink-counter-js",
       "reason": "one of 13 new repositories that appeared together with 66 to 70 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
     },
     {
@@ -2601,40 +2546,36 @@
       "reason": "one of 13 new repositories that appeared together with 66 to 70 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
     },
     {
-      "id": "jtrilles/shift-login-booth",
-      "reason": "one of 13 new repositories that appeared together with 66 to 70 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
-    },
-    {
       "id": "memeem555/art-check-nextjs",
       "reason": "one of 13 new repositories that appeared together with 66 to 70 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
     },
     {
-      "id": "khang99kl/orca",
-      "reason": "one of 7 new repositories that appeared together with 392 to 395 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+      "id": "jtrilles/shift-login-booth",
+      "reason": "one of 13 new repositories that appeared together with 66 to 70 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
     },
     {
-      "id": "zeeekh35k/skills",
-      "reason": "one of 7 new repositories that appeared together with 392 to 395 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+      "id": "amanmourya-sys/pdf-tamper-check-js",
+      "reason": "one of 13 new repositories that appeared together with 66 to 70 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
     },
     {
-      "id": "bharinosha/t3code",
-      "reason": "one of 7 new repositories that appeared together with 392 to 395 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+      "id": "ademirj93/aadhaar-number-checker",
+      "reason": "one of 5 new repositories that appeared together with 71 to 75 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
     },
     {
-      "id": "biomklfasery/decepticon",
-      "reason": "one of 7 new repositories that appeared together with 392 to 395 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+      "id": "AndyDufresne422/rut-validator-chile-js",
+      "reason": "one of 5 new repositories that appeared together with 71 to 75 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
     },
     {
-      "id": "vunokfertoas/artex",
-      "reason": "one of 7 new repositories that appeared together with 392 to 395 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+      "id": "flufy3d/MemKernel",
+      "reason": "one of 5 new repositories that appeared together with 71 to 75 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
     },
     {
-      "id": "joranemla/tailremote",
-      "reason": "one of 7 new repositories that appeared together with 392 to 395 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+      "id": "Toolbloxindex/ROUTEKEY",
+      "reason": "one of 5 new repositories that appeared together with 71 to 75 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
     },
     {
-      "id": "binkljinokef/rea",
-      "reason": "one of 7 new repositories that appeared together with 392 to 395 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
+      "id": "aktor-lab/weight-xray",
+      "reason": "one of 5 new repositories that appeared together with 71 to 75 stars each, all gained this week and none discussed anywhere, which is what bought stars look like"
     }
   ]
 }
