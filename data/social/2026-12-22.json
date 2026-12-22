@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-22",
+  "mode": "review",
+  "posts": [
+    [
+      "Git Radar, Tue 22 Dec 2026. Three projects from today's edition of the open-source repos developers are starting to use.\n\nThe full edition: ",
+      {
+        "link": "git-radar.com",
+        "url": "https://git-radar.com/?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-22"
+      },
+      "\n\n#opensource"
+    ],
+    [
+      "1/3 yushu-ing/MacOverseas · Swift",
+      "\n\n",
+      "A native macOS app to diagnose and unlock regional Apple ecosystem features like Apple Intelligence, Siri LLM bridges, and Apple News.",
+      "\n\n",
+      {
+        "link": "git-radar.com/repo/yushu-ing/MacOverseas",
+        "url": "https://git-radar.com/repo/yushu-ing/MacOverseas?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-22"
+      }
+    ],
+    [
+      "2/3 JoasASantos/artex-arsenal-kit · Python",
+      "\n\n",
+      "An upgrade kit for the ARTEX offensive security platform, providing skills, custom tools, MCP presets, and hardening rules.",
+      "\n\n",
+      {
+        "link": "git-radar.com/repo/JoasASantos/artex-arsenal-kit",
+        "url": "https://git-radar.com/repo/JoasASantos/artex-arsenal-kit?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-22"
+      }
+    ],
+    [
+      "3/3 zhu-j-faceonlive/Chotu-TTS · JavaScript",
+      "\n\n",
+      "A compact one-megabyte streaming text-to-speech model designed for offline use, edge devices, and LLM voice agents.",
+      "\n\n",
+      {
+        "link": "git-radar.com/repo/zhu-j-faceonlive/Chotu-TTS",
+        "url": "https://git-radar.com/repo/zhu-j-faceonlive/Chotu-TTS?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-22"
+      }
+    ],
+    [
+      "Each summary is written by an AI model and checked against the project's README and GitHub data before it is published. One email a morning: ",
+      {
+        "link": "git-radar.com/newsletter",
+        "url": "https://git-radar.com/newsletter?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-22"
+      }
+    ]
+  ],
+  "ids": [
+    "yushu-ing/MacOverseas",
+    "JoasASantos/artex-arsenal-kit",
+    "zhu-j-faceonlive/Chotu-TTS"
+  ],
+  "warnings": [],
+  "review": {
+    "issue": 5
+  }
+}
