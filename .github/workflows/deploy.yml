@@ -45,3 +45,7 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: pages deploy site/out --project-name=git-radar --branch=main
+      - name: Tell search engines what changed (IndexNow)
+        if: steps.cf.outputs.ready == 'true'
+        continue-on-error: true
+        run: python3 -m radar indexnow
