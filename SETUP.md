@@ -119,7 +119,7 @@ Every platform is optional. One without credentials is skipped and the others st
 
 **Mastodon.** Pick an instance that allows automated accounts (fosstodon.org and hachyderm.io both publish their rules; read them first) and tick "This is an automated account" in your profile. Preferences > Development > New application with the `write:statuses` and `read:accounts` scopes. Add the **variable** `MASTODON_INSTANCE` (for example `fosstodon.org`) and the **secret** `MASTODON_ACCESS_TOKEN`.
 
-**Review first.** `social.mode` in `config/radar.json` starts as `review`: each day's thread opens a GitHub issue showing every post, and nothing is posted until you add the `approve-social` label, which posts it within minutes. Close the issue to skip a day. Approve on the same UTC day; the next day starts a new thread. When you trust it, set `social.mode` to `auto`.
+**Review first.** `social.mode` in `config/radar.json` starts as `review`: each day's thread opens a GitHub issue showing every post, and nothing is posted until you add the `approve-social` label, which posts it within minutes. Close the issue without the label to skip a day; the label posts the thread even on a closed issue. Approve on the same UTC day; the next day starts a new thread. When you trust it, set `social.mode` to `auto`.
 
 Every post id is kept in `data/social/<date>.json`, so a repeat run posts nothing twice and a thread that broke half way resumes from the next post. Links back to the site carry `utm_source=bluesky`, `threads` or `mastodon`. Bluesky and Mastodon follower counts join the daily audience numbers on `/status/`.
 

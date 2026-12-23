@@ -160,7 +160,7 @@ def test_too_few_entries_waits_for_a_later_run(data):
 
 # --- review mode -------------------------------------------------------------------------
 
-def review_setup(monkeypatch, labels):
+def review_setup(monkeypatch, labels, state="open"):
     monkeypatch.setenv("GITHUB_TOKEN", "x")
     monkeypatch.setenv("GITHUB_REPOSITORY", "adoleaa/git-radar")
     calls = []
@@ -170,7 +170,7 @@ def review_setup(monkeypatch, labels):
         if path == "/issues" and method == "POST":
             return {"number": 7}
         if path == "/issues/7" and method == "GET":
-            return {"state": "open", "labels": [{"name": n} for n in labels]}
+            return {"state": state, "labels": [{"name": n} for n in labels]}
         return {}
 
     monkeypatch.setattr(social, "_gh", gh)
@@ -254,6 +254,24 @@ def test_clients_send_what_each_api_expects(data, monkeypatch):
     assert sent[-1][0] == "https://fosstodon.org/api/v1/statuses"
     assert b"visibility=public" in sent[-1][2]
     assert all(r == 0 for u, m, b, r in sent if m == "POST"), "posts are never retried blindly"
+
+
+def test_closing_without_the_label_skips_the_day(data, monkeypatch):
+    calls, fake = review_setup(monkeypatch, labels=[social.REVIEW_LABEL], state="closed")
+    social.run()
+    social.run()
+    assert fake.sent == [] and ledger(data)["review"]["skipped"] is True
+
+
+def test_the_label_posts_even_after_the_issue_was_closed(data, monkeypatch):
+    calls, fake = review_setup(monkeypatch, labels=[social.REVIEW_LABEL], state="closed")
+    social.run()
+    social.run()  # closed, no label: skipped for now
+    review_setup(monkeypatch, labels=[social.REVIEW_LABEL, social.APPROVE_LABEL], state="closed")
+    fake2 = social.PLATFORMS["mastodon"]()
+    social.run()
+    assert len(fake2.sent) == 5
+    assert "skipped" not in ledger(data)["review"]
 
 
 def test_the_opening_post_links_to_the_dated_edition(data):
