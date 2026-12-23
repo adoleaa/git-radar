@@ -1,0 +1,60 @@
+{
+  "id": "Albert-Weasker/niubigeo",
+  "url": "https://github.com/Albert-Weasker/niubigeo",
+  "owner": "Albert-Weasker",
+  "name": "niubigeo",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/186366929?v=4",
+  "title": "NiubiGEO",
+  "description": "Zero-backend GEO CLI, TypeScript SDK & AI visibility workbench for niubigeo.ai (Cloud SaaS + Platform API + Global Human AI Testing).",
+  "summary": "Zero-backend Generative Engine Optimization CLI, TypeScript SDK, and AI visibility workbench for developers.",
+  "why_trending": "It provides tools to track AI search recommendations, analyze competitor rankings, and trace third-party citations across major language models.",
+  "highlights": [
+    "Trace raw citation evidence and competitor recommendation rates",
+    "Run built-in brand audits via a local terminal interface",
+    "Integrate live metrics into CI pipelines and TypeScript apps"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "geo",
+    "ai-visibility",
+    "cli",
+    "typescript",
+    "brand-monitoring"
+  ],
+  "language": "TypeScript",
+  "license": "Apache-2.0",
+  "topics": [
+    "aeo",
+    "ai-search-visibility",
+    "ai-visibility",
+    "brand-monitoring",
+    "chatgpt-seo",
+    "cli",
+    "generative-engine-optimization",
+    "geo",
+    "llm-seo",
+    "perplexity"
+  ],
+  "homepage": "https://niubigeo.ai",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 11284,
+  "stars_7d": 0,
+  "forks": 823,
+  "created_at": "2026-09-03T15:55:54Z",
+  "pushed_at": "2026-12-23T09:20:53Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 31.0,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-09",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

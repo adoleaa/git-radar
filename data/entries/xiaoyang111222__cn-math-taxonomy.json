@@ -1,0 +1,71 @@
+{
+  "id": "xiaoyang111222/cn-math-taxonomy",
+  "url": "https://github.com/xiaoyang111222/cn-math-taxonomy",
+  "owner": "xiaoyang111222",
+  "name": "cn-math-taxonomy",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/79557224?v=4",
+  "title": "Cn Math Taxonomy",
+  "description": "中小学 11 学科知识图谱数据集（JSON）：4,234 知识点、6,671 条先修关系、17,104 道题；对齐国家课程标准与人教版/统编版教材，含沪教版等版本映射。CC BY-NC 4.0。",
+  "summary": "A multi-subject K-12 educational knowledge graph dataset featuring structured topics, prerequisite relations, curriculum standards, and question banks.",
+  "why_trending": "This dataset provides structured JSON files covering multiple academic disciplines aligned with national curriculum standards and textbook versions.",
+  "highlights": [
+    "Includes topics, prerequisite relations, and questions across multiple subjects",
+    "Aligned with national curriculum standards and textbook editions",
+    "Provides data files for topics, dependencies, and questions"
+  ],
+  "category": "learning",
+  "tags": [
+    "dataset",
+    "education",
+    "knowledge-graph",
+    "curriculum",
+    "json",
+    "k12"
+  ],
+  "language": "Python",
+  "license": "NOASSERTION",
+  "topics": [
+    "china",
+    "chinese",
+    "curriculum",
+    "curriculum-standards",
+    "dataset",
+    "diagnostic",
+    "edtech",
+    "education",
+    "elementary-school",
+    "english",
+    "high-school",
+    "json",
+    "junior-high-school",
+    "k12",
+    "knowledge-graph",
+    "math",
+    "middle-school",
+    "prerequisites",
+    "primary-school",
+    "question-bank"
+  ],
+  "homepage": "https://math.pansgo.com/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 11469,
+  "stars_7d": 0,
+  "forks": 3097,
+  "created_at": "2026-10-18T09:04:43Z",
+  "pushed_at": "2026-12-23T08:56:57Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 32.0,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

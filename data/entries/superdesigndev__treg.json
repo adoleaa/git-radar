@@ -1,0 +1,61 @@
+{
+  "id": "superdesigndev/treg",
+  "url": "https://github.com/superdesigndev/treg",
+  "owner": "superdesigndev",
+  "name": "treg",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/217153862?v=4",
+  "title": "Treg",
+  "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
+  "summary": "An OpenRouter-style proxy and catalog for agent tools, allowing developers to query multiple APIs using a single base URL and token.",
+  "why_trending": "It provides a unified proxy for agents to access thousands of paid endpoints and data sources without requiring individual subscriptions or provider signups.",
+  "highlights": [
+    "Curated catalog of endpoints priced per call",
+    "Single base URL and token for all agent tools",
+    "Support for custom team keys and skills"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "agents",
+    "api-keys",
+    "proxy",
+    "developer-tools",
+    "python"
+  ],
+  "language": "Python",
+  "license": "NOASSERTION",
+  "topics": [
+    "agents",
+    "api-keys",
+    "cli",
+    "credentials",
+    "developer-tools",
+    "dsh-plugin",
+    "mcp",
+    "proxy",
+    "python",
+    "registry",
+    "secrets"
+  ],
+  "homepage": "https://treg.to",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 11255,
+  "stars_7d": 0,
+  "forks": 1344,
+  "created_at": "2026-07-15T13:38:07Z",
+  "pushed_at": "2026-12-23T14:24:25Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 26.0,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-07",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -2,53 +2,52 @@
   "date": "2026-12-23",
   "added": [
     {
-      "id": "JiaFeiMiao-K-Cat/DiscImageStudio",
-      "stars": 12244
+      "id": "makecindy/cindy",
+      "stars": 11440
     },
     {
-      "id": "Lee-xeo/Claude-Cage",
-      "stars": 12384
+      "id": "xiaoyang111222/cn-math-taxonomy",
+      "stars": 11469
     },
     {
-      "id": "oso95/scroll-world",
-      "stars": 11981
+      "id": "HeyPuter/everything",
+      "stars": 11333
     },
     {
-      "id": "trailhq/Trail-Code",
-      "stars": 11865
+      "id": "anomalyco/hex",
+      "stars": 11648
     },
     {
-      "id": "wangzan101/Mika",
-      "stars": 12042
+      "id": "Albert-Weasker/niubigeo",
+      "stars": 11284
     },
     {
-      "id": "wide-trace/open-higgsfield",
-      "stars": 12292
+      "id": "Tencent/BrowserSkill",
+      "stars": 11204
     },
     {
-      "id": "spinabot/brigade",
-      "stars": 11390
+      "id": "NJUAgent/Research-Starter-Kit",
+      "stars": 11211
+    },
+    {
+      "id": "superdesigndev/treg",
+      "stars": 11255
     }
   ],
   "rejected": [
     {
-      "id": "havenicec/google-qr-sms-helper",
+      "id": "lnkiai/m3e-canvas",
       "by": "fact-checker",
-      "reason": "The SIGNALS block indicates the repository was launched in 2026, which is in the future relative to the current date, suggesting the data is either fabricated or invalid.; The repository age (58 days) is inconsistent with the launch date (2026-10) provided in the SIGNALS block.; The entry claims the project is for developers, but the README describes it as a tool for general users to bypass Google"
+      "reason": "The claim in why_trending that developers use it to quickly mock up flows and generate precise prompts is not supported by the README, metadata, or SIGNALS data; The entry suggests the project is trending, but SIGNALS show stars_gained_last_7_days is 0, providing no evidence of current trending activity"
     },
     {
-      "id": "LewisOrton/tailremote",
+      "id": "CYQawa/YunX",
       "by": "fact-checker",
-      "reason": "The entry makes unsupported marketing claims such as \"fastest remote desktop\", \"ultra‑low‑latency\", and \"butter smooth\" which are not verified by the README, metadata, or SIGNALS data; The entry’s claim of being the \"fastest\" remote desktop is subjective and not substantiated by any factual evidence in the provided sources"
-    },
-    {
-      "id": "miqdadbadjuber/anti-slop",
-      "by": "fact-checker",
-      "reason": "The claim in why_trending that developers are adopting it to prevent AI coding assistants from producing generic layouts, cliché phrasing, and formulaic code structures is not supported by the SIGNALS data or repository metadata."
+      "reason": "The entry categorizes the project as \"ai-apps\", which is not supported by the README, metadata, or SIGNALS and appears inaccurate for this cloud/video parsing Android app."
     }
   ],
   "errors": [],
   "stopped": null,
-  "directory_total": 91,
-  "remaining": 478
+  "directory_total": 99,
+  "remaining": 468
 }

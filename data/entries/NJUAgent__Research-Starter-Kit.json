@@ -1,0 +1,59 @@
+{
+  "id": "NJUAgent/Research-Starter-Kit",
+  "url": "https://github.com/NJUAgent/Research-Starter-Kit",
+  "owner": "NJUAgent",
+  "name": "Research-Starter-Kit",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/185795540?v=4",
+  "title": "Research Starter Kit",
+  "description": "从0开始，掌握做科研、写论文的基本流程。",
+  "summary": "A guide and resource collection for students starting out in academic research and paper writing.",
+  "why_trending": "It provides a systematic guide for new students on conducting research, reading papers, and writing manuscripts.",
+  "highlights": [
+    "Guides for finding and reading academic papers",
+    "Step-by-step paper writing and rebuttal instructions",
+    "Tips for academic presentations and meetings"
+  ],
+  "category": "learning",
+  "tags": [
+    "phd",
+    "research",
+    "academic",
+    "writing",
+    "students"
+  ],
+  "language": null,
+  "license": null,
+  "topics": [
+    "ai-research",
+    "awesome",
+    "awesome-list",
+    "phd",
+    "phd-research",
+    "research-assistant",
+    "research-skills"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [
+    "pengsida/learning_research"
+  ],
+  "stars": 11211,
+  "stars_7d": 0,
+  "forks": 426,
+  "created_at": "2026-08-29T06:04:35Z",
+  "pushed_at": "2026-09-01T14:32:22Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 16.0,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-08",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

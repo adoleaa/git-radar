@@ -1,0 +1,66 @@
+{
+  "id": "anomalyco/hex",
+  "url": "https://github.com/anomalyco/hex",
+  "owner": "anomalyco",
+  "name": "hex",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/66570915?v=4",
+  "title": "Hex",
+  "description": "Local voice dictation for mac, windows and linux",
+  "summary": "Local voice dictation for Mac, Windows, and Linux that transcribes speech on your device and pastes it directly into active applications.",
+  "why_trending": "Hex provides a local voice dictation tool for Mac, Windows, and Linux that transcribes speech directly on the device and pastes text into any active application.",
+  "highlights": [
+    "Transcribes speech locally on device",
+    "Supports custom output cleanup steps and vocabularies",
+    "Includes screenshot and screen annotation features"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "dictation",
+    "speech-recognition",
+    "offline",
+    "rust",
+    "macos",
+    "linux"
+  ],
+  "language": "Rust",
+  "license": "MIT",
+  "topics": [
+    "dictation",
+    "linux",
+    "local-first",
+    "macos",
+    "mcp",
+    "meeting-transcription",
+    "offline",
+    "open-source",
+    "parakeet",
+    "rust",
+    "speech-recognition",
+    "speech-to-text",
+    "voice-control",
+    "voice-dictation",
+    "whisper"
+  ],
+  "homepage": "https://anoma.ly/hex",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 11648,
+  "stars_7d": 0,
+  "forks": 926,
+  "created_at": "2026-07-17T23:48:56Z",
+  "pushed_at": "2026-12-23T13:37:00Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 31.0,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-07",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

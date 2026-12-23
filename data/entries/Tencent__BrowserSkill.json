@@ -1,0 +1,55 @@
+{
+  "id": "Tencent/BrowserSkill",
+  "url": "https://github.com/Tencent/BrowserSkill",
+  "owner": "Tencent",
+  "name": "BrowserSkill",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/18461506?v=4",
+  "title": "BrowserSkill",
+  "description": "Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.",
+  "summary": "Connect your AI agent to your real browser using existing logins for automated workflows across shell-capable agents.",
+  "why_trending": "It bridges shell-capable AI agents with real browser sessions so agents can execute automated workflows using existing user logins and profiles.",
+  "highlights": [
+    "Supports Chrome, Edge, and Firefox with existing user profiles",
+    "Works with various shell and MCP-capable AI agents",
+    "Provides tab management, screenshots, and element waits"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "browser-automation",
+    "ai-agent",
+    "cli",
+    "typescript"
+  ],
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "agent",
+    "browser-use",
+    "dsh-plugin"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [
+    "browser-use/browser-use",
+    "vercel/ai"
+  ],
+  "stars": 11204,
+  "stars_7d": 0,
+  "forks": 842,
+  "created_at": "2026-06-22T07:24:40Z",
+  "pushed_at": "2026-12-23T09:21:56Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 31.0,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-06",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

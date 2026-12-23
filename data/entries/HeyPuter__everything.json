@@ -1,0 +1,57 @@
+{
+  "id": "HeyPuter/everything",
+  "url": "https://github.com/HeyPuter/everything",
+  "owner": "HeyPuter",
+  "name": "everything",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/103972607?v=4",
+  "title": "Everything",
+  "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+  "summary": "A monorepo containing open-source alternatives to popular productivity, office, and collaboration software.",
+  "why_trending": "The project set out to recreate proprietary applications like Microsoft Office, Slack, and Photoshop from scratch as free, open-source alternatives.",
+  "highlights": [
+    "Includes open-source alternatives to office and productivity apps",
+    "Covers collaboration tools like team chat and meetings",
+    "Mono-repository structure holding all applications and tools"
+  ],
+  "category": "web-frontend",
+  "tags": [
+    "javascript",
+    "open-source",
+    "office",
+    "productivity",
+    "collaboration"
+  ],
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "adobe",
+    "cad",
+    "microsoft",
+    "office",
+    "photoshop",
+    "saas",
+    "spreadsheet"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 11333,
+  "stars_7d": 0,
+  "forks": 1273,
+  "created_at": "2026-10-13T16:18:22Z",
+  "pushed_at": "2026-12-18T00:54:12Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}
