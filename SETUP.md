@@ -101,6 +101,12 @@ Subscriber counts are read from Buttondown by the newsletter workflow (`python -
 
 Links from the newsletter to git-radar.com carry `utm_source`, `utm_medium` and `utm_campaign`, so Cloudflare's referrer and path reports can tell newsletter visits from search and social. Links to GitHub and sponsors are never tagged.
 
+### Search and AI engines
+
+- Each deploy pings IndexNow (Bing, Yandex, Seznam, Naver) with the home page, the latest edition and its repo pages. The key in `site.indexnow_key` must match the file `site/public/<key>.txt`; it is public by design. Look for `indexnow: submitted` in the Deploy site log.
+- `/llms.txt` is rebuilt on every deploy: a plain map of the site and the latest edition for AI agents.
+- In Cloudflare, check Security > Bots: "Block AI bots" (or AI Crawl Control) must not block the AI search crawlers, or ChatGPT, Perplexity and Claude cannot read and cite the site.
+
 ## 8. Social thread (Bluesky, Threads, Mastodon)
 
 Each day's edition goes out as a short thread: an opening post, one post per entry (the fact-checked summary word for word, no figures), and a closing note on how summaries are made. It runs from **Social thread** in the Actions tab, about two hours after each daily-edition run. X is not included: its API has no free tier.

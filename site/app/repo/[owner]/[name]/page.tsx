@@ -3,9 +3,11 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CopyButton, SaveButton, ShareButton } from "@/components/Actions";
 import { NewsletterBlock } from "@/components/Chrome";
+import JsonLd from "@/components/JsonLd";
 import LangBadge from "@/components/LangBadge";
 import RepoCard from "@/components/RepoCard";
-import { SOURCE_LABEL, cardData, categories, entries, entry, slug } from "@/lib/data";
+import { SOURCE_LABEL, cardData, categories, entries, entry, site, slug } from "@/lib/data";
+import { repoLd } from "@/lib/jsonld";
 import { exploreLinks } from "@/lib/explore";
 import { fmt, prettyDate } from "@/lib/format";
 
@@ -22,7 +24,14 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   const { owner, name } = await params;
   const e = entry(owner, name);
   if (!e) return {};
-  return { title: `${e.title} (${e.id})`, description: e.summary, alternates: { canonical: `/repo/${e.owner}/${e.name}/` } };
+  const image = { url: `/repo/${e.owner}/${e.name}/share.png`, width: 1200, height: 630, alt: `${e.title}: ${e.summary}` };
+  return {
+    title: `${e.title} (${e.id})`,
+    description: e.summary,
+    alternates: { canonical: `/repo/${e.owner}/${e.name}/` },
+    openGraph: { siteName: site.name, type: "article", title: `${e.title} (${e.id})`, description: e.summary, url: `/repo/${e.owner}/${e.name}/`, images: [image] },
+    twitter: { card: "summary_large_image", images: [image.url] },
+  };
 }
 
 function StarChart({ points }: { points: { date: string; stars: number }[] }) {
@@ -55,6 +64,7 @@ export default async function RepoPage({ params }: P) {
 
   return (
     <article className="mx-auto max-w-3xl">
+      <JsonLd data={repoLd(site, e)} />
       <nav className="mb-4 text-sm text-muted">
         <Link href="/" className="hover:text-ink">All</Link>
         {cat && <> / <Link href={`/category/${cat.slug}/`} className="hover:text-ink">{cat.name}</Link></>}

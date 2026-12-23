@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import { activePromotions, brokenPromotions, type Placement, type Promotion as Promo } from "./promoted";
 import path from "node:path";
+import { webUrl } from "./links";
 import type { MetricRow } from "./metrics";
 
 const ROOT = path.join(process.cwd(), "..");
@@ -152,6 +153,7 @@ export function entries(): Entry[] {
   const dir = path.join(DATA, "entries");
   const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith(".json")) : [];
   cache = files.map((f) => readJson<Entry>(path.join(dir, f), null as unknown as Entry)).filter(Boolean);
+  for (const e of cache) e.homepage = webUrl(e.homepage);
   cache.sort((a, b) => b.score - a.score);
   return cache;
 }
@@ -186,6 +188,14 @@ export function days(): { date: string; ids: string[] }[] {
     .filter((f) => f.endsWith(".json"))
     .map((f) => ({ date: f.replace(".json", ""), ids: readJson<string[]>(path.join(dir, f), []) }))
     .sort((a, b) => b.date.localeCompare(a.date));
+}
+
+/** Days with at least one entry still on the site, newest first: the dated edition pages. */
+export function editions(): { date: string; items: Entry[] }[] {
+  const byId = new Map(entries().map((e) => [e.id, e]));
+  return days()
+    .map((d) => ({ date: d.date, items: d.ids.map((id) => byId.get(id)).filter((e): e is Entry => !!e) }))
+    .filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d.date) && d.items.length > 0);
 }
 
 export function issues(): Issue[] {

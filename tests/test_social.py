@@ -272,3 +272,9 @@ def test_the_label_posts_even_after_the_issue_was_closed(data, monkeypatch):
     social.run()
     assert len(fake2.sent) == 5
     assert "skipped" not in ledger(data)["review"]
+
+
+def test_the_opening_post_links_to_the_dated_edition(data):
+    posts = social.compose("2026-12-20", social.pick("2026-12-20", 2))
+    assert "https://git-radar.com/edition/2026-12-20/?utm_source=threads" in social.plain(posts[0], "threads")
+    assert "git-radar.com/edition/2026-12-20" in social.bluesky_record(posts[0], "x")["text"]

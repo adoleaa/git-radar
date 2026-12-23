@@ -1,3 +1,4 @@
+import Link from "next/link";
 import RepoCard from "@/components/RepoCard";
 import { Sidebar } from "@/components/Chrome";
 import { cardData, days, entries } from "@/lib/data";
@@ -17,7 +18,7 @@ export default function NewByDay() {
           if (!items.length) return null;
           return (
             <section key={d.date}>
-              <h2 className="mb-3 font-mono text-sm uppercase tracking-wider text-muted">{prettyDate(d.date)} · {items.length} new</h2>
+              <h2 className="mb-3 font-mono text-sm uppercase tracking-wider text-muted"><Link href={`/edition/${d.date}/`} className="hover:text-accent">{prettyDate(d.date)}</Link> · {items.length} new</h2>
               <div className="grid gap-3">{items.map((e) => <RepoCard key={e!.id} e={cardData(e!)} />)}</div>
             </section>
           );
