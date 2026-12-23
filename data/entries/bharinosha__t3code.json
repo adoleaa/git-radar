@@ -1,0 +1,65 @@
+{
+  "id": "bharinosha/t3code",
+  "url": "https://github.com/bharinosha/t3code",
+  "owner": "bharinosha",
+  "name": "t3code",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/272133226?v=4",
+  "title": "t3code",
+  "description": "t3code: control Claude Code / Codex from your phone or any computer — cloud terminal + scan-to-pair, take over a running session in 30 seconds.",
+  "summary": "A remote control tool for managing Claude Code and Codex sessions from a phone, tablet, or any web browser.",
+  "why_trending": "Gaining attention as a new and rising project in the ai-agents space for remotely managing terminal AI sessions.",
+  "highlights": [
+    "Scan-to-pair setup for quick session takeover",
+    "Monitor multiple active agent sessions from a single dashboard",
+    "Local execution keeps session data on your machine"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "terminal",
+    "remote-control",
+    "mobile",
+    "claude-code"
+  ],
+  "language": "Python",
+  "license": "NOASSERTION",
+  "topics": [
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "mobile",
+    "remote-control",
+    "t3code",
+    "terminal",
+    "typescript"
+  ],
+  "homepage": "https://bharinosha.github.io/t3code/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 460,
+  "stars_7d": 460,
+  "forks": 9,
+  "created_at": "2026-12-18T20:07:26Z",
+  "pushed_at": "2026-12-22T05:20:25Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 73.0,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [
+    {
+      "date": "2026-12-22",
+      "stars": 460
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 460
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

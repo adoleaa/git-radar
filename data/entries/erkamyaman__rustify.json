@@ -1,0 +1,65 @@
+{
+  "id": "erkamyaman/rustify",
+  "url": "https://github.com/erkamyaman/rustify",
+  "owner": "erkamyaman",
+  "name": "rustify",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/88717125?v=4",
+  "title": "Rustify",
+  "description": "Pick a repo. Bring your own AI. Port a function, CLI or HTTP server to Rust on your Mac and check it against the original with Rust Anything.",
+  "summary": "A macOS desktop application that helps developers port CLI apps, HTTP servers, or functions to Rust using their own AI coding tools.",
+  "why_trending": "It is gaining traction on GitHub for its unique automated feedback loop that tests and refines AI-generated Rust code against the original application.",
+  "highlights": [
+    "Records original app behavior to verify ported Rust binaries",
+    "Measures performance and estimates migration value",
+    "Integrates with popular AI coding assistants"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "rust",
+    "code-migration",
+    "desktop-app",
+    "ai-coding-agents",
+    "macos"
+  ],
+  "language": "Rust",
+  "license": "MIT",
+  "topics": [
+    "ai-coding-agents",
+    "apple-silicon",
+    "claude-code",
+    "code-migration",
+    "desktop-app",
+    "developer-tools",
+    "iced",
+    "macos",
+    "opencode",
+    "rea",
+    "rust",
+    "rust-anything"
+  ],
+  "homepage": "https://rustanything.ai/docs/guides/rustify",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 230,
+  "stars_7d": 230,
+  "forks": 25,
+  "created_at": "2026-12-17T19:13:27Z",
+  "pushed_at": "2026-12-21T19:24:20Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 73.9,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [
+    {
+      "date": "2026-12-23",
+      "stars": 230
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -1,157 +1,127 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "published": [
     {
-      "id": "yushu-ing/MacOverseas",
-      "score": 82.0
+      "id": "21ar/open-ui",
+      "score": 77.0
     },
     {
-      "id": "JoasASantos/artex-arsenal-kit",
-      "score": 78.8
+      "id": "thom-heinrich/piratecontextprotocol",
+      "score": 76.3
     },
     {
-      "id": "zhu-j-faceonlive/Chotu-TTS",
+      "id": "chen9965/skillblock",
       "score": 74.5
     },
     {
-      "id": "ftooling/fcode",
-      "score": 73.3
+      "id": "erkamyaman/rustify",
+      "score": 73.9
     },
     {
-      "id": "anomalyco/rune",
-      "score": 69.3
+      "id": "khang99kl/orca",
+      "score": 73.6
     },
     {
-      "id": "grapedjuice/ytm-rs",
-      "score": 68.3
+      "id": "vunokfertoas/artex",
+      "score": 73.6
     },
     {
-      "id": "t8y2/motty",
-      "score": 64.2
+      "id": "binkljinokef/rea",
+      "score": 73.5
     },
     {
-      "id": "GenesysBrainLLD/brain_core",
-      "score": 60.2
+      "id": "bharinosha/t3code",
+      "score": 73.0
     },
     {
-      "id": "misakano7545/workbuddy2api-panel",
-      "score": 58.5
+      "id": "flufy3d/MemKernel",
+      "score": 72.6
     },
     {
-      "id": "kalil0321/reverse-api-engineer",
-      "score": 58.2
+      "id": "biomklfasery/decepticon",
+      "score": 72.2
     },
     {
-      "id": "shanraisshan/claude-code-best-practice",
-      "score": 58.2
+      "id": "joranemla/tailremote",
+      "score": 72.1
     },
     {
-      "id": "ruvnet/RuView",
-      "score": 58.1
+      "id": "casoukmilert/strata",
+      "score": 70.4
     },
     {
-      "id": "mvanhorn/last30days-skill",
-      "score": 57.5
+      "id": "OnlyTerp/TerpPilot",
+      "score": 70.3
     },
     {
-      "id": "THU-MAIC/OpenMAIC",
+      "id": "Limbo0x01/osm",
+      "score": 68.4
+    },
+    {
+      "id": "aktor-lab/weight-xray",
+      "score": 68.4
+    },
+    {
+      "id": "khang99kl/ai-pentest",
+      "score": 68.1
+    },
+    {
+      "id": "hawerjamon/ai-character",
+      "score": 67.4
+    },
+    {
+      "id": "Toolbloxindex/ROUTEKEY",
+      "score": 67.4
+    },
+    {
+      "id": "youpi0214/local-llm-lab",
+      "score": 65.5
+    },
+    {
+      "id": "day50-dev/unrefuse",
+      "score": 65.1
+    },
+    {
+      "id": "facebookresearch/RoLT",
+      "score": 60.8
+    },
+    {
+      "id": "google/skills",
+      "score": 59.5
+    },
+    {
+      "id": "alibaba/open-code-review",
+      "score": 58.6
+    },
+    {
+      "id": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "score": 57.7
+    },
+    {
+      "id": "hacksider/Deep-Live-Cam",
       "score": 57.3
-    },
-    {
-      "id": "citrolabs/ego-lite",
-      "score": 57.0
-    },
-    {
-      "id": "fastrepl/anarlog",
-      "score": 56.8
-    },
-    {
-      "id": "garrytan/gstack",
-      "score": 56.5
-    },
-    {
-      "id": "mksglu/context-mode",
-      "score": 56.3
-    },
-    {
-      "id": "storytold/effectcraft",
-      "score": 56.1
-    },
-    {
-      "id": "HelixDB/helix-foundry",
-      "score": 56.1
-    },
-    {
-      "id": "HuskerMinion/techo5",
-      "score": 56.0
-    },
-    {
-      "id": "ag-ui-protocol/ag-ui",
-      "score": 55.9
-    },
-    {
-      "id": "armanlife/arman-vpn-client",
-      "score": 55.8
-    },
-    {
-      "id": "bookorbit/bookorbit",
-      "score": 55.5
-    },
-    {
-      "id": "commaai/openpilot",
-      "score": 54.5
     }
   ],
   "rejected": [
     {
-      "id": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "id": "zeeekh35k/skills",
       "by": "editor",
-      "reason": "Appears to be a fictional or sci-fi joke project (macOS 27.3 on Snapdragon 8 Gen 5 for a device that does not exist with such specs yet), thus not suitable for a reliable open source directory."
+      "reason": "Personal or promotional project with thin content and telegram group links, mostly placeholder-style text."
     },
     {
-      "id": "brijr/gui",
+      "id": "techgptoffical/ITACHI",
       "by": "fact-checker",
-      "reason": "The claim that developers are exploring the app following discussions on Hacker News is not supported by the README, metadata, or SIGNALS data."
+      "reason": "The claim in 'why_trending' that developers are exploring it as a flexible desktop assistant is not supported by the README, metadata, or SIGNALS data."
     },
     {
-      "id": "AliceArchiveX/CausalElastic-750B",
-      "by": "fact-checker",
-      "reason": "The claim in \"why_trending\" that developers are discussing its capability to run a massive 748B model locally is not supported by the README, repository metadata, or the SIGNALS block."
+      "id": "montimazumder14-del/coregold-usdt-vcc-physical-intelligence-20b-valuation-robotics-procurement-guide",
+      "by": "editor",
+      "reason": "This is a promotional repository for a commercial virtual card service rather than an open source software project."
     },
     {
-      "id": "shadijhade/glint",
+      "id": "Jakubantalik/transitions.dev",
       "by": "fact-checker",
-      "reason": "The 'why_trending' section claims the project gained traction on Hacker News, but there is no evidence in the provided SIGNALS block to support this claim."
-    },
-    {
-      "id": "HiveForensics-AI/knolo-core",
-      "by": "fact-checker",
-      "reason": "The entry claims the project gained traction on Hacker News, but there is no evidence in the README, metadata, or SIGNALS supporting Hacker News activity."
-    },
-    {
-      "id": "bohr109/cs329z-learning-notes",
-      "by": "fact-checker",
-      "reason": "The 'why_trending' claim mentions Hacker News, but there is no evidence in the SIGNALS block or README to support this specific source of traffic."
-    },
-    {
-      "id": "ZhuLinsen/daily_stock_analysis",
-      "by": "fact-checker",
-      "reason": "The 'why_trending' section claims the project was 'Featured on Hacker News', but there is no evidence of this in the provided signals or README.; The 'highlights' section claims support for 'US, A-shares, Hong Kong, and ETFs', which is accurate, but it omits the other markets explicitly listed in the README (Japan, Korea, Taiwan, Australia), making the summary incomplete relative to the project's "
-    },
-    {
-      "id": "DayuanJiang/PecoFence",
-      "by": "fact-checker",
-      "reason": "The claim that the project gained significant attention on Hacker News is not supported by the README, metadata, or SIGNALS data."
-    },
-    {
-      "id": "longbridge/nsh",
-      "by": "fact-checker",
-      "reason": "The entry claims the project \"gained attention on Hacker News\" which is not supported by the README, metadata, or SIGNALS data."
-    },
-    {
-      "id": "1jehuang/jcode",
-      "by": "fact-checker",
-      "reason": "The claim that the project gained traction on Hacker News is not supported by the README, metadata, or SIGNALS data; The reason given for trending (focus on low memory usage and fast startup times) is not directly supported by the provided evidence"
+      "reason": "The entry's why_trending claim is speculative and not supported by the README, metadata, or SIGNALS data."
     }
   ],
   "errors": [],

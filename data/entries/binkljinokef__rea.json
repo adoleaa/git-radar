@@ -1,0 +1,65 @@
+{
+  "id": "binkljinokef/rea",
+  "url": "https://github.com/binkljinokef/rea",
+  "owner": "binkljinokef",
+  "name": "rea",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/272183376?v=4",
+  "title": "Rea",
+  "description": "rea: reverse engineer anything — from app behavior to native binaries, with claude-code / dsh / mcp / cli integration, Android / Linux / Windows / macOS support and one-click reverse reports.",
+  "summary": "A reverse engineering toolkit designed to analyze app behavior and native binaries across multiple platforms.",
+  "why_trending": "Gaining attention as a new and rising security and CLI utility integrated with tools like Claude Code and MCP.",
+  "highlights": [
+    "Supports Android, Linux, Windows, and macOS",
+    "Integrates with Claude Code, DSH, MCP, and CLI environments",
+    "Generates one-shot reverse-engineering reports"
+  ],
+  "category": "security",
+  "tags": [
+    "reverse-engineering",
+    "security",
+    "cli",
+    "mcp",
+    "agent-skills"
+  ],
+  "language": "Python",
+  "license": "NOASSERTION",
+  "topics": [
+    "agent-skills",
+    "claude-code",
+    "cli",
+    "dsh-plugin",
+    "mcp",
+    "rea",
+    "reverse-engineering",
+    "security"
+  ],
+  "homepage": "https://binkljinokef.github.io/rea/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 502,
+  "stars_7d": 502,
+  "forks": 12,
+  "created_at": "2026-12-18T20:07:48Z",
+  "pushed_at": "2026-12-22T05:21:43Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 73.5,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [
+    {
+      "date": "2026-12-22",
+      "stars": 500
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 502
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

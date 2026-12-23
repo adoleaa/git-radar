@@ -1,0 +1,56 @@
+{
+  "id": "21ar/open-ui",
+  "url": "https://github.com/21ar/open-ui",
+  "owner": "21ar",
+  "name": "open-ui",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/77522916?v=4",
+  "title": "Open UI",
+  "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+  "summary": "A library of real-world user interface interactions and motion patterns from hundreds of applications for designers and developers.",
+  "why_trending": "Gained immediate attention for providing a structured collection of UI recordings and design guides intended for reference and integration by AI coding agents.",
+  "highlights": [
+    "Library of over two thousand UI interactions",
+    "Companion design guides for pattern adaptation",
+    "Reference examples from popular applications"
+  ],
+  "category": "web-frontend",
+  "tags": [
+    "ui",
+    "design",
+    "animations",
+    "frontend",
+    "ai"
+  ],
+  "language": "Python",
+  "license": null,
+  "topics": [],
+  "homepage": "https://openui.lol/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 3190,
+  "stars_7d": 3190,
+  "forks": 350,
+  "created_at": "2026-12-21T06:15:06Z",
+  "pushed_at": "2026-12-23T03:56:02Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 77.0,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [
+    {
+      "date": "2026-12-22",
+      "stars": 2656
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 3190
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

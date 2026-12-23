@@ -1,0 +1,76 @@
+{
+  "id": "Limbo0x01/osm",
+  "url": "https://github.com/Limbo0x01/osm",
+  "owner": "Limbo0x01",
+  "name": "osm",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/41475273?v=4",
+  "title": "Osm",
+  "description": "The terminal AI agent for bug bounty, pentesting and CTF. Sandboxed commands, any model (local or API), flags proven from real output, learns from its wins. Pure Go, zero dependencies.",
+  "summary": "A terminal-based AI agent for security testing, bug bounties, and CTFs, supporting both local and API models with a sandboxed execution environment.",
+  "why_trending": "Gained strong traction following its release as developers explore its token-efficient design and built-in support for security playbooks and sandboxed terminal commands.",
+  "highlights": [
+    "Sandboxed command execution with strict network and file scope controls",
+    "Optimized context window management to reduce token consumption",
+    "Integrates with local models via Ollama and Llama.cpp as well as major APIs"
+  ],
+  "category": "security",
+  "tags": [
+    "ai-agent",
+    "pentesting",
+    "bug-bounty",
+    "cli",
+    "security",
+    "golang"
+  ],
+  "language": "Go",
+  "license": "MIT",
+  "topics": [
+    "ai-agent",
+    "bug-bounty",
+    "cli",
+    "ctf",
+    "golang",
+    "hacking-tool",
+    "llama-cpp",
+    "llm",
+    "llm-agent",
+    "local-llm",
+    "mcp",
+    "offensive-security",
+    "ollama",
+    "pentesting",
+    "red-team",
+    "sandbox",
+    "security",
+    "tui"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 89,
+  "stars_7d": 89,
+  "forks": 10,
+  "created_at": "2026-12-21T11:06:27Z",
+  "pushed_at": "2026-12-23T10:56:19Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 68.4,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [
+    {
+      "date": "2026-12-22",
+      "stars": 83
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 89
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

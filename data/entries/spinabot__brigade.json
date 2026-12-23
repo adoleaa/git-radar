@@ -63,7 +63,12 @@
   "score": 27.0,
   "first_seen": "2026-12-23",
   "last_updated": "2026-12-23",
-  "stars_history": [],
+  "stars_history": [
+    {
+      "date": "2026-12-23",
+      "stars": 11390
+    }
+  ],
   "kind": "directory",
   "launch_month": "2026-06",
   "written_by": {

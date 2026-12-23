@@ -1,0 +1,76 @@
+{
+  "id": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "owner": "nextlevelbuilder",
+  "name": "ui-ux-pro-max-skill",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/246974152?v=4",
+  "title": "UI UX Pro Max Skill",
+  "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+  "summary": "An AI skill providing design intelligence and reasoning rules for building professional UI and UX across multiple platforms.",
+  "why_trending": "Developers are adopting this tool to integrate structured design system generation and UI styles directly into AI coding workflows.",
+  "highlights": [
+    "Design system generator for tailored project layouts",
+    "Includes dozens of searchable UI styles and reasoning rules",
+    "Compatible with multiple AI coding assistants and CLI tools"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-skills",
+    "ui-design",
+    "claude",
+    "tailwind-css",
+    "cli"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "ai-skills",
+    "antigravity",
+    "claude",
+    "claude-code",
+    "codex",
+    "command-line",
+    "copilot",
+    "cursor-ai",
+    "html5",
+    "kiro",
+    "landing-page",
+    "mobile-ui",
+    "qoder",
+    "react",
+    "tailwindcss",
+    "trae",
+    "ui-design",
+    "uikit",
+    "windsurf-ai"
+  ],
+  "homepage": "https://www.uupm.cc/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 167945,
+  "stars_7d": 6275,
+  "forks": 17558,
+  "created_at": "2025-11-30T11:36:31Z",
+  "pushed_at": "2026-12-23T07:04:50Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 57.7,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [
+    {
+      "date": "2026-12-22",
+      "stars": 167263
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 167945
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "facebookresearch/RoLT",
+  "url": "https://github.com/facebookresearch/RoLT",
+  "owner": "facebookresearch",
+  "name": "RoLT",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/16943930?v=4",
+  "title": "RoLT",
+  "description": "Official implementation of our paper \"RoLT: Robot Learning with Text\".",
+  "summary": "Robot learning framework using standard vision-language models for robot policies without specialized action heads or pre-training.",
+  "why_trending": "Developers are exploring this newly released research repository for training robotics policies using standard vision-language models instead of specialized vision-language-action architectures.",
+  "highlights": [
+    "Supports policy training for LIBERO, RoboTwin 2.0, and RoboCasa GR-1",
+    "Uses standard vision-language models without action heads or special tokens",
+    "Provides official training and evaluation scripts"
+  ],
+  "category": "science-robotics",
+  "tags": [
+    "robotics",
+    "vision-language-models",
+    "large-language-models",
+    "ai-agents"
+  ],
+  "language": "Python",
+  "license": "NOASSERTION",
+  "topics": [
+    "agents",
+    "large-language-models",
+    "robotics",
+    "vision-language-action",
+    "vision-language-model"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 57,
+  "stars_7d": 57,
+  "forks": 4,
+  "created_at": "2026-12-17T22:32:09Z",
+  "pushed_at": "2026-12-23T08:19:29Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 60.8,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [
+    {
+      "date": "2026-12-23",
+      "stars": 57
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

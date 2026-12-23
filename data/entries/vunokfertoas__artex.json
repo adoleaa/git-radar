@@ -1,0 +1,65 @@
+{
+  "id": "vunokfertoas/artex",
+  "url": "https://github.com/vunokfertoas/artex",
+  "owner": "vunokfertoas",
+  "name": "artex",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/272185837?v=4",
+  "title": "Artex",
+  "description": "artex: an AI autonomous penetration-testing system — self-hosted, model-agnostic, MCP tool ecosystem, evidence-driven finding reports, one-click Docker deploy.",
+  "summary": "An autonomous, self-hosted penetration testing system designed to run with local or cloud models.",
+  "why_trending": "Gained traction on GitHub as a new self-hosted security tool leveraging Model Context Protocol integrations.",
+  "highlights": [
+    "Model-agnostic design supporting local and cloud LLMs",
+    "Evidence-driven vulnerability finding reports",
+    "Integrates with the Model Context Protocol tool ecosystem"
+  ],
+  "category": "security",
+  "tags": [
+    "penetration-testing",
+    "ai-agents",
+    "self-hosted",
+    "security",
+    "mcp"
+  ],
+  "language": "Python",
+  "license": "NOASSERTION",
+  "topics": [
+    "ai-pentest",
+    "artex",
+    "autonomous-agents",
+    "docker",
+    "golang",
+    "mcp",
+    "penetration-testing",
+    "self-hosted"
+  ],
+  "homepage": "https://vunokfertoas.github.io/artex/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 512,
+  "stars_7d": 512,
+  "forks": 11,
+  "created_at": "2026-12-18T20:08:34Z",
+  "pushed_at": "2026-12-22T05:21:02Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 73.6,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [
+    {
+      "date": "2026-12-22",
+      "stars": 513
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 512
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

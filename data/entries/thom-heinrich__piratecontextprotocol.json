@@ -1,0 +1,68 @@
+{
+  "id": "thom-heinrich/piratecontextprotocol",
+  "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+  "owner": "thom-heinrich",
+  "name": "piratecontextprotocol",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/123828138?v=4",
+  "title": "Pirate Context Protocol",
+  "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do.",
+  "summary": "An open protocol letting AI agents interact with applications and data through ordinary HTTPS links without plugins or SDKs.",
+  "why_trending": "Rising quickly in interest for its novel approach of using simple links and GET requests to let AI agents read and modify application states.",
+  "highlights": [
+    "Connect AI agents to any application using ordinary HTTPS links",
+    "Dashboard for managing applications and controlling agent access",
+    "Integrates with existing MCP servers and custom API endpoints"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "llm",
+    "mcp",
+    "hypermedia",
+    "python",
+    "self-hosted"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "agent-to-agent",
+    "ai-agents",
+    "capability-urls",
+    "hypermedia",
+    "llm",
+    "mcp",
+    "model-context-protocol",
+    "multi-agent",
+    "pcp",
+    "pirate-context-protocol",
+    "python",
+    "self-hosted"
+  ],
+  "homepage": "https://pcp.cx/",
+  "install_command": "",
+  "alternatives": [
+    "modelcontextprotocol/servers"
+  ],
+  "stars": 341,
+  "stars_7d": 341,
+  "forks": 8,
+  "created_at": "2026-12-20T12:23:43Z",
+  "pushed_at": "2026-12-22T20:05:57Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 76.3,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [
+    {
+      "date": "2026-12-23",
+      "stars": 341
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

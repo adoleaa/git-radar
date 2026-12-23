@@ -1,0 +1,65 @@
+{
+  "id": "OnlyTerp/TerpPilot",
+  "url": "https://github.com/OnlyTerp/TerpPilot",
+  "owner": "OnlyTerp",
+  "name": "TerpPilot",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/121772140?v=4",
+  "title": "TerpPilot",
+  "description": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
+  "summary": "An open source voice assistant for Windows that interacts with your desktop applications and runs locally or with cloud models.",
+  "why_trending": "Developers are exploring it as a new open-source option for local desktop automation and voice-controlled workflows using models like Ollama and Claude.",
+  "highlights": [
+    "Operates real buttons and apps on Windows via voice commands",
+    "Supports fully local execution with tools like Ollama and LM Studio",
+    "Requires confirmation before performing sensitive actions"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "voice-assistant",
+    "desktop-automation",
+    "local-llm",
+    "windows",
+    "ai-agent"
+  ],
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "ai-agent",
+    "chatgpt",
+    "claude",
+    "computer-use",
+    "desktop-automation",
+    "llama-cpp",
+    "lm-studio",
+    "local-llm",
+    "mcp",
+    "ollama",
+    "voice-assistant",
+    "windows"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 124,
+  "stars_7d": 124,
+  "forks": 12,
+  "created_at": "2026-12-22T22:08:04Z",
+  "pushed_at": "2026-12-23T05:57:25Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 70.3,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [
+    {
+      "date": "2026-12-23",
+      "stars": 124
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

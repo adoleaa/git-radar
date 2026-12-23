@@ -1,0 +1,65 @@
+{
+  "id": "casoukmilert/strata",
+  "url": "https://github.com/casoukmilert/strata",
+  "owner": "casoukmilert",
+  "name": "strata",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/272185406?v=4",
+  "title": "Strata",
+  "description": "strata runs big AI models on consumer hardware with a one-click install for Windows, Linux and Mac, an auto-tuned inference runtime and local inference.",
+  "summary": "Run large AI models locally on consumer hardware with an auto-tuned inference runtime for Windows, Linux, and macOS.",
+  "why_trending": "The project is gaining traction as a new and rising tool in the LLM ecosystem for running local inference on standard hardware.",
+  "highlights": [
+    "One-click installation for Windows, Linux, and Mac",
+    "Auto-tuned inference runtime",
+    "Local and private execution"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "llm",
+    "local-inference",
+    "consumer-hardware",
+    "cpp",
+    "python"
+  ],
+  "language": "Python",
+  "license": "NOASSERTION",
+  "topics": [
+    "consumer-hardware",
+    "cpp",
+    "llm",
+    "local-inference",
+    "strata"
+  ],
+  "homepage": "https://casoukmilert.github.io/strata/",
+  "install_command": "",
+  "alternatives": [
+    "ggml-org/llama.cpp",
+    "ollama/ollama"
+  ],
+  "stars": 294,
+  "stars_7d": 294,
+  "forks": 16,
+  "created_at": "2026-12-17T03:58:39Z",
+  "pushed_at": "2026-12-22T16:45:05Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 70.4,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [
+    {
+      "date": "2026-12-22",
+      "stars": 293
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 294
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

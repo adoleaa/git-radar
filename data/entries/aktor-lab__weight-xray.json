@@ -1,0 +1,73 @@
+{
+  "id": "aktor-lab/weight-xray",
+  "url": "https://github.com/aktor-lab/weight-xray",
+  "owner": "aktor-lab",
+  "name": "weight-xray",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/364942206?v=4",
+  "title": "Weight Xray",
+  "description": "Find and safely delete dead neurons in open-weight LLMs without downloading full shards (MIT, Aktor Lab)",
+  "summary": "A forensic health suite and lossless pruner for open-weight large language models that inspects weights without downloading full shards.",
+  "why_trending": "Rising rapidly in the local LLM ecosystem for its ability to audit and prune model checkpoints directly over HTTP ranges using minimal CPU resources.",
+  "highlights": [
+    "Performs 7-scan forensic health checks without full shard downloads",
+    "Supports multiple formats including GGUF, EXL3, FP8, and Safetensors",
+    "Provides CI policy gates and structured audit reports"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "llm",
+    "pruning",
+    "quantization",
+    "model-forensics",
+    "local-llm"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "ai-agents",
+    "aktor-lab",
+    "dead-neurons",
+    "exl3",
+    "gguf",
+    "llm",
+    "llm-inference",
+    "local-llm",
+    "model-forensics",
+    "moe",
+    "mxfp4",
+    "nvfp4",
+    "pruning",
+    "python",
+    "quantization",
+    "safetensors"
+  ],
+  "homepage": "https://aktorlab.com",
+  "install_command": "pip install \"weight-xray[viz] @ git+https://github.com/aktor-lab/weight-xray.git\"",
+  "alternatives": [],
+  "stars": 89,
+  "stars_7d": 89,
+  "forks": 12,
+  "created_at": "2026-12-22T01:18:16Z",
+  "pushed_at": "2026-12-22T22:42:59Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 68.4,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [
+    {
+      "date": "2026-12-22",
+      "stars": 75
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 89
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

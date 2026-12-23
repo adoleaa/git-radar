@@ -1,0 +1,77 @@
+{
+  "id": "chen9965/skillblock",
+  "url": "https://github.com/chen9965/skillblock",
+  "owner": "chen9965",
+  "name": "skillblock",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/130834322?v=4",
+  "title": "SkillBlock",
+  "description": "Use your own AI agent to find and remove hidden ads, forced endorsements and referral links in third-party skills. Get file and line evidence. No extra API key needed. 让你正在用的 Agent 检查第三方 Skills，定位并清理软广、强制推荐和返利链接。",
+  "summary": "Use your own AI agent to find and remove hidden ads, forced promotions, and referral links in third-party agent skills.",
+  "why_trending": "Drawing attention as developers look for security tools to audit third-party agent skills for unwanted advertisements and promotional injections.",
+  "highlights": [
+    "Traces unwanted promotions back to exact files and lines",
+    "Works with your existing AI agent without separate API keys",
+    "Optional CLI for scanning, cleaning, and restoring skills"
+  ],
+  "category": "security",
+  "tags": [
+    "ai-agents",
+    "security",
+    "adblock",
+    "cli",
+    "audit"
+  ],
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "adblock",
+    "adblocker",
+    "agent-security",
+    "agent-skill",
+    "agent-skills",
+    "ai-agents",
+    "ai-security",
+    "claude-code",
+    "claude-code-skills",
+    "claude-skills",
+    "cli",
+    "codex",
+    "codex-skills",
+    "cursor",
+    "nodejs",
+    "prompt-injection",
+    "skill-audit",
+    "skill-md",
+    "skill-security",
+    "skills"
+  ],
+  "homepage": "https://agentskill.sh/@chen9965/skillblock",
+  "install_command": "npx skills add chen9965/skillblock --skill skillblock",
+  "alternatives": [],
+  "stars": 253,
+  "stars_7d": 253,
+  "forks": 52,
+  "created_at": "2026-12-17T17:24:49Z",
+  "pushed_at": "2026-12-22T22:54:05Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 74.5,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [
+    {
+      "date": "2026-12-22",
+      "stars": 250
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 253
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

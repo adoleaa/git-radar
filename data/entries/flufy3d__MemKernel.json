@@ -1,0 +1,74 @@
+{
+  "id": "flufy3d/MemKernel",
+  "url": "https://github.com/flufy3d/MemKernel",
+  "owner": "flufy3d",
+  "name": "MemKernel",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/1730604?v=4",
+  "title": "MemKernel",
+  "description": "128 KB of memory cut DeepSeek's input tokens by 98.6%, same score on 100 long-memory questions. Fixed-size memory for AI agents in C++: no database, no PyTorch. 给 AI 的 128 KB 记忆库：输入 Token 少 98.6%，分数一样。",
+  "summary": "A fixed-size memory kernel for AI agents written in C++ that reduces input token requirements without relying on a database or PyTorch.",
+  "why_trending": "Gained attention for introducing a fixed-byte memory architecture that maintains accuracy while significantly cutting token usage in long-context tasks.",
+  "highlights": [
+    "Fixed-size memory store ranging from 32 KB to 4 MB",
+    "Runs on Windows and Linux on CPU or NVIDIA GPU",
+    "Compatible with DeepSeek, llama.cpp, vLLM, and OpenAI APIs"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "cpp",
+    "llm",
+    "rag",
+    "memory"
+  ],
+  "language": "C++",
+  "license": "MIT",
+  "topics": [
+    "agent-memory",
+    "ai-agents",
+    "continual-learning",
+    "cpp",
+    "cuda",
+    "linux",
+    "llama-cpp",
+    "llm",
+    "llm-memory",
+    "locomo",
+    "longmemeval",
+    "memory",
+    "open-source",
+    "paging",
+    "rag",
+    "reranker",
+    "windows"
+  ],
+  "homepage": "https://youtu.be/o7AsRiQhuhg",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 182,
+  "stars_7d": 182,
+  "forks": 22,
+  "created_at": "2026-12-17T21:25:30Z",
+  "pushed_at": "2026-12-23T03:26:53Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 72.6,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [
+    {
+      "date": "2026-12-22",
+      "stars": 74
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 182
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "hacksider/Deep-Live-Cam",
+  "url": "https://github.com/hacksider/Deep-Live-Cam",
+  "owner": "hacksider",
+  "name": "Deep-Live-Cam",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/1267200?v=4",
+  "title": "Deep-Live-Cam",
+  "description": "real time face swap and one-click video deepfake with only a single image",
+  "summary": "Real-time face swapping and video deepfake tool powered by AI, requiring only a single source image.",
+  "why_trending": "Gained significant attention on GitHub for its real-time performance and simple interface enabling live video face replacement.",
+  "highlights": [
+    "Real-time face swapping and video deepfakes",
+    "Mouth mask feature to retain original mouth movement",
+    "Face mapping support for multiple subjects simultaneously"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "artificial-intelligence",
+    "deepfake",
+    "faceswap",
+    "real-time",
+    "python"
+  ],
+  "language": "Python",
+  "license": "AGPL-3.0",
+  "topics": [
+    "ai",
+    "ai-deep-fake",
+    "ai-face",
+    "ai-webcam",
+    "artificial-intelligence",
+    "deep-fake",
+    "deepfake",
+    "deepfake-webcam",
+    "faceswap",
+    "fake-webcam",
+    "gan",
+    "real-time-deepfake",
+    "realtime",
+    "realtime-deepfake",
+    "realtime-face-changer",
+    "video-deepfake",
+    "webcam",
+    "webcamera"
+  ],
+  "homepage": "https://deeplivecam.net/",
+  "install_command": "pip install -r requirements.txt",
+  "alternatives": [],
+  "stars": 101169,
+  "stars_7d": 4290,
+  "forks": 14786,
+  "created_at": "2023-09-24T13:19:31Z",
+  "pushed_at": "2026-12-20T02:03:05Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 57.3,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [
+    {
+      "date": "2026-12-22",
+      "stars": 100613
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 101169
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

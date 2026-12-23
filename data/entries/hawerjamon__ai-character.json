@@ -1,0 +1,66 @@
+{
+  "id": "hawerjamon/ai-character",
+  "url": "https://github.com/hawerjamon/ai-character",
+  "owner": "hawerjamon",
+  "name": "ai-character",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/272184939?v=4",
+  "title": "AI Character",
+  "description": "Design an ai character card (name, traits, voice, scenario) and export roleplay prompts with the AI Character CLI. Try the live card preview, validator and JSON export.",
+  "summary": "A developer toolkit for creating, validating, and exporting structured character cards and prompts for roleplay agents.",
+  "why_trending": "Gained attention as a new and rising project for building AI personas without making direct LLM calls.",
+  "highlights": [
+    "Character card schema and validation",
+    "Prompt and backstory generator",
+    "Exportable JSON format"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "ai",
+    "cli",
+    "python",
+    "developer-tools",
+    "automation"
+  ],
+  "language": "Python",
+  "license": "NOASSERTION",
+  "topics": [
+    "ai",
+    "ai-tools",
+    "automation",
+    "character",
+    "cli",
+    "developer-tools",
+    "open-source",
+    "python",
+    "tools"
+  ],
+  "homepage": "https://hawerjamon.github.io/ai-character/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 175,
+  "stars_7d": 175,
+  "forks": 7,
+  "created_at": "2026-12-20T20:59:37Z",
+  "pushed_at": "2026-12-22T03:43:09Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 67.4,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [
+    {
+      "date": "2026-12-22",
+      "stars": 176
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 175
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}
