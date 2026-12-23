@@ -254,3 +254,9 @@ def test_clients_send_what_each_api_expects(data, monkeypatch):
     assert sent[-1][0] == "https://fosstodon.org/api/v1/statuses"
     assert b"visibility=public" in sent[-1][2]
     assert all(r == 0 for u, m, b, r in sent if m == "POST"), "posts are never retried blindly"
+
+
+def test_the_opening_post_links_to_the_dated_edition(data):
+    posts = social.compose("2026-12-20", social.pick("2026-12-20", 2))
+    assert "https://git-radar.com/edition/2026-12-20/?utm_source=threads" in social.plain(posts[0], "threads")
+    assert "git-radar.com/edition/2026-12-20" in social.bluesky_record(posts[0], "x")["text"]

@@ -42,7 +42,10 @@ export default function Home() {
             <section>
               <div className="mb-3 flex items-baseline justify-between">
                 <h2 className="text-lg font-semibold">New today <span className="font-mono text-sm font-normal text-muted">{todayIds.size}</span></h2>
-                <Link href="/new/" className="text-sm text-accent hover:underline">All by day</Link>
+                <span className="flex gap-4">
+                  <Link href={`/edition/${latest}/`} className="text-sm text-accent hover:underline">This edition</Link>
+                  <Link href="/new/" className="text-sm text-accent hover:underline">All by day</Link>
+                </span>
               </div>
               <div className="grid gap-3">{fresh.map((e) => <RepoCard key={e.id} e={cardData(e)} />)}</div>
             </section>

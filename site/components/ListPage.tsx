@@ -1,10 +1,13 @@
 import { Sidebar } from "@/components/Chrome";
 import Feed from "@/components/Feed";
-import type { CardData } from "@/lib/data";
+import JsonLd from "@/components/JsonLd";
+import { site, type CardData } from "@/lib/data";
+import { itemListLd } from "@/lib/jsonld";
 
-export default function ListPage({ title, blurb, items, active }: { title: string; blurb?: string; items: CardData[]; active?: string }) {
+export default function ListPage({ title, blurb, items, active, path }: { title: string; blurb?: string; items: CardData[]; active?: string; path?: string }) {
   return (
     <div className="grid gap-10 lg:grid-cols-[220px_minmax(0,1fr)]">
+      {path && <JsonLd data={itemListLd(site, title, path, items.slice(0, 30))} />}
       <div className="hidden lg:block"><div className="sticky top-20"><Sidebar active={active} /></div></div>
       <div className="min-w-0">
         <h1 className="text-2xl font-bold tracking-tight">{title}</h1>

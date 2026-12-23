@@ -188,6 +188,14 @@ export function days(): { date: string; ids: string[] }[] {
     .sort((a, b) => b.date.localeCompare(a.date));
 }
 
+/** Days with at least one entry still on the site, newest first: the dated edition pages. */
+export function editions(): { date: string; items: Entry[] }[] {
+  const byId = new Map(entries().map((e) => [e.id, e]));
+  return days()
+    .map((d) => ({ date: d.date, items: d.ids.map((id) => byId.get(id)).filter((e): e is Entry => !!e) }))
+    .filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d.date) && d.items.length > 0);
+}
+
 export function issues(): Issue[] {
   const dir = path.join(DATA, "newsletter", "issues");
   if (!fs.existsSync(dir)) return [];
