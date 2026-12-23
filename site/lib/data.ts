@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import { activePromotions, brokenPromotions, type Placement, type Promotion as Promo } from "./promoted";
 import path from "node:path";
+import { webUrl } from "./links";
 import type { MetricRow } from "./metrics";
 
 const ROOT = path.join(process.cwd(), "..");
@@ -152,6 +153,7 @@ export function entries(): Entry[] {
   const dir = path.join(DATA, "entries");
   const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith(".json")) : [];
   cache = files.map((f) => readJson<Entry>(path.join(dir, f), null as unknown as Entry)).filter(Boolean);
+  for (const e of cache) e.homepage = webUrl(e.homepage);
   cache.sort((a, b) => b.score - a.score);
   return cache;
 }
