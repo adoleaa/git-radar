@@ -1,0 +1,58 @@
+{
+  "id": "wangzan101/Mika",
+  "url": "https://github.com/wangzan101/Mika",
+  "owner": "wangzan101",
+  "name": "Mika",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/102038245?v=4",
+  "title": "Mika",
+  "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
+  "summary": "An on-device AI assistant for Android that operates apps and the web in the background to handle tasks for you.",
+  "why_trending": "Developers are exploring Mika for its ability to run as an on-device Android agent that visually interacts with apps and web pages without requiring root access.",
+  "highlights": [
+    "Operates apps and browses the web on a background screen",
+    "Works without requiring root access or a server",
+    "Runs local code and handles phone data processing"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "android",
+    "ai-agent",
+    "automation",
+    "kotlin",
+    "llm"
+  ],
+  "language": "Kotlin",
+  "license": "Apache-2.0",
+  "topics": [
+    "accessibility",
+    "ai-agent",
+    "android",
+    "automation",
+    "jetpack-compose",
+    "kotlin",
+    "llm",
+    "mobile-agent"
+  ],
+  "homepage": "https://mikaphone.com",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 12042,
+  "stars_7d": 0,
+  "forks": 2680,
+  "created_at": "2026-10-29T14:34:07Z",
+  "pushed_at": "2026-12-22T16:15:26Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

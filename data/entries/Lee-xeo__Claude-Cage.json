@@ -1,0 +1,49 @@
+{
+  "id": "Lee-xeo/Claude-Cage",
+  "url": "https://github.com/Lee-xeo/Claude-Cage",
+  "owner": "Lee-xeo",
+  "name": "Claude-Cage",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/120454108?v=4",
+  "title": "Claude Cage",
+  "description": "Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。",
+  "summary": "A lightweight virtual machine environment designed to run Claude tools securely with isolated networking and multi-account management.",
+  "why_trending": "Developers are using Claude Cage to isolate Claude Code and Claude Desktop in a controlled Debian guest environment with dedicated proxy management.",
+  "highlights": [
+    "Runs inside an isolated Debian 13 virtual machine across macOS, Windows, and Linux",
+    "Manages independent proxy configurations and network checks to prevent leaks",
+    "Supports multi-account management and mobile device connection"
+  ],
+  "category": "security",
+  "tags": [
+    "claude",
+    "virtual-machine",
+    "security",
+    "ai",
+    "developer-tools"
+  ],
+  "language": "Go",
+  "license": "MIT",
+  "topics": [],
+  "homepage": "https://lee-xeo.github.io/Claude-Cage/",
+  "install_command": "npm install -g claude-cage",
+  "alternatives": [],
+  "stars": 12384,
+  "stars_7d": 0,
+  "forks": 1432,
+  "created_at": "2026-10-31T15:07:08Z",
+  "pushed_at": "2026-12-22T13:13:14Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

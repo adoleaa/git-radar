@@ -1,53 +1,54 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "added": [
     {
-      "id": "MiniMax-AI/MiniMax-H3",
-      "stars": 12905
+      "id": "JiaFeiMiao-K-Cat/DiscImageStudio",
+      "stars": 12244
     },
     {
-      "id": "doorlessai/stickman-video-director",
-      "stars": 13209
+      "id": "Lee-xeo/Claude-Cage",
+      "stars": 12384
     },
     {
-      "id": "Jakeschincariol/day-trader-skill",
-      "stars": 13022
+      "id": "oso95/scroll-world",
+      "stars": 11981
     },
     {
-      "id": "storytold/vectorcraft",
-      "stars": 12705
+      "id": "trailhq/Trail-Code",
+      "stars": 11865
     },
     {
-      "id": "Jakeschincariol/replica-skill",
-      "stars": 12773
+      "id": "wangzan101/Mika",
+      "stars": 12042
     },
     {
-      "id": "trycompai/crm",
-      "stars": 12510
+      "id": "wide-trace/open-higgsfield",
+      "stars": 12292
     },
     {
-      "id": "crmne/spotifast",
-      "stars": 12444
-    },
-    {
-      "id": "elie222/rakazo",
-      "stars": 12414
+      "id": "spinabot/brigade",
+      "stars": 11390
     }
   ],
   "rejected": [
     {
-      "id": "MDX-Tom/gpt-instruct",
-      "by": "editor",
-      "reason": "The tool's main purpose is jailbreaking and bypassing model safety guardrails/restrictions, which violates the content policy (tool whose main purpose is circumventing restrictions or safety controls)."
+      "id": "havenicec/google-qr-sms-helper",
+      "by": "fact-checker",
+      "reason": "The SIGNALS block indicates the repository was launched in 2026, which is in the future relative to the current date, suggesting the data is either fabricated or invalid.; The repository age (58 days) is inconsistent with the launch date (2026-10) provided in the SIGNALS block.; The entry claims the project is for developers, but the README describes it as a tool for general users to bypass Google"
     },
     {
-      "id": "KKKKhazix/AIHOT",
+      "id": "LewisOrton/tailremote",
       "by": "fact-checker",
-      "reason": "The SIGNALS block contains a future launch date (2026-09), which is logically inconsistent with the current date and the repository age.; The repository age (85 days) and the star count (12,444) are highly suspicious for a project launched in 2026, suggesting potential manipulation or invalid data."
+      "reason": "The entry makes unsupported marketing claims such as \"fastest remote desktop\", \"ultra‑low‑latency\", and \"butter smooth\" which are not verified by the README, metadata, or SIGNALS data; The entry’s claim of being the \"fastest\" remote desktop is subjective and not substantiated by any factual evidence in the provided sources"
+    },
+    {
+      "id": "miqdadbadjuber/anti-slop",
+      "by": "fact-checker",
+      "reason": "The claim in why_trending that developers are adopting it to prevent AI coding assistants from producing generic layouts, cliché phrasing, and formulaic code structures is not supported by the SIGNALS data or repository metadata."
     }
   ],
   "errors": [],
   "stopped": null,
-  "directory_total": 84,
-  "remaining": 488
+  "directory_total": 91,
+  "remaining": 478
 }

@@ -1,0 +1,73 @@
+{
+  "id": "spinabot/brigade",
+  "url": "https://github.com/spinabot/brigade",
+  "owner": "spinabot",
+  "name": "brigade",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/293232482?v=4",
+  "title": "Brigade",
+  "description": "Brigade — Your personal intelligence, built enterprise-grade",
+  "summary": "An open-source multi-agent runtime and personal intelligence ecosystem designed for local hosting and terminal use.",
+  "why_trending": "Developers are exploring Brigade for its ability to coordinate multiple autonomous AI agents using shared long-term memory and local storage control.",
+  "highlights": [
+    "Terminal-first chat TUI interface",
+    "Shared long-term memory engine across agents",
+    "Support for local filesystems and Convex backends"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "autonomous-agents",
+    "multi-agent",
+    "llm",
+    "typescript"
+  ],
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "agent-runtime",
+    "ai",
+    "ai-crew",
+    "autonomous-agents",
+    "brigade",
+    "brigade-agent",
+    "chatgpt",
+    "clawdbot",
+    "codex",
+    "crustacean",
+    "hermes",
+    "hermes-agent",
+    "llm",
+    "moltbot",
+    "molty",
+    "multi-agent",
+    "openclaw",
+    "pride-of-agents",
+    "self-improving-ai",
+    "spinabot"
+  ],
+  "homepage": "https://www.brigade.spinabot.com",
+  "install_command": "",
+  "alternatives": [
+    "langchain-ai/langgraph",
+    "crewAIInc/crewAI"
+  ],
+  "stars": 11390,
+  "stars_7d": 0,
+  "forks": 90,
+  "created_at": "2026-06-19T15:18:17Z",
+  "pushed_at": "2026-12-01T11:23:01Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 27.0,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-06",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

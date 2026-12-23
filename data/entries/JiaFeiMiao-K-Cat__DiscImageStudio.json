@@ -1,0 +1,52 @@
+{
+  "id": "JiaFeiMiao-K-Cat/DiscImageStudio",
+  "url": "https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio",
+  "owner": "JiaFeiMiao-K-Cat",
+  "name": "DiscImageStudio",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/60653106?v=4",
+  "title": "DiscImageStudio",
+  "description": "",
+  "summary": "A multi-platform tool to generate and burn visible images onto CD, DVD, and single-layer Blu-ray discs.",
+  "why_trending": "DiscImageStudio provides layered image design, tone control, and calibration tools to produce physical patterns and data storage on optical media.",
+  "highlights": [
+    "Supports CD, DVD, and single-layer Blu-ray disc types",
+    "Offers image scaling, rotation, and real-time preview",
+    "Exports ISO, RAW, WAV+CUE or burns directly"
+  ],
+  "category": "other",
+  "tags": [
+    "c-sharp",
+    "optical-media",
+    "cd",
+    "dvd",
+    "blu-ray",
+    "burning"
+  ],
+  "language": "C#",
+  "license": "GPL-3.0",
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [
+    "arduinocelentano/cdimage"
+  ],
+  "stars": 12244,
+  "stars_7d": 0,
+  "forks": 492,
+  "created_at": "2026-08-23T03:40:14Z",
+  "pushed_at": "2026-12-20T09:20:47Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 26.0,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-08",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

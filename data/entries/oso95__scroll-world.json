@@ -1,0 +1,49 @@
+{
+  "id": "oso95/scroll-world",
+  "url": "https://github.com/oso95/scroll-world",
+  "owner": "oso95",
+  "name": "scroll-world",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/86410452?v=4",
+  "title": "Scroll World",
+  "description": "A skill that turn any brand into a scrollable 3D world landing page",
+  "summary": "An agent skill that builds continuous, scroll-scrubbed 3D world landing pages for brands using AI video and image generation.",
+  "why_trending": "It provides a portable framework-agnostic pipeline and vanilla JavaScript scrub engine to generate seamless camera flight landing pages.",
+  "highlights": [
+    "Generates cohesive isometric scenes and camera flight clips",
+    "Portable vanilla JavaScript scrub engine for any stack",
+    "Optional native mobile 9:16 portrait chain generation"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "ai-agents",
+    "landing-page",
+    "3d",
+    "animation",
+    "javascript"
+  ],
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 11981,
+  "stars_7d": 0,
+  "forks": 1264,
+  "created_at": "2026-07-06T21:28:58Z",
+  "pushed_at": "2026-07-29T04:44:56Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 21.0,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-07",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

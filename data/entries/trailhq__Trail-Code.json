@@ -1,0 +1,67 @@
+{
+  "id": "trailhq/Trail-Code",
+  "url": "https://github.com/trailhq/Trail-Code",
+  "owner": "trailhq",
+  "name": "Trail-Code",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/320742148?v=4",
+  "title": "Trail Code",
+  "description": "One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off.",
+  "summary": "A self-learning context layer that gives coding agents a shared memory map of your codebase and past team decisions.",
+  "why_trending": "Developers are using it to equip coding agents like Claude Code and Cursor with a persistent code map and team memory to reduce token usage and speed up task completion.",
+  "highlights": [
+    "Indexes code functions and dependencies to guide agents directly to relevant files",
+    "Saves team decisions and learnings from past agent conversations",
+    "Compatible with Claude Code, Cursor, and Codex"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "claude-code",
+    "developer-tools",
+    "code-graph",
+    "cli"
+  ],
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "ai-agents",
+    "anthropic",
+    "claude-code",
+    "cli",
+    "code-graph",
+    "codex",
+    "context-engineering",
+    "cursor",
+    "developer-tools",
+    "gemini",
+    "knowledge-graph",
+    "llm",
+    "mcp",
+    "mcp-server",
+    "open-source",
+    "openai",
+    "tree-sitter"
+  ],
+  "homepage": "https://trailhq.com/trail-code",
+  "install_command": "npm install -g @trailhq/trail-code && trail init",
+  "alternatives": [],
+  "stars": 11865,
+  "stars_7d": 0,
+  "forks": 1067,
+  "created_at": "2026-07-03T13:44:21Z",
+  "pushed_at": "2026-12-23T06:03:40Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 31.0,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-07",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}
