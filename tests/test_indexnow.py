@@ -36,6 +36,8 @@ def test_the_key_file_named_in_the_payload_is_served_by_the_site():
 
 
 def test_a_refusal_is_logged_not_raised(data, monkeypatch):
+    monkeypatch.setattr(indexnow, "live", lambda url: True)
+
     def refuse(*a, **kw):
         raise HttpError(422, indexnow.ENDPOINT, "bad key")
 
@@ -44,7 +46,26 @@ def test_a_refusal_is_logged_not_raised(data, monkeypatch):
 
 
 def test_a_good_submission(data, monkeypatch):
+    monkeypatch.setattr(indexnow, "live", lambda url: True)
     sent = {}
     monkeypatch.setattr(indexnow, "http", lambda url, **kw: sent.update(url=url, body=json.loads(kw["body"])) or b"")
     assert indexnow.run() == "sent"
     assert sent["url"] == "https://api.indexnow.org/indexnow" and sent["body"]["urlList"]
+
+
+def test_nothing_is_sent_until_the_new_pages_are_live(data, monkeypatch):
+    checks = []
+    monkeypatch.setattr(indexnow, "SLEEP", lambda s: None)
+    monkeypatch.setattr(indexnow, "live", lambda url: checks.append(url) or len(checks) > 4)
+    sent = []
+    monkeypatch.setattr(indexnow, "http", lambda url, **kw: sent.append(url) or b"")
+    assert indexnow.run() == "sent"
+    assert any(u.endswith(".txt") for u in checks) and any("/edition/2026-12-22/" in u for u in checks)
+    assert sent == [indexnow.ENDPOINT]
+
+
+def test_a_site_that_never_goes_live_gets_no_submission(data, monkeypatch):
+    monkeypatch.setattr(indexnow, "SLEEP", lambda s: None)
+    monkeypatch.setattr(indexnow, "live", lambda url: False)
+    monkeypatch.setattr(indexnow, "http", lambda url, **kw: pytest.fail("must not submit"))
+    assert indexnow.run() == "not live"

@@ -13,11 +13,18 @@ and never fails the deploy.
 from __future__ import annotations
 
 import json
+import time
 import urllib.parse
 
 from radar.common import DATA, HttpError, config, http, log, read_json
 
 ENDPOINT = "https://api.indexnow.org/indexnow"
+SLEEP = time.sleep
+# The site is published by Cloudflare's own build from the same push, which finishes a few
+# minutes after this job. Submitting before the new pages are live would point the engines
+# at 404s, so the run waits until the key file and the newest page answer.
+WAIT_SECONDS = 15 * 60
+STEP_SECONDS = 30
 
 
 def latest_day() -> str:
@@ -45,11 +52,34 @@ def payload() -> dict:
     return {"host": host, "key": key, "keyLocation": f"{site['url'].rstrip('/')}/{key}.txt", "urlList": urls()}
 
 
+def live(url: str) -> bool:
+    try:
+        http(url, retries=0, timeout=20)
+        return True
+    except (HttpError, OSError):
+        return False
+
+
+def wait_until_live(check: list) -> bool:
+    waited = 0
+    while True:
+        if all(live(u) for u in check):
+            return True
+        if waited >= WAIT_SECONDS:
+            return False
+        SLEEP(STEP_SECONDS)
+        waited += STEP_SECONDS
+
+
 def run() -> str:
     body = payload()
     if not body["key"]:
         log("indexnow: no site.indexnow_key in config; nothing sent")
         return "skipped"
+    newest = next((u for u in body["urlList"] if "/edition/" in u), body["urlList"][0])
+    if not wait_until_live([body["keyLocation"], newest]):
+        log(f"indexnow: {newest} or the key file was not live after {WAIT_SECONDS // 60} minutes; nothing sent")
+        return "not live"
     try:
         http(ENDPOINT, method="POST", body=json.dumps(body).encode(),
              headers={"Content-Type": "application/json; charset=utf-8"}, retries=1)

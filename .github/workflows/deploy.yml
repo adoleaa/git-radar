@@ -46,6 +46,9 @@ jobs:
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: pages deploy site/out --project-name=git-radar --branch=main
       - name: Tell search engines what changed (IndexNow)
-        if: steps.cf.outputs.ready == 'true'
+        # Runs whichever way the site is published (this job's wrangler step, or Cloudflare's
+        # own build of the same push): it waits until the new pages are live before sending.
+        if: github.ref == 'refs/heads/main'
         continue-on-error: true
+        timeout-minutes: 20
         run: python3 -m radar indexnow
