@@ -340,12 +340,14 @@ def approved(ledger: dict, platforms: List[str]) -> bool:
         log(f"social: opened issue #{issue['number']} for review")
         return False
     issue = _gh(f"/issues/{review['issue']}")
-    if issue.get("state") == "closed" and not review.get("approved"):
-        review["skipped"] = True
-        return False
+    # The label is the decision. It counts even on an issue that was closed first, because
+    # closing and then labelling (as happened on 21 Dec) plainly means "post it".
     if any(lb.get("name") == APPROVE_LABEL for lb in issue.get("labels", [])):
         review["approved"] = True
+        review.pop("skipped", None)
         return True
+    if issue.get("state") == "closed":
+        review["skipped"] = True
     return False
 
 
