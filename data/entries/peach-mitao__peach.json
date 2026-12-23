@@ -38,7 +38,7 @@
     "jellyfin/jellyfin",
     "Stremio/stremio-shell"
   ],
-  "stars": 16164,
+  "stars": 16171,
   "stars_7d": 0,
   "forks": 1864,
   "created_at": "2026-08-19T19:48:30Z",
@@ -49,7 +49,7 @@
   "discussions": [],
   "score": 31.0,
   "first_seen": "2026-12-21",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "stars_history": [
     {
       "date": "2026-12-21",
@@ -58,6 +58,10 @@
     {
       "date": "2026-12-22",
       "stars": 16164
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 16171
     }
   ],
   "kind": "directory",

@@ -38,7 +38,7 @@
   "alternatives": [
     "ArtifexSoftware/mupdf"
   ],
-  "stars": 24246,
+  "stars": 24267,
   "stars_7d": 0,
   "forks": 8144,
   "created_at": "2026-09-30T13:39:37Z",
@@ -49,7 +49,7 @@
   "discussions": [],
   "score": 37.0,
   "first_seen": "2026-12-20",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "stars_history": [
     {
       "date": "2026-12-20",
@@ -62,6 +62,10 @@
     {
       "date": "2026-12-22",
       "stars": 24246
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 24267
     }
   ],
   "kind": "directory",

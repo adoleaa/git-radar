@@ -48,7 +48,7 @@
   "homepage": "https://aaskills.tech/",
   "install_command": "",
   "alternatives": [],
-  "stars": 54191,
+  "stars": 54329,
   "stars_7d": 3065,
   "forks": 7619,
   "created_at": "2026-01-14T17:48:09Z",
@@ -59,7 +59,7 @@
   "discussions": [],
   "score": 60.4,
   "first_seen": "2026-12-20",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -76,6 +76,10 @@
     {
       "date": "2026-12-22",
       "stars": 54191
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 54329
     }
   ],
   "written_by": {

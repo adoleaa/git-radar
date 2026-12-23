@@ -26,7 +26,7 @@
   "homepage": "https://www.dreamskin.cc",
   "install_command": "",
   "alternatives": [],
-  "stars": 15613,
+  "stars": 15616,
   "stars_7d": 0,
   "forks": 1407,
   "created_at": "2026-07-15T12:34:51Z",
@@ -37,7 +37,7 @@
   "discussions": [],
   "score": 31.0,
   "first_seen": "2026-12-21",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "stars_history": [
     {
       "date": "2026-12-21",
@@ -46,6 +46,10 @@
     {
       "date": "2026-12-22",
       "stars": 15613
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 15616
     }
   ],
   "kind": "directory",

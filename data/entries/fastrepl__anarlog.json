@@ -42,7 +42,7 @@
   "homepage": "https://anarlog.so",
   "install_command": "brew install --cask anarlog",
   "alternatives": [],
-  "stars": 13232,
+  "stars": 13400,
   "stars_7d": 2079,
   "forks": 990,
   "created_at": "2024-12-09T02:51:21Z",
@@ -53,7 +53,7 @@
   "discussions": [],
   "score": 56.8,
   "first_seen": "2026-12-22",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -70,6 +70,10 @@
     {
       "date": "2026-12-22",
       "stars": 13232
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 13400
     }
   ],
   "written_by": {
