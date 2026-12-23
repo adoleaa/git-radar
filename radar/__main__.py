@@ -1,8 +1,8 @@
-"""Command line: python -m radar <collect|score|publish|newsletter [daily|weekly]|social|metrics|health|providers [--ping]|backfill [--rebuild]|promoted|all>."""
+"""Command line: python -m radar <collect|score|publish|newsletter [daily|weekly]|social|metrics|indexnow|health|providers [--ping]|backfill [--rebuild]|promoted|all>."""
 
 import sys
 
-from radar import backfill, collect, metrics, newsletter, promoted, publish, score, social
+from radar import backfill, collect, indexnow, metrics, newsletter, promoted, publish, score, social
 from radar.agents import llm
 from radar.common import DATA, config, log, read_json, today, write_json
 
@@ -91,6 +91,8 @@ def main(argv):
         failed = [k for k, v in (out.get("platforms") or {}).items() if str(v.get("status", "")).startswith("failed")]
         if failed:
             return 1  # the ledger is saved and the next run resumes; a red run is how GitHub tells you
+    elif cmd == "indexnow":
+        indexnow.run()  # never fails the deploy
     elif cmd == "metrics":
         metrics.run()  # never fails the job: a missing number is recorded, not fatal
     elif cmd == "health":
