@@ -1,0 +1,57 @@
+{
+  "id": "Edge0-AI/Edge0",
+  "url": "https://github.com/Edge0-AI/Edge0",
+  "owner": "Edge0-AI",
+  "name": "Edge0",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/310437271?v=4",
+  "title": "Edge0",
+  "description": "Device-native foundation models: 145B on a laptop, 35B on a phone. Latent MoE, SSD-streamed weights, a router that predicts loads a step ahead. Mac, iPhone, Android, Windows.",
+  "summary": "An open-source streaming mixture-of-experts inference framework designed to run large sparse models on consumer devices and local hardware.",
+  "why_trending": "Developers are exploring Edge0 for its ability to serve large latent mixture-of-experts models across macOS, iOS, Android, and Windows using a GGML-based C++ engine.",
+  "highlights": [
+    "Unified C++ inference engine built on GGML",
+    "Supports macOS, iOS, Android, and Windows",
+    "Includes an OpenAI-compatible local server and chat examples"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "edge-ai",
+    "foundation-model",
+    "mixture-of-experts",
+    "ggml",
+    "inference"
+  ],
+  "language": "C++",
+  "license": "Apache-2.0",
+  "topics": [
+    "edge-ai",
+    "foundation-model",
+    "on-device-ai"
+  ],
+  "homepage": "https://edge0.ai/",
+  "install_command": "",
+  "alternatives": [
+    "ggml-org/llama.cpp",
+    "huggingface/candle",
+    "mlc-ai/mlc-llm"
+  ],
+  "stars": 10073,
+  "stars_7d": 0,
+  "forks": 1404,
+  "created_at": "2026-09-08T13:41:47Z",
+  "pushed_at": "2026-12-01T06:42:40Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 27.0,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-09",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

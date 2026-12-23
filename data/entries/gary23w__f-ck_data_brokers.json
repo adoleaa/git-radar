@@ -1,0 +1,87 @@
+{
+  "id": "gary23w/f-ck_data_brokers",
+  "url": "https://github.com/gary23w/f-ck_data_brokers",
+  "owner": "gary23w",
+  "name": "f-ck_data_brokers",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/61893883?v=4",
+  "title": "f*ck_data_brokers.py",
+  "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+  "summary": "A free Python script that automates sending opt-out and data deletion requests to data brokers.",
+  "why_trending": "This project aims to automate privacy protection by generating legal opt-out and deletion requests for hundreds of registered data brokers.",
+  "highlights": [
+    "Generates legal deletion and opt-out letters quoting local privacy laws",
+    "Runs locally with no external dependencies or mandatory AI accounts",
+    "Tracks responses and handles follow-ups for unresponsive brokers"
+  ],
+  "category": "security",
+  "tags": [
+    "privacy",
+    "python",
+    "cli",
+    "security",
+    "gdpr",
+    "ccpa"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "ccpa",
+    "cli",
+    "data-brokers",
+    "data-deletion",
+    "gdpr",
+    "lgpd",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "opt-out",
+    "personal-data",
+    "pipeda",
+    "privacy",
+    "privacy-tools",
+    "python"
+  ],
+  "homepage": "https://databrokers.dev",
+  "install_command": "pip install fuck-data-brokers",
+  "alternatives": [],
+  "stars": 11542,
+  "stars_7d": 0,
+  "forks": 836,
+  "created_at": "2026-11-26T17:53:07Z",
+  "pushed_at": "2026-12-23T14:06:25Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 42.0,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 10848
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 11004
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 11209
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 11383
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 11539
+    }
+  ],
+  "kind": "directory",
+  "launch_month": "2026-11",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

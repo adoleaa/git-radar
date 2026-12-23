@@ -1,0 +1,48 @@
+{
+  "id": "zortos293/Lichii",
+  "url": "https://github.com/zortos293/Lichii",
+  "owner": "zortos293",
+  "name": "Lichii",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/65777760?v=4",
+  "title": "Lichii",
+  "description": "VERY experimental Nintendo Switch 1/2 emulator",
+  "summary": "An experimental open-source Nintendo Switch and Switch 2 emulator written in C++.",
+  "why_trending": "Built on several upstream emulation projects, it develops game compatibility and renderer fixes for Nintendo Switch systems.",
+  "highlights": [
+    "Written in C++",
+    "Compatibility reporting features",
+    "Profile migration wizard from other emulators"
+  ],
+  "category": "systems",
+  "tags": [
+    "emulator",
+    "nintendo-switch",
+    "c-plus-plus",
+    "gaming"
+  ],
+  "language": "C++",
+  "license": "GPL-3.0",
+  "topics": [],
+  "homepage": "https://lichii.zortos.me",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 11025,
+  "stars_7d": 0,
+  "forks": 1702,
+  "created_at": "2026-10-31T14:17:26Z",
+  "pushed_at": "2026-12-23T23:02:15Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

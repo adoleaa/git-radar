@@ -1,0 +1,53 @@
+{
+  "id": "jaredpalmer/kev",
+  "url": "https://github.com/jaredpalmer/kev",
+  "owner": "jaredpalmer",
+  "name": "kev",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/4060187?v=4",
+  "title": "Kev",
+  "description": "Jev-like family of decision models built on top of Qwen3.5/3.8 you can train and run on your own",
+  "summary": "Small Jev-like decision models built on Qwen architectures that you can train and run locally.",
+  "why_trending": "Developers are using Kev to run and train small, calibrated decision models locally across multiple parameter sizes.",
+  "highlights": [
+    "Supports yes/no, multiple-choice, and rating questions in one request",
+    "Available in four sizes ranging from 0.8B to 27B parameters",
+    "Drop-in API compatibility with TypeSafe's System One"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "decision-model",
+    "qwen",
+    "ai",
+    "machine-learning",
+    "nlp"
+  ],
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "decision-model",
+    "jev",
+    "qwen3"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 10950,
+  "stars_7d": 0,
+  "forks": 774,
+  "created_at": "2026-09-17T20:49:39Z",
+  "pushed_at": "2026-12-23T03:12:13Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 31.0,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-09",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

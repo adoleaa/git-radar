@@ -1,8 +1,8 @@
 {
   "last_run": "2026-12-23",
-  "total": 99,
+  "total": 107,
   "target": 200,
-  "remaining_candidates": 458,
+  "remaining_candidates": 448,
   "window_from": "2026-06-19",
   "complete": false,
   "rejected": [
@@ -28,9 +28,11 @@
     "havenicec/google-qr-sms-helper",
     "hypit-ai/hypit",
     "jub0t/Concat",
+    "larashero3-dotcom/lieflat-less-ai-tone",
     "lnkiai/m3e-canvas",
     "microsoft/FreeHand",
     "miqdadbadjuber/anti-slop",
+    "openfilm/openfilm",
     "patch-gg/pixelfx",
     "robbietilton/Compositor",
     "seedds/nxnative",

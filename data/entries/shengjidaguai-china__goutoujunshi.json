@@ -1,0 +1,57 @@
+{
+  "id": "shengjidaguai-china/goutoujunshi",
+  "url": "https://github.com/shengjidaguai-china/goutoujunshi",
+  "owner": "shengjidaguai-china",
+  "name": "goutoujunshi",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/321343723?v=4",
+  "title": "Goutoujunshi",
+  "description": "一个先接住情绪、再分析关系并给出可执行策略的 Codex 恋爱军师，内置心理、法律、社会、人文、哲学、婚姻家庭与性学知识库，支持多元关系。",
+  "summary": "An AI relationship advisor designed as a Codex skill to analyze conversations, manage emotional support, and provide actionable strategies.",
+  "why_trending": "It provides a comprehensive relationship guidance system combining psychology, communication strategy, and cross-disciplinary knowledge bases as a Codex skill.",
+  "highlights": [
+    "Supports multiple relationship types and diverse scenarios",
+    "Integrates relationship psychology and communication strategies",
+    "Analyzes chat screenshots, exports, and text logs"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agent",
+    "codex",
+    "psychology",
+    "relationship-advice",
+    "python"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "ai-agent",
+    "chinese",
+    "codex",
+    "codex-skill",
+    "lgbtq",
+    "psychology",
+    "relationship-advice"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 10997,
+  "stars_7d": 0,
+  "forks": 1097,
+  "created_at": "2026-07-20T14:58:48Z",
+  "pushed_at": "2026-09-20T12:23:53Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 21.0,
+  "first_seen": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-07",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

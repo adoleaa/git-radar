@@ -2,52 +2,52 @@
   "date": "2026-12-23",
   "added": [
     {
-      "id": "makecindy/cindy",
-      "stars": 11440
+      "id": "aws/aws-emulator",
+      "stars": 11113
     },
     {
-      "id": "xiaoyang111222/cn-math-taxonomy",
-      "stars": 11469
+      "id": "Edge0-AI/Edge0",
+      "stars": 10073
     },
     {
-      "id": "HeyPuter/everything",
-      "stars": 11333
+      "id": "DeanChensj/jiangshan-map",
+      "stars": 11142
     },
     {
-      "id": "anomalyco/hex",
-      "stars": 11648
+      "id": "zortos293/Lichii",
+      "stars": 11025
     },
     {
-      "id": "Albert-Weasker/niubigeo",
-      "stars": 11284
+      "id": "shengjidaguai-china/goutoujunshi",
+      "stars": 10997
     },
     {
-      "id": "Tencent/BrowserSkill",
-      "stars": 11204
+      "id": "jaredpalmer/kev",
+      "stars": 10950
     },
     {
-      "id": "NJUAgent/Research-Starter-Kit",
-      "stars": 11211
+      "id": "zhu1090093659/dsh-web",
+      "stars": 10889
     },
     {
-      "id": "superdesigndev/treg",
-      "stars": 11255
+      "id": "gary23w/f-ck_data_brokers",
+      "stars": 11542
     }
   ],
   "rejected": [
     {
-      "id": "lnkiai/m3e-canvas",
+      "id": "larashero3-dotcom/lieflat-less-ai-tone",
       "by": "fact-checker",
-      "reason": "The claim in why_trending that developers use it to quickly mock up flows and generate precise prompts is not supported by the README, metadata, or SIGNALS data; The entry suggests the project is trending, but SIGNALS show stars_gained_last_7_days is 0, providing no evidence of current trending activity"
+      "reason": "The entry claims that developers are using this skill to identify and reduce artificial writing patterns, but there is no supporting evidence in the README, metadata, or SIGNALS block."
     },
     {
-      "id": "CYQawa/YunX",
+      "id": "openfilm/openfilm",
       "by": "fact-checker",
-      "reason": "The entry categorizes the project as \"ai-apps\", which is not supported by the README, metadata, or SIGNALS and appears inaccurate for this cloud/video parsing Android app."
+      "reason": "The SIGNALS block states the repository was launched in 2026-10 and has 11164 stars, but also gives repo_age_days as 80, which is inconsistent with the launch date (2026-10 is in the future relative to the current date). This contradictory information makes the claim about launch timing unsupported."
     }
   ],
   "errors": [],
   "stopped": null,
-  "directory_total": 99,
-  "remaining": 468
+  "directory_total": 107,
+  "remaining": 458
 }
