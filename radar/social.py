@@ -92,7 +92,8 @@ def compose(day: str, entries: List[dict]) -> List[List[Part]]:
     tags = " ".join(f"#{t}" for t in social_config().get("hashtags", []))
     posts: List[List[Part]] = [[
         f"Git Radar, {pretty}. {word} projects from today's edition of the open-source repos developers "
-        "are starting to use.\n\nThe full edition: ", Link(host, utm(site + "/", PLATFORM, "social", campaign)),
+        "are starting to use.\n\nThe full edition: ",
+        Link(f"{host}/edition/{day}", utm(f"{site}/edition/{day}/", PLATFORM, "social", campaign)),
         f"\n\n{tags}" if tags else "",
     ]]
     for i, e in enumerate(entries, 1):

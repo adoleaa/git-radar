@@ -21,5 +21,5 @@ export default async function LanguagePage({ params }: P) {
   const { slug } = await params;
   const l = languages().find((x) => x.slug === slug);
   if (!l) notFound();
-  return <ListPage title={`${l.name} projects`} blurb={`Open-source ${l.name} projects gaining attention right now.`} items={entries().filter((e) => e.language && toSlug(e.language) === slug).map(cardData)} active={`lang:${slug}`} />;
+  return <ListPage title={`${l.name} projects`} blurb={`Open-source ${l.name} projects gaining attention right now.`} items={entries().filter((e) => e.language && toSlug(e.language) === slug).map(cardData)} active={`lang:${slug}`} path={`/language/${slug}/`} />;
 }

@@ -22,5 +22,5 @@ export default async function CategoryPage({ params }: P) {
   const { slug } = await params;
   const c = categories.find((x) => x.slug === slug);
   if (!c) notFound();
-  return <ListPage title={c.name} blurb={c.blurb} items={entries().filter((e) => e.category === slug).map(cardData)} active={`cat:${slug}`} />;
+  return <ListPage title={c.name} blurb={c.blurb} items={entries().filter((e) => e.category === slug).map(cardData)} active={`cat:${slug}`} path={`/category/${slug}/`} />;
 }
