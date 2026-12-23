@@ -24,7 +24,14 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   const { owner, name } = await params;
   const e = entry(owner, name);
   if (!e) return {};
-  return { title: `${e.title} (${e.id})`, description: e.summary, alternates: { canonical: `/repo/${e.owner}/${e.name}/` } };
+  const image = { url: `/repo/${e.owner}/${e.name}/share.png`, width: 1200, height: 630, alt: `${e.title}: ${e.summary}` };
+  return {
+    title: `${e.title} (${e.id})`,
+    description: e.summary,
+    alternates: { canonical: `/repo/${e.owner}/${e.name}/` },
+    openGraph: { siteName: site.name, type: "article", title: `${e.title} (${e.id})`, description: e.summary, url: `/repo/${e.owner}/${e.name}/`, images: [image] },
+    twitter: { card: "summary_large_image", images: [image.url] },
+  };
 }
 
 function StarChart({ points }: { points: { date: string; stars: number }[] }) {

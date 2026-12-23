@@ -25,6 +25,8 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
     title: `Edition of ${prettyDate(date)}`,
     description: `The ${ed.items.length} open-source projects ${site.name} added on ${prettyDate(date)}, each summarised by an AI model and checked against its README and GitHub data.`,
     alternates: { canonical: editionPath(date) },
+    openGraph: { siteName: site.name, type: "article", url: editionPath(date), images: [{ url: `${editionPath(date)}share.png`, width: 1200, height: 630 }] },
+    twitter: { card: "summary_large_image", images: [`${editionPath(date)}share.png`] },
   };
 }
 
