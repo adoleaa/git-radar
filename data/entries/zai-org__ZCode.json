@@ -1,0 +1,48 @@
+{
+  "id": "zai-org/ZCode",
+  "url": "https://github.com/zai-org/ZCode",
+  "owner": "zai-org",
+  "name": "ZCode",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/223098841?v=4",
+  "title": "ZCode",
+  "description": "Z.ai's coding agent harness. Powerful, intelligent, extensible.",
+  "summary": "ZCode is an AI coding agent harness that provides a desktop application, a web interface, and a terminal agent for developers.",
+  "why_trending": "Developers are exploring ZCode for its comprehensive coding agent harness, including terminal, web, and desktop interfaces with extensible UI plugin support.",
+  "highlights": [
+    "Supports desktop application, browser interface, and terminal agent",
+    "Includes workspace management and UI plugin support",
+    "Provides local development and remote functionality via SSH and WSL"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "typescript",
+    "developer-tools",
+    "electron"
+  ],
+  "language": "TypeScript",
+  "license": "Apache-2.0",
+  "topics": [],
+  "homepage": "https://zcode.z.ai/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 9279,
+  "stars_7d": 0,
+  "forks": 2901,
+  "created_at": "2026-09-20T12:01:16Z",
+  "pushed_at": "2026-12-07T11:13:55Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 27.0,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-09",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

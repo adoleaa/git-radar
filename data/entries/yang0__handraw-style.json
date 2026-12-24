@@ -1,0 +1,49 @@
+{
+  "id": "yang0/handraw-style",
+  "url": "https://github.com/yang0/handraw-style",
+  "owner": "yang0",
+  "name": "handraw-style",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/3478629?v=4",
+  "title": "Handraw Style",
+  "description": "手绘风格编号画廊与双语提示词 Skill",
+  "summary": "A prompt engineering skill and directory providing hand-drawn visual styles, layout templates, and color palettes for AI image generators.",
+  "why_trending": "Developers are using this skill with AI coding assistants to instantly generate bilingual, structured prompts for consistent illustration and poster design.",
+  "highlights": [
+    "Includes hundreds of hand-drawn styles and layout templates",
+    "Supports bilingual prompt generation for AI image tools",
+    "Provides smart style recommendations based on text descriptions"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "prompts",
+    "ai-art",
+    "llm",
+    "cursor",
+    "design"
+  ],
+  "language": "HTML",
+  "license": "NOASSERTION",
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 9000,
+  "stars_7d": 0,
+  "forks": 1046,
+  "created_at": "2026-09-05T21:57:22Z",
+  "pushed_at": "2026-12-17T14:48:59Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 26.0,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-09",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

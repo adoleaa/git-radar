@@ -1,0 +1,90 @@
+{
+  "id": "alesha-pro/llm.asm",
+  "url": "https://github.com/alesha-pro/llm.asm",
+  "owner": "alesha-pro",
+  "name": "llm.asm",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/68546545?v=4",
+  "title": "llm.asm",
+  "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+  "summary": "A bare-metal UEFI Ring-0 operating system and GPU inference engine written in x86-64 assembly, running Qwen4-35B-A3B without Linux or CUDA.",
+  "why_trending": "Developers are exploring this project for its capability to run a large language model directly on bare-metal hardware with a custom assembly engine and built-in C compiler.",
+  "highlights": [
+    "Boots directly from UEFI with zero Linux, CUDA, or libc",
+    "Runs Qwen4-35B-A3B with a 64K context within 22 GB of VRAM",
+    "Includes a tiny C compiler and RAM-FS for live app hot-reloading"
+  ],
+  "category": "systems",
+  "tags": [
+    "assembly",
+    "bare-metal",
+    "gpu",
+    "llm",
+    "osdev",
+    "x86-64"
+  ],
+  "language": "Assembly",
+  "license": "NOASSERTION",
+  "topics": [
+    "assembly",
+    "avx2",
+    "bare-metal",
+    "gpu",
+    "llm",
+    "machine-learning",
+    "nasm",
+    "nvidia",
+    "osdev",
+    "qwen",
+    "rtx3090",
+    "sass",
+    "transformer",
+    "x86-64"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 9491,
+  "stars_7d": 0,
+  "forks": 1412,
+  "created_at": "2026-11-25T07:28:51Z",
+  "pushed_at": "2026-12-24T21:55:23Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 9005
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 9213
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 9330
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 9397
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 9442
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 9485
+    }
+  ],
+  "kind": "directory",
+  "launch_month": "2026-11",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -2,49 +2,51 @@
   "date": "2026-12-24",
   "added": [
     {
-      "id": "elysia395/dsh-wallpaper-engine",
-      "stars": 10678
+      "id": "zai-org/ZCode",
+      "stars": 9279
     },
     {
-      "id": "tidain/YunX-Desktop",
-      "stars": 10476
+      "id": "ccch1mneyyy/dsh-TUI",
+      "stars": 9437
     },
     {
-      "id": "huami1314/GestaltX",
-      "stars": 11237
+      "id": "MoonshotAI/Kimi-K3",
+      "stars": 9209
     },
     {
-      "id": "rddmwmddr/android-ad-cleaner",
-      "stars": 9935
+      "id": "vercel-labs/ui",
+      "stars": 9263
     },
     {
-      "id": "kaankiziltug/logo-design-skill",
-      "stars": 9930
+      "id": "storytold/cadcraft",
+      "stars": 9278
     },
     {
-      "id": "unclebob/ub-mode",
-      "stars": 9640
+      "id": "qybaihe/bla",
+      "stars": 9228
     },
     {
-      "id": "nvdriver/nvdriver",
-      "stars": 10193
+      "id": "alesha-pro/llm.asm",
+      "stars": 9491
     },
     {
-      "id": "ranxianglei/billion-context",
-      "stars": 9702
+      "id": "bojieli/ai-infra-book",
+      "stars": 9029
     },
     {
-      "id": "microsoft/TokenEconomizer",
-      "stars": 9681
-    },
-    {
-      "id": "valentderah/totk-pc-recomp",
-      "stars": 9413
+      "id": "yang0/handraw-style",
+      "stars": 9000
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "id": "kushagrasinghx/BitChord",
+      "by": "fact-checker",
+      "reason": "The category 'web-frontend' is incorrect; the README and download section explicitly state this is an Android application.; The repository owner in the metadata is 'kushagrasinghx', but the README and all links point to 'TeamBitChord/BitChord', suggesting the entry might be describing a different or misidentified project."
+    }
+  ],
   "errors": [],
   "stopped": null,
-  "directory_total": 126,
-  "remaining": 434
+  "directory_total": 135,
+  "remaining": 424
 }

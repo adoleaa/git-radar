@@ -1,0 +1,67 @@
+{
+  "id": "vercel-labs/ui",
+  "url": "https://github.com/vercel-labs/ui",
+  "owner": "vercel-labs",
+  "name": "ui",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/108547162?v=4",
+  "title": "UI SDK",
+  "description": "A library of behaviors for agents to build and drive the next generation of user interfaces.",
+  "summary": "A library of behaviors and primitives for agents to build and drive user interfaces across multiple web frameworks.",
+  "why_trending": "It provides core behaviors and ARIA primitives designed to let agents build interfaces with adapters for React, Vue, Svelte, Solid, Web Components, and Angular.",
+  "highlights": [
+    "Supports keyboard navigation, focus, selection, and ARIA behaviors",
+    "Framework adapters for React, Vue, Svelte, Solid, Angular, and Web Components",
+    "Define primitives that agents can use to construct user interface components"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "typescript",
+    "web-frontend",
+    "accessibility",
+    "component-library"
+  ],
+  "language": "TypeScript",
+  "license": "Apache-2.0",
+  "topics": [
+    "accessibility",
+    "agent",
+    "agents",
+    "ai",
+    "angular",
+    "aria",
+    "behaviors",
+    "component",
+    "component-library",
+    "headless",
+    "mcp",
+    "react",
+    "solid",
+    "svelte",
+    "vue",
+    "web-components",
+    "webmcp"
+  ],
+  "homepage": "https://ui-sdk.dev",
+  "install_command": "npm install @ui-sdk/react @ui-sdk/core",
+  "alternatives": [],
+  "stars": 9263,
+  "stars_7d": 0,
+  "forks": 357,
+  "created_at": "2026-10-26T17:39:27Z",
+  "pushed_at": "2026-12-24T21:12:42Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

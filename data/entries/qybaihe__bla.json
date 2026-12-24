@@ -1,0 +1,69 @@
+{
+  "id": "qybaihe/bla",
+  "url": "https://github.com/qybaihe/bla",
+  "owner": "qybaihe",
+  "name": "bla",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/137127051?v=4",
+  "title": "BLA",
+  "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
+  "summary": "An open-source blue defense MCP server and CLI designed to protect software releases against AI reverse-engineering agents.",
+  "why_trending": "It sets out to protect projects against autonomous decompilers and LLM recon pipelines by implementing format-specific shields, traps, and token amplification techniques.",
+  "highlights": [
+    "Protects JS, WASM, Python, SQLite, Safetensors, and binaries",
+    "Provides an MCP server and CLI for automated agent-driven defense",
+    "Includes dry-run previews and verification checks"
+  ],
+  "category": "security",
+  "tags": [
+    "ai-security",
+    "reverse-engineering",
+    "obfuscation",
+    "mcp",
+    "binary-protection"
+  ],
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "adversarial-ai",
+    "ai-security",
+    "android-security",
+    "binary-protection",
+    "claude-code",
+    "codex",
+    "cursor",
+    "electron-security",
+    "gguf",
+    "ghidra",
+    "llm-security",
+    "mcp",
+    "mcp-server",
+    "obfuscation",
+    "python-security",
+    "reverse-engineering",
+    "safetensors",
+    "software-protection",
+    "webassembly"
+  ],
+  "homepage": "https://bla.tools",
+  "install_command": "npx -y bla-agents@3.13.1 harden .",
+  "alternatives": [],
+  "stars": 9228,
+  "stars_7d": 0,
+  "forks": 1108,
+  "created_at": "2026-10-25T05:25:45Z",
+  "pushed_at": "2026-12-24T15:22:20Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

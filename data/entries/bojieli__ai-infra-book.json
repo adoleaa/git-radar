@@ -1,0 +1,65 @@
+{
+  "id": "bojieli/ai-infra-book",
+  "url": "https://github.com/bojieli/ai-infra-book",
+  "owner": "bojieli",
+  "name": "ai-infra-book",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/1421793?v=4",
+  "title": "AI Infra Book",
+  "description": "《深入理解 AI Infra：量化分析与系统设计》（李博杰 著）开源书稿：从硬件约束和模型架构出发，量化推导 LLM 推理与训练系统设计。含全书正文、PDF、配套计算工具与实验",
+  "summary": "An open-source book and computational toolkit that covers quantitative analysis and system design for large language model inference and training.",
+  "why_trending": "Developers are exploring this book for its first-principles approach to deriving hardware and software requirements for modern AI workloads.",
+  "highlights": [
+    "Covers model architecture, accelerator design, and distributed training systems",
+    "Includes calculations and experiments for resource estimation without GPUs",
+    "Available in multiple languages with PDF, EPUB, and online reading formats"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "ai-infrastructure",
+    "llm-inference",
+    "distributed-systems",
+    "gpu",
+    "performance-engineering"
+  ],
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "accelerator",
+    "ai-infra",
+    "ai-infrastructure",
+    "book",
+    "datacenter-network",
+    "deepseek",
+    "distributed-systems",
+    "gpu",
+    "kv-cache",
+    "llm",
+    "llm-inference",
+    "llm-serving",
+    "llm-training",
+    "mixture-of-experts",
+    "performance-engineering"
+  ],
+  "homepage": "https://bojieli.github.io/ai-infra-book/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 9029,
+  "stars_7d": 0,
+  "forks": 769,
+  "created_at": "2026-08-22T15:30:41Z",
+  "pushed_at": "2026-12-04T13:31:23Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 27.0,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-08",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}
