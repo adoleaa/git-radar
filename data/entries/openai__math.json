@@ -28,7 +28,7 @@
   "alternatives": [
     "leanprover/lean4"
   ],
-  "stars": 22001,
+  "stars": 22010,
   "stars_7d": 0,
   "forks": 2300,
   "created_at": "2026-10-06T21:47:02Z",
@@ -39,7 +39,7 @@
   "discussions": [],
   "score": 32.0,
   "first_seen": "2026-12-20",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "stars_history": [
     {
       "date": "2026-12-20",
@@ -56,6 +56,10 @@
     {
       "date": "2026-12-23",
       "stars": 22001
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 22010
     }
   ],
   "kind": "directory",

@@ -41,7 +41,7 @@
   "homepage": "https://cindy.app",
   "install_command": "",
   "alternatives": [],
-  "stars": 11445,
+  "stars": 11468,
   "stars_7d": 0,
   "forks": 1599,
   "created_at": "2026-07-22T17:49:34Z",
@@ -52,11 +52,15 @@
   "discussions": [],
   "score": 31.0,
   "first_seen": "2026-12-23",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "stars_history": [
     {
       "date": "2026-12-23",
       "stars": 11445
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 11468
     }
   ],
   "kind": "directory",

@@ -51,7 +51,7 @@
     "langchain-ai/langgraph",
     "crewAIInc/crewAI"
   ],
-  "stars": 11390,
+  "stars": 11391,
   "stars_7d": 0,
   "forks": 90,
   "created_at": "2026-06-19T15:18:17Z",
@@ -62,11 +62,15 @@
   "discussions": [],
   "score": 27.0,
   "first_seen": "2026-12-23",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "stars_history": [
     {
       "date": "2026-12-23",
       "stars": 11390
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 11391
     }
   ],
   "kind": "directory",

@@ -50,7 +50,7 @@
   "alternatives": [
     "KDE/kdeconnect-kde"
   ],
-  "stars": 7655,
+  "stars": 7680,
   "stars_7d": 940,
   "forks": 635,
   "created_at": "2026-10-14T01:19:02Z",
@@ -61,7 +61,7 @@
   "discussions": [],
   "score": 63.2,
   "first_seen": "2026-12-21",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "stars_history": [
     {
       "date": "2026-12-21",
@@ -74,6 +74,10 @@
     {
       "date": "2026-12-23",
       "stars": 7655
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 7680
     }
   ],
   "written_by": {

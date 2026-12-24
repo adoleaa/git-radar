@@ -36,7 +36,7 @@
   "homepage": "https://status.openbot.run/",
   "install_command": "",
   "alternatives": [],
-  "stars": 19036,
+  "stars": 19093,
   "stars_7d": 0,
   "forks": 1837,
   "created_at": "2026-08-12T21:32:03Z",
@@ -47,7 +47,7 @@
   "discussions": [],
   "score": 26.0,
   "first_seen": "2026-12-21",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "stars_history": [
     {
       "date": "2026-12-21",
@@ -60,6 +60,10 @@
     {
       "date": "2026-12-23",
       "stars": 19036
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 19093
     }
   ],
   "kind": "directory",

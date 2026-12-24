@@ -45,7 +45,7 @@
   "homepage": "https://cleanyour.tv",
   "install_command": "",
   "alternatives": [],
-  "stars": 66311,
+  "stars": 66357,
   "stars_7d": 0,
   "forks": 8727,
   "created_at": "2026-10-17T08:12:35Z",
@@ -56,7 +56,7 @@
   "discussions": [],
   "score": 32.0,
   "first_seen": "2026-12-19",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -77,6 +77,10 @@
     {
       "date": "2026-12-23",
       "stars": 66311
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 66357
     }
   ],
   "kind": "directory",

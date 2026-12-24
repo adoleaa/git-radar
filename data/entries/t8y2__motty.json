@@ -44,7 +44,7 @@
     "debauchee/barrier",
     "electerm/electerm"
   ],
-  "stars": 5382,
+  "stars": 5435,
   "stars_7d": 973,
   "forks": 483,
   "created_at": "2026-10-22T09:56:24Z",
@@ -55,7 +55,7 @@
   "discussions": [],
   "score": 64.2,
   "first_seen": "2026-12-22",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "stars_history": [
     {
       "date": "2026-12-22",
@@ -64,6 +64,10 @@
     {
       "date": "2026-12-23",
       "stars": 5382
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 5435
     }
   ],
   "written_by": {

@@ -41,7 +41,7 @@
   "homepage": "https://svgdiagram.ai",
   "install_command": "",
   "alternatives": [],
-  "stars": 311,
+  "stars": 316,
   "stars_7d": 229,
   "forks": 15,
   "created_at": "2026-12-14T22:35:15Z",
@@ -52,7 +52,7 @@
   "discussions": [],
   "score": 68.9,
   "first_seen": "2026-12-21",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "stars_history": [
     {
       "date": "2026-12-21",
@@ -65,6 +65,10 @@
     {
       "date": "2026-12-23",
       "stars": 311
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 316
     }
   ],
   "written_by": {
