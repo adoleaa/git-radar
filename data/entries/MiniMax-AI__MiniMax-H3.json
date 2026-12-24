@@ -27,7 +27,7 @@
   "homepage": "",
   "install_command": "npx skills add https://github.com/MiniMax-AI/MiniMax-H3 --skill h3-prompt-writing",
   "alternatives": [],
-  "stars": 12947,
+  "stars": 12951,
   "stars_7d": 0,
   "forks": 1006,
   "created_at": "2026-07-30T08:41:09Z",
@@ -46,7 +46,7 @@
     },
     {
       "date": "2026-12-24",
-      "stars": 12947
+      "stars": 12951
     }
   ],
   "kind": "directory",
