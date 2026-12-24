@@ -1,0 +1,48 @@
+{
+  "id": "unclebob/ub-mode",
+  "url": "https://github.com/unclebob/ub-mode",
+  "owner": "unclebob",
+  "name": "ub-mode",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/36901?v=4",
+  "title": "Ub-Mode",
+  "description": "",
+  "summary": "An agent skill that enforces disciplined software engineering principles and quality gates when writing or changing code.",
+  "why_trending": "It provides a structured set of rules and deterministic quality-gate tools to guide AI coding assistants through software engineering practices.",
+  "highlights": [
+    "Enforces test-driven development and foundational thinking protocols",
+    "Integrates with quality-gate tools for complexity, duplication, and mutation testing",
+    "Guides small, ordered commits and proper context window management"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "agent-skill",
+    "software-engineering",
+    "tdd",
+    "code-quality"
+  ],
+  "language": null,
+  "license": "MIT",
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 9640,
+  "stars_7d": 0,
+  "forks": 569,
+  "created_at": "2026-10-25T16:04:09Z",
+  "pushed_at": "2026-11-02T15:08:31Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 22.0,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

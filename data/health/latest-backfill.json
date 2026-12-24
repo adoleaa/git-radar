@@ -2,51 +2,49 @@
   "date": "2026-12-24",
   "added": [
     {
-      "id": "Fei-Craft/DS-Bot",
-      "stars": 10971
+      "id": "elysia395/dsh-wallpaper-engine",
+      "stars": 10678
     },
     {
-      "id": "pathwaycom/arc-task-gen",
-      "stars": 10750
+      "id": "tidain/YunX-Desktop",
+      "stars": 10476
     },
     {
-      "id": "anhao/ai-pose-gallery-zh",
-      "stars": 10969
+      "id": "huami1314/GestaltX",
+      "stars": 11237
     },
     {
-      "id": "Jakeschincariol/youtube-agent-skill",
-      "stars": 11269
+      "id": "rddmwmddr/android-ad-cleaner",
+      "stars": 9935
     },
     {
-      "id": "LNPANDY/NX2Apple",
-      "stars": 10875
+      "id": "kaankiziltug/logo-design-skill",
+      "stars": 9930
     },
     {
-      "id": "abue-ammar/tinycast",
-      "stars": 10792
+      "id": "unclebob/ub-mode",
+      "stars": 9640
     },
     {
-      "id": "mdiri-ai/SoduWork",
-      "stars": 10355
+      "id": "nvdriver/nvdriver",
+      "stars": 10193
     },
     {
-      "id": "thtbee/nectarlink",
-      "stars": 10711
+      "id": "ranxianglei/billion-context",
+      "stars": 9702
     },
     {
-      "id": "rehan-remade/universal-modder",
-      "stars": 10326
+      "id": "microsoft/TokenEconomizer",
+      "stars": 9681
+    },
+    {
+      "id": "valentderah/totk-pc-recomp",
+      "stars": 9413
     }
   ],
-  "rejected": [
-    {
-      "id": "Eynnzerr/TelemetryCleaner",
-      "by": "fact-checker",
-      "reason": "The SIGNALS block contains a future launch date (2026-11), which is inconsistent with the current date and the repository age, indicating invalid or corrupted signal data.; The summary claims the tool is for 'carrier telemetry', but the README clarifies it targets 'SystemHelper', 'RegService', and other system-preinstalled components, which is broader than just carrier telemetry."
-    }
-  ],
+  "rejected": [],
   "errors": [],
   "stopped": null,
-  "directory_total": 116,
-  "remaining": 448
+  "directory_total": 126,
+  "remaining": 434
 }

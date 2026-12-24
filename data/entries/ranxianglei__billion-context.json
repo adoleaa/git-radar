@@ -1,0 +1,49 @@
+{
+  "id": "ranxianglei/billion-context",
+  "url": "https://github.com/ranxianglei/billion-context",
+  "owner": "ranxianglei",
+  "name": "billion-context",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/12445698?v=4",
+  "title": "Billion Context",
+  "description": "A context-compression plugin for month-long single sessions (billions of tokens)  and small context windows (a 100K context is enough), billion-context is all you need .",
+  "summary": "A context compression plugin designed for month-long single sessions and small context windows.",
+  "why_trending": "Developers are using billion-context to manage multi-generational context for long-lived coding agents through model-driven incremental hierarchical compression.",
+  "highlights": [
+    "Context compression plugin for month-long sessions",
+    "Maintains high prefix-cache hit rates",
+    "Reduces token usage significantly"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "context-compression",
+    "llm",
+    "ai-agents",
+    "typescript",
+    "plugin"
+  ],
+  "language": "TypeScript",
+  "license": "NOASSERTION",
+  "topics": [],
+  "homepage": "",
+  "install_command": "npm install -g billion-context --prefix=~/.local",
+  "alternatives": [],
+  "stars": 9702,
+  "stars_7d": 0,
+  "forks": 777,
+  "created_at": "2026-08-06T08:27:34Z",
+  "pushed_at": "2026-12-24T13:45:15Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 26.0,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-08",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

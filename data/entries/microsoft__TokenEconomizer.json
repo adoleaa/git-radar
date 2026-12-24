@@ -1,0 +1,69 @@
+{
+  "id": "microsoft/TokenEconomizer",
+  "url": "https://github.com/microsoft/TokenEconomizer",
+  "owner": "microsoft",
+  "name": "TokenEconomizer",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
+  "title": "TokenEconomizer",
+  "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
+  "summary": "Experience-driven cost control plugin for coding agents. Reduces token consumption without modifying the agent itself.",
+  "why_trending": "Released by Microsoft Research and UC Berkeley researchers to optimize coding agent expenses through micro-skills, tool pruning, and failure-loop intervention.",
+  "highlights": [
+    "Learns repository facts from recurring failures and periodic reviews",
+    "Prunes unused tool definitions from agent context",
+    "Detects failure loops and injects redirection nudges"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "cost-optimization",
+    "developer-tools",
+    "coding-assistant",
+    "python"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "agentic-ai",
+    "agentic-coding",
+    "ai-coding",
+    "ai-coding-assistant",
+    "anthropic",
+    "artificial-intelligence",
+    "claude-code",
+    "codex",
+    "coding-agent",
+    "coding-agents",
+    "cost-optimization",
+    "cost-reduction",
+    "developer-tools",
+    "github-copilot",
+    "llm",
+    "open-source",
+    "openai",
+    "productivity",
+    "token-optimization"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 9681,
+  "stars_7d": 0,
+  "forks": 709,
+  "created_at": "2026-10-13T04:16:50Z",
+  "pushed_at": "2026-12-18T23:52:36Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

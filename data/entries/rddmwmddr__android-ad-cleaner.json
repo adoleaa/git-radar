@@ -1,0 +1,58 @@
+{
+  "id": "rddmwmddr/android-ad-cleaner",
+  "url": "https://github.com/rddmwmddr/android-ad-cleaner",
+  "owner": "rddmwmddr",
+  "name": "android-ad-cleaner",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/5119232?v=4",
+  "title": "Android Ad Cleaner",
+  "description": "关掉国产安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。",
+  "summary": "A utility designed to disable ads, trending searches, and marketing recommendations on Chinese Android phone systems without requiring root access.",
+  "why_trending": "Developers are exploring this project for its multi-channel approach to cleaning system ads across various OEM skins, supporting desktop clients, mobile apps, and AI agent execution workflows.",
+  "highlights": [
+    "Operates without root access or unlocking the bootloader",
+    "Provides desktop clients for macOS and Windows alongside a native Android app",
+    "Supports AI agent integration for automated execution"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "android",
+    "debloat",
+    "adb",
+    "ai-agent",
+    "privacy"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "adb",
+    "ai-agent",
+    "android",
+    "coloros",
+    "debloat",
+    "hyperos",
+    "magicos",
+    "originos"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 9935,
+  "stars_7d": 0,
+  "forks": 825,
+  "created_at": "2026-10-24T05:35:47Z",
+  "pushed_at": "2026-12-12T04:35:14Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 33.0,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

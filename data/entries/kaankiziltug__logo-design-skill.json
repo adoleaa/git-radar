@@ -1,0 +1,59 @@
+{
+  "id": "kaankiziltug/logo-design-skill",
+  "url": "https://github.com/kaankiziltug/logo-design-skill",
+  "owner": "kaankiziltug",
+  "name": "logo-design-skill",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/119437067?v=4",
+  "title": "Logo Design Skill",
+  "description": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.",
+  "summary": "A comprehensive logo design skill and reference library for Claude, Gemini CLI, Codex, and other AI agents.",
+  "why_trending": "Developers are using this repository to equip AI agents with disciplined identity design capabilities, from initial briefs to production-ready SVG files.",
+  "highlights": [
+    "Includes a reference library of 1,400 plus real-world SVG logos",
+    "Dependency-free Python tools to audit and test SVG designs",
+    "Supports Claude Code, Gemini CLI, Codex CLI, and other agents"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "branding",
+    "claude",
+    "codex",
+    "logo-design",
+    "svg"
+  ],
+  "language": "HTML",
+  "license": "MIT",
+  "topics": [
+    "agent-skills",
+    "branding",
+    "claude",
+    "claude-skills",
+    "codex",
+    "gemini-cli",
+    "logo-design",
+    "svg"
+  ],
+  "homepage": "https://designway.md/logo",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 9930,
+  "stars_7d": 0,
+  "forks": 767,
+  "created_at": "2026-09-26T08:23:34Z",
+  "pushed_at": "2026-12-07T13:44:54Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 33.0,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-09",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}
