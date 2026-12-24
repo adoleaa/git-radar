@@ -55,6 +55,46 @@
   ],
   "warnings": [],
   "review": {
-    "issue": 13
+    "issue": 13,
+    "approved": true,
+    "closed": true
+  },
+  "platforms": {
+    "bluesky": {
+      "ids": [
+        {
+          "uri": "at://did:plc:dkceqpzw6fs446mtdobf52wc/app.bsky.feed.post/3n5gkcxizpm2v",
+          "cid": "bafyreicgvilw3gyxtmt75yhxuhkdn5kickml2j46poxnmb7kqef23fh7ue"
+        },
+        {
+          "uri": "at://did:plc:dkceqpzw6fs446mtdobf52wc/app.bsky.feed.post/3n5gkcxs4ru2h",
+          "cid": "bafyreigkxi4xukab6i5cvbly7zzb5vvynim3zehglttip7zpz5a4ijzooq"
+        },
+        {
+          "uri": "at://did:plc:dkceqpzw6fs446mtdobf52wc/app.bsky.feed.post/3n5gkcya4cp2c",
+          "cid": "bafyreifbygeetzon343lzb4g42avh276drsxu3eksttqcvkdi3hfyrsfau"
+        },
+        {
+          "uri": "at://did:plc:dkceqpzw6fs446mtdobf52wc/app.bsky.feed.post/3n5gkcyiv5c2x",
+          "cid": "bafyreiarhzhoxbm7fs2clnzcbbt2hydcojxjof7bcxnwzcgkhwwvi6xllm"
+        },
+        {
+          "uri": "at://did:plc:dkceqpzw6fs446mtdobf52wc/app.bsky.feed.post/3n5gkcytpq62v",
+          "cid": "bafyreieo2hwgafucz23dva34rgqmb3jp5s3q7j6mft3eou33m6wjgzggie"
+        }
+      ],
+      "status": "posted",
+      "reply": {
+        "root": {
+          "uri": "at://did:plc:dkceqpzw6fs446mtdobf52wc/app.bsky.feed.post/3n5gkcxizpm2v",
+          "cid": "bafyreicgvilw3gyxtmt75yhxuhkdn5kickml2j46poxnmb7kqef23fh7ue"
+        },
+        "parent": {
+          "uri": "at://did:plc:dkceqpzw6fs446mtdobf52wc/app.bsky.feed.post/3n5gkcytpq62v",
+          "cid": "bafyreieo2hwgafucz23dva34rgqmb3jp5s3q7j6mft3eou33m6wjgzggie"
+        }
+      },
+      "at": "2026-12-24T16:55:08+00:00"
+    }
   }
 }
