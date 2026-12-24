@@ -1,0 +1,64 @@
+{
+  "id": "thtbee/nectarlink",
+  "url": "https://github.com/thtbee/nectarlink",
+  "owner": "thtbee",
+  "name": "nectarlink",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/302257494?v=4",
+  "title": "NectarLink",
+  "description": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.",
+  "summary": "Connect your Android phone and PC to work as one device. Provides local-first, end-to-end encrypted integration across Windows, Mac, and Linux.",
+  "why_trending": "It bridges the gap between desktop and mobile operating systems by combining notifications, file transfers, and screen mirroring into a single open source application.",
+  "highlights": [
+    "End-to-end encrypted local-first communication",
+    "Supports notifications, file sharing, and clipboard sync",
+    "Cross-platform desktop clients for Windows, Mac, and Linux"
+  ],
+  "category": "self-hosted",
+  "tags": [
+    "android",
+    "rust",
+    "cross-platform",
+    "desktop",
+    "privacy"
+  ],
+  "language": "Rust",
+  "license": "GPL-3.0",
+  "topics": [
+    "android",
+    "jetpack-compose",
+    "kde-connect-features",
+    "kotlin",
+    "linux",
+    "localsend",
+    "macos",
+    "phone-link",
+    "qt",
+    "rust",
+    "windows"
+  ],
+  "homepage": "https://nectarlink.org",
+  "install_command": "",
+  "alternatives": [
+    "KDE/kdeconnect-kde",
+    "localsend/localsend"
+  ],
+  "stars": 10711,
+  "stars_7d": 0,
+  "forks": 835,
+  "created_at": "2026-10-04T21:12:31Z",
+  "pushed_at": "2026-12-24T06:42:13Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

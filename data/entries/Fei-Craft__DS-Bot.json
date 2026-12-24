@@ -1,0 +1,54 @@
+{
+  "id": "Fei-Craft/DS-Bot",
+  "url": "https://github.com/Fei-Craft/DS-Bot",
+  "owner": "Fei-Craft",
+  "name": "DS-Bot",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/359839545?v=4",
+  "title": "DS Bot",
+  "description": "A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.",
+  "summary": "An open-source project built on DeepSeek Harness that turns the platform into a team of long-lived, interactive bots for developers.",
+  "why_trending": "It provides a desktop application and plugin for managing multi-agent teams with persistent conversations, bot-to-bot messaging, and group chats.",
+  "highlights": [
+    "Stand-alone desktop app or DeepSeek Harness plugin",
+    "Long-lived bot identities with continuous conversations",
+    "Automated background jobs and parallel work delegation"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai",
+    "agents",
+    "deepseek",
+    "multi-agent",
+    "javascript"
+  ],
+  "language": "JavaScript",
+  "license": "Apache-2.0",
+  "topics": [
+    "bot",
+    "deepseek-harness",
+    "dsh-plugin",
+    "multi-agent"
+  ],
+  "homepage": "https://dsbot.app",
+  "install_command": "npx @deepseek-ai/dsh@0.2.2-rc.5 plugin --profile web add ds-bot",
+  "alternatives": [],
+  "stars": 10971,
+  "stars_7d": 0,
+  "forks": 1141,
+  "created_at": "2026-10-07T15:37:36Z",
+  "pushed_at": "2026-12-24T06:38:55Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

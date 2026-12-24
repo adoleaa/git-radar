@@ -1,0 +1,60 @@
+{
+  "id": "rehan-remade/universal-modder",
+  "url": "https://github.com/rehan-remade/universal-modder",
+  "owner": "rehan-remade",
+  "name": "universal-modder",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/173837546?v=4",
+  "title": "Universal Modder",
+  "description": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.",
+  "summary": "Toolkit and skills that enable AI coding agents to mod, reverse engineer, and test PC games.",
+  "why_trending": "It provides AI agents with specialized skills, CLI tools, and model integration to analyze game engines and generate game assets.",
+  "highlights": [
+    "Supports multiple AI coding agents including Claude Code and Codex",
+    "Integrates fal for generating art, 3D assets, and audio",
+    "Includes a CLI for managing API keys and asset workflows"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "modding",
+    "reverse-engineering",
+    "python",
+    "cli"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "age-of-empires",
+    "claude-code",
+    "claude-code-plugin",
+    "fal",
+    "game-assets",
+    "game-modding",
+    "mcp",
+    "modding",
+    "reverse-engineering",
+    "tmodloader"
+  ],
+  "homepage": "",
+  "install_command": "uv tool install git+https://github.com/rehan-remade/universal-modder",
+  "alternatives": [],
+  "stars": 10326,
+  "stars_7d": 0,
+  "forks": 1183,
+  "created_at": "2026-09-30T05:00:35Z",
+  "pushed_at": "2026-12-24T06:26:47Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-09",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

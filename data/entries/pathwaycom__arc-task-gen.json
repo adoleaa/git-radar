@@ -1,0 +1,49 @@
+{
+  "id": "pathwaycom/arc-task-gen",
+  "url": "https://github.com/pathwaycom/arc-task-gen",
+  "owner": "pathwaycom",
+  "name": "arc-task-gen",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/25750857?v=4",
+  "title": "ARC Task Generator",
+  "description": "Generates original ARC-AGI-1-style tasks distribution-matched to the public eval set.",
+  "summary": "Generates distribution-matched original tasks in the style of ARC-AGI-1 for evaluating reasoning models.",
+  "why_trending": "It provides a tool to generate private evaluation tasks matching the public ARC-AGI-1 distribution to test models on problems they have not previously encountered.",
+  "highlights": [
+    "Generates original ARC-AGI-1-style tasks",
+    "Outputs standard JSON compatible with existing evaluation harnesses",
+    "Aids in testing few-shot rule induction without prior data contamination"
+  ],
+  "category": "ml-data",
+  "tags": [
+    "arc-agi",
+    "evaluation",
+    "benchmark",
+    "python",
+    "machine-learning"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 10750,
+  "stars_7d": 0,
+  "forks": 77,
+  "created_at": "2026-08-04T12:59:02Z",
+  "pushed_at": "2026-08-11T09:52:10Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 21.0,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-08",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

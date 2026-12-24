@@ -1,0 +1,61 @@
+{
+  "id": "abue-ammar/tinycast",
+  "url": "https://github.com/abue-ammar/tinycast",
+  "owner": "abue-ammar",
+  "name": "tinycast",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/14371506?v=4",
+  "title": "Tinycast",
+  "description": "A native macOS launcher built for productivity. Fast, lightweight, and open source.",
+  "summary": "A native macOS launcher built with SwiftUI and AppKit, designed for productivity without telemetry or heavy dependencies.",
+  "why_trending": "It provides a fast, lightweight native macOS launcher built for productivity without using Electron.",
+  "highlights": [
+    "Built with SwiftUI and AppKit",
+    "No external dependencies or telemetry",
+    "Native macOS application"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "macos",
+    "swift",
+    "app-launcher",
+    "productivity",
+    "menubar-app"
+  ],
+  "language": "Swift",
+  "license": "NOASSERTION",
+  "topics": [
+    "app-launcher",
+    "clipboard-manager",
+    "macos",
+    "macos-launcher",
+    "menubar-app",
+    "native-macos",
+    "productivity",
+    "swift",
+    "window-manager"
+  ],
+  "homepage": "https://tinycast.dev",
+  "install_command": "brew install --cask tinycast",
+  "alternatives": [
+    "raycast/extensions"
+  ],
+  "stars": 10792,
+  "stars_7d": 0,
+  "forks": 718,
+  "created_at": "2026-06-29T15:18:26Z",
+  "pushed_at": "2026-12-23T19:24:51Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 26.0,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-06",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

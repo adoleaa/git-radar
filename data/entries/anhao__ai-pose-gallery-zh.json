@@ -1,0 +1,68 @@
+{
+  "id": "anhao/ai-pose-gallery-zh",
+  "url": "https://github.com/anhao/ai-pose-gallery-zh",
+  "owner": "anhao",
+  "name": "ai-pose-gallery-zh",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/9844218?v=4",
+  "title": "AI Pose Gallery ZH",
+  "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+  "summary": "An open-source AI character reference workbench and ComfyUI plugin featuring thousands of character sheets, poses, and costumes.",
+  "why_trending": "Developers are using this repository to access thousands of curated reference images, multilingual metadata, and a native ComfyUI node plugin for character generation workflows.",
+  "highlights": [
+    "Includes thousands of character sheets, poses, costumes, and portraits",
+    "ComfyUI custom nodes for direct integration into workflows",
+    "Supports multiple AI image generation APIs and a remote MCP service"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "comfyui",
+    "character-design",
+    "react",
+    "typescript",
+    "ai-art"
+  ],
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "ai-art",
+    "character-design",
+    "character-reference",
+    "character-sheet",
+    "chinese",
+    "cloudflare-pages",
+    "cloudflare-workers",
+    "comfyui",
+    "gallery",
+    "gemini",
+    "gpt-image",
+    "i18n",
+    "openai",
+    "pose",
+    "react",
+    "reference-images",
+    "static-site",
+    "typescript"
+  ],
+  "homepage": "https://ai-pose-gallery.anhao.app",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 10969,
+  "stars_7d": 0,
+  "forks": 2835,
+  "created_at": "2026-10-27T12:24:37Z",
+  "pushed_at": "2026-12-24T03:50:55Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}
