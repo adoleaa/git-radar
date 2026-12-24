@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-24",
+  "mode": "review",
+  "posts": [
+    [
+      "Git Radar, Thu 24 Dec 2026. Three projects from today's edition of the open-source repos developers are starting to use.\n\nThe full edition: ",
+      {
+        "link": "git-radar.com/edition/2026-12-24",
+        "url": "https://git-radar.com/edition/2026-12-24/?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-24"
+      },
+      "\n\n#opensource"
+    ],
+    [
+      "1/3 erfanzar/inferrax · Rust",
+      "\n\n",
+      "An inference-only Rust and Metal LLM engine for Apple Silicon that hosts large Mixture-of-Experts models in significantly reduced memory.",
+      "\n\n",
+      {
+        "link": "git-radar.com/repo/erfanzar/inferrax",
+        "url": "https://git-radar.com/repo/erfanzar/inferrax?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-24"
+      }
+    ],
+    [
+      "2/3 quanliew28/baremetal.llm · Rust",
+      "\n\n",
+      "A freestanding Rust kernel that boots a phone straight into a language model without an operating system.",
+      "\n\n",
+      {
+        "link": "git-radar.com/repo/quanliew28/baremetal.llm",
+        "url": "https://git-radar.com/repo/quanliew28/baremetal.llm?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-24"
+      }
+    ],
+    [
+      "3/3 manurueda/dardo · Rust",
+      "\n\n",
+      "An open-source voice and screen agent in Rust for macOS that listens to your commands and interacts with your desktop.",
+      "\n\n",
+      {
+        "link": "git-radar.com/repo/manurueda/dardo",
+        "url": "https://git-radar.com/repo/manurueda/dardo?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-24"
+      }
+    ],
+    [
+      "Each summary is written by an AI model and checked against the project's README and GitHub data before it is published. One email a morning: ",
+      {
+        "link": "git-radar.com/newsletter",
+        "url": "https://git-radar.com/newsletter?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-24"
+      }
+    ]
+  ],
+  "ids": [
+    "erfanzar/inferrax",
+    "quanliew28/baremetal.llm",
+    "manurueda/dardo"
+  ],
+  "warnings": [],
+  "review": {
+    "issue": 13
+  }
+}
