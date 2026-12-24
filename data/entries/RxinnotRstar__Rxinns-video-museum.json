@@ -1,0 +1,55 @@
+{
+  "id": "RxinnotRstar/Rxinns-video-museum",
+  "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+  "owner": "RxinnotRstar",
+  "name": "Rxinns-video-museum",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/56676566?v=4",
+  "title": "Rxinns Video Museum",
+  "description": "收录某些奇怪的视频。",
+  "summary": "A curated repository designed to archive and host videos that are no longer available on mainstream platforms. It provides a web-based interface for browsing and playing these archived files.",
+  "why_trending": "The project is gaining attention for its role as a community-driven archive dedicated to preserving older, hard-to-find video content.",
+  "highlights": [
+    "Automated web directory generation via GitHub Actions",
+    "Supports playback of archived video files directly in the browser",
+    "Includes support for multi-part compressed archives to bypass file size limits"
+  ],
+  "category": "other",
+  "tags": [
+    "archiving",
+    "video-collection",
+    "web-interface",
+    "preservation"
+  ],
+  "language": "JavaScript",
+  "license": null,
+  "topics": [
+    "bilibili",
+    "collection",
+    "video"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 3309,
+  "stars_7d": 8675,
+  "forks": 231,
+  "created_at": "2021-05-20T17:31:25Z",
+  "pushed_at": "2026-12-24T10:14:37Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 62.0,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [
+    {
+      "date": "2026-12-24",
+      "stars": 3309
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.1-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

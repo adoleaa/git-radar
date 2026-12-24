@@ -1,0 +1,56 @@
+{
+  "id": "Water-Run/deepseek-harness-uncensored",
+  "url": "https://github.com/Water-Run/deepseek-harness-uncensored",
+  "owner": "Water-Run",
+  "name": "deepseek-harness-uncensored",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/127740919?v=4",
+  "title": "DeepSeek Harness Uncensored",
+  "description": "更自由的探索未至之境.",
+  "summary": "A desktop agent workspace based on DeepSeek Harness featuring built-in prompts and specialized modes for software development, security, reverse engineering, and writing.",
+  "why_trending": "It is gaining attention on GitHub for offering a ready-to-use desktop agent workspace tailored to multiple domains with pre-configured prompts and isolated tools.",
+  "highlights": [
+    "Four specialized modes for default tasks, security, reverse engineering, and writing",
+    "Independent installation and co-existence alongside official DeepSeek Harness",
+    "Built-in session memory, input prediction, and auxiliary prompting during runs"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "deepseek",
+    "agent",
+    "desktop",
+    "typescript",
+    "workspace"
+  ],
+  "language": "TypeScript",
+  "license": "GPL-3.0",
+  "topics": [
+    "deepseek-harness"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [
+    "deepseek-ai/deepseek-harness"
+  ],
+  "stars": 941,
+  "stars_7d": 215,
+  "forks": 226,
+  "created_at": "2026-10-22T06:42:14Z",
+  "pushed_at": "2026-12-24T09:31:35Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 58.8,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [
+    {
+      "date": "2026-12-24",
+      "stars": 941
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

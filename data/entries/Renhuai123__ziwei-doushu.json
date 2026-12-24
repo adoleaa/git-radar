@@ -1,0 +1,62 @@
+{
+  "id": "Renhuai123/ziwei-doushu",
+  "url": "https://github.com/Renhuai123/ziwei-doushu",
+  "owner": "Renhuai123",
+  "name": "ziwei-doushu",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/91890238?v=4",
+  "title": "Ziwei Doushu",
+  "description": "紫微斗数开源排盘引擎 — 基于倪海厦《天纪》体系，含完整排盘算法、四化系统、格局知识库、古籍原文数据",
+  "summary": "An open source Ziwei Doushu calculation engine and chart generation tool based on traditional astrological teachings.",
+  "why_trending": "The repository is gaining attention on GitHub for providing a complete charting algorithm, classical text databases, and structured video reading notes.",
+  "highlights": [
+    "Complete charting algorithm and four-transformation system",
+    "Extensive dataset of chart interpretations",
+    "Built with TypeScript and Next.js"
+  ],
+  "category": "learning",
+  "tags": [
+    "chinese-astrology",
+    "divination",
+    "typescript",
+    "open-source"
+  ],
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "bazi",
+    "chinese-astrology",
+    "divination",
+    "fortune-telling",
+    "nextjs",
+    "open-source",
+    "purple-star-astrology",
+    "typescript",
+    "zi-wei-dou-shu",
+    "ziwei-doushu"
+  ],
+  "homepage": "https://ouranic.cn/?from=gh-about",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 21757,
+  "stars_7d": 475,
+  "forks": 4220,
+  "created_at": "2026-05-01T05:09:59Z",
+  "pushed_at": "2026-12-23T10:22:30Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 53.0,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [
+    {
+      "date": "2026-12-24",
+      "stars": 21757
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

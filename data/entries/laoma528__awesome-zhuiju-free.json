@@ -1,0 +1,69 @@
+{
+  "id": "laoma528/awesome-zhuiju-free",
+  "url": "https://github.com/laoma528/awesome-zhuiju-free",
+  "owner": "laoma528",
+  "name": "awesome-zhuiju-free",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/169715751?v=4",
+  "title": "Awesome Zhuiju Free",
+  "description": "免费无广告的追剧资源指南，人工精选资源、每天检测资源有效性。收录在线影视、影视APP、网盘搜索、磁力BT、字幕、TVBox / 影视仓空壳软件/配置地址、IPTV直播源、会员拼团、影视相关开源项目。开源，社区共同维护。",
+  "summary": "A curated directory of free streaming resources, TVBox configurations, cloud drive search tools, and media apps.",
+  "why_trending": "Gained attention on GitHub for offering a community-maintained list of streaming resources featuring automated daily availability checks.",
+  "highlights": [
+    "Hand-curated free streaming resources and media apps",
+    "Automated daily availability checking via GitHub Actions",
+    "Includes TVBox configurations and IPTV sources"
+  ],
+  "category": "other",
+  "tags": [
+    "media",
+    "streaming",
+    "tvbox",
+    "directory",
+    "resources"
+  ],
+  "language": "JavaScript",
+  "license": "CC-BY-4.0",
+  "topics": [
+    "awesome-list",
+    "bt-search",
+    "chinese",
+    "cloud-drive-search",
+    "free",
+    "free-streaming",
+    "iptv",
+    "magnet-search",
+    "media-player",
+    "movie",
+    "movie-guide",
+    "movie-resources",
+    "no-ads",
+    "subtitles",
+    "tvbox",
+    "tvbox-config"
+  ],
+  "homepage": "https://zhuiju.me",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 19231,
+  "stars_7d": 490,
+  "forks": 1389,
+  "created_at": "2026-06-05T18:14:45Z",
+  "pushed_at": "2026-12-24T01:12:33Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 53.2,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [
+    {
+      "date": "2026-12-24",
+      "stars": 19231
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

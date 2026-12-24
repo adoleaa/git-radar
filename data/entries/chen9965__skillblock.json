@@ -48,7 +48,7 @@
   "homepage": "https://agentskill.sh/@chen9965/skillblock",
   "install_command": "npx skills add chen9965/skillblock --skill skillblock",
   "alternatives": [],
-  "stars": 254,
+  "stars": 255,
   "stars_7d": 253,
   "forks": 52,
   "created_at": "2026-12-17T17:24:49Z",
@@ -71,7 +71,7 @@
     },
     {
       "date": "2026-12-24",
-      "stars": 254
+      "stars": 255
     }
   ],
   "written_by": {

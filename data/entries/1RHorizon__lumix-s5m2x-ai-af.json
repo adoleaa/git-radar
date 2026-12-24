@@ -1,0 +1,64 @@
+{
+  "id": "1RHorizon/lumix-s5m2x-ai-af",
+  "url": "https://github.com/1RHorizon/lumix-s5m2x-ai-af",
+  "owner": "1RHorizon",
+  "name": "lumix-s5m2x-ai-af",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/73932839?v=4",
+  "title": "Lumix S5M2X AI AF",
+  "description": "Retrained VIP-NPU AI Human AF model (hm_d_nw_2nd) for Panasonic LUMIX DC-S5M2X V2.7 — RTX 5090 trained, Acuity INT8 & real-camera verified, safe full-UPD flasher",
+  "summary": "Retrained and quantized VIP-NPU AI human autofocus model for Panasonic LUMIX cameras, designed to improve detection in difficult lighting and defocus conditions.",
+  "why_trending": "Trending on GitHub with new interest in computer vision models, this project offers custom-trained Acuity INT8 models improving detection rates over stock Panasonic firmware.",
+  "highlights": [
+    "Retrained and quantized human and head detection models for Panasonic Lumix cameras",
+    "Improves detection rates under heavy defocus, motion blur, and low-light night scenes",
+    "Compiled for Vivante NPU with hardware-verified binary formats"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "autofocus",
+    "computer-vision",
+    "lumix",
+    "panasonic",
+    "pytorch",
+    "yolox"
+  ],
+  "language": "Python",
+  "license": "NOASSERTION",
+  "topics": [
+    "autofocus",
+    "computer-vision",
+    "int8",
+    "lumix",
+    "npu",
+    "panasonic",
+    "pytorch",
+    "s5iix",
+    "s5m2x",
+    "yolox"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 66,
+  "stars_7d": 66,
+  "forks": 8,
+  "created_at": "2026-12-22T01:15:20Z",
+  "pushed_at": "2026-12-23T14:26:07Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 61.7,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [
+    {
+      "date": "2026-12-24",
+      "stars": 66
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "google-gemini/demolab",
+  "url": "https://github.com/google-gemini/demolab",
+  "owner": "google-gemini",
+  "name": "demolab",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/161781182?v=4",
+  "title": "Gemini DemoLab",
+  "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+  "summary": "A collection of agent skills, prompts, and scripts from the Gemini team designed to help coding assistants build web apps and interactive demos.",
+  "why_trending": "Trending on GitHub as developers explore its reusable agent skills for multi-agent research and frontend web design.",
+  "highlights": [
+    "Includes skills for multi-agent deep research and report synthesis",
+    "Provides guidance for designing and building polished web interfaces",
+    "Supports integration with popular coding assistants and CLI tools"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai",
+    "agents",
+    "gemini",
+    "prompts",
+    "javascript"
+  ],
+  "language": "JavaScript",
+  "license": "Apache-2.0",
+  "topics": [],
+  "homepage": "",
+  "install_command": "npx skills add google-gemini/demolab --skill deep-research",
+  "alternatives": [
+    "google-gemini/gemini-skills"
+  ],
+  "stars": 8953,
+  "stars_7d": 2750,
+  "forks": 569,
+  "created_at": "2026-10-20T10:05:59Z",
+  "pushed_at": "2026-12-21T08:51:44Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 70.6,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [
+    {
+      "date": "2026-12-24",
+      "stars": 8953
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

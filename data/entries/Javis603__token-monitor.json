@@ -1,0 +1,93 @@
+{
+  "id": "Javis603/token-monitor",
+  "url": "https://github.com/Javis603/token-monitor",
+  "owner": "Javis603",
+  "name": "token-monitor",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/81982673?v=4",
+  "title": "Token Monitor",
+  "description": "Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 59+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.",
+  "summary": "A local-first desktop application that tracks token usage, costs, and limits across numerous AI coding tools with multi-device synchronization.",
+  "why_trending": "Developers are using Token Monitor to keep track of resource consumption and limits across multiple AI assistants and coding tools from a single live dashboard.",
+  "highlights": [
+    "Supports over 59 AI coding tools and providers",
+    "Provides breakdowns by tool, device, model, session, and project",
+    "Offers menu bar, system tray, and native desktop widget integrations"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "ai-tools",
+    "token-tracker",
+    "desktop-app",
+    "local-first",
+    "llm"
+  ],
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "ai",
+    "ai-tools",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "cursor",
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "hermes-agent",
+    "linux",
+    "llm",
+    "local-first",
+    "macos",
+    "openclaw",
+    "opencode",
+    "self-hosted",
+    "token-tracker",
+    "token-usage",
+    "windows"
+  ],
+  "homepage": "http://javis-ai.com/token-monitor/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 4928,
+  "stars_7d": 498,
+  "forks": 475,
+  "created_at": "2026-05-19T09:33:54Z",
+  "pushed_at": "2026-12-24T12:20:05Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 54.4,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 4755
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 4794
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 4849
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 4893
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 4913
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 4928
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

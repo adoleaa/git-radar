@@ -1,132 +1,189 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "published": [
     {
-      "id": "21ar/open-ui",
-      "score": 77.0
+      "id": "erfanzar/inferrax",
+      "score": 92.7
     },
     {
-      "id": "thom-heinrich/piratecontextprotocol",
-      "score": 76.3
+      "id": "quanliew28/baremetal.llm",
+      "score": 73.7
     },
     {
-      "id": "chen9965/skillblock",
-      "score": 74.5
+      "id": "manurueda/dardo",
+      "score": 72.9
     },
     {
-      "id": "erkamyaman/rustify",
-      "score": 73.9
+      "id": "google-gemini/demolab",
+      "score": 70.6
     },
     {
-      "id": "khang99kl/orca",
-      "score": 73.6
+      "id": "RNA4219/NemoSand",
+      "score": 69.3
     },
     {
-      "id": "vunokfertoas/artex",
-      "score": 73.6
+      "id": "0xkernveil/BloodDB",
+      "score": 65.9
     },
     {
-      "id": "binkljinokef/rea",
-      "score": 73.5
+      "id": "RxinnotRstar/Rxinns-video-museum",
+      "score": 62.0
     },
     {
-      "id": "bharinosha/t3code",
-      "score": 73.0
+      "id": "1RHorizon/lumix-s5m2x-ai-af",
+      "score": 61.7
     },
     {
-      "id": "flufy3d/MemKernel",
-      "score": 72.6
+      "id": "anthropics/sandbox-runtime",
+      "score": 58.8
     },
     {
-      "id": "biomklfasery/decepticon",
-      "score": 72.2
+      "id": "Water-Run/deepseek-harness-uncensored",
+      "score": 58.8
     },
     {
-      "id": "joranemla/tailremote",
-      "score": 72.1
+      "id": "t3dotgg/tstack",
+      "score": 57.9
     },
     {
-      "id": "casoukmilert/strata",
-      "score": 70.4
+      "id": "opengeos/RustGIS",
+      "score": 57.4
     },
     {
-      "id": "OnlyTerp/TerpPilot",
-      "score": 70.3
+      "id": "addyosmani/agent-skills",
+      "score": 55.5
     },
     {
-      "id": "Limbo0x01/osm",
-      "score": 68.4
+      "id": "MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks",
+      "score": 55.0
     },
     {
-      "id": "aktor-lab/weight-xray",
-      "score": 68.4
+      "id": "incoai/splash",
+      "score": 54.8
     },
     {
-      "id": "khang99kl/ai-pentest",
-      "score": 68.1
+      "id": "pbakaus/impeccable",
+      "score": 54.7
     },
     {
-      "id": "hawerjamon/ai-character",
-      "score": 67.4
+      "id": "anomalyco/opencode",
+      "score": 54.5
     },
     {
-      "id": "Toolbloxindex/ROUTEKEY",
-      "score": 67.4
+      "id": "immich-app/immich",
+      "score": 54.4
     },
     {
-      "id": "youpi0214/local-llm-lab",
-      "score": 65.5
+      "id": "Javis603/token-monitor",
+      "score": 54.4
     },
     {
-      "id": "day50-dev/unrefuse",
-      "score": 65.1
+      "id": "laoma528/awesome-zhuiju-free",
+      "score": 53.2
     },
     {
-      "id": "facebookresearch/RoLT",
-      "score": 60.8
+      "id": "unitycatalog/unitycatalog",
+      "score": 53.1
     },
     {
-      "id": "google/skills",
-      "score": 59.5
+      "id": "Renhuai123/ziwei-doushu",
+      "score": 53.0
     },
     {
-      "id": "alibaba/open-code-review",
-      "score": 58.6
-    },
-    {
-      "id": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "score": 57.7
-    },
-    {
-      "id": "hacksider/Deep-Live-Cam",
-      "score": 57.3
+      "id": "farion1231/cc-switch",
+      "score": 52.9
     }
   ],
   "rejected": [
     {
-      "id": "zeeekh35k/skills",
-      "by": "editor",
-      "reason": "Personal or promotional project with thin content and telegram group links, mostly placeholder-style text."
-    },
-    {
-      "id": "techgptoffical/ITACHI",
+      "id": "ndragun92/gamedev-craft",
       "by": "fact-checker",
-      "reason": "The claim in 'why_trending' that developers are exploring it as a flexible desktop assistant is not supported by the README, metadata, or SIGNALS data."
+      "reason": "The claim in why_trending that developers are using the repository to give AI coding agents specialized instructions for planning demos, auditing builds, and refining mechanics is not supported by the README, metadata, or SIGNALS data; The entry makes a trend justification without evidence from the provided data"
     },
     {
-      "id": "montimazumder14-del/coregold-usdt-vcc-physical-intelligence-20b-valuation-robotics-procurement-guide",
-      "by": "editor",
-      "reason": "This is a promotional repository for a commercial virtual card service rather than an open source software project."
-    },
-    {
-      "id": "Jakubantalik/transitions.dev",
+      "id": "ichioda/captain",
       "by": "fact-checker",
-      "reason": "The entry's why_trending claim is speculative and not supported by the README, metadata, or SIGNALS data."
+      "reason": "The 'why_trending' claim about developers exploring it for its modular architecture is not supported by the README, metadata, or SIGNALS data; The entry includes a claim not substantiated by any trusted source"
+    },
+    {
+      "id": "zeeekh35k/deepseek-pojia",
+      "by": "editor",
+      "reason": "The repository's primary purpose is providing jailbreak prompts and bypass rules for LLMs, which falls under the category of circumventing safety filters and restrictions."
+    },
+    {
+      "id": "imetn/homelab-os",
+      "by": "fact-checker",
+      "reason": "The entry claims the project is \"Featured on Hacker News and rising rapidly\" but there is no evidence in the README, metadata, or SIGNALS block to support this claim."
+    },
+    {
+      "id": "ehmo/imsg",
+      "by": "fact-checker",
+      "reason": "The claim in why_trending about gaining strong attention on Hacker News is not supported by the README, metadata, or SIGNALS data."
+    },
+    {
+      "id": "bharinosha/deepseek-harness-pojia",
+      "by": "editor",
+      "reason": "Tool for jailbreaking or circumventing restrictions (jailbreak plugin for LLMs)"
+    },
+    {
+      "id": "jazzenchen/agent-hud-open",
+      "by": "fact-checker",
+      "reason": "The claim in 'why_trending' that developers are exploring it following discussions on platforms like Hacker News is not supported by the README, metadata, or SIGNALS data."
+    },
+    {
+      "id": "yunjingyu/TruthBenchmark",
+      "by": "fact-checker",
+      "reason": "The entry claims the tool compares latency, but the README and metadata do not mention latency measurement; The why_trending statement about developers exploring the repository is not supported by the README, metadata, or SIGNALS"
+    },
+    {
+      "id": "pingdotgg/t3code",
+      "by": "fact-checker",
+      "reason": "The claim in the \"why_trending\" field about developers trying it as a unified interface to drive coding agents and handle remote approvals is not supported by the README, repository metadata, or the SIGNALS block."
+    },
+    {
+      "id": "adinurlanova218-png/coregold-usdt-vcc-oracle-microsoft-gpu-cloud-compute-finops-guide",
+      "by": "editor",
+      "reason": "Spam / promotional repository for a virtual credit card service."
+    },
+    {
+      "id": "RamazanKara/nightjar",
+      "by": "fact-checker",
+      "reason": "The entry lists the category as \"self-hosted\", which is not supported by the README, metadata, or SIGNALS; the project is a Moonlight client application, not a self‑hosted service."
+    },
+    {
+      "id": "RuoJi6/ARTEX",
+      "by": "fact-checker",
+      "reason": "The 'why_trending' claim about gaining attention for providing an automated framework combining AI agents, asset mapping, and security analysis is not supported by the README, metadata, or SIGNALS data."
+    },
+    {
+      "id": "Vincentwei1021/video-shotcraft",
+      "by": "fact-checker",
+      "reason": "The entry claims the repository has 28,762 stars, but the provided SIGNALS block indicates this is the total, while the README does not mention this figure. However, the entry does not explicitly state the star count, but the 'why_trending' section is vague and potentially misleading regarding the actual trending status provided in the SIGNALS block.; The SIGNALS block provided in the prompt conta"
+    },
+    {
+      "id": "conorbronsdon/avoid-ai-writing",
+      "by": "fact-checker",
+      "reason": "The 'why_trending' field claims the project was 'Featured on Hacker News', but this information is not present in the provided SIGNALS block or the README.; The 'highlights' field mentions a 'browser playground', which is supported by the README, but the entry lists 'Claude Code, OpenClaw, Codex, and Hermes' as compatible agents, which is supported, but the entry claims 'Supports rewrite, detect, "
+    },
+    {
+      "id": "earendil-works/pi",
+      "by": "fact-checker",
+      "reason": "The claim in why_trending about developers exploring Pi as a customizable coding agent CLI and multi-provider LLM toolkit is not supported by the README, metadata, or SIGNALS data."
+    },
+    {
+      "id": "islandmed/SculptForge",
+      "by": "fact-checker",
+      "reason": "The entry's why_trending claim about developers exploring it for native cross‑platform performance, built‑in AI tools, and pipeline support is not supported by the README, repository metadata, or the SIGNALS block."
+    },
+    {
+      "id": "AbdurazaaqMohammed/MP-Manager",
+      "by": "fact-checker",
+      "reason": "The entry claims the project gained traction on Hacker News, but neither the README nor the SIGNALS data mention Hacker News, so this claim is unsupported."
     }
   ],
   "errors": [],
   "stopped": null,
   "spend_usd": 0.0,
-  "published_total": 25,
+  "published_total": 23,
   "runs_today": 1
 }

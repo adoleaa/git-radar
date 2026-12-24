@@ -1,0 +1,82 @@
+{
+  "id": "incoai/splash",
+  "url": "https://github.com/incoai/splash",
+  "owner": "incoai",
+  "name": "splash",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/282140180?v=4",
+  "title": "Splash",
+  "description": "A local inference engine for Apple silicon, built around the model.",
+  "summary": "A local inference engine for Apple Silicon designed to run coding agents and compatible applications on Mac.",
+  "why_trending": "Developers are paying attention to Splash for its combination of speculative decoding and Metal kernels tailored for local model execution on Apple hardware.",
+  "highlights": [
+    "Supports OpenAI and Anthropic compatible APIs",
+    "Integrates speculative decoding and continuous batching",
+    "Provides automated memory management and prefix caching"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "apple-silicon",
+    "llm-inference",
+    "metal",
+    "coding-agents",
+    "macos"
+  ],
+  "language": "C++",
+  "license": "Apache-2.0",
+  "topics": [
+    "apple-silicon",
+    "coding-agents",
+    "llm-inference",
+    "macos",
+    "metal",
+    "speculative-decoding"
+  ],
+  "homepage": "https://inco.ai/blog/splash/",
+  "install_command": "brew install incoai/tap/splash",
+  "alternatives": [
+    "ggml-org/llama.cpp",
+    "ml-explore/mlx"
+  ],
+  "stars": 4894,
+  "stars_7d": 538,
+  "forks": 529,
+  "created_at": "2026-09-18T20:01:48Z",
+  "pushed_at": "2026-12-23T00:49:00Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 54.8,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 4500
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 4556
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 4678
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 4758
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 4848
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 4894
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

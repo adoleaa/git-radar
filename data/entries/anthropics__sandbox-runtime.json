@@ -1,0 +1,54 @@
+{
+  "id": "anthropics/sandbox-runtime",
+  "url": "https://github.com/anthropics/sandbox-runtime",
+  "owner": "anthropics",
+  "name": "sandbox-runtime",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
+  "title": "Anthropic Sandbox Runtime",
+  "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+  "summary": "A lightweight tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level without containers.",
+  "why_trending": "It is gaining attention as an open source tool released to help developers build more secure AI agents and sandbox local Model Context Protocol servers.",
+  "highlights": [
+    "Enforces filesystem read and write restrictions",
+    "Provides proxy-based network filtering and domain allowlists",
+    "Uses native OS sandboxing primitives across platforms"
+  ],
+  "category": "security",
+  "tags": [
+    "sandboxing",
+    "security",
+    "agents",
+    "cli",
+    "os-level"
+  ],
+  "language": "TypeScript",
+  "license": "Apache-2.0",
+  "topics": [],
+  "homepage": "",
+  "install_command": "npm install -g @anthropic-ai/sandbox-runtime",
+  "alternatives": [
+    "containers/bubblewrap"
+  ],
+  "stars": 8111,
+  "stars_7d": 2145,
+  "forks": 738,
+  "created_at": "2025-10-20T02:52:10Z",
+  "pushed_at": "2026-12-23T00:29:25Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 58.8,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [
+    {
+      "date": "2026-12-24",
+      "stars": 8111
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

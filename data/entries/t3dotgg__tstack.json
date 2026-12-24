@@ -1,0 +1,52 @@
+{
+  "id": "t3dotgg/tstack",
+  "url": "https://github.com/t3dotgg/tstack",
+  "owner": "t3dotgg",
+  "name": "tstack",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/6751787?v=4",
+  "title": "Tstack",
+  "description": "The agent skills I use every day. Works with Claude Code and Codex.",
+  "summary": "A collection of agent skills designed for Claude Code and Codex to automate GitHub pull request workflows.",
+  "why_trending": "Gained attention for providing practical automated workflows like multi-model code reviews and pull request management.",
+  "highlights": [
+    "Automates pull request creation, review, and monitoring",
+    "Coordinates multi-model code reviews until consensus is reached",
+    "Works with Claude Code and Codex"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "claude-code",
+    "github",
+    "workflow",
+    "automation"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 5405,
+  "stars_7d": 678,
+  "forks": 439,
+  "created_at": "2026-10-24T05:00:20Z",
+  "pushed_at": "2026-12-14T05:15:08Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 57.9,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [
+    {
+      "date": "2026-12-24",
+      "stars": 5405
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

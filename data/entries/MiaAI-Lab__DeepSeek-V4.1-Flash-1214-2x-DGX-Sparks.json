@@ -1,0 +1,56 @@
+{
+  "id": "MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks",
+  "url": "https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks",
+  "owner": "MiaAI-Lab",
+  "name": "DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/83042094?v=4",
+  "title": "DeepSeek-V4.1-Flash on 2x DGX Sparks",
+  "description": "DeepSeek-V4.1-Flash-1017 EXL3 on 2x DGX Sparks with TensorFold",
+  "summary": "Serve DeepSeek-V4.1-Flash EXL3 on two NVIDIA DGX Sparks using TensorFold with custom optimization patches.",
+  "why_trending": "Trending on GitHub as developers explore high-performance serving configurations for DeepSeek models on specialized hardware.",
+  "highlights": [
+    "OpenAI-compatible and Anthropic Messages API support",
+    "TensorParallel configuration across two NVIDIA DGX Sparks",
+    "Includes GPU vision and video sidecar support"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "deepseek",
+    "llm",
+    "tensorfold",
+    "nvidia",
+    "python"
+  ],
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [],
+  "homepage": "https://mia-ai.net",
+  "install_command": "",
+  "alternatives": [
+    "ashhart/TensorFold",
+    "vllm-project/vllm",
+    "ggml-org/llama.cpp"
+  ],
+  "stars": 792,
+  "stars_7d": 107,
+  "forks": 157,
+  "created_at": "2026-10-18T18:10:59Z",
+  "pushed_at": "2026-12-23T12:29:25Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 55.0,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [
+    {
+      "date": "2026-12-24",
+      "stars": 792
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

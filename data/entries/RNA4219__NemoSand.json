@@ -1,0 +1,64 @@
+{
+  "id": "RNA4219/NemoSand",
+  "url": "https://github.com/RNA4219/NemoSand",
+  "owner": "RNA4219",
+  "name": "NemoSand",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/33271130?v=4",
+  "title": "NemoSand",
+  "description": "Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs (DeepSeek-V4.1 196.6B Engram -> NemoChonk-Nano-95B)",
+  "summary": "Zero-copy cross-tokenizer conditional memory grafting tool for connecting pretrained engram tables to frozen LLMs.",
+  "why_trending": "Trending on GitHub with rapid early adoption, developers are sharing this tool for zero-copy cross-architecture memory grafting onto frozen models without altering underlying GGUF files.",
+  "highlights": [
+    "Zero-copy causal UTF-8 suffix bridge for arbitrary tokenizers",
+    "Shared lexical and readout subspace alignment via direct linear projection",
+    "Llama.cpp sidecar runtime support with mmap and batched readahead"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "conditional-memory",
+    "engram",
+    "gguf",
+    "llama-cpp",
+    "llm",
+    "moe"
+  ],
+  "language": "Python",
+  "license": "NOASSERTION",
+  "topics": [
+    "conditional-memory",
+    "engram",
+    "gguf",
+    "llama-cpp",
+    "llm",
+    "moe"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 244,
+  "stars_7d": 244,
+  "forks": 7,
+  "created_at": "2026-12-20T22:17:08Z",
+  "pushed_at": "2026-12-24T01:25:59Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 69.3,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [
+    {
+      "date": "2026-12-23",
+      "stars": 225
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 244
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

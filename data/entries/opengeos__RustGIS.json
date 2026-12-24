@@ -1,0 +1,61 @@
+{
+  "id": "opengeos/RustGIS",
+  "url": "https://github.com/opengeos/RustGIS",
+  "owner": "opengeos",
+  "name": "RustGIS",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/129896036?v=4",
+  "title": "RustGIS",
+  "description": "A fast, free and open-source GIS in pure Rust.",
+  "summary": "A fast, open-source geographic information system written in pure Rust for mapping, analyzing, and sharing geospatial data.",
+  "why_trending": "Gained attention for offering a high-performance, cross-platform GIS built natively in Rust with WebAssembly support and extensive geoprocessing tools.",
+  "highlights": [
+    "Runs natively on Windows, macOS, Linux, and in web browsers",
+    "Integrates over 1,000 GeoLibre and Whitebox tools for analysis",
+    "Supports scripting and command-based automation for every action"
+  ],
+  "category": "science-robotics",
+  "tags": [
+    "gis",
+    "geospatial",
+    "remote-sensing",
+    "rust",
+    "mapping"
+  ],
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "topics": [
+    "geospatial",
+    "gis",
+    "remote-sensing",
+    "rust",
+    "rust-lang"
+  ],
+  "homepage": "https://rustgis.app",
+  "install_command": "",
+  "alternatives": [
+    "qgis/QGIS",
+    "geopandas/geopandas"
+  ],
+  "stars": 3608,
+  "stars_7d": 253,
+  "forks": 562,
+  "created_at": "2026-10-10T18:45:41Z",
+  "pushed_at": "2026-12-24T12:22:08Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 57.4,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [
+    {
+      "date": "2026-12-24",
+      "stars": 3608
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

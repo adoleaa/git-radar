@@ -1,0 +1,65 @@
+{
+  "id": "quanliew28/baremetal.llm",
+  "url": "https://github.com/quanliew28/baremetal.llm",
+  "owner": "quanliew28",
+  "name": "baremetal.llm",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/3992086?v=4",
+  "title": "Baremetal LLM",
+  "description": "We deleted the operating system and the phone still runs an LLM. 🔥 No Linux. No Android. Just a Rust kernel that boots a POCO F3 straight into Qwen3.5. Also runs in QEMU, as an Android app and on your computer.",
+  "summary": "A freestanding Rust kernel that boots a phone straight into a language model without an operating system.",
+  "why_trending": "Gaining attention for booting an LLM directly on bare-metal mobile hardware without Android or Linux.",
+  "highlights": [
+    "Boots straight into a language model on a Xiaomi POCO F3",
+    "Shared inference core running on bare metal, Android, and QEMU",
+    "Utilizes all 8 CPU cores for on-device inference"
+  ],
+  "category": "systems",
+  "tags": [
+    "rust",
+    "kernel",
+    "llm",
+    "bare-metal",
+    "arm64"
+  ],
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "topics": [
+    "android",
+    "arm64",
+    "bare-metal",
+    "gguf",
+    "kernel",
+    "llm",
+    "llm-inference",
+    "no-std",
+    "on-device-ai",
+    "osdev",
+    "qwen",
+    "rust"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 220,
+  "stars_7d": 220,
+  "forks": 26,
+  "created_at": "2026-12-22T03:59:04Z",
+  "pushed_at": "2026-12-24T11:43:31Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 73.7,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [
+    {
+      "date": "2026-12-24",
+      "stars": 220
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

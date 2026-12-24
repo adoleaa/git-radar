@@ -1,0 +1,72 @@
+{
+  "id": "farion1231/cc-switch",
+  "url": "https://github.com/farion1231/cc-switch",
+  "owner": "farion1231",
+  "name": "cc-switch",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/44939412?v=4",
+  "title": "CC Switch",
+  "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+  "summary": "A cross-platform desktop assistant designed to manage API providers, MCP, skills, and prompts for various developer-focused AI tools.",
+  "why_trending": "Gaining traction on GitHub for streamlining configuration management across multiple AI coding assistants without manual file editing.",
+  "highlights": [
+    "Switch API providers in a single click",
+    "Manage MCP, skills, and prompts in one interface",
+    "Supports Windows, macOS, and Linux via Tauri"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "ai-tools",
+    "desktop-app",
+    "rust",
+    "tauri",
+    "provider-management"
+  ],
+  "language": "Rust",
+  "license": "MIT",
+  "topics": [
+    "ai-tools",
+    "claude-code",
+    "codex",
+    "deepseek-harness",
+    "desktop-app",
+    "grok",
+    "grokbuild",
+    "hermes",
+    "kimi-code",
+    "mcp",
+    "open-source",
+    "opencode",
+    "pi",
+    "provider-management",
+    "rust",
+    "skills",
+    "skills-management",
+    "tauri",
+    "wsl-support"
+  ],
+  "homepage": "https://ccswitch.io",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 163722,
+  "stars_7d": 1480,
+  "forks": 10608,
+  "created_at": "2025-08-04T14:16:16Z",
+  "pushed_at": "2026-12-23T16:15:04Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 52.9,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [
+    {
+      "date": "2026-12-24",
+      "stars": 163722
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}
