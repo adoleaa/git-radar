@@ -1,0 +1,70 @@
+{
+  "id": "elvisc06/antigravity-context-viewer",
+  "url": "https://github.com/elvisc06/antigravity-context-viewer",
+  "owner": "elvisc06",
+  "name": "antigravity-context-viewer",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/222974762?v=4",
+  "title": "Antigravity Context Viewer",
+  "description": "Real-time context window inspector, 5H/7D model quota tracker, multi-account auto-switcher, generation speed & 52-week token analytics for Google Antigravity Desktop & CLI (21 UI languages).",
+  "summary": "Real-time context window inspector and model quota tracker for Google Antigravity Desktop and CLI.",
+  "why_trending": "Trending on GitHub as developers adopt it for monitoring token usage, multi-account quotas, and generation speeds.",
+  "highlights": [
+    "Real-time context window inspection and request tracing",
+    "Multi-account quota tracking and auto-switching",
+    "Comprehensive token usage analytics and cost breakdown"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "llm",
+    "monitoring",
+    "token-usage",
+    "gemini",
+    "developer-tools"
+  ],
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "antigravity",
+    "antigravity-cli",
+    "antigravity-extension",
+    "antigravity-i18n",
+    "antigravity-ide",
+    "antigravity-plugin",
+    "antigravity-plugins",
+    "context-window",
+    "context-windows",
+    "gemini",
+    "google-antigravity",
+    "llm-monitoring",
+    "quota-monitor",
+    "quota-monitoring",
+    "token-usage",
+    "token-usage-analytics",
+    "token-usage-monitor"
+  ],
+  "homepage": "https://github.com/elviscjn-cjn/antigravity-context-viewer/releases/latest",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 3788,
+  "stars_7d": 1195,
+  "forks": 215,
+  "created_at": "2025-10-20T12:53:36Z",
+  "pushed_at": "2026-12-24T16:25:48Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 57.2,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [
+    {
+      "date": "2026-12-24",
+      "stars": 3788
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

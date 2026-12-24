@@ -83,5 +83,15 @@
     "id": "AbdurazaaqMohammed/MP-Manager",
     "by": "fact-checker",
     "reason": "The entry claims the project gained traction on Hacker News, but neither the README nor the SIGNALS data mention Hacker News, so this claim is unsupported."
+  },
+  {
+    "id": "wikieden/EmbodiedRT",
+    "by": "fact-checker",
+    "reason": "The entry's claim in \"why_trending\" that developers are looking at EmbodiedRT for its high performance, low latency, and deterministic runtime is not supported by the README, repository metadata, or the SIGNALS block."
+  },
+  {
+    "id": "Thysrael/Horizon",
+    "by": "fact-checker",
+    "reason": "The claim that the project gained attention from Hacker News discussions is not supported by the provided SIGNALS data or metadata."
   }
 ]

@@ -1,0 +1,67 @@
+{
+  "id": "gouzikit/claude-defender",
+  "url": "https://github.com/gouzikit/claude-defender",
+  "owner": "gouzikit",
+  "name": "claude-defender",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/371333489?v=4",
+  "title": "Claude Defender",
+  "description": "Claude / Claude Code multi-account anti-ban & isolation Agent Skill + zero-dep CLI (Fail-Closed gate, static ISP ports, Clash DNS/IPv6 shield, Docker/VM/VPS installers & HTML audit dashboard). Claude多账号防封隔离工具",
+  "summary": "A multi-account anti-ban and isolation toolkit for Claude and Claude Code, providing static ISP proxy routing, fail-closed gates, and workspace sandboxes.",
+  "why_trending": "It is gaining traction as a newly released security and devtools project that helps developers isolate multiple Claude accounts and prevent bans.",
+  "highlights": [
+    "Zero-dependency core CLI built on native Node.js modules",
+    "Fail-closed gate and leak protection for DNS, WebRTC, and IPv6",
+    "Interactive setup wizard and workspace sandbox guard"
+  ],
+  "category": "security",
+  "tags": [
+    "security",
+    "devtools",
+    "ai-agents",
+    "proxy",
+    "docker"
+  ],
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "agent-skills",
+    "anti-ban",
+    "clash-verge",
+    "claude",
+    "claude-code",
+    "devtools",
+    "docker",
+    "multi-account",
+    "proxy",
+    "security"
+  ],
+  "homepage": "https://gouzikit.github.io/claude-defender/",
+  "install_command": "npx skills add gouzikit/claude-defender",
+  "alternatives": [],
+  "stars": 81,
+  "stars_7d": 81,
+  "forks": 9,
+  "created_at": "2026-12-20T06:39:53Z",
+  "pushed_at": "2026-12-23T13:26:24Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 67.9,
+  "first_seen": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "stars_history": [
+    {
+      "date": "2026-12-23",
+      "stars": 75
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 81
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}
