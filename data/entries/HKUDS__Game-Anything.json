@@ -1,0 +1,89 @@
+{
+  "id": "HKUDS/Game-Anything",
+  "url": "https://github.com/HKUDS/Game-Anything",
+  "owner": "HKUDS",
+  "name": "Game-Anything",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
+  "title": "Game-Anything",
+  "description": "Game-Anything: Play Games. Learn Anything",
+  "summary": "An agent-native gaming platform designed to turn educational concepts and topics into interactive browser games using AI.",
+  "why_trending": "Developers are exploring this platform for its ability to transform complex subjects into playable browser games and provide tools for AI-driven game generation and testing.",
+  "highlights": [
+    "Transform learning materials into interactive browser games",
+    "Includes dozens of playable canvas scenes and subjects",
+    "Features automated playtests and debugging tools"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "browser-games",
+    "edtech",
+    "game-generation",
+    "llm"
+  ],
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "agentic-ai",
+    "ai-agents",
+    "browser-games",
+    "edtech",
+    "game-based-learning",
+    "game-development",
+    "game-generation",
+    "llm",
+    "reinforcement-learning",
+    "rl-environment"
+  ],
+  "homepage": "https://agx.cool",
+  "install_command": "npx --yes game-anything@latest init",
+  "alternatives": [],
+  "stars": 9413,
+  "stars_7d": 0,
+  "forks": 925,
+  "created_at": "2026-12-06T05:12:35Z",
+  "pushed_at": "2026-12-24T17:48:17Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 42.0,
+  "first_seen": "2026-12-25",
+  "last_updated": "2026-12-25",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 8525
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 8678
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 8847
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 9030
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 9144
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 9283
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 9413
+    }
+  ],
+  "kind": "directory",
+  "launch_month": "2026-12",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -2,52 +2,52 @@
   "date": "2026-12-25",
   "added": [
     {
-      "id": "ly05010419/MacNativeGames",
-      "stars": 8825
+      "id": "HKUDS/Game-Anything",
+      "stars": 9413
     },
     {
-      "id": "Hut-hzf/ung220z-tool",
-      "stars": 9001
+      "id": "haydenschmitty/floorplan",
+      "stars": 8691
     },
     {
-      "id": "Oldcircle/geo-sleuth",
-      "stars": 8968
+      "id": "Adkid-Zephyr/anti-defensive-writing-Skill",
+      "stars": 8471
     },
     {
-      "id": "jev-chat/jev-chat-jarvis",
-      "stars": 8735
+      "id": "storytold/gridcraft",
+      "stars": 8371
     },
     {
-      "id": "VUILabsAI/Luna-Translator",
-      "stars": 6988
+      "id": "51bodila/all-uncensored-ai",
+      "stars": 8661
     },
     {
-      "id": "JetBrains/thinkrail",
-      "stars": 8640
+      "id": "tamaratran/fast-jev-compaction",
+      "stars": 8078
     },
     {
-      "id": "egoist/mygo",
-      "stars": 8849
+      "id": "OpenSelena/libreget",
+      "stars": 8207
     },
     {
-      "id": "jesdga95/basalt",
-      "stars": 9853
+      "id": "mxhm11cr/WSM",
+      "stars": 8514
     }
   ],
   "rejected": [
     {
-      "id": "alchaincyf/huashu-art-motion",
+      "id": "qingjian-team/qingjian",
       "by": "fact-checker",
-      "reason": "The claim in why_trending that developers are using it to enable coding agents is not supported by the README, metadata, or SIGNALS; The highlights mention adding capabilities via package managers, which is not documented in the provided README or metadata"
+      "reason": "The claim in \"why_trending\" that developers are exploring Qingjian for its local‑first approach is not supported by the README, repository metadata, or the SIGNALS block."
     },
     {
-      "id": "arjun988/blender-skills",
+      "id": "DeadInternetStudios/100x-engineer-skill",
       "by": "fact-checker",
-      "reason": "The description claims '94 specialist Blender skills', but the README explicitly states '95 Specialized Skills'.; The entry claims '95 specialized skills' in the highlights, which contradicts the description's '94' and creates inconsistency.; The description claims '94 specialist Blender skills', but the README lists 95 skills."
+      "reason": "The entry claims the project produces 'formally verified' code, which is not supported by the README; the README describes iterative testing and breaking loops, not formal verification."
     }
   ],
   "errors": [],
   "stopped": null,
-  "directory_total": 143,
-  "remaining": 414
+  "directory_total": 151,
+  "remaining": 402
 }

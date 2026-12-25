@@ -1,0 +1,70 @@
+{
+  "id": "OpenSelena/libreget",
+  "url": "https://github.com/OpenSelena/libreget",
+  "owner": "OpenSelena",
+  "name": "libreget",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/312783683?v=4",
+  "title": "LibreGet",
+  "description": "Open-source download manager & offline media toolbox for YouTube, music, social media, learning platforms & 1,800+ sites. Built with Tauri 2.0, Rust & Svelte.",
+  "summary": "An open-source download manager and offline media toolbox built with Tauri, Rust, and Svelte.",
+  "why_trending": "It combines a graphical interface for yt-dlp with tools for downloading content from over 1,800 sites, managing courses, and handling local media files.",
+  "highlights": [
+    "Supports over 1,800 sites including video platforms and learning portals",
+    "Built with Tauri, Rust, and Svelte",
+    "Includes offline tools for media management and processing"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "downloader",
+    "rust",
+    "svelte",
+    "tauri",
+    "media-toolbox"
+  ],
+  "language": "Rust",
+  "license": "GPL-3.0",
+  "topics": [
+    "downloadmanager",
+    "gui",
+    "hacktoberfest",
+    "homebrew",
+    "lightweight",
+    "linux",
+    "linux-distribution",
+    "local-first",
+    "macos",
+    "macos-package",
+    "media-toolbox",
+    "open-source",
+    "rust",
+    "svelte",
+    "tauri",
+    "trending",
+    "trending-repositories",
+    "windows",
+    "windows-desktop",
+    "ytdlp"
+  ],
+  "homepage": "https://t.me/OpenSelena",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 8207,
+  "stars_7d": 0,
+  "forks": 1032,
+  "created_at": "2026-07-08T06:17:59Z",
+  "pushed_at": "2026-12-24T02:05:00Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 31.0,
+  "first_seen": "2026-12-25",
+  "last_updated": "2026-12-25",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-07",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

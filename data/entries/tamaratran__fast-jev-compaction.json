@@ -1,0 +1,49 @@
+{
+  "id": "tamaratran/fast-jev-compaction",
+  "url": "https://github.com/tamaratran/fast-jev-compaction",
+  "owner": "tamaratran",
+  "name": "fast-jev-compaction",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/65584429?v=4",
+  "title": "Fast Jev Compaction",
+  "description": "Claude Code plugin that replaces the compaction summary with Jev decisions: every tool call and result is scored in one fast request, stale ones are dropped or truncated, everything kept stays verbatim.",
+  "summary": "A Claude Code plugin and TypeScript library that replaces traditional lossy compaction summaries with granular Jev decisions.",
+  "why_trending": "Developers are using it to evaluate and score every tool call and result in a conversation history, dropping stale entries while keeping important data verbatim.",
+  "highlights": [
+    "Replaces lossy conversation summaries with scored tool retention decisions",
+    "Usable as both an npm library and a Claude Code function hook plugin",
+    "Fits conversation states dynamically within token ceilings"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "claude-code",
+    "typescript",
+    "plugin",
+    "llm",
+    "context-window"
+  ],
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [],
+  "homepage": "",
+  "install_command": "npm install fast-jev-compaction",
+  "alternatives": [],
+  "stars": 8078,
+  "stars_7d": 0,
+  "forks": 598,
+  "created_at": "2026-09-17T05:57:20Z",
+  "pushed_at": "2026-09-18T04:45:31Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 21.0,
+  "first_seen": "2026-12-25",
+  "last_updated": "2026-12-25",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-09",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}
