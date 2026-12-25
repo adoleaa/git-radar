@@ -27,7 +27,7 @@
   "homepage": "https://thisnick.github.io/agent-wechat/",
   "install_command": "npm install -g --allow-scripts=@agent-wechat/cli @agent-wechat/cli",
   "alternatives": [],
-  "stars": 698,
+  "stars": 699,
   "stars_7d": 310,
   "forks": 283,
   "created_at": "2026-02-01T10:54:54Z",
@@ -42,7 +42,7 @@
   "stars_history": [
     {
       "date": "2026-12-25",
-      "stars": 698
+      "stars": 699
     }
   ],
   "written_by": {
