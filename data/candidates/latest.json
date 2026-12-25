@@ -3,9 +3,9 @@
   "candidates": [
     {
       "id": "danielwh2/dormer",
-      "score": 76.9,
-      "stars": 382,
-      "stars_7d": 382,
+      "score": 77.0,
+      "stars": 385,
+      "stars_7d": 385,
       "age_days": 2,
       "sources": [
         "github-search"
@@ -27,7 +27,7 @@
         "html_url": "https://github.com/danielwh2/dormer",
         "description": "A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.",
         "language": "Rust",
-        "stargazers_count": 382,
+        "stargazers_count": 385,
         "forks_count": 20,
         "open_issues_count": 6,
         "subscribers_count": null,
@@ -59,8 +59,8 @@
     {
       "id": "hawerjamon/gpt-pojia",
       "score": 70.2,
-      "stars": 284,
-      "stars_7d": 284,
+      "stars": 283,
+      "stars_7d": 283,
       "age_days": 2,
       "sources": [
         "github-search"
@@ -77,7 +77,7 @@
         "html_url": "https://github.com/hawerjamon/gpt-pojia",
         "description": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
         "language": "Python",
-        "stargazers_count": 284,
+        "stargazers_count": 283,
         "forks_count": 10,
         "open_issues_count": 2,
         "subscribers_count": null,
@@ -151,9 +151,106 @@
       }
     },
     {
+      "id": "dyno-lang/dyno",
+      "score": 69.5,
+      "stars": 107,
+      "stars_7d": 107,
+      "age_days": 1,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "dyno-lang/dyno",
+          "source": "github-search",
+          "query": "topic:robotics"
+        }
+      ],
+      "repo": {
+        "full_name": "dyno-lang/dyno",
+        "html_url": "https://github.com/dyno-lang/dyno",
+        "description": "A programming language for robots. Catches dangerous mistakes before a motor turns.",
+        "language": "Rust",
+        "stargazers_count": 107,
+        "forks_count": 1,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-24T13:57:27Z",
+        "pushed_at": "2026-12-25T19:17:23Z",
+        "homepage": "https://dyno-lang.org",
+        "topics": [
+          "compiler",
+          "embedded",
+          "programming-language",
+          "robotics",
+          "units-of-measure"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "dyno-lang",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/373177566?v=4",
+        "owner_type": "Organization"
+      }
+    },
+    {
+      "id": "nrdxp/grounding-necessity",
+      "score": 60.2,
+      "stars": 51,
+      "stars_7d": 51,
+      "age_days": 1,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "nrdxp/grounding-necessity",
+          "source": "github-search",
+          "query": "topic:machine-learning"
+        }
+      ],
+      "repo": {
+        "full_name": "nrdxp/grounding-necessity",
+        "html_url": "https://github.com/nrdxp/grounding-necessity",
+        "description": "Information Bounds on Closed Computation and the Conditions for Defeasible Alignment",
+        "language": "Lean",
+        "stargazers_count": 51,
+        "forks_count": 2,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-24T21:06:01Z",
+        "pushed_at": "2026-12-25T13:59:00Z",
+        "homepage": "",
+        "topics": [
+          "ai-alignment",
+          "ai-safety",
+          "data-processing-inequality",
+          "formal-verification",
+          "information-theory",
+          "lean4",
+          "machine-learning",
+          "mathlib",
+          "provenance",
+          "shannon-entropy",
+          "theorem-proving",
+          "trust"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "NOASSERTION",
+        "owner_login": "nrdxp",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/34083928?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
       "id": "mrdoob/three.js",
       "score": 51.8,
-      "stars": 122659,
+      "stars": 122663,
       "stars_7d": 1090,
       "age_days": 6121,
       "sources": [
@@ -182,8 +279,8 @@
         "html_url": "https://github.com/mrdoob/three.js",
         "description": "JavaScript 3D Library.",
         "language": "JavaScript",
-        "stargazers_count": 122659,
-        "forks_count": 37501,
+        "stargazers_count": 122663,
+        "forks_count": 37500,
         "open_issues_count": 414,
         "subscribers_count": 2580,
         "created_at": "2010-03-23T18:58:01Z",
@@ -216,7 +313,7 @@
     {
       "id": "awslabs/aidlc-workflows",
       "score": 51.2,
-      "stars": 7397,
+      "stars": 7398,
       "stars_7d": 659,
       "age_days": 407,
       "sources": [
@@ -245,7 +342,7 @@
         "html_url": "https://github.com/awslabs/aidlc-workflows",
         "description": "AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents",
         "language": "TypeScript",
-        "stargazers_count": 7397,
+        "stargazers_count": 7398,
         "forks_count": 1295,
         "open_issues_count": 457,
         "subscribers_count": 60,
@@ -308,7 +405,7 @@
     {
       "id": "ollama/ollama",
       "score": 51.2,
-      "stars": 191381,
+      "stars": 191384,
       "stars_7d": 949,
       "age_days": 1278,
       "sources": [
@@ -329,12 +426,12 @@
         "html_url": "https://github.com/ollama/ollama",
         "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
         "language": "Go",
-        "stargazers_count": 191381,
+        "stargazers_count": 191384,
         "forks_count": 19889,
         "open_issues_count": 5366,
         "subscribers_count": 1107,
         "created_at": "2023-06-26T19:39:32Z",
-        "pushed_at": "2026-12-25T18:30:27Z",
+        "pushed_at": "2026-12-25T18:54:51Z",
         "homepage": "https://ollama.com",
         "topics": [
           "deepseek",
@@ -365,7 +462,7 @@
     {
       "id": "mlflow/mlflow",
       "score": 51.1,
-      "stars": 30242,
+      "stars": 30247,
       "stars_7d": 834,
       "age_days": 3125,
       "sources": [
@@ -393,7 +490,7 @@
           "source": "github-trending",
           "period": "weekly",
           "language_filter": "python",
-          "rank": 11,
+          "rank": 10,
           "stars_gained": 834
         }
       ],
@@ -402,12 +499,12 @@
         "html_url": "https://github.com/mlflow/mlflow",
         "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
         "language": "Python",
-        "stargazers_count": 30242,
+        "stargazers_count": 30247,
         "forks_count": 6842,
-        "open_issues_count": 1310,
+        "open_issues_count": 1311,
         "subscribers_count": 377,
         "created_at": "2018-06-05T16:05:58Z",
-        "pushed_at": "2026-12-25T18:32:22Z",
+        "pushed_at": "2026-12-25T19:12:01Z",
         "homepage": "https://mlflow.org",
         "topics": [
           "agentops",
@@ -444,7 +541,7 @@
     {
       "id": "pydantic/monty",
       "score": 50.9,
-      "stars": 10138,
+      "stars": 10146,
       "stars_7d": 666,
       "age_days": 1307,
       "sources": [
@@ -481,7 +578,7 @@
         "html_url": "https://github.com/pydantic/monty",
         "description": "A secure Python sandbox, written in Rust, for code written by AI.",
         "language": "Rust",
-        "stargazers_count": 10138,
+        "stargazers_count": 10146,
         "forks_count": 601,
         "open_issues_count": 327,
         "subscribers_count": 43,
@@ -507,7 +604,7 @@
     {
       "id": "FxEmbed/FxEmbed",
       "score": 50.4,
-      "stars": 6716,
+      "stars": 6720,
       "stars_7d": 541,
       "age_days": 1626,
       "sources": [
@@ -528,7 +625,7 @@
         "html_url": "https://github.com/FxEmbed/FxEmbed",
         "description": "Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translations and more on Discord, Telegram and others",
         "language": "TypeScript",
-        "stargazers_count": 6716,
+        "stargazers_count": 6720,
         "forks_count": 374,
         "open_issues_count": 108,
         "subscribers_count": 28,
@@ -571,7 +668,7 @@
         "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
         "language": "Go",
         "stargazers_count": 41370,
-        "forks_count": 1131,
+        "forks_count": 1130,
         "open_issues_count": 411,
         "subscribers_count": 231,
         "created_at": "2019-04-11T01:01:07Z",
@@ -607,7 +704,7 @@
     {
       "id": "sergebulaev/linkedin-skills",
       "score": 50.2,
-      "stars": 6831,
+      "stars": 6834,
       "stars_7d": 210,
       "age_days": 255,
       "sources": [
@@ -628,7 +725,7 @@
         "html_url": "https://github.com/sergebulaev/linkedin-skills",
         "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
         "language": "Python",
-        "stargazers_count": 6831,
+        "stargazers_count": 6834,
         "forks_count": 1091,
         "open_issues_count": 11,
         "subscribers_count": 36,
@@ -670,7 +767,7 @@
     {
       "id": "open-gsd/gsd-core",
       "score": 50.2,
-      "stars": 12597,
+      "stars": 12598,
       "stars_7d": 220,
       "age_days": 217,
       "sources": [
@@ -691,7 +788,7 @@
         "html_url": "https://github.com/open-gsd/gsd-core",
         "description": "Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes.",
         "language": "JavaScript",
-        "stargazers_count": 12597,
+        "stargazers_count": 12598,
         "forks_count": 929,
         "open_issues_count": 416,
         "subscribers_count": 40,
@@ -818,7 +915,7 @@
     {
       "id": "dmtrKovalenko/fframes",
       "score": 49.9,
-      "stars": 7793,
+      "stars": 7794,
       "stars_7d": 510,
       "age_days": 1859,
       "sources": [
@@ -839,7 +936,7 @@
         "html_url": "https://github.com/dmtrKovalenko/fframes",
         "description": "programmatic video rendering framework that is actually fast",
         "language": "Rust",
-        "stargazers_count": 7793,
+        "stargazers_count": 7794,
         "forks_count": 314,
         "open_issues_count": 48,
         "subscribers_count": 60,
@@ -865,7 +962,7 @@
     {
       "id": "pascalorg/editor",
       "score": 49.8,
-      "stars": 26876,
+      "stars": 26880,
       "stars_7d": 584,
       "age_days": 435,
       "sources": [
@@ -886,7 +983,7 @@
         "html_url": "https://github.com/pascalorg/editor",
         "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
         "language": "TypeScript",
-        "stargazers_count": 26876,
+        "stargazers_count": 26880,
         "forks_count": 3369,
         "open_issues_count": 58,
         "subscribers_count": 132,
@@ -950,8 +1047,8 @@
         "description": "An opinionated toast component for React.",
         "language": "TypeScript",
         "stargazers_count": 13762,
-        "forks_count": 538,
-        "open_issues_count": 105,
+        "forks_count": 539,
+        "open_issues_count": 106,
         "subscribers_count": 19,
         "created_at": "2023-02-23T11:01:18Z",
         "pushed_at": "2026-12-21T14:51:35Z",
@@ -974,7 +1071,7 @@
     {
       "id": "godotengine/godot",
       "score": 49.7,
-      "stars": 122805,
+      "stars": 122807,
       "stars_7d": 608,
       "age_days": 4738,
       "sources": [
@@ -995,7 +1092,7 @@
         "html_url": "https://github.com/godotengine/godot",
         "description": "Godot Engine – Multi-platform 2D and 3D game engine",
         "language": "C++",
-        "stargazers_count": 122805,
+        "stargazers_count": 122807,
         "forks_count": 28108,
         "open_issues_count": 19332,
         "subscribers_count": 1603,
@@ -1024,7 +1121,7 @@
     {
       "id": "vitejs/vite",
       "score": 49.5,
-      "stars": 85036,
+      "stars": 85037,
       "stars_7d": 576,
       "age_days": 2439,
       "sources": [
@@ -1045,7 +1142,7 @@
         "html_url": "https://github.com/vitejs/vite",
         "description": "Next generation frontend tooling. It's fast!",
         "language": "TypeScript",
-        "stargazers_count": 85036,
+        "stargazers_count": 85037,
         "forks_count": 9341,
         "open_issues_count": 874,
         "subscribers_count": 649,
@@ -1072,7 +1169,7 @@
     {
       "id": "multica-ai/multica",
       "score": 49.3,
-      "stars": 61794,
+      "stars": 61795,
       "stars_7d": 700,
       "age_days": 346,
       "sources": [
@@ -1093,12 +1190,12 @@
         "html_url": "https://github.com/multica-ai/multica",
         "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
         "language": "Go",
-        "stargazers_count": 61794,
+        "stargazers_count": 61795,
         "forks_count": 8123,
-        "open_issues_count": 2467,
+        "open_issues_count": 2468,
         "subscribers_count": 186,
         "created_at": "2026-01-13T17:59:46Z",
-        "pushed_at": "2026-12-25T18:21:37Z",
+        "pushed_at": "2026-12-25T19:06:05Z",
         "homepage": "https://multica.ai",
         "topics": [],
         "fork": false,
@@ -1114,7 +1211,7 @@
     {
       "id": "pydantic/pydantic",
       "score": 49.2,
-      "stars": 30450,
+      "stars": 30452,
       "stars_7d": 507,
       "age_days": 3523,
       "sources": [
@@ -1134,7 +1231,7 @@
           "source": "github-trending",
           "period": "weekly",
           "language_filter": "python",
-          "rank": 15,
+          "rank": 14,
           "stars_gained": 507
         }
       ],
@@ -1143,12 +1240,12 @@
         "html_url": "https://github.com/pydantic/pydantic",
         "description": "Data validation using Python type hints",
         "language": "Python",
-        "stargazers_count": 30450,
+        "stargazers_count": 30452,
         "forks_count": 3420,
-        "open_issues_count": 665,
+        "open_issues_count": 660,
         "subscribers_count": 265,
         "created_at": "2017-05-03T21:23:58Z",
-        "pushed_at": "2026-12-25T18:45:50Z",
+        "pushed_at": "2026-12-25T19:18:02Z",
         "homepage": "https://pydantic.dev/docs/validation",
         "topics": [
           "hints",
@@ -1198,7 +1295,7 @@
         "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
         "language": "JavaScript",
         "stargazers_count": 175670,
-        "forks_count": 78578,
+        "forks_count": 78577,
         "open_issues_count": 347,
         "subscribers_count": 6593,
         "created_at": "2011-07-29T21:19:00Z",
@@ -1249,10 +1346,10 @@
         "language": "Rust",
         "stargazers_count": 691,
         "forks_count": 1518,
-        "open_issues_count": 3327,
+        "open_issues_count": 3326,
         "subscribers_count": 10,
         "created_at": "2026-10-09T15:59:16Z",
-        "pushed_at": "2026-12-25T18:51:28Z",
+        "pushed_at": "2026-12-25T19:15:52Z",
         "homepage": null,
         "topics": [],
         "fork": false,
@@ -1268,7 +1365,7 @@
     {
       "id": "golang/go",
       "score": 48.3,
-      "stars": 138547,
+      "stars": 138548,
       "stars_7d": 413,
       "age_days": 4511,
       "sources": [
@@ -1289,7 +1386,7 @@
         "html_url": "https://github.com/golang/go",
         "description": "The Go programming language",
         "language": "Go",
-        "stargazers_count": 138547,
+        "stargazers_count": 138548,
         "forks_count": 19601,
         "open_issues_count": 10319,
         "subscribers_count": 3386,
@@ -1386,11 +1483,11 @@
         "description": "Heterogeneous GPU Sharing on Kubernetes",
         "language": "Go",
         "stargazers_count": 5582,
-        "forks_count": 960,
-        "open_issues_count": 39,
+        "forks_count": 962,
+        "open_issues_count": 38,
         "subscribers_count": 29,
         "created_at": "2021-09-14T11:51:49Z",
-        "pushed_at": "2026-12-25T18:41:14Z",
+        "pushed_at": "2026-12-25T18:54:34Z",
         "homepage": "https://project-hami.io",
         "topics": [
           "ascend",
@@ -1424,7 +1521,7 @@
     {
       "id": "strelov1/freehire",
       "score": 47.9,
-      "stars": 4176,
+      "stars": 4177,
       "stars_7d": 110,
       "age_days": 201,
       "sources": [
@@ -1445,12 +1542,12 @@
         "html_url": "https://github.com/strelov1/freehire",
         "description": "Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.",
         "language": "Go",
-        "stargazers_count": 4176,
+        "stargazers_count": 4177,
         "forks_count": 450,
-        "open_issues_count": 23,
+        "open_issues_count": 24,
         "subscribers_count": 10,
         "created_at": "2026-06-07T03:20:31Z",
-        "pushed_at": "2026-12-25T18:44:56Z",
+        "pushed_at": "2026-12-25T19:15:49Z",
         "homepage": "https://freehire.me",
         "topics": [
           "ats",
@@ -1487,7 +1584,7 @@
     {
       "id": "google/or-tools",
       "score": 47.9,
-      "stars": 14886,
+      "stars": 14888,
       "stars_7d": 345,
       "age_days": 4325,
       "sources": [
@@ -1508,7 +1605,7 @@
         "html_url": "https://github.com/google/or-tools",
         "description": "Google's Operations Research tools:",
         "language": "C++",
-        "stargazers_count": 14886,
+        "stargazers_count": 14888,
         "forks_count": 2645,
         "open_issues_count": 136,
         "subscribers_count": 314,
@@ -1535,7 +1632,7 @@
     {
       "id": "TanStack/table",
       "score": 47.8,
-      "stars": 28861,
+      "stars": 28862,
       "stars_7d": 350,
       "age_days": 3718,
       "sources": [
@@ -1556,7 +1653,7 @@
         "html_url": "https://github.com/TanStack/table",
         "description": "🤖 Headless UI for building powerful tables & datagrids for TS/JS -  React-Table, Vue-Table, Solid-Table, Svelte-Table",
         "language": "TypeScript",
-        "stargazers_count": 28861,
+        "stargazers_count": 28862,
         "forks_count": 3635,
         "open_issues_count": 116,
         "subscribers_count": 169,
@@ -1655,7 +1752,7 @@
     {
       "id": "BerriAI/litellm",
       "score": 47.7,
-      "stars": 66000,
+      "stars": 66005,
       "stars_7d": 1335,
       "age_days": 1247,
       "sources": [
@@ -1684,12 +1781,12 @@
         "html_url": "https://github.com/BerriAI/litellm",
         "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
         "language": "Python",
-        "stargazers_count": 66000,
+        "stargazers_count": 66005,
         "forks_count": 14416,
-        "open_issues_count": 6486,
+        "open_issues_count": 6484,
         "subscribers_count": 246,
         "created_at": "2023-07-27T00:09:52Z",
-        "pushed_at": "2026-12-25T18:51:28Z",
+        "pushed_at": "2026-12-25T19:17:56Z",
         "homepage": "https://docs.litellm.ai/docs/",
         "topics": [
           "ai-gateway",
@@ -1899,7 +1996,7 @@
     {
       "id": "NousResearch/hermes-agent",
       "score": 47.5,
-      "stars": 276180,
+      "stars": 276186,
       "stars_7d": 1360,
       "age_days": 521,
       "sources": [
@@ -1920,12 +2017,12 @@
         "html_url": "https://github.com/NousResearch/hermes-agent",
         "description": "The agent that grows with you",
         "language": "Python",
-        "stargazers_count": 276180,
-        "forks_count": 63373,
-        "open_issues_count": 59024,
+        "stargazers_count": 276186,
+        "forks_count": 63380,
+        "open_issues_count": 59038,
         "subscribers_count": 1044,
         "created_at": "2025-07-22T22:22:28Z",
-        "pushed_at": "2026-12-25T18:33:24Z",
+        "pushed_at": "2026-12-25T19:13:15Z",
         "homepage": "https://hermesagent.com",
         "topics": [
           "ai",
@@ -1955,7 +2052,7 @@
     {
       "id": "router-for-me/CLIProxyAPI",
       "score": 47.5,
-      "stars": 61300,
+      "stars": 61301,
       "stars_7d": 325,
       "age_days": 542,
       "sources": [
@@ -1976,7 +2073,7 @@
         "html_url": "https://github.com/router-for-me/CLIProxyAPI",
         "description": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API",
         "language": "Go",
-        "stargazers_count": 61300,
+        "stargazers_count": 61301,
         "forks_count": 9384,
         "open_issues_count": 270,
         "subscribers_count": 126,
@@ -2006,7 +2103,7 @@
     {
       "id": "keycloak/keycloak",
       "score": 47.4,
-      "stars": 38744,
+      "stars": 38747,
       "stars_7d": 318,
       "age_days": 4924,
       "sources": [
@@ -2035,9 +2132,9 @@
         "html_url": "https://github.com/keycloak/keycloak",
         "description": "Open Source Identity and Access Management For Modern Applications and Services",
         "language": "Java",
-        "stargazers_count": 38744,
+        "stargazers_count": 38747,
         "forks_count": 9435,
-        "open_issues_count": 3862,
+        "open_issues_count": 3863,
         "subscribers_count": 460,
         "created_at": "2013-07-02T13:38:51Z",
         "pushed_at": "2026-12-24T05:27:59Z",
@@ -2055,115 +2152,6 @@
         "owner_login": "keycloak",
         "owner_avatar": "https://avatars.githubusercontent.com/u/4921466?v=4",
         "owner_type": "Organization"
-      }
-    },
-    {
-      "id": "microsoft/generative-ai-for-beginners",
-      "score": 47.4,
-      "stars": 125981,
-      "stars_7d": 320,
-      "age_days": 1285,
-      "sources": [
-        "github-trending"
-      ],
-      "signals": [
-        {
-          "id": "microsoft/generative-ai-for-beginners",
-          "source": "github-trending",
-          "period": "daily",
-          "language_filter": "jupyter-notebook",
-          "rank": 2,
-          "stars_gained": 64
-        }
-      ],
-      "repo": {
-        "full_name": "microsoft/generative-ai-for-beginners",
-        "html_url": "https://github.com/microsoft/generative-ai-for-beginners",
-        "description": "21 Lessons, Get Started Building with Generative AI ",
-        "language": "Jupyter Notebook",
-        "stargazers_count": 125981,
-        "forks_count": 68094,
-        "open_issues_count": 13,
-        "subscribers_count": 1024,
-        "created_at": "2023-06-19T16:28:59Z",
-        "pushed_at": "2026-12-24T03:44:59Z",
-        "homepage": "",
-        "topics": [
-          "ai",
-          "azure",
-          "chatgpt",
-          "dall-e",
-          "generative-ai",
-          "generativeai",
-          "gpt",
-          "language-model",
-          "llms",
-          "microsoft-for-beginners",
-          "openai",
-          "prompt-engineering",
-          "semantic-search",
-          "transformers"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "microsoft",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
-        "owner_type": "Organization"
-      }
-    },
-    {
-      "id": "jrouwe/JoltPhysics",
-      "score": 47.4,
-      "stars": 13576,
-      "stars_7d": 301,
-      "age_days": 1961,
-      "sources": [
-        "github-trending"
-      ],
-      "signals": [
-        {
-          "id": "jrouwe/JoltPhysics",
-          "source": "github-trending",
-          "period": "weekly",
-          "language_filter": "c++",
-          "rank": 7,
-          "stars_gained": 301
-        }
-      ],
-      "repo": {
-        "full_name": "jrouwe/JoltPhysics",
-        "html_url": "https://github.com/jrouwe/JoltPhysics",
-        "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
-        "language": "C++",
-        "stargazers_count": 13576,
-        "forks_count": 1185,
-        "open_issues_count": 19,
-        "subscribers_count": 109,
-        "created_at": "2021-08-12T14:12:24Z",
-        "pushed_at": "2026-12-24T22:53:27Z",
-        "homepage": "",
-        "topics": [
-          "c-plus-plus",
-          "cpp",
-          "game-development",
-          "game-engine",
-          "physics",
-          "physics-engine",
-          "physics-simulation",
-          "simulation",
-          "vr"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "master",
-        "license": "MIT",
-        "owner_login": "jrouwe",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/1621693?v=4",
-        "owner_type": "User"
       }
     }
   ],
@@ -2237,11 +2225,11 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "ayse1847/cherry-audio-six-voice-poly",
+      "id": "Forgta/guidance-ai",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "Forgta/guidance-ai",
+      "id": "ayse1847/cherry-audio-six-voice-poly",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
