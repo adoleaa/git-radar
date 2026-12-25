@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-25",
+  "mode": "review",
+  "posts": [
+    [
+      "Git Radar, Fri 25 Dec 2026. Three projects from today's edition of the open-source repos developers are starting to use.\n\nThe full edition: ",
+      {
+        "link": "git-radar.com/edition/2026-12-25",
+        "url": "https://git-radar.com/edition/2026-12-25/?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-25"
+      },
+      "\n\n#opensource"
+    ],
+    [
+      "1/3 yetone/alma · Go",
+      "\n\n",
+      "An AI agent harness and cross-platform GUI client for managing coding agents across desktop and mobile devices.",
+      "\n\n",
+      {
+        "link": "git-radar.com/repo/yetone/alma",
+        "url": "https://git-radar.com/repo/yetone/alma?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-25"
+      }
+    ],
+    [
+      "2/3 PycKamil/skyfall · Swift",
+      "\n\n",
+      "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It reads your screen and proposes actions without sending data to the cloud.",
+      "\n\n",
+      {
+        "link": "git-radar.com/repo/PycKamil/skyfall",
+        "url": "https://git-radar.com/repo/PycKamil/skyfall?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-25"
+      }
+    ],
+    [
+      "3/3 Abomination81/magic-scraper · Python",
+      "\n\n",
+      "A local Python web scraper for extracting structured JSON and CSV from web pages, APIs, and documents via CLI or AI assistants.",
+      "\n\n",
+      {
+        "link": "git-radar.com/repo/Abomination81/magic-scraper",
+        "url": "https://git-radar.com/repo/Abomination81/magic-scraper?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-25"
+      }
+    ],
+    [
+      "Each summary is written by an AI model and checked against the project's README and GitHub data before it is published. One email a morning: ",
+      {
+        "link": "git-radar.com/newsletter",
+        "url": "https://git-radar.com/newsletter?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-25"
+      }
+    ]
+  ],
+  "ids": [
+    "yetone/alma",
+    "PycKamil/skyfall",
+    "Abomination81/magic-scraper"
+  ],
+  "warnings": [],
+  "review": {
+    "issue": 14
+  }
+}
