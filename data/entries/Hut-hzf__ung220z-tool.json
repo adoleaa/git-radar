@@ -1,0 +1,49 @@
+{
+  "id": "Hut-hzf/ung220z-tool",
+  "url": "https://github.com/Hut-hzf/ung220z-tool",
+  "owner": "Hut-hzf",
+  "name": "ung220z-tool",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/192405006?v=4",
+  "title": "Ung220z Tool",
+  "description": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
+  "summary": "An optical network terminal credential extraction and device management toolkit supporting multiple vendors.",
+  "why_trending": "Developers use this tool to retrieve management passwords, migrate broadband configurations, and perform security audits on their own router devices.",
+  "highlights": [
+    "Supports credential extraction for multiple vendors including ZTE, FiberHome, and Huawei",
+    "Firmware fingerprinting and family-based troubleshooting guides",
+    "Automated Telnet session handling and configuration decryption"
+  ],
+  "category": "security",
+  "tags": [
+    "security",
+    "router",
+    "python",
+    "networking",
+    "tool"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 9001,
+  "stars_7d": 0,
+  "forks": 1876,
+  "created_at": "2026-11-15T11:16:46Z",
+  "pushed_at": "2026-12-20T05:15:29Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-25",
+  "last_updated": "2026-12-25",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-11",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

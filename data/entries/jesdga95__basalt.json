@@ -1,0 +1,89 @@
+{
+  "id": "jesdga95/basalt",
+  "url": "https://github.com/jesdga95/basalt",
+  "owner": "jesdga95",
+  "name": "basalt",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/778141?v=4",
+  "title": "Basalt",
+  "description": "Local inference engine optimized for NVIDIA Blackwell",
+  "summary": "A local inference engine optimized for NVIDIA Blackwell GPUs and mixture-of-experts large language models.",
+  "why_trending": "Developers are using Basalt to run large language models locally on NVIDIA Blackwell hardware, utilizing system RAM for mixture-of-experts layers that exceed VRAM capacity.",
+  "highlights": [
+    "Optimized local inference for NVIDIA Blackwell hardware",
+    "Supports mixture-of-experts models with offloaded system RAM layers",
+    "Provides an OpenAI and Anthropic compatible API server"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "cuda",
+    "llm-inference",
+    "local-llm",
+    "moe",
+    "nvidia",
+    "blackwell"
+  ],
+  "language": "C++",
+  "license": "MIT",
+  "topics": [
+    "blackwell",
+    "cuda",
+    "llm-inference",
+    "local-llm",
+    "moe",
+    "nvidia"
+  ],
+  "homepage": "https://basaltllm.com",
+  "install_command": "",
+  "alternatives": [
+    "ggml-org/llama.cpp",
+    "vllm-project/vllm"
+  ],
+  "stars": 9853,
+  "stars_7d": 0,
+  "forks": 1705,
+  "created_at": "2026-10-06T22:17:02Z",
+  "pushed_at": "2026-12-25T05:54:29Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-25",
+  "last_updated": "2026-12-25",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 8604
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 8874
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 9150
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 9411
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 9615
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 9778
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 9850
+    }
+  ],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

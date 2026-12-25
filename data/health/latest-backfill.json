@@ -1,52 +1,53 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "added": [
     {
-      "id": "zai-org/ZCode",
-      "stars": 9279
+      "id": "ly05010419/MacNativeGames",
+      "stars": 8825
     },
     {
-      "id": "ccch1mneyyy/dsh-TUI",
-      "stars": 9437
+      "id": "Hut-hzf/ung220z-tool",
+      "stars": 9001
     },
     {
-      "id": "MoonshotAI/Kimi-K3",
-      "stars": 9209
+      "id": "Oldcircle/geo-sleuth",
+      "stars": 8968
     },
     {
-      "id": "vercel-labs/ui",
-      "stars": 9263
+      "id": "jev-chat/jev-chat-jarvis",
+      "stars": 8735
     },
     {
-      "id": "storytold/cadcraft",
-      "stars": 9278
+      "id": "VUILabsAI/Luna-Translator",
+      "stars": 6988
     },
     {
-      "id": "qybaihe/bla",
-      "stars": 9228
+      "id": "JetBrains/thinkrail",
+      "stars": 8640
     },
     {
-      "id": "alesha-pro/llm.asm",
-      "stars": 9491
+      "id": "egoist/mygo",
+      "stars": 8849
     },
     {
-      "id": "bojieli/ai-infra-book",
-      "stars": 9029
-    },
-    {
-      "id": "yang0/handraw-style",
-      "stars": 9000
+      "id": "jesdga95/basalt",
+      "stars": 9853
     }
   ],
   "rejected": [
     {
-      "id": "kushagrasinghx/BitChord",
+      "id": "alchaincyf/huashu-art-motion",
       "by": "fact-checker",
-      "reason": "The category 'web-frontend' is incorrect; the README and download section explicitly state this is an Android application.; The repository owner in the metadata is 'kushagrasinghx', but the README and all links point to 'TeamBitChord/BitChord', suggesting the entry might be describing a different or misidentified project."
+      "reason": "The claim in why_trending that developers are using it to enable coding agents is not supported by the README, metadata, or SIGNALS; The highlights mention adding capabilities via package managers, which is not documented in the provided README or metadata"
+    },
+    {
+      "id": "arjun988/blender-skills",
+      "by": "fact-checker",
+      "reason": "The description claims '94 specialist Blender skills', but the README explicitly states '95 Specialized Skills'.; The entry claims '95 specialized skills' in the highlights, which contradicts the description's '94' and creates inconsistency.; The description claims '94 specialist Blender skills', but the README lists 95 skills."
     }
   ],
   "errors": [],
   "stopped": null,
-  "directory_total": 135,
-  "remaining": 424
+  "directory_total": 143,
+  "remaining": 414
 }

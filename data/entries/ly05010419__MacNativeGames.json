@@ -1,0 +1,62 @@
+{
+  "id": "ly05010419/MacNativeGames",
+  "url": "https://github.com/ly05010419/MacNativeGames",
+  "owner": "ly05010419",
+  "name": "MacNativeGames",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/1425386?v=4",
+  "title": "MacNativeGames",
+  "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
+  "summary": "A technical exploration enabling Nintendo Switch games to run natively on Apple Silicon by rebuilding NVN graphics on Metal.",
+  "why_trending": "Developers are exploring this project for its technical feasibility in running native ARM64 Switch game code directly on Apple chips.",
+  "highlights": [
+    "Runs game ARM64 code directly on Apple Silicon",
+    "Rebuilds NVN graphics on Metal",
+    "Supports macOS, iOS, and iPadOS builds"
+  ],
+  "category": "systems",
+  "tags": [
+    "apple-silicon",
+    "metal",
+    "arm64",
+    "macos",
+    "ios"
+  ],
+  "language": "C",
+  "license": "MIT",
+  "topics": [
+    "apple-silicon",
+    "arm64",
+    "breath-of-the-wild",
+    "game-port",
+    "ios",
+    "ipados",
+    "macos",
+    "metal",
+    "native-port",
+    "tears-of-the-kingdom",
+    "ultrawide",
+    "zelda"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 8825,
+  "stars_7d": 0,
+  "forks": 1285,
+  "created_at": "2026-10-17T19:52:00Z",
+  "pushed_at": "2026-12-23T23:22:55Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-25",
+  "last_updated": "2026-12-25",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "jev-chat/jev-chat-jarvis",
+  "url": "https://github.com/jev-chat/jev-chat-jarvis",
+  "owner": "jev-chat",
+  "name": "jev-chat-jarvis",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/332283779?v=4",
+  "title": "Jev Chat",
+  "description": "The chat decision assistant: before you reply, Jev reads the chat, judges intent and risk, and drafts replies you fill in with one tap. You press send. Android · Windows · macOS · iOS | 聊天辅助决策工具：先看懂对方再回复，发不发由你。",
+  "summary": "A cross-platform chat decision assistant that evaluates intent and risk before drafting responses for you to send.",
+  "why_trending": "Developers are exploring this tool for its multi-platform support across Android, Windows, macOS, and iOS to assist with chat interactions.",
+  "highlights": [
+    "Judges intent and risk before generating response drafts",
+    "Supports multiple platforms including Android, Windows, macOS, and iOS",
+    "Brings your own model keys with local configuration"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "ai-assistant",
+    "android",
+    "llm",
+    "accessibility-service"
+  ],
+  "language": "Kotlin",
+  "license": "MIT",
+  "topics": [
+    "accessibility-service",
+    "ai-assistant",
+    "android",
+    "chat-assistant",
+    "chat-copilot",
+    "llm",
+    "ocr",
+    "qq",
+    "whatsapp"
+  ],
+  "homepage": "https://chatjevs.com",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 8735,
+  "stars_7d": 0,
+  "forks": 1372,
+  "created_at": "2026-09-21T11:12:53Z",
+  "pushed_at": "2026-11-05T17:34:41Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 21.0,
+  "first_seen": "2026-12-25",
+  "last_updated": "2026-12-25",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-09",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "Oldcircle/geo-sleuth",
+  "url": "https://github.com/Oldcircle/geo-sleuth",
+  "owner": "Oldcircle",
+  "name": "geo-sleuth",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/72587513?v=4",
+  "title": "Geo Sleuth",
+  "description": "An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode and GitHub Copilot.",
+  "summary": "An agent skill that determines where a photo was taken using OpenStreetMap geometry, elevation skylines, and satellite imagery.",
+  "why_trending": "Developers are using it to equip AI coding agents with geolocation capabilities through a standard skill definition.",
+  "highlights": [
+    "Finds camera position and heading from a single photo",
+    "Uses OpenStreetMap, elevation data, and satellite tiles",
+    "Compatible with Claude Code, Cursor, Codex, and other agents"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "geolocation",
+    "openstreetmap",
+    "computer-vision",
+    "osint"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "computer-vision",
+    "cursor",
+    "gemini-cli",
+    "geoguessr",
+    "geoint",
+    "geolocation",
+    "github-copilot",
+    "image-geolocation",
+    "opencode",
+    "openstreetmap",
+    "osint",
+    "photo-geolocation",
+    "reverse-image-search",
+    "satellite-imagery"
+  ],
+  "homepage": "",
+  "install_command": "npx skills add Oldcircle/geo-sleuth",
+  "alternatives": [],
+  "stars": 8968,
+  "stars_7d": 0,
+  "forks": 1056,
+  "created_at": "2026-09-18T08:51:34Z",
+  "pushed_at": "2026-12-02T10:45:00Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 27.0,
+  "first_seen": "2026-12-25",
+  "last_updated": "2026-12-25",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-09",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}
