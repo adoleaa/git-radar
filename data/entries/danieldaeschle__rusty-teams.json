@@ -32,7 +32,7 @@
   "homepage": "http://rusty-teams.app/",
   "install_command": "",
   "alternatives": [],
-  "stars": 3886,
+  "stars": 3895,
   "stars_7d": 2870,
   "forks": 380,
   "created_at": "2026-10-07T16:00:48Z",
@@ -43,7 +43,7 @@
   "discussions": [],
   "score": 77.0,
   "first_seen": "2026-12-21",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "stars_history": [
     {
       "date": "2026-12-21",
@@ -60,6 +60,10 @@
     {
       "date": "2026-12-24",
       "stars": 3886
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 3895
     }
   ],
   "written_by": {

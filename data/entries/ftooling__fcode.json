@@ -52,7 +52,7 @@
     "Aider-AI/aider",
     "anthropics/claude-code"
   ],
-  "stars": 353,
+  "stars": 355,
   "stars_7d": 205,
   "forks": 4,
   "created_at": "2026-12-17T20:32:54Z",
@@ -63,7 +63,7 @@
   "discussions": [],
   "score": 73.3,
   "first_seen": "2026-12-22",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "stars_history": [
     {
       "date": "2026-12-21",
@@ -80,6 +80,10 @@
     {
       "date": "2026-12-24",
       "stars": 353
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 355
     }
   ],
   "written_by": {

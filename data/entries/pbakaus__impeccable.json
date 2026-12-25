@@ -32,7 +32,7 @@
   "homepage": "https://impeccable.style",
   "install_command": "npx impeccable install",
   "alternatives": [],
-  "stars": 130542,
+  "stars": 130704,
   "stars_7d": 2380,
   "forks": 7975,
   "created_at": "2025-11-16T01:52:04Z",
@@ -43,7 +43,7 @@
   "discussions": [],
   "score": 54.7,
   "first_seen": "2026-12-24",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "stars_history": [
     {
       "date": "2026-12-21",
@@ -60,6 +60,10 @@
     {
       "date": "2026-12-24",
       "stars": 130542
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 130704
     }
   ],
   "written_by": {

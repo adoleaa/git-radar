@@ -38,7 +38,7 @@
   "homepage": "https://www.liekan.com",
   "install_command": "",
   "alternatives": [],
-  "stars": 253,
+  "stars": 254,
   "stars_7d": 156,
   "forks": 31,
   "created_at": "2026-12-21T00:41:51Z",
@@ -49,7 +49,7 @@
   "discussions": [],
   "score": 71.7,
   "first_seen": "2026-12-21",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "stars_history": [
     {
       "date": "2026-12-21",
@@ -66,6 +66,10 @@
     {
       "date": "2026-12-24",
       "stars": 253
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 254
     }
   ],
   "written_by": {

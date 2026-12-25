@@ -48,7 +48,7 @@
     "photoprism/photoprism",
     "linuxserver/Heimdall"
   ],
-  "stars": 123862,
+  "stars": 123946,
   "stars_7d": 2189,
   "forks": 8062,
   "created_at": "2022-02-03T15:56:27Z",
@@ -59,7 +59,7 @@
   "discussions": [],
   "score": 54.4,
   "first_seen": "2026-12-24",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -84,6 +84,10 @@
     {
       "date": "2026-12-24",
       "stars": 123862
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 123946
     }
   ],
   "written_by": {
