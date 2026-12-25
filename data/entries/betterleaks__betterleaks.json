@@ -1,0 +1,79 @@
+{
+  "id": "betterleaks/betterleaks",
+  "url": "https://github.com/betterleaks/betterleaks",
+  "owner": "betterleaks",
+  "name": "betterleaks",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/249348939?v=4",
+  "title": "Betterleaks",
+  "description": "Find leaked secrets everywhere.",
+  "summary": "A secrets scanner that detects leaked credentials across filesystems, Git repositories, and container images.",
+  "why_trending": "Developers are exploring Betterleaks for its ability to scan, validate, analyze, and revoke exposed secrets using expressive configuration rules.",
+  "highlights": [
+    "Scans filesystems, Git repositories, and container images",
+    "Validates and analyzes found credentials for permissions",
+    "Embeddable Go library and CLI usage"
+  ],
+  "category": "security",
+  "tags": [
+    "security",
+    "secrets-detection",
+    "scanner",
+    "cli",
+    "go"
+  ],
+  "language": "Go",
+  "license": "MIT",
+  "topics": [],
+  "homepage": "https://betterleaks.com",
+  "install_command": "brew install betterleaks",
+  "alternatives": [
+    "gitleaks/gitleaks",
+    "trufflesecurity/trufflehog"
+  ],
+  "stars": 3700,
+  "stars_7d": 321,
+  "forks": 287,
+  "created_at": "2026-02-03T18:21:41Z",
+  "pushed_at": "2026-12-24T15:11:45Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 52.5,
+  "first_seen": "2026-12-25",
+  "last_updated": "2026-12-25",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 3581
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 3610
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 3638
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 3662
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 3675
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 3687
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 3700
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

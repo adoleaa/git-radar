@@ -1,0 +1,64 @@
+{
+  "id": "justianbuilds/OpenPersonGS",
+  "url": "https://github.com/justianbuilds/OpenPersonGS",
+  "owner": "justianbuilds",
+  "name": "OpenPersonGS",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/373074756?v=4",
+  "title": "OpenPersonGS",
+  "description": "Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for a single GPU (RTX 3090/4090/5090). Turn 1 image into a 1.63M-splat 60fps 3D human — includes Codex/Claude skill, QA sweep & offline WebGL viewer.",
+  "summary": "An open-source pipeline for converting a single photo into a 3D Gaussian Splatting human avatar on a single consumer GPU.",
+  "why_trending": "Developers are exploring its 8-stage refinement loop and agent skills designed to fix common single-image 3D human artifacts.",
+  "highlights": [
+    "Transforms single photos into 1.63M-splat 60fps 3D models",
+    "Runs on a single consumer GPU like the RTX 3090 or 4090",
+    "Includes Codex and Claude agent integration skills"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "3d-gaussian-splatting",
+    "computer-vision",
+    "ai-agents",
+    "python"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "3d-avatar",
+    "3d-gaussian-splatting",
+    "3dgs",
+    "ai-agents",
+    "codex-skill",
+    "computer-vision",
+    "gaussian-splatting",
+    "gsplat",
+    "human-reconstruction",
+    "rtx-3090",
+    "single-image-3d",
+    "webgl"
+  ],
+  "homepage": "https://x.com/justianbuilds",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 62,
+  "stars_7d": 62,
+  "forks": 12,
+  "created_at": "2026-12-24T09:21:01Z",
+  "pushed_at": "2026-12-25T05:54:20Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 66.3,
+  "first_seen": "2026-12-25",
+  "last_updated": "2026-12-25",
+  "stars_history": [
+    {
+      "date": "2026-12-25",
+      "stars": 62
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

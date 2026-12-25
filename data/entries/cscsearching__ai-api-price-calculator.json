@@ -1,0 +1,74 @@
+{
+  "id": "cscsearching/ai-api-price-calculator",
+  "url": "https://github.com/cscsearching/ai-api-price-calculator",
+  "owner": "cscsearching",
+  "name": "ai-api-price-calculator",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/339449757?v=4",
+  "title": "AI API Price Calculator",
+  "description": "AI API 中转站推荐与测评｜Claude Code 和 Codex 中转站哪个好？按模型查 GPT、Claude、Gemini、DeepSeek 中转站排名，对比可用率、首字延迟和 API 价格。便宜中转站能省多少钱？结合 Token 单价、缓存和重试成本做中转站比价。附 AI 中转站排行榜、中转站检测记录表、实测月报和离线费用计算器。",
+  "summary": "Directory and pricing comparison tool for AI model proxy services and API relays, helping developers evaluate rates, latency, and reliability.",
+  "why_trending": "Gained attention for providing structured availability logs, uptime test reports, and cost breakdowns for popular LLM relay services.",
+  "highlights": [
+    "Compare token input and output prices across multiple API relay providers",
+    "Track uptime and first-token latency reports for models like Claude and GPT",
+    "Offline fee calculators for estimating context and caching costs"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "api-pricing",
+    "llm",
+    "proxy",
+    "cost-calculator",
+    "claude",
+    "openai"
+  ],
+  "language": "JavaScript",
+  "license": null,
+  "topics": [
+    "ai-api",
+    "api-price-comparison",
+    "api-pricing",
+    "api-proxy",
+    "api-ranking",
+    "api-relay",
+    "claude",
+    "claude-api",
+    "claude-code",
+    "codex",
+    "cost-calculator",
+    "deepseek",
+    "gemini",
+    "gpt",
+    "llm",
+    "llm-pricing",
+    "openai",
+    "openai-api",
+    "ranking",
+    "token-cost"
+  ],
+  "homepage": "https://getcheapai.dev/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 226,
+  "stars_7d": 226,
+  "forks": 32,
+  "created_at": "2026-12-22T17:31:02Z",
+  "pushed_at": "2026-12-24T12:03:32Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 68.8,
+  "first_seen": "2026-12-25",
+  "last_updated": "2026-12-25",
+  "stars_history": [
+    {
+      "date": "2026-12-25",
+      "stars": 226
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

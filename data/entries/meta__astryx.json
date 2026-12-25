@@ -1,0 +1,57 @@
+{
+  "id": "meta/astryx",
+  "url": "https://github.com/meta/astryx",
+  "owner": "meta",
+  "name": "astryx",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/69631?v=4",
+  "title": "Astryx",
+  "description": "An open source design system that's fully customizable and agent ready",
+  "summary": "An open source design system built for React 19 and StyleX, designed to be used by both developers and AI agents.",
+  "why_trending": "Developers are exploring Astryx following its release as an open source project from Meta, where it provides over 150 accessible components and CLI tooling tailored for AI-assisted workflows.",
+  "highlights": [
+    "Ships over 150 accessible components with brand-level theming",
+    "Includes a companion CLI for documentation and scaffolding",
+    "Compatible with Tailwind, CSS modules, and plain CSS overrides"
+  ],
+  "category": "web-frontend",
+  "tags": [
+    "design-system",
+    "react",
+    "stylex",
+    "typescript",
+    "ai-agents",
+    "ui-components"
+  ],
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [],
+  "homepage": "http://astryx.atmeta.com",
+  "install_command": "npm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex",
+  "alternatives": [
+    "shadcn-ui/ui",
+    "radix-ui/primitives",
+    "chakra-ui/chakra-ui"
+  ],
+  "stars": 37439,
+  "stars_7d": 1340,
+  "forks": 2838,
+  "created_at": "2026-01-09T16:20:32Z",
+  "pushed_at": "2026-12-25T12:01:27Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 57.0,
+  "first_seen": "2026-12-25",
+  "last_updated": "2026-12-25",
+  "stars_history": [
+    {
+      "date": "2026-12-25",
+      "stars": 37439
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

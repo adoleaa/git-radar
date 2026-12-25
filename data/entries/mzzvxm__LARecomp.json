@@ -1,0 +1,53 @@
+{
+  "id": "mzzvxm/LARecomp",
+  "url": "https://github.com/mzzvxm/LARecomp",
+  "owner": "mzzvxm",
+  "name": "LARecomp",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/131671554?v=4",
+  "title": "LARecomp",
+  "description": "A static recompilation project for Windows, MacOS and Linux (x86-64), built on the ReXGlue SDK.",
+  "summary": "A static recompilation project for bringing console games to Windows, macOS, and Linux using modern graphics APIs.",
+  "why_trending": "The project is gaining significant attention from developers following recent discussions and updates around its static recompilation workflow.",
+  "highlights": [
+    "Translates console binaries to native PC execution",
+    "Supports Direct3D 12, Vulkan, and Metal renderers",
+    "Includes support for upscaling technologies like DLSS and FSR"
+  ],
+  "category": "systems",
+  "tags": [
+    "c",
+    "static-recompilation",
+    "game-port",
+    "vulkan",
+    "direct3d12",
+    "metal"
+  ],
+  "language": "C++",
+  "license": "GPL-3.0",
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 832,
+  "stars_7d": 401,
+  "forks": 34,
+  "created_at": "2026-02-28T00:38:06Z",
+  "pushed_at": "2026-12-25T09:25:55Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 58.9,
+  "first_seen": "2026-12-25",
+  "last_updated": "2026-12-25",
+  "stars_history": [
+    {
+      "date": "2026-12-25",
+      "stars": 832
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

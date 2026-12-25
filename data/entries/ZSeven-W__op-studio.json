@@ -1,0 +1,87 @@
+{
+  "id": "ZSeven-W/op-studio",
+  "url": "https://github.com/ZSeven-W/op-studio",
+  "owner": "ZSeven-W",
+  "name": "op-studio",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/218180147?v=4",
+  "title": "OP Studio",
+  "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
+  "summary": "An open-source AI-native editor for vector design, interactive prototypes, and editable 3D scenes built with Rust.",
+  "why_trending": "Developers are exploring it for its built-in Model Context Protocol server, native desktop capabilities, and support for AI-driven workflows.",
+  "highlights": [
+    "Supports vector design, interface prototypes, and editable 3D scenes in one canvas",
+    "Built-in Model Context Protocol server for agent-driven design workflows",
+    "Export options including GLB, PDF, HTML, and CAD formats"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "rust",
+    "ai",
+    "design",
+    "3d",
+    "vector-graphics"
+  ],
+  "language": "Rust",
+  "license": "MIT",
+  "topics": [
+    "agent",
+    "agent-team",
+    "ai",
+    "claude",
+    "claude-code",
+    "codex",
+    "dsh-plugin",
+    "fimga",
+    "flutter",
+    "mcp",
+    "opencode",
+    "openpencil",
+    "pencil",
+    "react",
+    "react-native",
+    "rust",
+    "skill",
+    "ui",
+    "vibecoding",
+    "vibedesign"
+  ],
+  "homepage": "https://op.zseven.tech",
+  "install_command": "brew install --cask op-studio",
+  "alternatives": [
+    "penpot/penpot"
+  ],
+  "stars": 8034,
+  "stars_7d": 399,
+  "forks": 695,
+  "created_at": "2026-02-17T10:51:46Z",
+  "pushed_at": "2026-12-25T06:55:33Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 52.8,
+  "first_seen": "2026-12-25",
+  "last_updated": "2026-12-25",
+  "stars_history": [
+    {
+      "date": "2026-12-22",
+      "stars": 7864
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 7919
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 7998
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 8034
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

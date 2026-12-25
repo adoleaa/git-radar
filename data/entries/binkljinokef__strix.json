@@ -1,0 +1,58 @@
+{
+  "id": "binkljinokef/strix",
+  "url": "https://github.com/binkljinokef/strix",
+  "owner": "binkljinokef",
+  "name": "strix",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/272183376?v=4",
+  "title": "Strix",
+  "description": "strix — adapted from a trending project",
+  "summary": "Strix is an open-source AI-driven penetration testing tool designed to help developers identify and fix application vulnerabilities.",
+  "why_trending": "It is gaining attention as a new open-source CLI utility for running local security checks using AI models.",
+  "highlights": [
+    "Runs locally in Docker containers without cloud dependencies",
+    "Validates candidate vulnerabilities using real proof-of-concept tests",
+    "Compatible with custom language models"
+  ],
+  "category": "security",
+  "tags": [
+    "ai",
+    "cli",
+    "security",
+    "penetration-testing",
+    "python"
+  ],
+  "language": "Python",
+  "license": "NOASSERTION",
+  "topics": [
+    "ai",
+    "cli",
+    "open-source",
+    "python",
+    "strix"
+  ],
+  "homepage": "https://binkljinokef.github.io/strix/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 502,
+  "stars_7d": 502,
+  "forks": 12,
+  "created_at": "2026-12-18T20:07:48Z",
+  "pushed_at": "2026-12-24T20:11:30Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 73.5,
+  "first_seen": "2026-12-25",
+  "last_updated": "2026-12-25",
+  "stars_history": [
+    {
+      "date": "2026-12-25",
+      "stars": 502
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

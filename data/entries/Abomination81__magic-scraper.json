@@ -1,0 +1,67 @@
+{
+  "id": "Abomination81/magic-scraper",
+  "url": "https://github.com/Abomination81/magic-scraper",
+  "owner": "Abomination81",
+  "name": "magic-scraper",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/275886436?v=4",
+  "title": "Magic Scraper",
+  "description": "A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.",
+  "summary": "A local Python web scraper for extracting structured JSON and CSV from web pages, APIs, and documents via CLI or AI assistants.",
+  "why_trending": "It recently gained traction as a new and rising CLI tool that integrates with AI assistants through the Model Context Protocol.",
+  "highlights": [
+    "Extracts structured JSON and CSV from websites, APIs, and documents",
+    "Integrates with AI assistants via Model Context Protocol (MCP)",
+    "Supports resumable collections, field tracing, and local verification"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "cli",
+    "python",
+    "web-scraper",
+    "data-extraction",
+    "mcp-server",
+    "json"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "cli",
+    "csv",
+    "data-extraction",
+    "json",
+    "mcp-server",
+    "model-context-protocol",
+    "python",
+    "web-scraper",
+    "web-scraping"
+  ],
+  "homepage": "https://abomination81.com/magic-scraper/",
+  "install_command": "",
+  "alternatives": [
+    "psf/requests",
+    "scrapy/scrapy",
+    "apify/crawlee-python"
+  ],
+  "stars": 295,
+  "stars_7d": 295,
+  "forks": 38,
+  "created_at": "2026-12-24T22:23:31Z",
+  "pushed_at": "2026-12-24T22:26:21Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 75.4,
+  "first_seen": "2026-12-25",
+  "last_updated": "2026-12-25",
+  "stars_history": [
+    {
+      "date": "2026-12-25",
+      "stars": 295
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

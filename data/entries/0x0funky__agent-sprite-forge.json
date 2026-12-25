@@ -1,0 +1,62 @@
+{
+  "id": "0x0funky/agent-sprite-forge",
+  "url": "https://github.com/0x0funky/agent-sprite-forge",
+  "owner": "0x0funky",
+  "name": "agent-sprite-forge",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/148287731?v=4",
+  "title": "Agent Sprite Forge",
+  "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+  "summary": "Agent skills that turn a text prompt into 2D game art, character animations, maps, and playable browser games.",
+  "why_trending": "Developers are exploring it following the release of version 1.0, which expands the toolkit from individual sprites to fully playable browser-based games and interactive scenes.",
+  "highlights": [
+    "Generates game-ready character actions, loops, and sprites from an approved master still",
+    "Creates complete playable browser games including boss battles and side-scrollers",
+    "Supports agent integrations for Claude Code, Codex, and Grok"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "pixel-art",
+    "sprite-generator",
+    "game-dev",
+    "python"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "agent-skills",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "gemini",
+    "grok",
+    "grok-build",
+    "pixel-art",
+    "sprite-generator"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 7180,
+  "stars_7d": 635,
+  "forks": 720,
+  "created_at": "2026-04-23T20:52:52Z",
+  "pushed_at": "2026-12-24T06:23:49Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 55.1,
+  "first_seen": "2026-12-25",
+  "last_updated": "2026-12-25",
+  "stars_history": [
+    {
+      "date": "2026-12-25",
+      "stars": 7180
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

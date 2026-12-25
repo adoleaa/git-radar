@@ -1,0 +1,52 @@
+{
+  "id": "googlecolab/google-colab-cli",
+  "url": "https://github.com/googlecolab/google-colab-cli",
+  "owner": "googlecolab",
+  "name": "google-colab-cli",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/33467679?v=4",
+  "title": "Google Colab CLI",
+  "description": "A CLI for interacting with Google Colab runtimes",
+  "summary": "A command-line interface for provisioning and interacting with Google Colab remote runtimes directly from your terminal.",
+  "why_trending": "Developers are exploring the tool for managing remote CPU, GPU, and TPU environments from the command line.",
+  "highlights": [
+    "Instant VM provisioning with CPU, GPU, and TPU options",
+    "Execute local scripts, notebooks, or piped code remotely",
+    "Streamlined file management and Google Drive mounting"
+  ],
+  "category": "devops-cloud",
+  "tags": [
+    "cli",
+    "google-colab",
+    "python",
+    "gpu",
+    "automation"
+  ],
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [],
+  "homepage": "",
+  "install_command": "pip install google-colab-cli",
+  "alternatives": [],
+  "stars": 5104,
+  "stars_7d": 555,
+  "forks": 584,
+  "created_at": "2026-04-17T22:12:32Z",
+  "pushed_at": "2026-12-23T18:27:28Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 54.9,
+  "first_seen": "2026-12-25",
+  "last_updated": "2026-12-25",
+  "stars_history": [
+    {
+      "date": "2026-12-25",
+      "stars": 5104
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

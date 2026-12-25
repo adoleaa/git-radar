@@ -1,0 +1,58 @@
+{
+  "id": "ombrine/ombrine",
+  "url": "https://github.com/ombrine/ombrine",
+  "owner": "ombrine",
+  "name": "ombrine",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/373065578?v=4",
+  "title": "Ombrine",
+  "description": "The Ombrine web browser",
+  "summary": "A desktop web browser written entirely from scratch in Go, featuring its own rendering and media engines.",
+  "why_trending": "It gained traction after being featured on Hacker News for its unique approach of building a complete browser in memory-safe Go without relying on major existing engines.",
+  "highlights": [
+    "Built-in content blocker and DNS over HTTPS",
+    "Includes terminal text mode and headless screenshots",
+    "Optional AI assistant panel and MCP server support"
+  ],
+  "category": "web-frontend",
+  "tags": [
+    "go",
+    "browser",
+    "privacy",
+    "web-engine",
+    "networking"
+  ],
+  "language": "Go",
+  "license": "Apache-2.0",
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 101,
+  "stars_7d": 101,
+  "forks": 5,
+  "created_at": "2026-12-24T12:31:34Z",
+  "pushed_at": "2026-12-25T00:55:15Z",
+  "sources": [
+    "hackernews"
+  ],
+  "discussions": [
+    {
+      "source": "hackernews",
+      "title": "Ombrine – a web browser written from scratch in Go",
+      "url": "https://news.ycombinator.com/item?id=51043687"
+    }
+  ],
+  "score": 70.8,
+  "first_seen": "2026-12-25",
+  "last_updated": "2026-12-25",
+  "stars_history": [
+    {
+      "date": "2026-12-25",
+      "stars": 101
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

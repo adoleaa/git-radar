@@ -1,0 +1,53 @@
+{
+  "id": "dashdogy/MFG-Unlocker",
+  "url": "https://github.com/dashdogy/MFG-Unlocker",
+  "owner": "dashdogy",
+  "name": "MFG-Unlocker",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/40410952?v=4",
+  "title": "MFG Unlocker",
+  "description": " DLSS Multi Frame Generation Unlock and controls for any supported MFG title on RTX series GPUs",
+  "summary": "A dynamic multi-frame generation and upscaling control utility for Windows games running on RTX series GPUs.",
+  "why_trending": "Trending on GitHub as developers and gamers use it to unlock frame generation controls and bring DLSS or XeMFG to titles that lack native support.",
+  "highlights": [
+    "Brings DLSS multi-frame generation controls to RTX 20 through 50 series GPUs",
+    "Enables DLSS and frame generation in DirectX 11, DirectX 12, and Vulkan games without native support",
+    "Supports XeSS multi-frame generation on NVIDIA, AMD, and Intel hardware"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "dlss",
+    "graphics",
+    "mod",
+    "directx",
+    "vulkan",
+    "c"
+  ],
+  "language": "C++",
+  "license": "MIT",
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 4011,
+  "stars_7d": 390,
+  "forks": 129,
+  "created_at": "2026-08-29T17:00:46Z",
+  "pushed_at": "2026-12-24T05:51:12Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 53.4,
+  "first_seen": "2026-12-25",
+  "last_updated": "2026-12-25",
+  "stars_history": [
+    {
+      "date": "2026-12-25",
+      "stars": 4011
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

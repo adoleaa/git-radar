@@ -1,0 +1,51 @@
+{
+  "id": "yetone/alma",
+  "url": "https://github.com/yetone/alma",
+  "owner": "yetone",
+  "name": "alma",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/1206493?v=4",
+  "title": "Alma",
+  "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+  "summary": "An AI agent harness and cross-platform GUI client for managing coding agents across desktop and mobile devices.",
+  "why_trending": "It was recently released and gained significant traction on GitHub for providing a unified multi-platform interface to monitor and interact with AI coding agents.",
+  "highlights": [
+    "Supports macOS, Windows, Linux, iOS, and Android clients",
+    "Manages multiple AI agents like Claude Code as interactive chats",
+    "Includes a built-in browser, local memory, and MCP support"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "gui",
+    "cross-platform",
+    "developer-tools"
+  ],
+  "language": "Go",
+  "license": "MIT",
+  "topics": [],
+  "homepage": "https://alma.now",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 3501,
+  "stars_7d": 3501,
+  "forks": 577,
+  "created_at": "2026-12-24T12:09:19Z",
+  "pushed_at": "2026-12-25T11:59:49Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 82.0,
+  "first_seen": "2026-12-25",
+  "last_updated": "2026-12-25",
+  "stars_history": [
+    {
+      "date": "2026-12-25",
+      "stars": 3501
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

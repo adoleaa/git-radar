@@ -1,0 +1,81 @@
+{
+  "id": "guilt/buse",
+  "url": "https://github.com/guilt/buse",
+  "owner": "guilt",
+  "name": "buse",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/195178?v=4",
+  "title": "buse",
+  "description": "Cross-platform userspace block device framework (Linux ublk / macOS DiskImages / Windows Virtual Disk API / BSD vnode disks + NBD + iSCSI)",
+  "summary": "A cross-platform userspace block device framework that turns files, memory, and encrypted volumes into real OS block devices or NBD streams.",
+  "why_trending": "Gained traction following a discussion on Hacker News highlighting its capability to manage block devices across Linux, macOS, Windows, and BSD systems.",
+  "highlights": [
+    "Cross-platform block device mounting and NBD serving",
+    "Supports encryption, RAID, and image formats like VHD and qcow2",
+    "Composable layer architecture for custom storage pipelines"
+  ],
+  "category": "systems",
+  "tags": [
+    "block-device",
+    "systems-programming",
+    "rust",
+    "encryption",
+    "nbd",
+    "iscsi"
+  ],
+  "language": "Rust",
+  "license": "NOASSERTION",
+  "topics": [
+    "block-device",
+    "encryption",
+    "forensics",
+    "iscsi",
+    "nbd",
+    "reliability-engineering",
+    "rust",
+    "rust-crate",
+    "systems-architecture",
+    "systems-programming",
+    "user-space",
+    "user-space-driver"
+  ],
+  "homepage": "https://crates.io/crates/buse-rs/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 59,
+  "stars_7d": 59,
+  "forks": 4,
+  "created_at": "2026-12-22T01:44:03Z",
+  "pushed_at": "2026-12-24T17:14:06Z",
+  "sources": [
+    "hackernews"
+  ],
+  "discussions": [
+    {
+      "source": "hackernews",
+      "title": "Show HN: BUSE – Block Devices in Userspace",
+      "url": "https://news.ycombinator.com/item?id=51037202"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: BUSE – Block Devices in Userspace",
+      "url": "https://news.ycombinator.com/item?id=51037202"
+    }
+  ],
+  "score": 62.6,
+  "first_seen": "2026-12-25",
+  "last_updated": "2026-12-25",
+  "stars_history": [
+    {
+      "date": "2026-12-24",
+      "stars": 41
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 59
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

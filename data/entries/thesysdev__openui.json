@@ -1,0 +1,63 @@
+{
+  "id": "thesysdev/openui",
+  "url": "https://github.com/thesysdev/openui",
+  "owner": "thesysdev",
+  "name": "openui",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/155424887?v=4",
+  "title": "OpenUI",
+  "description": "The Open Standard for Generative UI",
+  "summary": "A full-stack, framework-agnostic generative UI framework built with a compact streaming language for building model-generated interfaces.",
+  "why_trending": "Developers are exploring OpenUI for its streaming-first language designed to render model-generated UI across multiple front-end frameworks and chat platforms.",
+  "highlights": [
+    "Framework-agnostic core with runtimes for React, Vue, Svelte, Angular, and native platforms",
+    "Compact streaming language designed to reduce token usage",
+    "Channel support for rendering interactive cards in Slack, Discord, and Teams"
+  ],
+  "category": "web-frontend",
+  "tags": [
+    "generative-ui",
+    "react",
+    "typescript",
+    "llm",
+    "ai"
+  ],
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "ag-ui",
+    "agent",
+    "agents",
+    "ai",
+    "generative-ui",
+    "javascript",
+    "langchain",
+    "llm",
+    "mastra",
+    "react"
+  ],
+  "homepage": "https://www.openui.com",
+  "install_command": "npx @openuidev/cli@latest create --name genui-chat-app",
+  "alternatives": [],
+  "stars": 25501,
+  "stars_7d": 1505,
+  "forks": 1676,
+  "created_at": "2024-12-02T10:40:06Z",
+  "pushed_at": "2026-12-25T11:21:53Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 53.8,
+  "first_seen": "2026-12-25",
+  "last_updated": "2026-12-25",
+  "stars_history": [
+    {
+      "date": "2026-12-25",
+      "stars": 25501
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -1,30 +1,147 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "published": [
     {
-      "id": "gouzikit/claude-defender",
-      "score": 67.9
+      "id": "yetone/alma",
+      "score": 82.0
     },
     {
-      "id": "elvisc06/antigravity-context-viewer",
+      "id": "PycKamil/skyfall",
+      "score": 82.0
+    },
+    {
+      "id": "Abomination81/magic-scraper",
+      "score": 75.4
+    },
+    {
+      "id": "binkljinokef/strix",
+      "score": 73.5
+    },
+    {
+      "id": "zerodha/kite-cli",
+      "score": 71.2
+    },
+    {
+      "id": "ombrine/ombrine",
+      "score": 70.8
+    },
+    {
+      "id": "cscsearching/ai-api-price-calculator",
+      "score": 68.8
+    },
+    {
+      "id": "vixhal-baraiya/microgpt-blood",
+      "score": 68.0
+    },
+    {
+      "id": "justianbuilds/OpenPersonGS",
+      "score": 66.3
+    },
+    {
+      "id": "Ikaleio/dubias",
+      "score": 65.7
+    },
+    {
+      "id": "WayneJin0918/LatentLab",
+      "score": 65.1
+    },
+    {
+      "id": "guilt/buse",
+      "score": 62.6
+    },
+    {
+      "id": "mzzvxm/LARecomp",
+      "score": 58.9
+    },
+    {
+      "id": "agegr/pi-web",
+      "score": 58.7
+    },
+    {
+      "id": "thisnick/agent-wechat",
       "score": 57.2
+    },
+    {
+      "id": "meta/astryx",
+      "score": 57.0
+    },
+    {
+      "id": "cheaper-inference/OmniRoute",
+      "score": 56.6
+    },
+    {
+      "id": "0x0funky/agent-sprite-forge",
+      "score": 55.1
+    },
+    {
+      "id": "googlecolab/google-colab-cli",
+      "score": 54.9
+    },
+    {
+      "id": "thesysdev/openui",
+      "score": 53.8
+    },
+    {
+      "id": "dashdogy/MFG-Unlocker",
+      "score": 53.4
+    },
+    {
+      "id": "ahujasid/mcp-for-blender",
+      "score": 53.4
+    },
+    {
+      "id": "ZSeven-W/op-studio",
+      "score": 52.8
+    },
+    {
+      "id": "betterleaks/betterleaks",
+      "score": 52.5
+    },
+    {
+      "id": "maboloshi/github-chinese",
+      "score": 52.0
     }
   ],
   "rejected": [
     {
-      "id": "wikieden/EmbodiedRT",
-      "by": "fact-checker",
-      "reason": "The entry's claim in \"why_trending\" that developers are looking at EmbodiedRT for its high performance, low latency, and deterministic runtime is not supported by the README, repository metadata, or the SIGNALS block."
+      "id": "zeeekh35k/firecrawl",
+      "by": "editor",
+      "reason": "Suspicious clone repository mimicking a known project with non-standard install instructions using git clone."
     },
     {
-      "id": "Thysrael/Horizon",
+      "id": "zalify/offdesk",
       "by": "fact-checker",
-      "reason": "The claim that the project gained attention from Hacker News discussions is not supported by the provided SIGNALS data or metadata."
+      "reason": "The entry claims the project is \"Trending on Hacker News and GitHub\" but the SIGNALS block only provides GitHub trending data and does not mention Hacker News, so this claim is unsupported."
+    },
+    {
+      "id": "Gamer92000/echo-dot-assist",
+      "by": "fact-checker",
+      "reason": "The entry claims the project was \"Featured on Hacker News\" in the why_trending field, but there is no supporting evidence in the README, repository metadata, or SIGNALS block."
+    },
+    {
+      "id": "SenseiIssei/Caruspex",
+      "by": "checks",
+      "reason": "text states a number that the data does not support"
+    },
+    {
+      "id": "woodoobyloka20/random-forest-regression-tool",
+      "by": "editor",
+      "reason": "The repository lacks a README file, making it impossible to verify its functionality or extract accurate details."
+    },
+    {
+      "id": "bex-co/bex",
+      "by": "fact-checker",
+      "reason": "The claim in why_trending about recent discussions on Hacker News is not supported by the README, metadata, or SIGNALS data."
+    },
+    {
+      "id": "hxreborn/morphe-patches",
+      "by": "editor",
+      "reason": "A tool whose main purpose is getting paid services free by unlocking premium features in third-party applications."
     }
   ],
   "errors": [],
   "stopped": null,
   "spend_usd": 0.0,
   "published_total": 25,
-  "runs_today": 2
+  "runs_today": 1
 }

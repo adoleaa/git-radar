@@ -1,0 +1,72 @@
+{
+  "id": "WayneJin0918/LatentLab",
+  "url": "https://github.com/WayneJin0918/LatentLab",
+  "owner": "WayneJin0918",
+  "name": "LatentLab",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/137654456?v=4",
+  "title": "LatentLab",
+  "description": "Why JEPA, What JEPA: an open, reproducible benchmark & toolbox for JEPA",
+  "summary": "An open, reproducible benchmark and toolbox for Joint-Embedding Predictive Architectures across robotics, gaming, and web automation tasks.",
+  "why_trending": "Developers are exploring this repository as a new and rising tool for evaluating and benchmarking latent world models and Joint-Embedding Predictive Architectures.",
+  "highlights": [
+    "Includes three vertical sub-benchmarks for robotics, gaming, and browser automation",
+    "Features a 15-method anti-collapse zoo for anti-collapse training strategies",
+    "Provides a reproducible toolbox for pretraining, SFT, and reinforcement learning"
+  ],
+  "category": "science-robotics",
+  "tags": [
+    "jepa",
+    "robotics",
+    "reinforcement-learning",
+    "representation-learning",
+    "pytorch"
+  ],
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "embodied-ai",
+    "jepa",
+    "moe",
+    "mpc",
+    "pytorch",
+    "reinforcement-learning",
+    "representation-learning",
+    "robotics",
+    "self-supervised-learning",
+    "ssl",
+    "world-model"
+  ],
+  "homepage": "https://waynejin0918.github.io/LatentLab/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 50,
+  "stars_7d": 50,
+  "forks": 4,
+  "created_at": "2026-12-18T11:25:52Z",
+  "pushed_at": "2026-12-24T17:47:28Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 65.1,
+  "first_seen": "2026-12-25",
+  "last_updated": "2026-12-25",
+  "stars_history": [
+    {
+      "date": "2026-12-23",
+      "stars": 42
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 47
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 50
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

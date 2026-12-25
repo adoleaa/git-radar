@@ -1,0 +1,76 @@
+{
+  "id": "cheaper-inference/OmniRoute",
+  "url": "https://github.com/cheaper-inference/OmniRoute",
+  "owner": "cheaper-inference",
+  "name": "OmniRoute",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/320819803?v=4",
+  "title": "OmniRoute",
+  "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+  "summary": "An open source AI gateway that consolidates multiple provider free tiers and paid endpoints into a single OpenAI-compatible API.",
+  "why_trending": "Developers are exploring it to route AI coding requests across numerous free provider tiers with automatic fallback and prompt compression.",
+  "highlights": [
+    "Combines hundreds of AI providers through a single endpoint",
+    "Quota-aware fallback and usage tracking",
+    "Prompt compression to reduce token consumption"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "ai-gateway",
+    "openai",
+    "anthropic",
+    "llm",
+    "proxy"
+  ],
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "a2a",
+    "ai-agents",
+    "ai-gateway",
+    "anthropic",
+    "claude",
+    "claude-code",
+    "cline",
+    "codex",
+    "copilot",
+    "cursor",
+    "deepseek",
+    "free-ai",
+    "gemini",
+    "kimi",
+    "llm-gateway",
+    "mcp",
+    "openai",
+    "openai-proxy",
+    "qwen",
+    "token-saver"
+  ],
+  "homepage": "https://omniroute.online",
+  "install_command": "",
+  "alternatives": [
+    "BerriAI/litellm",
+    "vllm-project/vllm"
+  ],
+  "stars": 96272,
+  "stars_7d": 1335,
+  "forks": 15417,
+  "created_at": "2026-02-13T12:38:31Z",
+  "pushed_at": "2026-12-25T06:44:27Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 56.6,
+  "first_seen": "2026-12-25",
+  "last_updated": "2026-12-25",
+  "stars_history": [
+    {
+      "date": "2026-12-25",
+      "stars": 96272
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "PycKamil/skyfall",
+  "url": "https://github.com/PycKamil/skyfall",
+  "owner": "PycKamil",
+  "name": "skyfall",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/1215063?v=4",
+  "title": "Skyfall",
+  "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+  "summary": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It reads your screen and proposes actions without sending data to the cloud.",
+  "why_trending": "Developers are discussing this new local-first macOS agent because it runs planning and screen understanding entirely on-device using LiteRT-LM and Gemma.",
+  "highlights": [
+    "Runs completely on-device using the Apple Neural Engine",
+    "Asks for user confirmation before executing actions in apps",
+    "Supports voice input with Parakeet TDT or Apple SpeechAnalyzer"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "macos",
+    "swift",
+    "ai-agent",
+    "local-first",
+    "gemma"
+  ],
+  "language": "Swift",
+  "license": "MIT",
+  "topics": [],
+  "homepage": "https://skyfallmac.github.io/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 2828,
+  "stars_7d": 2828,
+  "forks": 191,
+  "created_at": "2026-12-19T22:45:06Z",
+  "pushed_at": "2026-12-25T09:48:44Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 82.0,
+  "first_seen": "2026-12-25",
+  "last_updated": "2026-12-25",
+  "stars_history": [
+    {
+      "date": "2026-12-25",
+      "stars": 2828
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

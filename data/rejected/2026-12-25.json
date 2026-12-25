@@ -1,0 +1,37 @@
+[
+  {
+    "id": "zeeekh35k/firecrawl",
+    "by": "editor",
+    "reason": "Suspicious clone repository mimicking a known project with non-standard install instructions using git clone."
+  },
+  {
+    "id": "zalify/offdesk",
+    "by": "fact-checker",
+    "reason": "The entry claims the project is \"Trending on Hacker News and GitHub\" but the SIGNALS block only provides GitHub trending data and does not mention Hacker News, so this claim is unsupported."
+  },
+  {
+    "id": "Gamer92000/echo-dot-assist",
+    "by": "fact-checker",
+    "reason": "The entry claims the project was \"Featured on Hacker News\" in the why_trending field, but there is no supporting evidence in the README, repository metadata, or SIGNALS block."
+  },
+  {
+    "id": "SenseiIssei/Caruspex",
+    "by": "checks",
+    "reason": "text states a number that the data does not support"
+  },
+  {
+    "id": "woodoobyloka20/random-forest-regression-tool",
+    "by": "editor",
+    "reason": "The repository lacks a README file, making it impossible to verify its functionality or extract accurate details."
+  },
+  {
+    "id": "bex-co/bex",
+    "by": "fact-checker",
+    "reason": "The claim in why_trending about recent discussions on Hacker News is not supported by the README, metadata, or SIGNALS data."
+  },
+  {
+    "id": "hxreborn/morphe-patches",
+    "by": "editor",
+    "reason": "A tool whose main purpose is getting paid services free by unlocking premium features in third-party applications."
+  }
+]
