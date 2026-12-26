@@ -2,9 +2,10 @@
 
 from __future__ import annotations
 
+import json
 import urllib.parse
 from collections import defaultdict
-from typing import Dict, List
+from typing import Dict, List, Optional
 
 from radar.common import DATA, config, entry_path, github_headers, http_json, log, read_json, today, write_json
 from radar.sources import hackernews, reddit, search, suggestions, trending
@@ -14,7 +15,24 @@ REPO_FIELDS = (
     "open_issues_count", "subscribers_count", "created_at", "pushed_at", "homepage", "topics",
     "fork", "archived", "disabled", "default_branch", "owner",
 )
-MAX_ENRICH = 400
+GRAPHQL_URL = "https://api.github.com/graphql"
+GRAPHQL_BATCH = 50  # repos per request; small enough that open issue counts on big repos do not time out
+MAX_REST_FALLBACK = 400  # GitHub Actions gets 1,000 REST requests an hour, shared with the other jobs
+
+REPO_QUERY = """
+fragment R on Repository {
+  nameWithOwner url description stargazerCount forkCount createdAt pushedAt homepageUrl
+  isFork isArchived isDisabled
+  primaryLanguage { name }
+  licenseInfo { spdxId }
+  defaultBranchRef { name }
+  watchers { totalCount }
+  issues(states: OPEN) { totalCount }
+  pullRequests(states: OPEN) { totalCount }
+  repositoryTopics(first: 20) { nodes { topic { name } } }
+  owner { __typename login avatarUrl }
+}
+"""
 
 
 def slim_repo(r: dict) -> dict:
@@ -29,6 +47,93 @@ def slim_repo(r: dict) -> dict:
 
 def fetch_repo(repo_id: str) -> dict:
     return slim_repo(http_json(f"https://api.github.com/repos/{urllib.parse.quote(repo_id)}", headers=github_headers()))
+
+
+def slim_graphql(n: dict) -> dict:
+    """The same shape as slim_repo, from a GraphQL node."""
+    owner = n.get("owner") or {}
+    return {
+        "full_name": n["nameWithOwner"],
+        "html_url": n.get("url"),
+        "description": n.get("description"),
+        "language": (n.get("primaryLanguage") or {}).get("name"),
+        "stargazers_count": n.get("stargazerCount"),
+        "forks_count": n.get("forkCount"),
+        # REST counts open pull requests as open issues; keep the number comparable.
+        "open_issues_count": n["issues"]["totalCount"] + n["pullRequests"]["totalCount"],
+        "subscribers_count": n["watchers"]["totalCount"],
+        "created_at": n.get("createdAt"),
+        "pushed_at": n.get("pushedAt"),
+        "homepage": n.get("homepageUrl"),
+        "topics": [t["topic"]["name"] for t in n["repositoryTopics"]["nodes"]],
+        "fork": n.get("isFork"),
+        "archived": n.get("isArchived"),
+        "disabled": n.get("isDisabled"),
+        "default_branch": (n.get("defaultBranchRef") or {}).get("name"),
+        "license": (n.get("licenseInfo") or {}).get("spdxId"),
+        "owner_login": owner.get("login"),
+        "owner_avatar": owner.get("avatarUrl"),
+        "owner_type": owner.get("__typename"),
+    }
+
+
+def fetch_batch(ids: List[str]) -> Dict[str, Optional[dict]]:
+    """Up to GRAPHQL_BATCH repos in one request. None means GitHub says the repo is gone.
+
+    An id missing from the answer failed for another reason and is worth asking for again.
+    """
+    parts = []
+    for i, rid in enumerate(ids):
+        owner, name = rid.split("/", 1)
+        parts.append(f"r{i}: repository(owner: {json.dumps(owner)}, name: {json.dumps(name)}) {{ ...R }}")
+    query = REPO_QUERY + "query {\n" + "\n".join(parts) + "\n}"
+    resp = http_json(GRAPHQL_URL, method="POST", body=json.dumps({"query": query}).encode(),
+                     headers={**github_headers(), "Content-Type": "application/json"})
+    data = resp.get("data") or {}
+    gone = {e["path"][0] for e in resp.get("errors") or [] if e.get("type") == "NOT_FOUND" and e.get("path")}
+    out: Dict[str, Optional[dict]] = {}
+    for i, rid in enumerate(ids):
+        node = data.get(f"r{i}")
+        if node:
+            out[rid] = slim_graphql(node)
+        elif f"r{i}" in gone:
+            out[rid] = None
+    return out
+
+
+def fetch_repos(ids: List[str]) -> Dict[str, dict]:
+    """Current data for every repo, in batches. Whatever a batch misses is asked for one by one."""
+    ids = [rid for rid in ids if rid.count("/") == 1]
+    out: Dict[str, dict] = {}
+    gone: List[str] = []
+    missed: List[str] = []
+    for i in range(0, len(ids), GRAPHQL_BATCH):
+        chunk = ids[i : i + GRAPHQL_BATCH]
+        try:
+            got = fetch_batch(chunk)
+        except Exception as e:
+            log(f"batch of {len(chunk)} repos failed, asking one by one: {e}")
+            got = {}
+        out.update({rid: r for rid, r in got.items() if r})
+        gone += [rid for rid, r in got.items() if r is None]
+        missed += [rid for rid in chunk if rid not in got]
+    if gone:
+        log(f"no longer on GitHub: {', '.join(gone)}")
+    for rid in missed[:MAX_REST_FALLBACK]:
+        try:
+            out[rid] = fetch_repo(rid)
+        except Exception as e:
+            log(f"enrich {rid} failed: {e}")
+    if len(missed) > MAX_REST_FALLBACK:
+        log(f"not refreshed this run: {len(missed) - MAX_REST_FALLBACK} repos over the one-by-one limit")
+    return out
+
+
+def published_oldest_first() -> List[str]:
+    """Published repos, the longest without fresh numbers first, so a run cut short is made up by the next."""
+    seen = [(str((read_json(p, {}) or {}).get("last_updated") or ""), p.stem.replace("__", "/", 1))
+            for p in (DATA / "entries").glob("*.json")]
+    return [rid for _, rid in sorted(seen)]
 
 
 def gather(cfg: dict) -> List[dict]:
@@ -50,7 +155,7 @@ def run() -> dict:
         by_repo[s["id"].strip().strip("/")].append(s)
 
     # Repos already on the site keep getting fresh numbers.
-    published = [p.stem.replace("__", "/", 1) for p in (DATA / "entries").glob("*.json")]
+    published = published_oldest_first()
     wanted = list(dict.fromkeys(list(by_repo) + published))
 
     repos: Dict[str, dict] = {}
@@ -58,15 +163,7 @@ def run() -> dict:
         if s.get("repo"):
             raw = s.pop("repo")
             repos[raw["full_name"]] = slim_repo(raw)
-    calls = 0
-    for rid in wanted:
-        if rid in repos or calls >= MAX_ENRICH:
-            continue
-        try:
-            repos[rid] = fetch_repo(rid)
-        except Exception as e:
-            log(f"enrich {rid} failed: {e}")
-        calls += 1
+    repos.update(fetch_repos([rid for rid in wanted if rid not in repos]))
 
     # Renamed repos come back under a new full_name; follow it.
     canonical = {rid: r["full_name"] for rid, r in list(repos.items()) if r.get("full_name")}
@@ -88,6 +185,8 @@ def run() -> dict:
     pool = {"date": day, "repos": merged, "signals": sig_merged}
     write_json(DATA / "candidates" / "pool.json", pool)
     log(f"collected {len(sig_merged)} signalled repos, enriched {len(merged)}, snapshot has {len(snapshot)}")
+    fresh = sum(1 for rid in published if rid in repos)
+    log(f"fresh numbers for {fresh} of {len(published)} published repos")
     return pool
 
 
