@@ -4,7 +4,7 @@
     {
       "id": "villevu/UnhobbleX",
       "score": 73.6,
-      "stars": 2656,
+      "stars": 2657,
       "stars_7d": 1619,
       "age_days": 78,
       "sources": [
@@ -25,7 +25,7 @@
         "html_url": "https://github.com/villevu/UnhobbleX",
         "description": "Multithreaded CPU PhysX for classic PhysX games: Metro, Borderlands 2, Mafia II, Batman: Arkham and more.",
         "language": "C++",
-        "stargazers_count": 2656,
+        "stargazers_count": 2657,
         "forks_count": 79,
         "open_issues_count": 44,
         "subscribers_count": 46,
@@ -57,8 +57,8 @@
     {
       "id": "corpdock-ai/corpdock",
       "score": 67.9,
-      "stars": 736,
-      "stars_7d": 470,
+      "stars": 738,
+      "stars_7d": 472,
       "age_days": 17,
       "sources": [
         "github-search"
@@ -85,7 +85,7 @@
         "html_url": "https://github.com/corpdock-ai/corpdock",
         "description": "CorpDock (企坞) — 面向中小企业的轻量开源企业级 AI Agent 工作台｜2C4G 单机 Docker 3分钟部署 · 飞书/钉钉/企微三端融合 · 多模型/Ollama · 79% KV缓存 · 10接口可插拔 · 通用HITL审批 | Self-Hosted Enterprise AI Agent",
         "language": "TypeScript",
-        "stargazers_count": 736,
+        "stargazers_count": 738,
         "forks_count": 100,
         "open_issues_count": 10,
         "subscribers_count": null,
@@ -122,6 +122,56 @@
         "owner_login": "corpdock-ai",
         "owner_avatar": "https://avatars.githubusercontent.com/u/366940492?v=4",
         "owner_type": "Organization"
+      }
+    },
+    {
+      "id": "Nwflower/Reims-Go",
+      "score": 67.5,
+      "stars": 5612,
+      "stars_7d": 758,
+      "age_days": 28,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "Nwflower/Reims-Go",
+          "source": "github-search",
+          "query": "new"
+        }
+      ],
+      "repo": {
+        "full_name": "Nwflower/Reims-Go",
+        "html_url": "https://github.com/Nwflower/Reims-Go",
+        "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+        "language": "Go",
+        "stargazers_count": 5612,
+        "forks_count": 457,
+        "open_issues_count": 74,
+        "subscribers_count": null,
+        "created_at": "2026-11-28T10:38:22Z",
+        "pushed_at": "2026-12-26T15:36:08Z",
+        "homepage": "reims.dev",
+        "topics": [
+          "golang",
+          "gpu-acceleration",
+          "macos",
+          "qemu",
+          "reims-vgpu",
+          "virtual-machine",
+          "vulkan",
+          "wails",
+          "whpx",
+          "windows"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "owner_login": "Nwflower",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/105714958?v=4",
+        "owner_type": "User"
       }
     },
     {
@@ -186,56 +236,6 @@
         "license": "AGPL-3.0",
         "owner_login": "mrnote-ai",
         "owner_avatar": "https://avatars.githubusercontent.com/u/363962482?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "Nwflower/Reims-Go",
-      "score": 67.4,
-      "stars": 5607,
-      "stars_7d": 753,
-      "age_days": 28,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "Nwflower/Reims-Go",
-          "source": "github-search",
-          "query": "new"
-        }
-      ],
-      "repo": {
-        "full_name": "Nwflower/Reims-Go",
-        "html_url": "https://github.com/Nwflower/Reims-Go",
-        "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-        "language": "Go",
-        "stargazers_count": 5607,
-        "forks_count": 456,
-        "open_issues_count": 80,
-        "subscribers_count": null,
-        "created_at": "2026-11-28T10:38:22Z",
-        "pushed_at": "2026-12-26T15:16:11Z",
-        "homepage": "reims.dev",
-        "topics": [
-          "golang",
-          "gpu-acceleration",
-          "macos",
-          "qemu",
-          "reims-vgpu",
-          "virtual-machine",
-          "vulkan",
-          "wails",
-          "whpx",
-          "windows"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "Apache-2.0",
-        "owner_login": "Nwflower",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/105714958?v=4",
         "owner_type": "User"
       }
     },
@@ -309,6 +309,55 @@
       }
     },
     {
+      "id": "EynaExp/reva",
+      "score": 66.8,
+      "stars": 67,
+      "stars_7d": 67,
+      "age_days": 2,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "EynaExp/reva",
+          "source": "github-search",
+          "query": "topic:security"
+        }
+      ],
+      "repo": {
+        "full_name": "EynaExp/reva",
+        "html_url": "https://github.com/EynaExp/reva",
+        "description": "REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sandbox and MCP toolchain.",
+        "language": "JavaScript",
+        "stargazers_count": 67,
+        "forks_count": 14,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-24T22:15:15Z",
+        "pushed_at": "2026-12-25T16:03:02Z",
+        "homepage": "https://github.com/EynaExp/reva#readme",
+        "topics": [
+          "ai",
+          "binary-analysis",
+          "docker",
+          "ghidra",
+          "mcp",
+          "radare2",
+          "reverse-engineering",
+          "sandbox",
+          "security"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "master",
+        "license": "MIT",
+        "owner_login": "EynaExp",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/59816538?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
       "id": "StanislavV01/pdfctx",
       "score": 66.7,
       "stars": 1224,
@@ -375,55 +424,6 @@
         "license": "MIT",
         "owner_login": "StanislavV01",
         "owner_avatar": "https://avatars.githubusercontent.com/u/83041246?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "EynaExp/reva",
-      "score": 66.7,
-      "stars": 66,
-      "stars_7d": 66,
-      "age_days": 2,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "EynaExp/reva",
-          "source": "github-search",
-          "query": "topic:security"
-        }
-      ],
-      "repo": {
-        "full_name": "EynaExp/reva",
-        "html_url": "https://github.com/EynaExp/reva",
-        "description": "REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sandbox and MCP toolchain.",
-        "language": "JavaScript",
-        "stargazers_count": 66,
-        "forks_count": 14,
-        "open_issues_count": 0,
-        "subscribers_count": null,
-        "created_at": "2026-12-24T22:15:15Z",
-        "pushed_at": "2026-12-25T16:03:02Z",
-        "homepage": "https://github.com/EynaExp/reva#readme",
-        "topics": [
-          "ai",
-          "binary-analysis",
-          "docker",
-          "ghidra",
-          "mcp",
-          "radare2",
-          "reverse-engineering",
-          "sandbox",
-          "security"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "master",
-        "license": "MIT",
-        "owner_login": "EynaExp",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/59816538?v=4",
         "owner_type": "User"
       }
     },
@@ -655,6 +655,66 @@
       }
     },
     {
+      "id": "vzdr/cantic-maze",
+      "score": 66.2,
+      "stars": 61,
+      "stars_7d": 61,
+      "age_days": 2,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "vzdr/cantic-maze",
+          "source": "github-search",
+          "query": "topic:security"
+        }
+      ],
+      "repo": {
+        "full_name": "vzdr/cantic-maze",
+        "html_url": "https://github.com/vzdr/cantic-maze",
+        "description": "Logs attackers out of your website without telling them, then leads them into a made-up company. Free middleware for Next.js, Express, Node, Cloudflare Workers, WordPress and PHP, and a container in front of Python, Ruby, Java, Go, .NET and the rest.",
+        "language": "TypeScript",
+        "stargazers_count": 61,
+        "forks_count": 14,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-24T20:55:52Z",
+        "pushed_at": "2026-12-26T14:46:02Z",
+        "homepage": "https://maze.cantic.ai",
+        "topics": [
+          "ai-agents",
+          "bot-protection",
+          "cloudflare-workers",
+          "deception",
+          "docker",
+          "express",
+          "honeypot",
+          "intrusion-detection",
+          "middleware",
+          "nextjs",
+          "nodejs",
+          "php",
+          "python",
+          "ruby-on-rails",
+          "security",
+          "self-hosted",
+          "waf",
+          "web-security",
+          "wordpress",
+          "wordpress-plugin"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "owner_login": "vzdr",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/185081479?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
       "id": "SuhZhang/AsyncRUA",
       "score": 65.2,
       "stars": 51,
@@ -697,77 +757,6 @@
         "license": "MIT",
         "owner_login": "SuhZhang",
         "owner_avatar": "https://avatars.githubusercontent.com/u/54070200?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "margbug01/OpenBar",
-      "score": 65.0,
-      "stars": 946,
-      "stars_7d": 436,
-      "age_days": 61,
-      "sources": [
-        "github-trending"
-      ],
-      "signals": [
-        {
-          "id": "margbug01/OpenBar",
-          "source": "github-trending",
-          "period": "daily",
-          "language_filter": "go",
-          "rank": 14,
-          "stars_gained": 80
-        },
-        {
-          "id": "margbug01/OpenBar",
-          "source": "github-trending",
-          "period": "weekly",
-          "language_filter": "go",
-          "rank": 4,
-          "stars_gained": 436
-        }
-      ],
-      "repo": {
-        "full_name": "margbug01/OpenBar",
-        "html_url": "https://github.com/margbug01/OpenBar",
-        "description": "OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.",
-        "language": "Go",
-        "stargazers_count": 946,
-        "forks_count": 178,
-        "open_issues_count": 5,
-        "subscribers_count": 6,
-        "created_at": "2026-10-26T07:06:27Z",
-        "pushed_at": "2026-12-26T15:06:18Z",
-        "homepage": "https://margbug01.github.io/OpenBar/",
-        "topics": [
-          "binance",
-          "candlestick-chart",
-          "golang",
-          "mygo",
-          "technical-analysis",
-          "windows",
-          "macos",
-          "bar-replay",
-          "crypto-charts",
-          "desktop-app",
-          "forex",
-          "futures",
-          "market-charts",
-          "open-source",
-          "pine-script",
-          "price-alerts",
-          "stock-charts",
-          "trading-app",
-          "tradingview",
-          "tradingview-alternative"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "margbug01",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/130819525?u=267d532a3e56715aaba4901f75bb4f6a56bab0cb&v=4",
         "owner_type": "User"
       }
     },
@@ -982,8 +971,8 @@
     {
       "id": "Misakago/langcore-live2d-studio",
       "score": 64.4,
-      "stars": 4106,
-      "stars_7d": 391,
+      "stars": 4107,
+      "stars_7d": 392,
       "age_days": 17,
       "sources": [
         "github-search"
@@ -1000,8 +989,8 @@
         "html_url": "https://github.com/Misakago/langcore-live2d-studio",
         "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
         "language": "TypeScript",
-        "stargazers_count": 4106,
-        "forks_count": 477,
+        "stargazers_count": 4107,
+        "forks_count": 478,
         "open_issues_count": 63,
         "subscribers_count": null,
         "created_at": "2026-12-09T12:17:22Z",
@@ -1123,7 +1112,7 @@
         "language": "C++",
         "stargazers_count": 777,
         "forks_count": 60,
-        "open_issues_count": 36,
+        "open_issues_count": 37,
         "subscribers_count": 14,
         "created_at": "2026-10-04T09:58:02Z",
         "pushed_at": "2026-12-26T14:29:53Z",
@@ -1212,8 +1201,8 @@
     {
       "id": "ibelick/skills",
       "score": 63.4,
-      "stars": 3830,
-      "stars_7d": 314,
+      "stars": 3833,
+      "stars_7d": 317,
       "age_days": 26,
       "sources": [
         "github-search"
@@ -1230,7 +1219,7 @@
         "html_url": "https://github.com/ibelick/skills",
         "description": "Making things with agents.",
         "language": "JavaScript",
-        "stargazers_count": 3830,
+        "stargazers_count": 3833,
         "forks_count": 174,
         "open_issues_count": 6,
         "subscribers_count": null,
@@ -1252,9 +1241,9 @@
     },
     {
       "id": "resarytrew/bookworm",
-      "score": 63.2,
-      "stars": 69,
-      "stars_7d": 69,
+      "score": 63.3,
+      "stars": 71,
+      "stars_7d": 71,
       "age_days": 0,
       "sources": [
         "hackernews"
@@ -1274,7 +1263,7 @@
         "html_url": "https://github.com/resarytrew/bookworm",
         "description": "Bookworm is a 3D PDF, EPUB, FB2, TXT reader with realistic page turns, handwritten annotations, adjustable lighting and a browser-local bookshelf.",
         "language": "TypeScript",
-        "stargazers_count": 69,
+        "stargazers_count": 71,
         "forks_count": 2,
         "open_issues_count": 0,
         "subscribers_count": 2,
@@ -2036,11 +2025,6 @@
         {
           "id": "Falknat/VoxAuth",
           "source": "github-search",
-          "query": "topic:self-hosted"
-        },
-        {
-          "id": "Falknat/VoxAuth",
-          "source": "github-search",
           "query": "topic:security"
         }
       ],
@@ -2150,8 +2134,8 @@
     {
       "id": "openai/codex",
       "score": 59.2,
-      "stars": 140128,
-      "stars_7d": 937,
+      "stars": 140129,
+      "stars_7d": 938,
       "age_days": 622,
       "sources": [
         "hackernews"
@@ -2171,9 +2155,9 @@
         "html_url": "https://github.com/openai/codex",
         "description": "Coding agent that runs in your terminal",
         "language": "Rust",
-        "stargazers_count": 140128,
+        "stargazers_count": 140129,
         "forks_count": 22184,
-        "open_issues_count": 31072,
+        "open_issues_count": 31073,
         "subscribers_count": 674,
         "created_at": "2025-04-13T05:37:54Z",
         "pushed_at": "2026-12-26T11:38:02Z",
@@ -2286,14 +2270,6 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "AlbertoJiang/semantic-kernel",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "labsdigital95/cherry-audio-voltage-modular-ignite",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
       "id": "masonzhou848/agno-agents",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
@@ -2302,7 +2278,31 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
+      "id": "labsdigital95/cherry-audio-voltage-modular-ignite",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "AlbertoJiang/semantic-kernel",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
       "id": "gilangpereira07/cherry-audio-mg-1-plus",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "opencacheslow1987/anythingllm",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "eko-reddy/vectara",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "CacheTrueRain02/pinecone-cli",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "kofingo6701/trulens",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2314,55 +2314,7 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "eko-reddy/vectara",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "kofingo6701/trulens",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "opencacheslow1987/anythingllm",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "Mervew2003/langgraph",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "LukmanDelgado/promptfoo",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
       "id": "nugroho-jose/mcp-hub",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "DeployNet552/privategpt",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "Celiknaledi1987/phidata",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "ManishButler/lancedb",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "repodebughub84/pydantic-ai",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "Gunesmonica86/milvus",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "OldDat4Bird05/langsmith",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "daniel-ngo82/qdrant",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2370,27 +2322,11 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "GreenCoreFast/gpt-researcher",
+      "id": "Mervew2003/langgraph",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "CacheTrueRain02/pinecone-cli",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "redstardeploy137/turbopuffer",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "Querycomm1tdeploy/weave-wandb",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "Mehmet-team16/llm-cli-simonw",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "Ilhamyildiz62/make-mcp",
+      "id": "ManishButler/lancedb",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2398,11 +2334,51 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
+      "id": "daniel-ngo82/qdrant",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "DeployNet552/privategpt",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "repodebughub84/pydantic-ai",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "Celiknaledi1987/phidata",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "Gunesmonica86/milvus",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "Querycomm1tdeploy/weave-wandb",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "LukmanDelgado/promptfoo",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "Mehmet-team16/llm-cli-simonw",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "GreenCoreFast/gpt-researcher",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "deshmukhsheng74/koboldcpp",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
       "id": "pixeldev52/redis-vector",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "catherineverma3159/cerebras-cloud",
+      "id": "OldDat4Bird05/langsmith",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2410,11 +2386,15 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "ramonw18/llama-stack",
+      "id": "georgesimsek23/synapse-audio-dune-3",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "harishdigital/lavague",
+      "id": "Johngoel2000/ragas",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "Ilhamyildiz62/make-mcp",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2426,11 +2406,15 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "Cli-red/autogen",
+      "id": "redstardeploy137/turbopuffer",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "caxue1987/cherry-audio-voltage-modular-core",
+      "id": "catherineverma3159/cerebras-cloud",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "ramonw18/llama-stack",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2470,11 +2454,11 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "allenkhaled659/multi-on",
+      "id": "divyashah481/audio-ease-nautilus",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "divyashah481/audio-ease-nautilus",
+      "id": "allenkhaled659/multi-on",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2486,15 +2470,15 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "divyajones/zapier-mcp",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
       "id": "krivera44/portkey-ai",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "querywarm2/oracle-sql-developer",
+      "id": "divyajones/zapier-mcp",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "micha3l8/agent-os",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2502,19 +2486,7 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "Vargascharles87/jetbrains-fleet-1-30",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "cloudhub66/zed",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "oscott21/jetbrains-dataspell-2024-3",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "Ding-megan2004/soundtoys-decapitator",
+      "id": "querywarm2/oracle-sql-developer",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2522,7 +2494,15 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "joanfreitas81/slate-digital-fresh-air",
+      "id": "cloudhub66/zed",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "Vargascharles87/jetbrains-fleet-1-30",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "Ding-megan2004/soundtoys-decapitator",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2530,23 +2510,7 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "owl-real1993/bbedit",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "FastGroup799/ti-code-composer-studio",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "ByteGreenBig4/quest-toad-data-point",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "abdullahwang/proxyman",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "sandlake30/jetbrains-aqua-2024-3",
+      "id": "oscott21/jetbrains-dataspell-2024-3",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2554,7 +2518,47 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
+      "id": "owl-real1993/bbedit",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "joanfreitas81/slate-digital-fresh-air",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "FastGroup799/ti-code-composer-studio",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "abdullahwang/proxyman",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
       "id": "fluxseagood86/slate-digital-verbsuite-classics",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "ByteGreenBig4/quest-toad-data-point",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "sandlake30/jetbrains-aqua-2024-3",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "umeshyakovlev/devart-dbforge-studio-mysql-10",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "dev-small-git1991/precisely-mapinfo-pro",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "opendev50/devart-dbforge-studio-sql-server-7",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "moonfastfree15/quest-toad-for-oracle-17",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2566,23 +2570,7 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "dev-small-git1991/precisely-mapinfo-pro",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "moonfastfree15/quest-toad-for-oracle-17",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "umeshyakovlev/devart-dbforge-studio-mysql-10",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
       "id": "FloresKemal/new-relic",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "ethanmorozov1989/chief-architect",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2590,11 +2578,7 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "opendev50/devart-dbforge-studio-sql-server-7",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "glebsystems7922/renesas-e2-studio",
+      "id": "ethanmorozov1989/chief-architect",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2602,15 +2586,11 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
+      "id": "glebsystems7922/renesas-e2-studio",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
       "id": "amy-online/segger-j-link",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "Redbuildstone21/razorsql-10",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "martinezmarta25/jetbrains-rustrover-2024-3",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2618,11 +2598,19 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
+      "id": "Redbuildstone21/razorsql-10",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
       "id": "semyonrodriguez/synchro-arts-vocalign-ultra",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "sandrepo2006/devart-dbforge-studio-postgresql-3",
+      "id": "martinezmarta25/jetbrains-rustrover-2024-3",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "Highdeeplab81/lazygit",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2634,7 +2622,7 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "Highdeeplab81/lazygit",
+      "id": "sandrepo2006/devart-dbforge-studio-postgresql-3",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2658,11 +2646,11 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "bearplus321/fossil",
+      "id": "Bit-group61/global-mapper",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "Bit-group61/global-mapper",
+      "id": "bearplus321/fossil",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2674,19 +2662,11 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "Cuongb79/plandex",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
       "id": "frtiwari/replicate-cli",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "lukman-grigoriev-21/qwen-code-cli",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "alekseevgrigory/mcp-inspector",
+      "id": "Cuongb79/plandex",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2694,11 +2674,23 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "LinhNet1992/runpod-cli",
+      "id": "alekseevgrigory/mcp-inspector",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "lukman-grigoriev-21/qwen-code-cli",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
       "id": "KelechiIo56/lexicon-pcm-total-bundle",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "linhhidayat/zed-rules",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "LinhNet1992/runpod-cli",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2710,11 +2702,15 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
+      "id": "firehillsnow/strongdm",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
       "id": "Hillblackide95/the-pixel-farm-pftrack",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "firehillsnow/strongdm",
+      "id": "commitweb63/rizin-cutter",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2722,7 +2718,7 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "commitweb63/rizin-cutter",
+      "id": "cache-cli-api/mitmproxy",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2734,10 +2730,6 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "cache-cli-api/mitmproxy",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
       "id": "antonaraujo28/gap",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
@@ -2746,11 +2738,11 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "bearhawk2006/mikrotik-winbox",
+      "id": "dedimendoza/nsa-ghidra",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "dedimendoza/nsa-ghidra",
+      "id": "bearhawk2006/mikrotik-winbox",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2846,15 +2838,11 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "Hendral3bedev6/image-line-sawer",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
       "id": "byte-fire-light9/exponential-audio-excalibur",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "Nataliadesign106/image-line-harmor",
+      "id": "Hendral3bedev6/image-line-sawer",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2862,11 +2850,15 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "gao-jason5/image-line-fruity-love-philter",
+      "id": "Nataliadesign106/image-line-harmor",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
       "id": "chowdhury-binh2001/image-line-toxic-biohazard",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "gao-jason5/image-line-fruity-love-philter",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2882,11 +2874,11 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "Buildbig2006/image-line-fruity-slicer",
+      "id": "randy-mishra/exponential-audio-r2",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "randy-mishra/exponential-audio-r2",
+      "id": "Buildbig2006/image-line-fruity-slicer",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2898,15 +2890,15 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "idewolfgood47/json-mode-sdk",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
       "id": "cacheapp4665/image-line-sakura",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
       "id": "ananyacastillo/image-line-direct-wave",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "idewolfgood47/json-mode-sdk",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
