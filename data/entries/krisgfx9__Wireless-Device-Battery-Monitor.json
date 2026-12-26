@@ -1,0 +1,53 @@
+{
+  "id": "krisgfx9/Wireless-Device-Battery-Monitor",
+  "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+  "owner": "krisgfx9",
+  "name": "Wireless-Device-Battery-Monitor",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/85200472?v=4",
+  "title": "BatteryHub",
+  "description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
+  "summary": "A lightweight Windows taskbar tray application to display battery levels for wireless mice, headsets, keyboards, and controllers.",
+  "why_trending": "Developers are using this lightweight C++ utility to monitor peripheral battery levels across multiple brands without running heavy proprietary vendor software.",
+  "highlights": [
+    "Supports devices from Logitech, Razer, SteelSeries, Corsair, and more",
+    "Extremely lightweight with minimal memory usage and no background service",
+    "Optional media controls and per-app volume mixer integrated on the taskbar"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "windows",
+    "taskbar",
+    "hardware",
+    "battery",
+    "c-plus-plus"
+  ],
+  "language": "C++",
+  "license": "GPL-3.0",
+  "topics": [
+    "krispy-tools"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [
+    "Sapd/HeadsetControl"
+  ],
+  "stars": 8584,
+  "stars_7d": 0,
+  "forks": 687,
+  "created_at": "2026-11-16T19:28:29Z",
+  "pushed_at": "2026-12-24T00:14:16Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-11",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

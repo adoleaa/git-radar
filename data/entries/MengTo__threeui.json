@@ -1,0 +1,57 @@
+{
+  "id": "MengTo/threeui",
+  "url": "https://github.com/MengTo/threeui",
+  "owner": "MengTo",
+  "name": "threeui",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/1065452?v=4",
+  "title": "ThreeUI Community",
+  "description": "Open-source ThreeUI Community catalog with live interactive components and complete Community source.",
+  "summary": "An open-source catalog of interactive Three.js, WebGL, and React UI components with live renderers and component source code.",
+  "why_trending": "Provides developers with an open-source edition of the ThreeUI catalog featuring free variants, live renderers, and component source code.",
+  "highlights": [
+    "Includes 50 Community parent components and 141 free variant records",
+    "Provides complete Community implementation source and required assets",
+    "Supports modular imports via npm package and component subpaths"
+  ],
+  "category": "web-frontend",
+  "tags": [
+    "react",
+    "threejs",
+    "shaders",
+    "webgl",
+    "ui-components"
+  ],
+  "language": "HTML",
+  "license": "MIT",
+  "topics": [
+    "react",
+    "shaders",
+    "threejs",
+    "ui-components",
+    "webgl"
+  ],
+  "homepage": "https://threeui.com",
+  "install_command": "npm install @designcodeio/threeui",
+  "alternatives": [
+    "mrdoob/three.js"
+  ],
+  "stars": 7914,
+  "stars_7d": 0,
+  "forks": 735,
+  "created_at": "2026-08-21T11:56:39Z",
+  "pushed_at": "2026-11-17T11:42:22Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 21.0,
+  "first_seen": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-08",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

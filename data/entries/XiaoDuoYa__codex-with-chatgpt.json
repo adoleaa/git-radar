@@ -1,0 +1,57 @@
+{
+  "id": "XiaoDuoYa/codex-with-chatgpt",
+  "url": "https://github.com/XiaoDuoYa/codex-with-chatgpt",
+  "owner": "XiaoDuoYa",
+  "name": "codex-with-chatgpt",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/113528266?v=4",
+  "title": "Codex with ChatGPT",
+  "description": "ChatGPT thinks. Codex works. Use ChatGPT as the planning brain while keeping the Codex harness.",
+  "summary": "Use the ChatGPT web app as a planning and review brain for Codex coding sessions through a secure read-only MCP connection.",
+  "why_trending": "Developers are using this tool to leverage their existing ChatGPT subscriptions for planning and code review without consuming separate API tokens.",
+  "highlights": [
+    "Connects ChatGPT web interface to Codex via Model Context Protocol",
+    "Read-only workspace access keeps code safe and private",
+    "Automated setup and configuration via Codex skill integration"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "chatgpt",
+    "codex",
+    "mcp",
+    "oauth",
+    "typescript"
+  ],
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "ai-agents",
+    "chatgpt",
+    "codex",
+    "mcp",
+    "model-context-protocol",
+    "oauth"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 7796,
+  "stars_7d": 0,
+  "forks": 707,
+  "created_at": "2026-08-28T12:57:24Z",
+  "pushed_at": "2026-12-10T23:28:09Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 27.0,
+  "first_seen": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-08",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

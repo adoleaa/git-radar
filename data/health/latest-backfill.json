@@ -1,53 +1,55 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "added": [
     {
-      "id": "HKUDS/Game-Anything",
-      "stars": 9413
+      "id": "EL4CTEO/fast-anything",
+      "stars": 8296
     },
     {
-      "id": "haydenschmitty/floorplan",
-      "stars": 8691
+      "id": "deeplethe/utopia",
+      "stars": 7192
     },
     {
-      "id": "Adkid-Zephyr/anti-defensive-writing-Skill",
-      "stars": 8471
+      "id": "krisgfx9/Wireless-Device-Battery-Monitor",
+      "stars": 8584
     },
     {
-      "id": "storytold/gridcraft",
-      "stars": 8371
+      "id": "MengTo/threeui",
+      "stars": 7914
     },
     {
-      "id": "51bodila/all-uncensored-ai",
-      "stars": 8661
+      "id": "XiaoDuoYa/codex-with-chatgpt",
+      "stars": 7796
     },
     {
-      "id": "tamaratran/fast-jev-compaction",
-      "stars": 8078
-    },
-    {
-      "id": "OpenSelena/libreget",
-      "stars": 8207
-    },
-    {
-      "id": "mxhm11cr/WSM",
-      "stars": 8514
+      "id": "n8n-io/nod",
+      "stars": 8052
     }
   ],
   "rejected": [
     {
-      "id": "qingjian-team/qingjian",
-      "by": "fact-checker",
-      "reason": "The claim in \"why_trending\" that developers are exploring Qingjian for its local‑first approach is not supported by the README, repository metadata, or the SIGNALS block."
+      "id": "unicity-aos/aos-ce",
+      "by": "filters",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "DeadInternetStudios/100x-engineer-skill",
+      "id": "withmarbleapp/os-taxonomy",
       "by": "fact-checker",
-      "reason": "The entry claims the project produces 'formally verified' code, which is not supported by the README; the README describes iterative testing and breaking loops, not formal verification."
+      "reason": "The why_trending claim about developers exploring the dataset and player components to build adaptive tutoring applications and align AI lessons with educational standards is not supported by the README, repository metadata, or the SIGNALS block."
+    },
+    {
+      "id": "eternityspring/shuohao-skills",
+      "by": "fact-checker",
+      "reason": "The entry’s claim in the \"why_trending\" field that developers are exploring these skills and that the project is trending is not supported by any data in the README, repository metadata, or the SIGNALS block (which shows 0 stars gained in the last 7 days)."
+    },
+    {
+      "id": "AIScientists-Dev/academic-humanizer",
+      "by": "fact-checker",
+      "reason": "The claim that the project is \"Featured on Hacker News\" is not supported by the README, metadata, or SIGNALS data."
     }
   ],
   "errors": [],
   "stopped": null,
-  "directory_total": 151,
-  "remaining": 402
+  "directory_total": 157,
+  "remaining": 392
 }
