@@ -39,7 +39,7 @@
   "homepage": "",
   "install_command": "",
   "alternatives": [],
-  "stars": 7622,
+  "stars": 7623,
   "stars_7d": 0,
   "forks": 586,
   "created_at": "2026-08-06T03:59:32Z",
@@ -51,7 +51,12 @@
   "score": 16.0,
   "first_seen": "2026-12-26",
   "last_updated": "2026-12-26",
-  "stars_history": [],
+  "stars_history": [
+    {
+      "date": "2026-12-26",
+      "stars": 7623
+    }
+  ],
   "kind": "directory",
   "launch_month": "2026-08",
   "written_by": {

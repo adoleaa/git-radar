@@ -30,7 +30,7 @@
     "SheetJS/sheetjs",
     "handsontable/handsontable"
   ],
-  "stars": 8371,
+  "stars": 8385,
   "stars_7d": 0,
   "forks": 3851,
   "created_at": "2026-10-07T05:18:16Z",
@@ -41,8 +41,13 @@
   "discussions": [],
   "score": 37.0,
   "first_seen": "2026-12-25",
-  "last_updated": "2026-12-25",
-  "stars_history": [],
+  "last_updated": "2026-12-26",
+  "stars_history": [
+    {
+      "date": "2026-12-26",
+      "stars": 8385
+    }
+  ],
   "kind": "directory",
   "launch_month": "2026-10",
   "written_by": {
