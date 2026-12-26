@@ -38,6 +38,7 @@ export default function RepoCard({ e }: { e: CardData }) {
         <div className="mt-3 flex flex-wrap items-center gap-2">
           <span className="font-mono text-[11px] text-muted">
             {[
+              e.gone ? "No longer on GitHub" : null,
               e.language,
               e.license && e.license !== "NOASSERTION" ? e.license : null,
               e.kind === "directory" && e.launch_month ? `Launched ${monthLabel(e.launch_month)}` : null,
@@ -45,6 +46,7 @@ export default function RepoCard({ e }: { e: CardData }) {
             ].filter(Boolean).join(" · ")}
           </span>
           <span className="ml-auto flex flex-wrap gap-1.5">
+            {!e.gone && (<>
             <a className="inline-flex items-center rounded-md border border-line px-2 py-1 text-xs font-medium text-muted hover:border-accent hover:text-ink" href={e.url} target="_blank" rel="noopener noreferrer">
               View repo
             </a>
@@ -58,6 +60,7 @@ export default function RepoCard({ e }: { e: CardData }) {
             >
               For AI
             </a>
+            </>)}
             <ShareButton path={href} title={e.title} />
             <SaveButton id={e.id} />
           </span>

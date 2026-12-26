@@ -20,6 +20,11 @@ test("a repo is described with what the page shows, and no popularity figures", 
   assert.ok(!text.includes("999") && !text.includes("aggregateRating") && !text.includes("interactionStatistic"));
 });
 
+test("a repo that has left GitHub is not linked as if it were still there", () => {
+  assert.ok("codeRepository" in repoLd(site, { ...repo }));
+  assert.ok(!("codeRepository" in repoLd(site, { ...repo, gone_since: "2026-12-26" })));
+});
+
 test("an unknown licence or language is left out, not guessed", () => {
   const ld = repoLd(site, { ...repo, license: "NOASSERTION", language: null });
   assert.equal(ld.license, undefined);
