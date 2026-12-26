@@ -27,7 +27,7 @@
   "homepage": "",
   "install_command": "npx skills add elayadesign/ai-design-skills",
   "alternatives": [],
-  "stars": 17939,
+  "stars": 17949,
   "stars_7d": 0,
   "forks": 1468,
   "created_at": "2026-07-29T06:43:16Z",
@@ -38,7 +38,7 @@
   "discussions": [],
   "score": 16.0,
   "first_seen": "2026-12-21",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "stars_history": [
     {
       "date": "2026-12-21",
@@ -59,6 +59,10 @@
     {
       "date": "2026-12-25",
       "stars": 17939
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 17949
     }
   ],
   "kind": "directory",

@@ -38,7 +38,7 @@
   "homepage": "https://www.openui.com",
   "install_command": "npx @openuidev/cli@latest create --name genui-chat-app",
   "alternatives": [],
-  "stars": 25817,
+  "stars": 26200,
   "stars_7d": 1505,
   "forks": 1676,
   "created_at": "2024-12-02T10:40:06Z",
@@ -49,11 +49,15 @@
   "discussions": [],
   "score": 53.8,
   "first_seen": "2026-12-25",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "stars_history": [
     {
       "date": "2026-12-25",
       "stars": 25817
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 26200
     }
   ],
   "written_by": {

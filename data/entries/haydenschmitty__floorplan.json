@@ -43,7 +43,7 @@
     "tt-a1i/archify",
     "KnowifyLab/Understand-Anything"
   ],
-  "stars": 8691,
+  "stars": 8696,
   "stars_7d": 0,
   "forks": 822,
   "created_at": "2026-10-27T12:03:01Z",
@@ -54,11 +54,15 @@
   "discussions": [],
   "score": 27.0,
   "first_seen": "2026-12-25",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "stars_history": [
     {
       "date": "2026-12-25",
       "stars": 8691
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 8696
     }
   ],
   "kind": "directory",

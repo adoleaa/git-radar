@@ -52,7 +52,7 @@
     "continuedev/continue"
   ],
   "stars": 81,
-  "stars_7d": 83,
+  "stars_7d": 0,
   "forks": 30,
   "created_at": "2026-12-15T19:48:37Z",
   "pushed_at": "2026-12-20T05:52:20Z",
@@ -62,7 +62,7 @@
   "discussions": [],
   "score": 63.0,
   "first_seen": "2026-12-20",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -90,6 +90,10 @@
     },
     {
       "date": "2026-12-25",
+      "stars": 81
+    },
+    {
+      "date": "2026-12-26",
       "stars": 81
     }
   ],

@@ -41,8 +41,8 @@
   "homepage": "https://godseyeview.ai/",
   "install_command": "",
   "alternatives": [],
-  "stars": 70171,
-  "stars_7d": 0,
+  "stars": 70200,
+  "stars_7d": 452,
   "forks": 13907,
   "created_at": "2026-06-22T23:37:22Z",
   "pushed_at": "2026-12-19T18:05:26Z",
@@ -52,7 +52,7 @@
   "discussions": [],
   "score": 26.0,
   "first_seen": "2026-12-19",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -81,6 +81,10 @@
     {
       "date": "2026-12-25",
       "stars": 70171
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 70200
     }
   ],
   "kind": "directory",

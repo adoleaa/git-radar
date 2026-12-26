@@ -39,7 +39,7 @@
   "alternatives": [
     "browser-use/browser-use"
   ],
-  "stars": 29808,
+  "stars": 29842,
   "stars_7d": 1286,
   "forks": 1662,
   "created_at": "2026-04-16T12:51:09Z",
@@ -50,7 +50,7 @@
   "discussions": [],
   "score": 57.0,
   "first_seen": "2026-12-22",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "stars_history": [
     {
       "date": "2026-12-22",
@@ -67,6 +67,10 @@
     {
       "date": "2026-12-25",
       "stars": 29808
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 29842
     }
   ],
   "written_by": {

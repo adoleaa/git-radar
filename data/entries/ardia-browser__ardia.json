@@ -43,8 +43,8 @@
     "torvalds/linux",
     "zen-browser/desktop"
   ],
-  "stars": 6002,
-  "stars_7d": 1090,
+  "stars": 6041,
+  "stars_7d": 1137,
   "forks": 682,
   "created_at": "2026-06-19T19:56:08Z",
   "pushed_at": "2026-12-21T12:54:01Z",
@@ -54,7 +54,7 @@
   "discussions": [],
   "score": 59.1,
   "first_seen": "2026-12-21",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -83,6 +83,10 @@
     {
       "date": "2026-12-25",
       "stars": 6002
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 6041
     }
   ],
   "written_by": {

@@ -33,7 +33,7 @@
   "homepage": "https://discord.gg/uVch4puUCs",
   "install_command": "",
   "alternatives": [],
-  "stars": 13198,
+  "stars": 13276,
   "stars_7d": 3235,
   "forks": 1775,
   "created_at": "2023-05-10T18:52:16Z",
@@ -44,7 +44,7 @@
   "discussions": [],
   "score": 60.9,
   "first_seen": "2026-12-21",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "stars_history": [
     {
       "date": "2026-12-21",
@@ -65,6 +65,10 @@
     {
       "date": "2026-12-25",
       "stars": 13198
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 13276
     }
   ],
   "written_by": {

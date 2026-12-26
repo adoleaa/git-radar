@@ -39,7 +39,7 @@
   "homepage": "https://waynejin0918.github.io/LatentLab/",
   "install_command": "",
   "alternatives": [],
-  "stars": 51,
+  "stars": 52,
   "stars_7d": 50,
   "forks": 4,
   "created_at": "2026-12-18T11:25:52Z",
@@ -50,7 +50,7 @@
   "discussions": [],
   "score": 65.1,
   "first_seen": "2026-12-25",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "stars_history": [
     {
       "date": "2026-12-23",
@@ -63,6 +63,10 @@
     {
       "date": "2026-12-25",
       "stars": 51
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 52
     }
   ],
   "written_by": {

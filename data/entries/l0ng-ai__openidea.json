@@ -47,7 +47,7 @@
     "microsoft/vscode",
     "zed-industries/zed"
   ],
-  "stars": 17160,
+  "stars": 17200,
   "stars_7d": 1488,
   "forks": 1598,
   "created_at": "2026-10-21T12:23:14Z",
@@ -58,7 +58,7 @@
   "discussions": [],
   "score": 64.3,
   "first_seen": "2026-12-21",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "stars_history": [
     {
       "date": "2026-12-21",
@@ -79,6 +79,10 @@
     {
       "date": "2026-12-25",
       "stars": 17160
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 17200
     }
   ],
   "written_by": {

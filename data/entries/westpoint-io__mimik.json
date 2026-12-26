@@ -45,8 +45,8 @@
   "homepage": "https://mimik.westpoint.io",
   "install_command": "",
   "alternatives": [],
-  "stars": 2915,
-  "stars_7d": 880,
+  "stars": 2918,
+  "stars_7d": 215,
   "forks": 289,
   "created_at": "2026-03-20T15:16:16Z",
   "pushed_at": "2026-12-18T20:12:04Z",
@@ -56,7 +56,7 @@
   "discussions": [],
   "score": 60.0,
   "first_seen": "2026-12-20",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -85,6 +85,10 @@
     {
       "date": "2026-12-25",
       "stars": 2915
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 2918
     }
   ],
   "written_by": {

@@ -42,8 +42,8 @@
   "homepage": "https://developer.nvidia.com/physicsnemo",
   "install_command": "pip install \"nvidia-physicsnemo[cu13]\"",
   "alternatives": [],
-  "stars": 4453,
-  "stars_7d": 1630,
+  "stars": 4455,
+  "stars_7d": 363,
   "forks": 915,
   "created_at": "2023-01-26T20:34:45Z",
   "pushed_at": "2026-12-19T18:06:23Z",
@@ -53,7 +53,7 @@
   "discussions": [],
   "score": 59.7,
   "first_seen": "2026-12-20",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -82,6 +82,10 @@
     {
       "date": "2026-12-25",
       "stars": 4453
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 4455
     }
   ],
   "written_by": {

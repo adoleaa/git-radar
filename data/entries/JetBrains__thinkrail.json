@@ -44,7 +44,7 @@
     "cline/cline",
     "Aider-AI/aider"
   ],
-  "stars": 8641,
+  "stars": 8643,
   "stars_7d": 0,
   "forks": 569,
   "created_at": "2026-07-08T07:40:43Z",
@@ -55,11 +55,15 @@
   "discussions": [],
   "score": 31.0,
   "first_seen": "2026-12-25",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "stars_history": [
     {
       "date": "2026-12-25",
       "stars": 8641
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 8643
     }
   ],
   "kind": "directory",

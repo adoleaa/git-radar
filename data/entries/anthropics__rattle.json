@@ -26,8 +26,8 @@
   "homepage": "",
   "install_command": "",
   "alternatives": [],
-  "stars": 33213,
-  "stars_7d": 25376,
+  "stars": 33316,
+  "stars_7d": 13088,
   "forks": 1929,
   "created_at": "2026-12-17T15:10:54Z",
   "pushed_at": "2026-12-17T18:59:46Z",
@@ -37,7 +37,7 @@
   "discussions": [],
   "score": 77.0,
   "first_seen": "2026-12-20",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -66,6 +66,10 @@
     {
       "date": "2026-12-25",
       "stars": 33213
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 33316
     }
   ],
   "kind": "directory",
