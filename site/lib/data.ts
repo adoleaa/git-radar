@@ -36,6 +36,8 @@ export type Entry = {
   score: number;
   first_seen: string;
   last_updated: string;
+  /** The day the pipeline first found the repository missing from GitHub. Absent while it is there. */
+  gone_since?: string;
   written_by?: { editor: string; checker: string };
   kind?: "daily" | "directory";
   launch_month?: string;
@@ -292,6 +294,7 @@ export function cardData(e: Entry) {
     tags: e.tags,
     kind: e.kind ?? "daily",
     launch_month: e.launch_month ?? "",
+    gone: Boolean(e.gone_since),
   };
 }
 export type CardData = ReturnType<typeof cardData>;

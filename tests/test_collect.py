@@ -6,6 +6,7 @@ import re
 import pytest
 
 import radar.collect as collect
+import radar.score as score
 
 
 def node(full, stars=100):
@@ -49,7 +50,7 @@ def github(monkeypatch, gone=(), failing=(), renamed=None, broken=False):
 def test_more_repos_than_the_old_cap_are_all_fetched(monkeypatch):
     calls = github(monkeypatch)
     ids = [f"o/r{i}" for i in range(1210)]
-    assert set(collect.fetch_repos(ids)) == set(ids)
+    assert set(collect.fetch_repos(ids)[0]) == set(ids)
     assert len(calls) == 25 and all(kind == "batch" for kind, _ in calls)
 
 
@@ -62,15 +63,15 @@ def test_batch_data_has_the_same_shape_as_a_single_fetch():
 
 def test_a_deleted_repo_is_skipped_and_a_failed_one_is_retried_alone(monkeypatch):
     calls = github(monkeypatch, gone={"a/gone"}, failing={"a/slow"})
-    out = collect.fetch_repos(["a/ok", "a/gone", "a/slow"])
-    assert set(out) == {"a/ok", "a/slow"}
+    out, missing = collect.fetch_repos(["a/ok", "a/gone", "a/slow"])
+    assert set(out) == {"a/ok", "a/slow"} and missing == ["a/gone"]
     assert [c for c in calls if c[0] == "rest"] == [("rest", "a/slow")]
 
 
 def test_a_broken_batch_falls_back_within_the_rest_limit(monkeypatch):
     calls = github(monkeypatch, broken=True)
     monkeypatch.setattr(collect, "MAX_REST_FALLBACK", 60)
-    out = collect.fetch_repos([f"o/r{i}" for i in range(100)])
+    out, _ = collect.fetch_repos([f"o/r{i}" for i in range(100)])
     assert len(out) == 60 and sum(kind == "rest" for kind, _ in calls) == 60
 
 
@@ -95,3 +96,21 @@ def test_a_run_snapshots_every_published_repo_and_follows_renames(site, monkeypa
     snap = json.loads((site / "snapshots" / "2026-12-26.json").read_text())
     assert {"acme/old", "acme/mid", "acme/new", "acme/moved", "hn/after"} <= set(snap)
     assert "hn/after" in pool["signals"]
+
+
+def test_a_project_gone_from_github_is_marked_once_and_cleared_if_it_returns(site, monkeypatch):
+    monkeypatch.setattr(score, "DATA", site)
+    entry = lambda: json.loads((site / "entries" / "acme__old.json").read_text())
+    monkeypatch.setattr(collect, "gather", lambda cfg: [])
+
+    github(monkeypatch, gone={"acme/old"})
+    pool = collect.run()
+    assert pool["gone"] == ["acme/old"]
+    score.refresh_entries("2026-12-26", pool["gone"])
+    score.refresh_entries("2026-12-27", pool["gone"])
+    assert entry()["gone_since"] == "2026-12-26" and entry()["last_updated"] == "2026-12-22"
+    assert "gone_since" not in json.loads((site / "entries" / "acme__new.json").read_text())
+
+    github(monkeypatch)
+    score.refresh_entries("2026-12-26", collect.run()["gone"])
+    assert "gone_since" not in entry() and entry()["stars"] == 100

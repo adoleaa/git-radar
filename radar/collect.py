@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 import urllib.parse
 from collections import defaultdict
-from typing import Dict, List, Optional
+from typing import Dict, List, Optional, Tuple
 
 from radar.common import DATA, config, entry_path, github_headers, http_json, log, read_json, today, write_json
 from radar.sources import hackernews, reddit, search, suggestions, trending
@@ -101,8 +101,10 @@ def fetch_batch(ids: List[str]) -> Dict[str, Optional[dict]]:
     return out
 
 
-def fetch_repos(ids: List[str]) -> Dict[str, dict]:
-    """Current data for every repo, in batches. Whatever a batch misses is asked for one by one."""
+def fetch_repos(ids: List[str]) -> Tuple[Dict[str, dict], List[str]]:
+    """Current data for every repo, in batches, and the ids GitHub says no longer exist.
+
+    Whatever a batch misses is asked for one by one."""
     ids = [rid for rid in ids if rid.count("/") == 1]
     out: Dict[str, dict] = {}
     gone: List[str] = []
@@ -126,7 +128,7 @@ def fetch_repos(ids: List[str]) -> Dict[str, dict]:
             log(f"enrich {rid} failed: {e}")
     if len(missed) > MAX_REST_FALLBACK:
         log(f"not refreshed this run: {len(missed) - MAX_REST_FALLBACK} repos over the one-by-one limit")
-    return out
+    return out, gone
 
 
 def published_oldest_first() -> List[str]:
@@ -163,7 +165,8 @@ def run() -> dict:
         if s.get("repo"):
             raw = s.pop("repo")
             repos[raw["full_name"]] = slim_repo(raw)
-    repos.update(fetch_repos([rid for rid in wanted if rid not in repos]))
+    fetched, gone = fetch_repos([rid for rid in wanted if rid not in repos])
+    repos.update(fetched)
 
     # Renamed repos come back under a new full_name; follow it.
     canonical = {rid: r["full_name"] for rid, r in list(repos.items()) if r.get("full_name")}
@@ -182,7 +185,7 @@ def run() -> dict:
             snapshot[rid] = r["stargazers_count"]
     write_json(snapshot_path, dict(sorted(snapshot.items())))
 
-    pool = {"date": day, "repos": merged, "signals": sig_merged}
+    pool = {"date": day, "repos": merged, "signals": sig_merged, "gone": gone}
     write_json(DATA / "candidates" / "pool.json", pool)
     log(f"collected {len(sig_merged)} signalled repos, enriched {len(merged)}, snapshot has {len(snapshot)}")
     fresh = sum(1 for rid in published if rid in repos)

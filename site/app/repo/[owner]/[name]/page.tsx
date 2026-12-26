@@ -79,6 +79,17 @@ export default async function RepoPage({ params }: P) {
 
       <p className="mt-5 text-lg leading-relaxed">{e.summary}</p>
 
+      {e.gone_since && (
+        <div role="note" className="mt-5 rounded-lg border border-line bg-card px-4 py-3 text-sm">
+          <p className="font-semibold">No longer on GitHub</p>
+          <p className="mt-1 text-muted">
+            GitHub stopped returning this repository when we checked on {prettyDate(e.gone_since)}. It may have been deleted, made
+            private or taken down. The page is kept as a record: its text and numbers are from {prettyDate(e.last_updated)} or
+            earlier, and its GitHub links and install command have been removed.
+          </p>
+        </div>
+      )}
+
       <dl className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4">
         {[
           ["Stars", `★ ${fmt(e.stars)}`],
@@ -94,7 +105,7 @@ export default async function RepoPage({ params }: P) {
       </dl>
 
       <div className="mt-5 flex flex-wrap gap-2">
-        <a href={e.url} target="_blank" rel="noopener noreferrer" className="rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-paper hover:opacity-90">View on GitHub</a>
+        {!e.gone_since && <a href={e.url} target="_blank" rel="noopener noreferrer" className="rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-paper hover:opacity-90">View on GitHub</a>}
         {e.homepage && <a href={e.homepage} target="_blank" rel="noopener noreferrer nofollow" className="rounded-lg border border-line px-4 py-2 text-sm font-semibold hover:border-accent">Website</a>}
         <ShareButton path={path} title={e.title} />
         <SaveButton id={e.id} />
@@ -114,7 +125,7 @@ export default async function RepoPage({ params }: P) {
         </section>
       )}
 
-      {e.install_command && (
+      {e.install_command && !e.gone_since && (
         <section className="mt-6">
           <h2 className="font-mono text-xs uppercase tracking-wider text-muted">Try it</h2>
           <div className="mt-1 flex items-center gap-2 rounded-lg border border-line bg-card px-3 py-2">
@@ -125,32 +136,34 @@ export default async function RepoPage({ params }: P) {
         </section>
       )}
 
-      <section className="mt-8">
-        <h2 className="font-mono text-xs uppercase tracking-wider text-muted">Explore this repo</h2>
-        <p className="mt-1 text-sm text-muted">
-          Ways to size it up without cloning it. Each one opens a third-party service, named below the link.
-        </p>
-        <ul className="mt-3 grid gap-2 sm:grid-cols-2">
-          {exploreLinks(e.id, e.install_command).map((l) => (
-            <li key={l.href}>
-              <a
-                href={l.href}
-                target="_blank"
-                rel="noopener noreferrer nofollow"
-                className="block rounded-lg border border-line bg-card px-3 py-2 transition hover:border-accent"
-              >
-                <span className="text-sm font-semibold">{l.label}</span>
-                <span className="mt-0.5 block text-xs text-muted">{l.note}</span>
-              </a>
-            </li>
-          ))}
-        </ul>
-      </section>
+      {!e.gone_since && (
+        <section className="mt-8">
+          <h2 className="font-mono text-xs uppercase tracking-wider text-muted">Explore this repo</h2>
+          <p className="mt-1 text-sm text-muted">
+            Ways to size it up without cloning it. Each one opens a third-party service, named below the link.
+          </p>
+          <ul className="mt-3 grid gap-2 sm:grid-cols-2">
+            {exploreLinks(e.id, e.install_command).map((l) => (
+              <li key={l.href}>
+                <a
+                  href={l.href}
+                  target="_blank"
+                  rel="noopener noreferrer nofollow"
+                  className="block rounded-lg border border-line bg-card px-3 py-2 transition hover:border-accent"
+                >
+                  <span className="text-sm font-semibold">{l.label}</span>
+                  <span className="mt-0.5 block text-xs text-muted">{l.note}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       <section className="mt-8">
         <h2 className="font-mono text-xs uppercase tracking-wider text-muted">Star history</h2>
         <div className="mt-2 rounded-lg border border-line bg-card p-2"><StarChart points={e.stars_history} /></div>
-        <p className="mt-1 text-xs text-muted">Measured by Git Radar since it first saw this project. For the full history since launch, see the star history link above.</p>
+        <p className="mt-1 text-xs text-muted">Measured by Git Radar since it first saw this project.{!e.gone_since && " For the full history since launch, see the star history link above."}</p>
       </section>
 
       <section className="mt-8 grid gap-6 sm:grid-cols-2">

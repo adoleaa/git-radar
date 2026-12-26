@@ -9,7 +9,7 @@
 type Site = { name: string; url: string; tagline: string; owner: string };
 type Repo = {
   id: string; owner: string; name: string; title: string; summary: string; url: string;
-  language: string | null; license: string | null; created_at?: string; last_updated?: string;
+  language: string | null; license: string | null; created_at?: string; last_updated?: string; gone_since?: string;
 };
 
 const base = (s: Site) => s.url.replace(/\/$/, "");
@@ -43,9 +43,9 @@ export function repoLd(s: Site, r: Repo) {
     alternateName: r.id,
     description: r.summary,
     url: `${base(s)}${repoPath(r)}`,
-    codeRepository: r.url,
     isPartOf: { "@id": `${base(s)}/#website` },
   };
+  if (!r.gone_since) ld.codeRepository = r.url;
   if (r.language) ld.programmingLanguage = r.language;
   const lic = licenseUrl(r.license);
   if (lic) ld.license = lic;

@@ -7,7 +7,7 @@ import json
 import math
 import os
 import re
-from typing import Dict, List, Optional
+from typing import Dict, Iterable, List, Optional
 
 from radar.common import DATA, config, days_ago, entry_path, log, read_json, today, write_json
 
@@ -201,14 +201,22 @@ def score_one(rid: str, repo: dict, sigs: List[dict], base: str) -> dict:
     }
 
 
-def refresh_entries(base: str) -> int:
+def refresh_entries(base: str, gone: Iterable[str] = ()) -> int:
+    """Update the numbers on published entries, and note the ones GitHub no longer has."""
+    gone = set(gone)
     n = 0
     for p in (DATA / "entries").glob("*.json"):
         e = read_json(p)
         rid = e["id"]
+        if rid in gone:
+            if not e.get("gone_since"):
+                e["gone_since"] = base  # the day we noticed; GitHub does not say when it went
+                write_json(p, e)
+            continue
         now = star_on(base, rid)
         if now is None:
             continue
+        e.pop("gone_since", None)  # it came back
         hist = history(rid, 30, base)
         week = next((h["stars"] for h in reversed(hist) if h["date"] <= days_ago(7, base)), None)
         e["stars"] = now
@@ -256,7 +264,7 @@ def run() -> List[dict]:
     scored.sort(key=lambda s: s["score"], reverse=True)
     top = scored[: cfg["score"]["keep_top"]]
     write_json(DATA / "candidates" / "latest.json", {"date": base, "candidates": top, "skipped": skipped})
-    refreshed = refresh_entries(base)
+    refreshed = refresh_entries(base, pool.get("gone", []))
     log(f"scored {len(scored)}, kept {len(top)}, skipped {len(skipped)} as suspicious, refreshed {refreshed} entries")
     return top
 
