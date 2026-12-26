@@ -1,0 +1,54 @@
+{
+  "id": "bilalgursen/liquid-glass",
+  "url": "https://github.com/bilalgursen/liquid-glass",
+  "owner": "bilalgursen",
+  "name": "liquid-glass",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/107859927?v=4",
+  "title": "Liquid Glass UI",
+  "description": "Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics.",
+  "summary": "Glass components for React drawn in WebGL2 with physics-based behaviors.",
+  "why_trending": "Developers are exploring these open-source WebGL-backed glass UI components for React applications.",
+  "highlights": [
+    "Refracting WebGL lens effects for buttons, switches, and sliders",
+    "Spring physics based interactions",
+    "Compatible with React 19 and Tailwind CSS v4"
+  ],
+  "category": "web-frontend",
+  "tags": [
+    "react",
+    "webgl",
+    "ui-components",
+    "typescript",
+    "tailwind-css"
+  ],
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "liquid-glass",
+    "react",
+    "ui-components",
+    "webgl"
+  ],
+  "homepage": "https://liquidglass.onemorethink.dev",
+  "install_command": "npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/liquid-glass.json",
+  "alternatives": [],
+  "stars": 8167,
+  "stars_7d": 0,
+  "forks": 462,
+  "created_at": "2026-10-29T23:55:02Z",
+  "pushed_at": "2026-12-25T16:53:59Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

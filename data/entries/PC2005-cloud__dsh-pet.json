@@ -1,0 +1,54 @@
+{
+  "id": "PC2005-cloud/dsh-pet",
+  "url": "https://github.com/PC2005-cloud/dsh-pet",
+  "owner": "PC2005-cloud",
+  "name": "dsh-pet",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/246970914?v=4",
+  "title": "Dsh Pet",
+  "description": "DSH 桌面宠物：一行命令装好即用的透明动画小桌宠，支持多开、大小位置随心配置；还内置 DIY 素材链，能用 AI 视频自造专属宠物",
+  "summary": "An interactive desktop pet plugin and standalone application built for the DeepSeek Harness ecosystem, featuring transparent animations and customizable AI-generated assets.",
+  "why_trending": "This project provides a complete set of transparent animated desktop pets supporting multiple concurrent instances, physics interactions, and extensible plugins.",
+  "highlights": [
+    "Over one hundred transparent animation assets driven by video loops",
+    "Supports multiple concurrent pets with independent sizing and positioning",
+    "Provides HTTP and Cordis APIs for integration with other plugins"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "desktop-pet",
+    "deepseek",
+    "typescript",
+    "animation",
+    "plugin"
+  ],
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "deepseek-harness",
+    "desktop-pet",
+    "dsh",
+    "dsh-plugin"
+  ],
+  "homepage": "https://www.npmjs.com/package/dsh-pet",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 7441,
+  "stars_7d": 0,
+  "forks": 714,
+  "created_at": "2026-08-14T00:38:45Z",
+  "pushed_at": "2026-12-12T04:45:15Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 27.0,
+  "first_seen": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-08",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

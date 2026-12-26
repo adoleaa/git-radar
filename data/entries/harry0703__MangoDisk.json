@@ -1,0 +1,70 @@
+{
+  "id": "harry0703/MangoDisk",
+  "url": "https://github.com/harry0703/MangoDisk",
+  "owner": "harry0703",
+  "name": "MangoDisk",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/4928832?v=4",
+  "title": "MangoDisk",
+  "description": "Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, and maintenance.",
+  "summary": "A cross-platform disk cleanup and storage analysis tool built with Rust and Tauri for macOS, Windows, and Linux.",
+  "why_trending": "It provides deep cleaning for developer caches, build artifacts, local AI models, and duplicate files across operating systems.",
+  "highlights": [
+    "Clean caches and build artifacts for Node.js, Rust, Python, and Docker",
+    "Analyze disk space distribution with treemaps and sunburst charts",
+    "Manage startup items, application uninstallation, and system optimization"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "disk-cleaner",
+    "rust",
+    "tauri",
+    "cross-platform",
+    "desktop-app"
+  ],
+  "language": "Rust",
+  "license": "GPL-3.0",
+  "topics": [
+    "app-uninstaller",
+    "cache-cleaner",
+    "cross-platform",
+    "desktop-app",
+    "disk-cleaner",
+    "disk-cleanup",
+    "disk-space-analyzer",
+    "duplicate-files",
+    "duplicate-finder",
+    "large-files",
+    "linux",
+    "macos",
+    "rust",
+    "startup-manager",
+    "system-cleaner",
+    "system-optimization",
+    "tauri",
+    "treemap",
+    "uninstaller",
+    "windows"
+  ],
+  "homepage": "https://mangodisk.app",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 7675,
+  "stars_7d": 0,
+  "forks": 530,
+  "created_at": "2026-08-01T03:00:29Z",
+  "pushed_at": "2026-12-26T09:41:44Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 31.0,
+  "first_seen": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-08",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

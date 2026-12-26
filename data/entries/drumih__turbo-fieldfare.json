@@ -1,0 +1,66 @@
+{
+  "id": "drumih/turbo-fieldfare",
+  "url": "https://github.com/drumih/turbo-fieldfare",
+  "owner": "drumih",
+  "name": "turbo-fieldfare",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/8088294?v=4",
+  "title": "TurboFieldfare",
+  "description": "Gemma 4 26B-A4B inference in ~2 GB of RAM on any M-series MacBook",
+  "summary": "A custom Swift and Metal runtime allowing Gemma 4 26B-A4B inference in about 2 GB of RAM on Apple Silicon Macs.",
+  "why_trending": "Developers are exploring this project for its capability to run a large language model on resource-constrained 8 GB Apple Silicon hardware by streaming required experts from SSD.",
+  "highlights": [
+    "Runs Gemma 4 26B-A4B within a ~2 GB memory footprint",
+    "Written in Swift 6.2 and Metal 4 for Apple Silicon Macs",
+    "Includes a native macOS app, CLI, and local server"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "apple-silicon",
+    "gemma",
+    "metal",
+    "swift",
+    "local-ai"
+  ],
+  "language": "Swift",
+  "license": "Apache-2.0",
+  "topics": [
+    "apple-silicon",
+    "gemma",
+    "gemma4",
+    "gemma4-26b-a4b",
+    "gpgpu",
+    "llm",
+    "llm-inference",
+    "local-ai",
+    "macos",
+    "metal",
+    "on-device-ai",
+    "on-device-llm",
+    "swift"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [
+    "ggml-org/llama.cpp",
+    "ml-explore/mlx"
+  ],
+  "stars": 7514,
+  "stars_7d": 0,
+  "forks": 491,
+  "created_at": "2026-07-17T15:57:54Z",
+  "pushed_at": "2026-11-24T08:47:59Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 21.0,
+  "first_seen": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-07",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

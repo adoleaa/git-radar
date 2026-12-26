@@ -1,0 +1,76 @@
+{
+  "id": "elder-plinius/T3MP3ST",
+  "url": "https://github.com/elder-plinius/T3MP3ST",
+  "owner": "elder-plinius",
+  "name": "T3MP3ST",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/133052465?v=4",
+  "title": "T3MP3ST",
+  "description": "autonomous red teaming platform; multi-agent offensive-security meta-harness",
+  "summary": "An autonomous multi-agent offensive security framework designed to turn AI coding assistants into vulnerability hunting tools.",
+  "why_trending": "It is gaining attention for combining local AI coding agents with an automated recon and exploitation workflow across web applications, CTFs, and source code.",
+  "highlights": [
+    "Drives multi-stage recon, exploit, and report loops",
+    "Supports local and keyless operation with existing AI coding assistants",
+    "Includes a browser-based War Room and CLI interface"
+  ],
+  "category": "security",
+  "tags": [
+    "security",
+    "red-teaming",
+    "ai-agents",
+    "penetration-testing",
+    "typescript"
+  ],
+  "language": "TypeScript",
+  "license": "AGPL-3.0",
+  "topics": [
+    "agents",
+    "ai",
+    "multi-agent",
+    "offensive-security",
+    "redteam"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 7615,
+  "stars_7d": 0,
+  "forks": 1658,
+  "created_at": "2026-07-02T17:53:55Z",
+  "pushed_at": "2026-09-08T16:37:44Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 21.0,
+  "first_seen": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "stars_history": [
+    {
+      "date": "2026-12-21",
+      "stars": 7491
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 7523
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 7541
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 7573
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 7587
+    }
+  ],
+  "kind": "directory",
+  "launch_month": "2026-07",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

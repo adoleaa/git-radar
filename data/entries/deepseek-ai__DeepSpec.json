@@ -1,0 +1,52 @@
+{
+  "id": "deepseek-ai/DeepSpec",
+  "url": "https://github.com/deepseek-ai/DeepSpec",
+  "owner": "deepseek-ai",
+  "name": "DeepSpec",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/148330874?v=4",
+  "title": "DeepSpec",
+  "description": "DeepSpec: a full-stack codebase for training and evaluating speculative decoding algorithms",
+  "summary": "A full-stack codebase for training and evaluating speculative decoding algorithms, including data preparation utilities and model implementations.",
+  "why_trending": "It provides a comprehensive framework and released checkpoints for training and evaluating speculative decoding algorithms like DSpark, DFlash, and Eagle3.",
+  "highlights": [
+    "Supports data preparation, training, and evaluation pipelines",
+    "Includes implementations for DSpark, DFlash, and Eagle3",
+    "Provides evaluation scripts across multiple standard benchmarks"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "speculative-decoding",
+    "llm",
+    "machine-learning",
+    "python",
+    "deep-learning"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [
+    "sgl-project/SpecForge",
+    "z-lab/dflash"
+  ],
+  "stars": 7375,
+  "stars_7d": 0,
+  "forks": 712,
+  "created_at": "2026-06-26T12:36:05Z",
+  "pushed_at": "2026-07-09T04:37:14Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 21.0,
+  "first_seen": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-06",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

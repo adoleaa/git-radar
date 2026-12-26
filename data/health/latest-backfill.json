@@ -2,49 +2,52 @@
   "date": "2026-12-26",
   "added": [
     {
-      "id": "Louis-CFM/coucou",
-      "stars": 7757
+      "id": "drumih/turbo-fieldfare",
+      "stars": 7514
     },
     {
-      "id": "MeteorNOX/DeepSeek-Balance-Whale-Widget",
-      "stars": 7760
+      "id": "elder-plinius/T3MP3ST",
+      "stars": 7615
     },
     {
-      "id": "LiamGvchi/gc-minimal-zine-poster",
-      "stars": 7641
+      "id": "Mak5er/AirCard",
+      "stars": 7418
     },
     {
-      "id": "phone-harness/phone-harness",
-      "stars": 7890
+      "id": "deepseek-ai/DeepSpec",
+      "stars": 7375
     },
     {
-      "id": "Human-Agent-Society/reef",
-      "stars": 7619
+      "id": "harry0703/MangoDisk",
+      "stars": 7675
     },
     {
-      "id": "danyuchn/asd-ste100-skill",
-      "stars": 7692
+      "id": "truefoundry/trueforge",
+      "stars": 7369
     },
     {
-      "id": "LaoFeng-mouse/flyingmouse-format",
-      "stars": 7622
+      "id": "PC2005-cloud/dsh-pet",
+      "stars": 7441
     },
     {
-      "id": "pithings/unkernel",
-      "stars": 7794
-    },
-    {
-      "id": "KKKKhazix/agent-autoloop",
-      "stars": 7635
-    },
-    {
-      "id": "pablostanley/yoinks",
-      "stars": 7543
+      "id": "bilalgursen/liquid-glass",
+      "stars": 8167
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "id": "Leonxlnx/earshot",
+      "by": "fact-checker",
+      "reason": "The claim in why_trending that developers are using it to equip coding agents is not supported by the README, metadata, or SIGNALS data."
+    },
+    {
+      "id": "Likely7/Veyra-NRVideo",
+      "by": "fact-checker",
+      "reason": "The claim in \"why_trending\" that developers are exploring its real-time GPU enhancement pipeline is not supported by the README, metadata, or SIGNALS data."
+    }
+  ],
   "errors": [],
   "stopped": null,
-  "directory_total": 167,
-  "remaining": 380
+  "directory_total": 175,
+  "remaining": 370
 }
