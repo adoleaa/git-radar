@@ -2,54 +2,49 @@
   "date": "2026-12-26",
   "added": [
     {
-      "id": "EL4CTEO/fast-anything",
-      "stars": 8296
+      "id": "Louis-CFM/coucou",
+      "stars": 7757
     },
     {
-      "id": "deeplethe/utopia",
-      "stars": 7192
+      "id": "MeteorNOX/DeepSeek-Balance-Whale-Widget",
+      "stars": 7760
     },
     {
-      "id": "krisgfx9/Wireless-Device-Battery-Monitor",
-      "stars": 8584
+      "id": "LiamGvchi/gc-minimal-zine-poster",
+      "stars": 7641
     },
     {
-      "id": "MengTo/threeui",
-      "stars": 7914
+      "id": "phone-harness/phone-harness",
+      "stars": 7890
     },
     {
-      "id": "XiaoDuoYa/codex-with-chatgpt",
-      "stars": 7796
+      "id": "Human-Agent-Society/reef",
+      "stars": 7619
     },
     {
-      "id": "n8n-io/nod",
-      "stars": 8052
+      "id": "danyuchn/asd-ste100-skill",
+      "stars": 7692
+    },
+    {
+      "id": "LaoFeng-mouse/flyingmouse-format",
+      "stars": 7622
+    },
+    {
+      "id": "pithings/unkernel",
+      "stars": 7794
+    },
+    {
+      "id": "KKKKhazix/agent-autoloop",
+      "stars": 7635
+    },
+    {
+      "id": "pablostanley/yoinks",
+      "stars": 7543
     }
   ],
-  "rejected": [
-    {
-      "id": "unicity-aos/aos-ce",
-      "by": "filters",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "withmarbleapp/os-taxonomy",
-      "by": "fact-checker",
-      "reason": "The why_trending claim about developers exploring the dataset and player components to build adaptive tutoring applications and align AI lessons with educational standards is not supported by the README, repository metadata, or the SIGNALS block."
-    },
-    {
-      "id": "eternityspring/shuohao-skills",
-      "by": "fact-checker",
-      "reason": "The entry’s claim in the \"why_trending\" field that developers are exploring these skills and that the project is trending is not supported by any data in the README, repository metadata, or the SIGNALS block (which shows 0 stars gained in the last 7 days)."
-    },
-    {
-      "id": "AIScientists-Dev/academic-humanizer",
-      "by": "fact-checker",
-      "reason": "The claim that the project is \"Featured on Hacker News\" is not supported by the README, metadata, or SIGNALS data."
-    }
-  ],
+  "rejected": [],
   "errors": [],
   "stopped": null,
-  "directory_total": 157,
-  "remaining": 392
+  "directory_total": 167,
+  "remaining": 380
 }

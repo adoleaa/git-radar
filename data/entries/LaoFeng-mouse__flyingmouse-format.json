@@ -1,0 +1,61 @@
+{
+  "id": "LaoFeng-mouse/flyingmouse-format",
+  "url": "https://github.com/LaoFeng-mouse/flyingmouse-format",
+  "owner": "LaoFeng-mouse",
+  "name": "flyingmouse-format",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/273417284?v=4",
+  "title": "FlyingMouse Format",
+  "description": "飞鼠格式 FlyingMouse Format - Windows 免费文件格式转换工具（离线可用，内置 FFmpeg/LibreOffice/Poppler/Tesseract）。图片/文档/表格/PPT/PDF/音视频/WPS 格式互转 + OCR + 批量转换；音频仅支持普通格式。作者：牢蜂（LaoFeng）｜仅供个人免费使用，禁止商业售卖/转卖/套壳",
+  "summary": "An offline Windows file conversion tool built with Electron, featuring support for images, documents, audio, video, OCR, and batch processing.",
+  "why_trending": "Developers are looking at this project for its comprehensive offline format conversion capabilities using embedded engines like FFmpeg, LibreOffice, and Tesseract.",
+  "highlights": [
+    "Supports local offline conversion across multiple file formats",
+    "Includes PDF to Excel and Word extraction engines",
+    "Provides CLI capabilities and agent integration features"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "file-converter",
+    "electron",
+    "ffmpeg",
+    "ocr",
+    "pdf",
+    "windows"
+  ],
+  "language": "JavaScript",
+  "license": "NOASSERTION",
+  "topics": [
+    "desktop-app",
+    "electron",
+    "ffmpeg",
+    "file-converter",
+    "format-converter",
+    "libreoffice",
+    "ocr",
+    "pdf",
+    "windows",
+    "wps"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 7622,
+  "stars_7d": 0,
+  "forks": 586,
+  "created_at": "2026-08-06T03:59:32Z",
+  "pushed_at": "2026-11-09T05:50:28Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 16.0,
+  "first_seen": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-08",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "KKKKhazix/agent-autoloop",
+  "url": "https://github.com/KKKKhazix/agent-autoloop",
+  "owner": "KKKKhazix",
+  "name": "agent-autoloop",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/239590580?v=4",
+  "title": "agent-autoloop",
+  "description": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
+  "summary": "An automation middle tier for command-line AI agents, managing background tasks and pausing for human approval only when needed.",
+  "why_trending": "Developers are exploring it to let agents handle long-running tasks autonomously in the background and request input via notification cards when uncertain.",
+  "highlights": [
+    "Pluggable architecture for event sources, agents, and notification channels",
+    "Zero-external-dependency task scheduling kernel",
+    "Supports multiple popular CLI agents like Claude Code and Codex"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "automation",
+    "cli",
+    "typescript",
+    "workflow"
+  ],
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "ai-agents",
+    "automation",
+    "claude-code",
+    "cli",
+    "codex",
+    "event-driven",
+    "mcp",
+    "nodejs",
+    "self-hosted",
+    "typescript",
+    "workflow"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 7635,
+  "stars_7d": 0,
+  "forks": 1381,
+  "created_at": "2026-11-03T08:02:11Z",
+  "pushed_at": "2026-12-26T12:13:54Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-11",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

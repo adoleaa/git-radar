@@ -1,0 +1,49 @@
+{
+  "id": "LiamGvchi/gc-minimal-zine-poster",
+  "url": "https://github.com/LiamGvchi/gc-minimal-zine-poster",
+  "owner": "LiamGvchi",
+  "name": "gc-minimal-zine-poster",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/62235808?v=4",
+  "title": "GC Minimal Zine Poster",
+  "description": "Codex skill for generating quiet minimal zine-style editorial poster prompts and images.",
+  "summary": "A Codex skill for turning themes, ideas, or photos into sparse editorial posters and production-ready image prompts.",
+  "why_trending": "Developers are using this skill with Codex to generate minimal paper-texture editorial posters and reusable visual systems.",
+  "highlights": [
+    "Compiles text and image inputs into sparse vertical paper posters",
+    "Supports multiple request modes including generation and reference analysis",
+    "Includes built-in quality checks and regression evaluations"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "codex",
+    "skill",
+    "poster",
+    "editorial",
+    "prompt-generation"
+  ],
+  "language": null,
+  "license": "MIT",
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 7641,
+  "stars_7d": 0,
+  "forks": 340,
+  "created_at": "2026-07-12T09:54:51Z",
+  "pushed_at": "2026-08-13T15:12:25Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 21.0,
+  "first_seen": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-07",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "phone-harness/phone-harness",
+  "url": "https://github.com/phone-harness/phone-harness",
+  "owner": "phone-harness",
+  "name": "phone-harness",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/325502100?v=4",
+  "title": "Phone Harness",
+  "description": "let your agent control your phone",
+  "summary": "Let your coding agent control your real iPhone or Android phone by tapping, typing, and reading the screen.",
+  "why_trending": "It enables coding agents to interact with physical or emulated mobile devices without requiring jailbreaking or specialized SDKs.",
+  "highlights": [
+    "Supports real iPhones via macOS iPhone Mirroring or BetterMirroring",
+    "Controls Android devices over ADB",
+    "Integrates with popular agents like Claude Code"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "agent",
+    "automation",
+    "mobile",
+    "android",
+    "ios"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "agent",
+    "ai",
+    "automation",
+    "developer-tools",
+    "mobile-ai",
+    "mobile-development"
+  ],
+  "homepage": "phone-harness.com",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 7890,
+  "stars_7d": 0,
+  "forks": 811,
+  "created_at": "2026-08-07T22:28:53Z",
+  "pushed_at": "2026-12-24T01:55:05Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 31.0,
+  "first_seen": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-08",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}
