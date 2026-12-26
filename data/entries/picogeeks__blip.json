@@ -1,0 +1,92 @@
+{
+  "id": "picogeeks/blip",
+  "url": "https://github.com/picogeeks/blip",
+  "owner": "picogeeks",
+  "name": "blip",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/364184791?v=4",
+  "title": "blip",
+  "description": "A lightweight internet speed test utility (TUI & command), written in Rust.",
+  "summary": "A lightweight internet speed test utility with an interactive terminal user interface and command-line support, written in Rust.",
+  "why_trending": "Developers are exploring blip as a rising command-line network utility for checking internet speeds directly from the terminal.",
+  "highlights": [
+    "Interactive terminal user interface for live latency and speed trends",
+    "Supports simple, CSV, JSON, and Markdown output formats",
+    "Local history storage using SQLite with filtering and sorting options"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "cli",
+    "network-monitoring",
+    "rust",
+    "speedtest",
+    "terminal",
+    "tui"
+  ],
+  "language": "Rust",
+  "license": "MIT",
+  "topics": [
+    "cli",
+    "command-line",
+    "network-monitoring",
+    "ratatui",
+    "rust",
+    "speedtest",
+    "terminal",
+    "tui-app"
+  ],
+  "homepage": "https://picogeeks.com/tools/blip/",
+  "install_command": "",
+  "alternatives": [
+    "librespeed/speedtest-cli"
+  ],
+  "stars": 505,
+  "stars_7d": 243,
+  "forks": 20,
+  "created_at": "2026-12-02T23:22:33Z",
+  "pushed_at": "2026-12-26T11:30:11Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 67.6,
+  "first_seen": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 262
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 328
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 367
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 403
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 432
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 456
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 491
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 505
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

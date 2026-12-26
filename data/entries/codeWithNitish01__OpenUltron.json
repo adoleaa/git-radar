@@ -1,0 +1,102 @@
+{
+  "id": "codeWithNitish01/OpenUltron",
+  "url": "https://github.com/codeWithNitish01/OpenUltron",
+  "owner": "codeWithNitish01",
+  "name": "OpenUltron",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/268613056?v=4",
+  "title": "OpenUltron",
+  "description": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
+  "summary": "An open-source voice AI assistant for Windows and Android featuring local models, a wake word, and an autonomous pilot mode.",
+  "why_trending": "Gained significant attention on GitHub for offering a cross-platform, privacy-focused voice assistant that can control PC and phone interfaces.",
+  "highlights": [
+    "Supports local execution via Ollama and Google Gemma",
+    "Pilot mode autonomously operates apps and browser actions with safety prompts",
+    "Includes voice ID, vision capabilities, and instant offline commands"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "ai-assistant",
+    "voice-assistant",
+    "android",
+    "python",
+    "local-first",
+    "automation"
+  ],
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "ai-agent",
+    "ai-assistant",
+    "android",
+    "computer-use",
+    "jarvis",
+    "llm",
+    "local-first",
+    "nemotron",
+    "ollama",
+    "openjarvis",
+    "openrouter",
+    "privacy",
+    "python",
+    "react",
+    "speech-recognition",
+    "ultron",
+    "voice-assistant",
+    "wake-word",
+    "whisper",
+    "windows"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 4608,
+  "stars_7d": 2670,
+  "forks": 732,
+  "created_at": "2026-11-28T06:10:41Z",
+  "pushed_at": "2026-12-26T11:19:54Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 80.5,
+  "first_seen": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 1938
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 2302
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 2668
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 3095
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 3511
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 3790
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 4319
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 4608
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

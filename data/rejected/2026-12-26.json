@@ -1,0 +1,37 @@
+[
+  {
+    "id": "fursonek/smooth",
+    "by": "fact-checker",
+    "reason": "The entry categorizes the project as \"web-frontend\", but the repository is a native Windows 11 shell replacement written in Rust, not a web frontend."
+  },
+  {
+    "id": "sai2fast/zword",
+    "by": "fact-checker",
+    "reason": "The claim that the project is gaining traction following discussion on Hacker News is not supported by the README, metadata, or SIGNALS data."
+  },
+  {
+    "id": "hridaya423/kelvin",
+    "by": "fact-checker",
+    "reason": "The claim in 'why_trending' about recent discussions around Model Context Protocol integration and AI‑assisted circuit design is not supported by the README, repository metadata, or SIGNALS data."
+  },
+  {
+    "id": "zach0028/oxil",
+    "by": "editor",
+    "reason": "The repository name and description contain likely fictional elements and inflated benchmarks (such as M1 to M6 support and unverified Qwen4/Mistral 5 models that do not exist), indicating a low-quality or speculative project."
+  },
+  {
+    "id": "gogoymh/ontology-anything",
+    "by": "fact-checker",
+    "reason": "The entry claims the project gained traction on Hacker News, but neither the README nor the SIGNALS data mention Hacker News, so this claim is unsupported."
+  },
+  {
+    "id": "khang99kl/antigravity-pojia",
+    "by": "editor",
+    "reason": "Tool whose main purpose is jailbreaking or bypassing AI restrictions."
+  },
+  {
+    "id": "dreamshiftdev/dreamshift",
+    "by": "fact-checker",
+    "reason": "The highlights section claims support for 'Codex', but the README lists 'Claude Code, Codex, Antigravity or a model of your choice'. While Codex is mentioned, the entry omits 'Antigravity' and implies a limited list, which is slightly misleading.; The highlights section claims support for 'WhatsApp', but the README does not explicitly mention WhatsApp as a supported notification channel; it only m"
+  }
+]

@@ -1,0 +1,60 @@
+{
+  "id": "EstebanPdN/twilight-princess-3d",
+  "url": "https://github.com/EstebanPdN/twilight-princess-3d",
+  "owner": "EstebanPdN",
+  "name": "twilight-princess-3d",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/72305261?v=4",
+  "title": "Twilight Princess 3D",
+  "description": "Twilight Princess 3D: native New Nintendo 3DS port of The Legend of Zelda: Twilight Princess, with stereoscopic 3D, gyroscope aiming and a dual-screen interface.",
+  "summary": "A native port of The Legend of Zelda: Twilight Princess for the New Nintendo 3DS, featuring stereoscopic 3D and a dual-screen interface.",
+  "why_trending": "Developers are discussing this project for its technical achievement in bringing a GameCube title to handheld hardware with a custom GPU renderer.",
+  "highlights": [
+    "Native port for New Nintendo 3DS systems",
+    "Stereoscopic 3D and gyroscope aiming support",
+    "Dual-screen touch interface for inventory and map"
+  ],
+  "category": "systems",
+  "tags": [
+    "nintendo-3ds",
+    "game-port",
+    "native-port",
+    "c",
+    "homebrew"
+  ],
+  "language": "C++",
+  "license": "CC0-1.0",
+  "topics": [
+    "dusklight",
+    "game-port",
+    "homebrew",
+    "native-port",
+    "nintendo-3ds",
+    "twilight-princess",
+    "zelda"
+  ],
+  "homepage": "https://estebanpdn.github.io/twilight-princess-3d.html",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 156,
+  "stars_7d": 200,
+  "forks": 5,
+  "created_at": "2026-10-25T18:46:06Z",
+  "pushed_at": "2026-12-26T07:24:59Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 68.1,
+  "first_seen": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "stars_history": [
+    {
+      "date": "2026-12-26",
+      "stars": 156
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

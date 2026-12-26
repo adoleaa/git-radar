@@ -1,0 +1,104 @@
+{
+  "id": "mirabase/mirabase",
+  "url": "https://github.com/mirabase/mirabase",
+  "owner": "mirabase",
+  "name": "mirabase",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/358597430?v=4",
+  "title": "Mirabase",
+  "description": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
+  "summary": "Open-source context and memory system for AI agents, compiling versioned files and long-term memory into cited context packs.",
+  "why_trending": "Trending rapidly due to its recent focus on providing a shared memory space for coding agents like Claude Code, Codex, and Cursor.",
+  "highlights": [
+    "Compiles versioned files and long-term memory into token-budgeted context packs",
+    "Supports Claude Code, Cursor, and Model Context Protocol clients",
+    "Provides TypeScript, Python, and Go SDKs alongside a REST API"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "mcp",
+    "rag",
+    "memory-management",
+    "self-hosted",
+    "llm"
+  ],
+  "language": "TypeScript",
+  "license": "Apache-2.0",
+  "topics": [
+    "agent-context",
+    "agent-memory",
+    "agentic-rag",
+    "ai-agents",
+    "ai-memory",
+    "claude-code",
+    "codex",
+    "context-database",
+    "context-engineering",
+    "knowledge-base",
+    "langchain",
+    "llm",
+    "long-term-memory",
+    "mcp",
+    "mcp-server",
+    "memory-management",
+    "multi-agent",
+    "rag",
+    "self-hosted",
+    "versioning"
+  ],
+  "homepage": "https://mirabase.io",
+  "install_command": "npx @mirabase/mcp install",
+  "alternatives": [
+    "mem0ai/mem0"
+  ],
+  "stars": 1691,
+  "stars_7d": 776,
+  "forks": 111,
+  "created_at": "2026-12-07T09:34:39Z",
+  "pushed_at": "2026-12-26T09:57:46Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 72.6,
+  "first_seen": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 915
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 1037
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 1084
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 1220
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 1294
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 1420
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 1623
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 1691
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "id": "alexistb2904/DashHub",
+  "url": "https://github.com/alexistb2904/DashHub",
+  "owner": "alexistb2904",
+  "name": "DashHub",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/59259007?v=4",
+  "title": "DashHub",
+  "description": "Turn an old Android or IOS phone, tablet, Nest Hub or Chromecast TV into a free Stream Deck alternative and touch dashboard for your PC. Home Assistant, Spotify, Discord, Twitch and YouTube, plus one-tap approvals for Claude Code, Codex and Copilot. Cast it, use the Android app or any browser, self-host with Docker. Open source, no account.",
+  "summary": "Turn old Android devices, tablets, and smart displays into a free, self-hosted touch dashboard and Stream Deck alternative for your PC.",
+  "why_trending": "The project is gaining traction on GitHub as developers look for open source ways to repurpose spare hardware into local control panels.",
+  "highlights": [
+    "Pair Android devices or web browsers over your local network via QR codes",
+    "Control media, smart homes, and one-tap approvals for AI coding agents",
+    "Self-host locally with Docker or run natively on Windows, macOS, and Linux"
+  ],
+  "category": "self-hosted",
+  "tags": [
+    "self-hosted",
+    "dashboard",
+    "android",
+    "smart-home",
+    "ai-agents"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "ai-agents",
+    "android",
+    "chromecast",
+    "claude-code",
+    "codex",
+    "dashboard",
+    "docker",
+    "github-copilot",
+    "home-assistant",
+    "homelab",
+    "macropad",
+    "mcp",
+    "raspberry-pi",
+    "remote-control",
+    "self-hosted",
+    "smart-home",
+    "spotify",
+    "stream-deck",
+    "twitch",
+    "youtube"
+  ],
+  "homepage": "https://dashhub.alexistb.com/",
+  "install_command": "",
+  "alternatives": [
+    "home-assistant/core",
+    "bitfocus/companion"
+  ],
+  "stars": 364,
+  "stars_7d": 200,
+  "forks": 22,
+  "created_at": "2026-12-03T02:02:56Z",
+  "pushed_at": "2026-12-26T03:45:40Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 67.5,
+  "first_seen": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 164
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 197
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 265
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 288
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 293
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 315
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 350
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 364
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

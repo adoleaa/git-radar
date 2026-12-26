@@ -38,8 +38,8 @@
   "homepage": "https://agx.cool",
   "install_command": "npx --yes game-anything@latest init",
   "alternatives": [],
-  "stars": 9471,
-  "stars_7d": 946,
+  "stars": 9496,
+  "stars_7d": 971,
   "forks": 925,
   "created_at": "2026-12-06T05:12:35Z",
   "pushed_at": "2026-12-24T17:48:17Z",
@@ -81,7 +81,7 @@
     },
     {
       "date": "2026-12-26",
-      "stars": 9471
+      "stars": 9496
     }
   ],
   "kind": "directory",

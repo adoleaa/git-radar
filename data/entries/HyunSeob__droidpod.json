@@ -1,0 +1,95 @@
+{
+  "id": "HyunSeob/droidpod",
+  "url": "https://github.com/HyunSeob/droidpod",
+  "owner": "HyunSeob",
+  "name": "droidpod",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/6940487?v=4",
+  "title": "DroidPod",
+  "description": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
+  "summary": "Turn a spare Android device into a remote Model Context Protocol server, letting AI agents interact with native applications, notifications, and screens.",
+  "why_trending": "Featured as a new and rising project in the AI agents space, drawing attention for enabling direct mobile device automation without a connected PC or root access.",
+  "highlights": [
+    "Operates as a remote MCP server directly on Android devices",
+    "Supports reading screen content, notifications, and app interactions",
+    "Connects securely via Tailscale with optional public funnel or tailnet access"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "android",
+    "ai-agents",
+    "mcp",
+    "self-hosted",
+    "automation"
+  ],
+  "language": "Java",
+  "license": "MIT",
+  "topics": [
+    "accessibility",
+    "ai-agent",
+    "ai-agents",
+    "android",
+    "android-automation",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "oauth2",
+    "remote-mcp",
+    "self-hosted",
+    "streamable-http",
+    "tailscale",
+    "tsnet"
+  ],
+  "homepage": "https://hyunseob.github.io/droidpod/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 1008,
+  "stars_7d": 421,
+  "forks": 148,
+  "created_at": "2026-12-10T03:10:12Z",
+  "pushed_at": "2026-12-26T11:07:38Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 69.2,
+  "first_seen": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 587
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 625
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 748
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 873
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 925
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 948
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 978
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 1008
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

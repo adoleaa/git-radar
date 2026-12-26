@@ -1,0 +1,69 @@
+{
+  "id": "abdelrahmanwesamgad/agentaudit",
+  "url": "https://github.com/abdelrahmanwesamgad/agentaudit",
+  "owner": "abdelrahmanwesamgad",
+  "name": "agentaudit",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/283141937?v=4",
+  "title": "AgentAudit",
+  "description": "Check a repo before you open it: hidden auto-run tasks, disguised malware, hooks, risky MCP servers, agent permissions, exposed keys. Read-only. Rust, no dependencies.",
+  "summary": "A security auditing tool for checking cloned repositories for hidden auto-run tasks, malicious scripts, and risky agent configurations before opening them.",
+  "why_trending": "Trending on GitHub as developers look for ways to secure their environments against hidden malicious tasks and payloads embedded in cloned AI coding agent projects.",
+  "highlights": [
+    "Audits repositories without executing code or opening network connections",
+    "Detects hidden VS Code tasks, unpinned MCP servers, and exposed keys",
+    "Written in Rust with zero third-party dependencies"
+  ],
+  "category": "security",
+  "tags": [
+    "security",
+    "rust",
+    "ai-agents",
+    "cli",
+    "malware-detection"
+  ],
+  "language": "Rust",
+  "license": "NOASSERTION",
+  "topics": [
+    "ai-agents",
+    "claude-code",
+    "cli",
+    "malware-detection",
+    "mcp",
+    "rust",
+    "security",
+    "vscode"
+  ],
+  "homepage": "",
+  "install_command": "brew install abdelrahmanwesamgad/tap/agentaudit",
+  "alternatives": [],
+  "stars": 252,
+  "stars_7d": 252,
+  "forks": 22,
+  "created_at": "2026-12-21T18:30:36Z",
+  "pushed_at": "2026-12-25T09:54:45Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 69.5,
+  "first_seen": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "stars_history": [
+    {
+      "date": "2026-12-24",
+      "stars": 245
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 252
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 252
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

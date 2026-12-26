@@ -1,0 +1,98 @@
+{
+  "id": "LewisOrton/tailremote",
+  "url": "https://github.com/LewisOrton/tailremote",
+  "owner": "LewisOrton",
+  "name": "tailremote",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/9100561?v=4",
+  "title": "TailRemote",
+  "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+  "summary": "A lightweight, low-latency remote desktop host supporting macOS, Windows, and Linux via Tailscale and local networks.",
+  "why_trending": "Developers are exploring it following its recent release and focus on peer-to-peer WebRTC streaming.",
+  "highlights": [
+    "Compact native host size under one megabyte",
+    "Streams hardware HEVC up to 120fps peer-to-peer",
+    "Works directly in modern web browsers without client apps"
+  ],
+  "category": "self-hosted",
+  "tags": [
+    "remote-desktop",
+    "screen-sharing",
+    "tailscale",
+    "webrtc",
+    "self-hosted",
+    "linux"
+  ],
+  "language": "C",
+  "license": "AGPL-3.0",
+  "topics": [
+    "hevc",
+    "hyprland",
+    "linux",
+    "low-latency",
+    "macos",
+    "omarchy",
+    "remote-desktop",
+    "screen-sharing",
+    "self-hosted",
+    "tailscale",
+    "virtual-display",
+    "webrtc",
+    "windows"
+  ],
+  "homepage": "https://tailremote.com",
+  "install_command": "",
+  "alternatives": [
+    "rustdesk/rustdesk",
+    "SunshineStream/Sunshine"
+  ],
+  "stars": 17001,
+  "stars_7d": 5297,
+  "forks": 1453,
+  "created_at": "2026-12-02T11:33:28Z",
+  "pushed_at": "2026-12-26T05:51:45Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 78.2,
+  "first_seen": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 11704
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 12328
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 12918
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 13495
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 15027
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 16134
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 16700
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 17001
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

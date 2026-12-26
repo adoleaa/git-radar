@@ -48,7 +48,7 @@
   "homepage": "https://rustanything.ai",
   "install_command": "cargo install rust-anything",
   "alternatives": [],
-  "stars": 18392,
+  "stars": 18422,
   "stars_7d": 0,
   "forks": 1501,
   "created_at": "2026-11-16T12:10:36Z",
@@ -83,7 +83,7 @@
     },
     {
       "date": "2026-12-26",
-      "stars": 18392
+      "stars": 18422
     }
   ],
   "kind": "directory",

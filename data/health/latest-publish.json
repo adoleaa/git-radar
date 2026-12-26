@@ -1,142 +1,142 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "published": [
     {
-      "id": "yetone/alma",
+      "id": "anomalyco/blood",
       "score": 82.0
     },
     {
-      "id": "PycKamil/skyfall",
+      "id": "future-agi/omega",
       "score": 82.0
     },
     {
-      "id": "Abomination81/magic-scraper",
-      "score": 75.4
+      "id": "pingdotgg/t3os",
+      "score": 82.0
     },
     {
-      "id": "binkljinokef/strix",
-      "score": 73.5
+      "id": "context-dot-dev/blood-browser",
+      "score": 82.0
     },
     {
-      "id": "zerodha/kite-cli",
-      "score": 71.2
+      "id": "codeWithNitish01/OpenUltron",
+      "score": 80.5
     },
     {
-      "id": "ombrine/ombrine",
-      "score": 70.8
+      "id": "LewisOrton/tailremote",
+      "score": 78.2
     },
     {
-      "id": "cscsearching/ai-api-price-calculator",
-      "score": 68.8
+      "id": "NVlabs/nanolize",
+      "score": 77.7
     },
     {
-      "id": "vixhal-baraiya/microgpt-blood",
-      "score": 68.0
+      "id": "danielwh2/dormer",
+      "score": 77.5
     },
     {
-      "id": "justianbuilds/OpenPersonGS",
-      "score": 66.3
+      "id": "doorlessai/explainer-video",
+      "score": 77.3
     },
     {
-      "id": "Ikaleio/dubias",
-      "score": 65.7
+      "id": "yushui2022/Moltskin-Browser",
+      "score": 77.0
     },
     {
-      "id": "WayneJin0918/LatentLab",
-      "score": 65.1
+      "id": "ACE-Music/ACE-Music-V1-Flash",
+      "score": 76.1
     },
     {
-      "id": "guilt/buse",
-      "score": 62.6
+      "id": "mirabase/mirabase",
+      "score": 72.6
     },
     {
-      "id": "mzzvxm/LARecomp",
-      "score": 58.9
+      "id": "dyno-lang/dyno",
+      "score": 72.4
     },
     {
-      "id": "agegr/pi-web",
-      "score": 58.7
+      "id": "hg552/magpie-armor",
+      "score": 71.9
     },
     {
-      "id": "thisnick/agent-wechat",
-      "score": 57.2
+      "id": "synvia-corp/Open-Higgsfield",
+      "score": 71.7
     },
     {
-      "id": "meta/astryx",
-      "score": 57.0
+      "id": "rysana-os/ftlc",
+      "score": 71.6
     },
     {
-      "id": "cheaper-inference/OmniRoute",
-      "score": 56.6
+      "id": "clipy-recorder/video-to-markdown",
+      "score": 70.9
     },
     {
-      "id": "0x0funky/agent-sprite-forge",
-      "score": 55.1
+      "id": "hawerjamon/gpt-pojia",
+      "score": 70.2
     },
     {
-      "id": "googlecolab/google-colab-cli",
-      "score": 54.9
+      "id": "Audrey-cn/agent-dispatch",
+      "score": 69.7
     },
     {
-      "id": "thesysdev/openui",
-      "score": 53.8
+      "id": "abdelrahmanwesamgad/agentaudit",
+      "score": 69.5
     },
     {
-      "id": "dashdogy/MFG-Unlocker",
-      "score": 53.4
+      "id": "HyunSeob/droidpod",
+      "score": 69.2
     },
     {
-      "id": "ahujasid/mcp-for-blender",
-      "score": 53.4
+      "id": "EstebanPdN/twilight-princess-3d",
+      "score": 68.1
     },
     {
-      "id": "ZSeven-W/op-studio",
-      "score": 52.8
+      "id": "picogeeks/blip",
+      "score": 67.6
     },
     {
-      "id": "betterleaks/betterleaks",
-      "score": 52.5
+      "id": "O2eg/prompt-and-agent-engineering",
+      "score": 67.5
     },
     {
-      "id": "maboloshi/github-chinese",
-      "score": 52.0
+      "id": "alexistb2904/DashHub",
+      "score": 67.5
     }
   ],
   "rejected": [
     {
-      "id": "zeeekh35k/firecrawl",
-      "by": "editor",
-      "reason": "Suspicious clone repository mimicking a known project with non-standard install instructions using git clone."
-    },
-    {
-      "id": "zalify/offdesk",
+      "id": "fursonek/smooth",
       "by": "fact-checker",
-      "reason": "The entry claims the project is \"Trending on Hacker News and GitHub\" but the SIGNALS block only provides GitHub trending data and does not mention Hacker News, so this claim is unsupported."
+      "reason": "The entry categorizes the project as \"web-frontend\", but the repository is a native Windows 11 shell replacement written in Rust, not a web frontend."
     },
     {
-      "id": "Gamer92000/echo-dot-assist",
+      "id": "sai2fast/zword",
       "by": "fact-checker",
-      "reason": "The entry claims the project was \"Featured on Hacker News\" in the why_trending field, but there is no supporting evidence in the README, repository metadata, or SIGNALS block."
+      "reason": "The claim that the project is gaining traction following discussion on Hacker News is not supported by the README, metadata, or SIGNALS data."
     },
     {
-      "id": "SenseiIssei/Caruspex",
-      "by": "checks",
-      "reason": "text states a number that the data does not support"
-    },
-    {
-      "id": "woodoobyloka20/random-forest-regression-tool",
-      "by": "editor",
-      "reason": "The repository lacks a README file, making it impossible to verify its functionality or extract accurate details."
-    },
-    {
-      "id": "bex-co/bex",
+      "id": "hridaya423/kelvin",
       "by": "fact-checker",
-      "reason": "The claim in why_trending about recent discussions on Hacker News is not supported by the README, metadata, or SIGNALS data."
+      "reason": "The claim in 'why_trending' about recent discussions around Model Context Protocol integration and AI‑assisted circuit design is not supported by the README, repository metadata, or SIGNALS data."
     },
     {
-      "id": "hxreborn/morphe-patches",
+      "id": "zach0028/oxil",
       "by": "editor",
-      "reason": "A tool whose main purpose is getting paid services free by unlocking premium features in third-party applications."
+      "reason": "The repository name and description contain likely fictional elements and inflated benchmarks (such as M1 to M6 support and unverified Qwen4/Mistral 5 models that do not exist), indicating a low-quality or speculative project."
+    },
+    {
+      "id": "gogoymh/ontology-anything",
+      "by": "fact-checker",
+      "reason": "The entry claims the project gained traction on Hacker News, but neither the README nor the SIGNALS data mention Hacker News, so this claim is unsupported."
+    },
+    {
+      "id": "khang99kl/antigravity-pojia",
+      "by": "editor",
+      "reason": "Tool whose main purpose is jailbreaking or bypassing AI restrictions."
+    },
+    {
+      "id": "dreamshiftdev/dreamshift",
+      "by": "fact-checker",
+      "reason": "The highlights section claims support for 'Codex', but the README lists 'Claude Code, Codex, Antigravity or a model of your choice'. While Codex is mentioned, the entry omits 'Antigravity' and implies a limited list, which is slightly misleading.; The highlights section claims support for 'WhatsApp', but the README does not explicitly mention WhatsApp as a supported notification channel; it only m"
     }
   ],
   "errors": [],

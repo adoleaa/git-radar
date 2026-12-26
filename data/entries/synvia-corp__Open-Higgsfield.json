@@ -1,0 +1,99 @@
+{
+  "id": "synvia-corp/Open-Higgsfield",
+  "url": "https://github.com/synvia-corp/Open-Higgsfield",
+  "owner": "synvia-corp",
+  "name": "Open-Higgsfield",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/261356886?v=4",
+  "title": "Open Higgsfield",
+  "description": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
+  "summary": "An open-source AI studio supporting over two hundred image, video, and audio models for self-hosting or cloud API usage.",
+  "why_trending": "Developers are exploring the project as a self-hosted alternative to proprietary AI video and image suites.",
+  "highlights": [
+    "Supports multiple cloud APIs and local inference engines",
+    "Includes a command-line interface and MCP server",
+    "Offers dedicated marketing and shorts studios"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "ai-video",
+    "image-generation",
+    "mcp",
+    "self-hosted",
+    "generative-ai"
+  ],
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "ai-agent",
+    "ai-video",
+    "fastapi",
+    "flux",
+    "generative-ai",
+    "higgsfield",
+    "higgsfield-alternative",
+    "image-generation",
+    "kling",
+    "mcp",
+    "open-higgsfield",
+    "open-source",
+    "seedance",
+    "self-hosted",
+    "text-to-image",
+    "text-to-video",
+    "video-generation",
+    "wan"
+  ],
+  "homepage": "https://videorouter.sh/open-higgsfield/docs",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 758,
+  "stars_7d": 438,
+  "forks": 127,
+  "created_at": "2026-12-04T00:36:38Z",
+  "pushed_at": "2026-12-24T17:56:01Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 71.7,
+  "first_seen": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 320
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 360
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 383
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 388
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 404
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 649
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 748
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 758
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

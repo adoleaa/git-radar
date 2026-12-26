@@ -48,7 +48,7 @@
   "homepage": "",
   "install_command": "npx skills add mvanhorn/last30days-skill -g",
   "alternatives": [],
-  "stars": 87670,
+  "stars": 87729,
   "stars_7d": 1680,
   "forks": 7716,
   "created_at": "2026-01-23T20:37:37Z",
@@ -79,7 +79,7 @@
     },
     {
       "date": "2026-12-26",
-      "stars": 87670
+      "stars": 87729
     }
   ],
   "written_by": {

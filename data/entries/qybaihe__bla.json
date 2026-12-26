@@ -47,7 +47,7 @@
   "homepage": "https://bla.tools",
   "install_command": "npx -y bla-agents@3.13.1 harden .",
   "alternatives": [],
-  "stars": 9279,
+  "stars": 9288,
   "stars_7d": 0,
   "forks": 1108,
   "created_at": "2026-10-25T05:25:45Z",
@@ -66,7 +66,7 @@
     },
     {
       "date": "2026-12-26",
-      "stars": 9279
+      "stars": 9288
     }
   ],
   "kind": "directory",

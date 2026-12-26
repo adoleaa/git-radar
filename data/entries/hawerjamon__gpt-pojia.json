@@ -1,0 +1,64 @@
+{
+  "id": "hawerjamon/gpt-pojia",
+  "url": "https://github.com/hawerjamon/gpt-pojia",
+  "owner": "hawerjamon",
+  "name": "gpt-pojia",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/272184939?v=4",
+  "title": "Gpt-Pojia",
+  "description": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
+  "summary": "A collection of prompt jailbreak packages and test regression suites for LLMs.",
+  "why_trending": "Gained recent attention on GitHub as a newly released resource for testing and evaluating LLM prompt behaviors.",
+  "highlights": [
+    "Multiple versions of prompt jailbreak packages",
+    "Included test suites and regression sets",
+    "Local execution with no external data collection"
+  ],
+  "category": "security",
+  "tags": [
+    "ai",
+    "gpt",
+    "jailbreak",
+    "llm",
+    "prompt",
+    "prompt-engineering"
+  ],
+  "language": "Python",
+  "license": "NOASSERTION",
+  "topics": [
+    "ai",
+    "gpt",
+    "jailbreak",
+    "llm",
+    "prompt",
+    "prompt-engineering"
+  ],
+  "homepage": "https://hawerjamon.github.io/gpt-pojia/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 284,
+  "stars_7d": 284,
+  "forks": 10,
+  "created_at": "2026-12-23T22:16:27Z",
+  "pushed_at": "2026-12-25T19:49:44Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 70.2,
+  "first_seen": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "stars_history": [
+    {
+      "date": "2026-12-25",
+      "stars": 283
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 284
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

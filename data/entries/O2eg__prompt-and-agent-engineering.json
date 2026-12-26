@@ -1,0 +1,91 @@
+{
+  "id": "O2eg/prompt-and-agent-engineering",
+  "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+  "owner": "O2eg",
+  "name": "prompt-and-agent-engineering",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/25178608?v=4",
+  "title": "Prompt and Agent Engineering",
+  "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+  "summary": "A practical textbook and reference guide for prompt engineering, agentic software development, and LLM evaluation.",
+  "why_trending": "Trending on GitHub as a comprehensive resource for developers building with coding agents and managing prompt workflows.",
+  "highlights": [
+    "Library of agent skills for code onboarding and audits",
+    "Guides on spec-driven development and multi-session changes",
+    "Available in multiple languages with offline editions"
+  ],
+  "category": "learning",
+  "tags": [
+    "ai-agents",
+    "prompt-engineering",
+    "llm",
+    "code-review",
+    "textbook"
+  ],
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "agent-skills",
+    "agentic-coding",
+    "ai-agents",
+    "code-review",
+    "context-engineering",
+    "large-language-models",
+    "llm-evaluation",
+    "prompt-engineering",
+    "spec-driven-development",
+    "textbook"
+  ],
+  "homepage": "https://o2eg.github.io/prompt-and-agent-engineering/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 1536,
+  "stars_7d": 437,
+  "forks": 17,
+  "created_at": "2026-12-10T21:52:25Z",
+  "pushed_at": "2026-12-23T20:01:13Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 67.5,
+  "first_seen": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 1099
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 1191
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 1268
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 1318
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 1395
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 1445
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 1505
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 1536
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

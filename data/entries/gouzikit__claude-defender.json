@@ -38,7 +38,7 @@
   "homepage": "https://gouzikit.github.io/claude-defender/",
   "install_command": "npx skills add gouzikit/claude-defender",
   "alternatives": [],
-  "stars": 89,
+  "stars": 90,
   "stars_7d": 81,
   "forks": 9,
   "created_at": "2026-12-20T06:39:53Z",
@@ -65,7 +65,7 @@
     },
     {
       "date": "2026-12-26",
-      "stars": 89
+      "stars": 90
     }
   ],
   "written_by": {

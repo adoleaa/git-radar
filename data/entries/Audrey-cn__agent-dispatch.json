@@ -1,0 +1,90 @@
+{
+  "id": "Audrey-cn/agent-dispatch",
+  "url": "https://github.com/Audrey-cn/agent-dispatch",
+  "owner": "Audrey-cn",
+  "name": "agent-dispatch",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/6425823?v=4",
+  "title": "Agent Dispatch",
+  "description": "Dispatch — Local AI model gateway & protocol compatibility layer (OpenAI, Anthropic, Gemini). Route coding agents, repair broken tool calls & SSE streams, and inspect every request locally.",
+  "summary": "A local AI model gateway and protocol compatibility layer designed to route and inspect coding agent requests.",
+  "why_trending": "Gaining traction as a new tool for managing coding agents and local model routing across multiple protocols.",
+  "highlights": [
+    "Supports OpenAI, Anthropic, and Google Gemini protocols",
+    "Local request inspection and tool schema repair",
+    "Reversible client takeover with snapshot rollback"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "llm-gateway",
+    "cli",
+    "typescript",
+    "desktop"
+  ],
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "agent-orchestration",
+    "ai-agent",
+    "ai-agents",
+    "claude-code",
+    "cli",
+    "codex",
+    "electron",
+    "llm-gateway",
+    "local-first",
+    "mcp",
+    "multi-model",
+    "python",
+    "typescript"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 393,
+  "stars_7d": 250,
+  "forks": 4,
+  "created_at": "2026-12-12T10:10:23Z",
+  "pushed_at": "2026-12-26T09:13:44Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 69.7,
+  "first_seen": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 143
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 217
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 284
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 318
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 369
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 393
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 393
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

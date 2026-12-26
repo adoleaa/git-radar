@@ -1,0 +1,71 @@
+{
+  "id": "danielwh2/dormer",
+  "url": "https://github.com/danielwh2/dormer",
+  "owner": "danielwh2",
+  "name": "dormer",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/51721416?v=4",
+  "title": "Dormer",
+  "description": "A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.",
+  "summary": "A deterministic rendering engine for macOS designed for browser automation, scripting, and AI agents.",
+  "why_trending": "The project is gaining traction for offering a specialized browser automation and deterministic rendering toolkit tailored for Apple Silicon.",
+  "highlights": [
+    "Supports WebKit views and a deterministic local HTML scene engine",
+    "Connects AI agents using a Model Context Protocol client",
+    "Exports local HTML animations directly to MP4 video"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "rust",
+    "macos",
+    "webkit",
+    "browser-automation",
+    "ai-agents",
+    "avfoundation"
+  ],
+  "language": "Rust",
+  "license": "MIT",
+  "topics": [
+    "ai-agents",
+    "apple-silicon",
+    "avfoundation",
+    "blood-lang",
+    "browser-automation",
+    "macos",
+    "mcp",
+    "sdk",
+    "videotoolbox",
+    "webkit"
+  ],
+  "homepage": "https://dormer.dev",
+  "install_command": "",
+  "alternatives": [
+    "puppeteer/puppeteer",
+    "microsoft/playwright"
+  ],
+  "stars": 423,
+  "stars_7d": 423,
+  "forks": 21,
+  "created_at": "2026-12-23T23:44:10Z",
+  "pushed_at": "2026-12-26T02:26:35Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 77.5,
+  "first_seen": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "stars_history": [
+    {
+      "date": "2026-12-25",
+      "stars": 385
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 423
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

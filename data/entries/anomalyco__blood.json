@@ -1,0 +1,90 @@
+{
+  "id": "anomalyco/blood",
+  "url": "https://github.com/anomalyco/blood",
+  "owner": "anomalyco",
+  "name": "blood",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/66570915?v=4",
+  "title": "Blood",
+  "description": "A stupidly fast language for building anything.",
+  "summary": "A fast systems programming language that compiles to native code and WebAssembly, featuring compile-time checks and structured concurrency.",
+  "why_trending": "The project is gaining significant attention following discussions around its fast incremental checks and built-in testing features.",
+  "highlights": [
+    "Compiles to native code and WebAssembly with memory safety checks",
+    "Includes property-based testing and model checking out of the box",
+    "Provides built-in libraries for native UI, databases, and networking"
+  ],
+  "category": "systems",
+  "tags": [
+    "programming-language",
+    "compiler",
+    "systems-programming",
+    "refinement-types",
+    "cli"
+  ],
+  "language": "C",
+  "license": "MIT",
+  "topics": [
+    "blood",
+    "cli",
+    "compiler",
+    "programming-language",
+    "refinement-types",
+    "systems-programming"
+  ],
+  "homepage": "https://blood-lang.org",
+  "install_command": "",
+  "alternatives": [
+    "rust-lang/rust",
+    "ziglang/zig"
+  ],
+  "stars": 12634,
+  "stars_7d": 10069,
+  "forks": 468,
+  "created_at": "2026-12-12T01:26:58Z",
+  "pushed_at": "2026-12-26T11:37:09Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 82.0,
+  "first_seen": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 2565
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 2712
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 2786
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 3587
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 7244
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 9348
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 11225
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 12634
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

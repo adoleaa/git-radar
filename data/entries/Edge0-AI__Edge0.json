@@ -35,7 +35,7 @@
     "huggingface/candle",
     "mlc-ai/mlc-llm"
   ],
-  "stars": 9906,
+  "stars": 9908,
   "stars_7d": 0,
   "forks": 1404,
   "created_at": "2026-09-08T13:41:47Z",
@@ -58,7 +58,7 @@
     },
     {
       "date": "2026-12-26",
-      "stars": 9906
+      "stars": 9908
     }
   ],
   "kind": "directory",

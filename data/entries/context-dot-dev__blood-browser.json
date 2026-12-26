@@ -1,0 +1,68 @@
+{
+  "id": "context-dot-dev/blood-browser",
+  "url": "https://github.com/context-dot-dev/blood-browser",
+  "owner": "context-dot-dev",
+  "name": "blood-browser",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/168444613?v=4",
+  "title": "Blood Browser",
+  "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+  "summary": "A headless browser built for web scraping and automation, written from scratch without Chromium.",
+  "why_trending": "Gained strong attention as a lightweight alternative to Chromium-based headless browsers with a built-in MCP server for AI agents.",
+  "highlights": [
+    "Executes JavaScript and outputs HTML, Markdown, or JSON",
+    "Built-in Model Context Protocol server for AI coding assistants",
+    "Compatible with existing Playwright, Puppeteer, and Selenium scripts"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "browser",
+    "automation",
+    "web-scraping",
+    "mcp",
+    "playwright",
+    "puppeteer"
+  ],
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "automation",
+    "blood",
+    "browser",
+    "cdp",
+    "headless-browser",
+    "mcp",
+    "playwright",
+    "puppeteer",
+    "selenium",
+    "web-scraping"
+  ],
+  "homepage": "https://bloodbrowser.context.dev",
+  "install_command": "npx -y @context-dot-dev/blood-browser html example.com",
+  "alternatives": [
+    "puppeteer/puppeteer",
+    "microsoft/playwright",
+    "SeleniumHQ/selenium"
+  ],
+  "stars": 1099,
+  "stars_7d": 1099,
+  "forks": 62,
+  "created_at": "2026-12-25T22:36:33Z",
+  "pushed_at": "2026-12-26T11:35:45Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 82.0,
+  "first_seen": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "stars_history": [
+    {
+      "date": "2026-12-26",
+      "stars": 1099
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

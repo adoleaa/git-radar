@@ -1,0 +1,61 @@
+{
+  "id": "yushui2022/Moltskin-Browser",
+  "url": "https://github.com/yushui2022/Moltskin-Browser",
+  "owner": "yushui2022",
+  "name": "Moltskin-Browser",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/117440161?v=4",
+  "title": "Moltskin Browser",
+  "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+  "summary": "An open-source anti-detect fingerprint browser built on patched Chromium, featuring isolated profiles, proxies, and a local runtime for AI agents.",
+  "why_trending": "The project gained traction on Hacker News and GitHub as developers look for profile-isolated browser environments to run automation tools and AI agents.",
+  "highlights": [
+    "C++ kernel fingerprint isolation for OS, GPU, and screen parameters",
+    "Smart proxy pool with SOCKS5, HTTP support, and dynamic rotation",
+    "Local FastAPI daemon with SQLite backend and zero cloud telemetry"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "anti-detect-browser",
+    "browser-automation",
+    "ai-agent",
+    "mcp",
+    "chromium"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "ai-agent",
+    "anti-detect-browser",
+    "browser-automation",
+    "claude-code",
+    "fingerprint-browser",
+    "mcp",
+    "mcp-server",
+    "multi-profile"
+  ],
+  "homepage": "https://github.com/yushui2022/Moltskin-Browser/releases",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 651,
+  "stars_7d": 1375,
+  "forks": 152,
+  "created_at": "2026-10-25T15:39:06Z",
+  "pushed_at": "2026-12-26T10:44:46Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 77.0,
+  "first_seen": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "stars_history": [
+    {
+      "date": "2026-12-26",
+      "stars": 651
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

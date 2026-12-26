@@ -1,0 +1,60 @@
+{
+  "id": "rysana-os/ftlc",
+  "url": "https://github.com/rysana-os/ftlc",
+  "owner": "rysana-os",
+  "name": "ftlc",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/342216017?v=4",
+  "title": "FTLC",
+  "description": "FTLC is a C and C++ compiler",
+  "summary": "FTLC is a C23 and C++23 compiler with its own runtime and library, designed for developers seeking fast compilation and zero dependencies.",
+  "why_trending": "The project gained traction on Hacker News following discussions around its capabilities as a fast C and C++ compiler.",
+  "highlights": [
+    "Supports C23 and C++23 with its own runtime and library",
+    "Zero dependencies with static executables for multiple platforms",
+    "Includes built-in lints, diagnostics with auto-fixes, and plugins"
+  ],
+  "category": "systems",
+  "tags": [
+    "compiler",
+    "c",
+    "cpp",
+    "development"
+  ],
+  "language": "C++",
+  "license": "NOASSERTION",
+  "topics": [],
+  "homepage": "https://rysana.com/ftlc",
+  "install_command": "",
+  "alternatives": [
+    "llvm/llvm-project",
+    "gcc-mirror/gcc"
+  ],
+  "stars": 301,
+  "stars_7d": 301,
+  "forks": 25,
+  "created_at": "2026-12-25T16:00:50Z",
+  "pushed_at": "2026-12-26T04:57:51Z",
+  "sources": [
+    "hackernews"
+  ],
+  "discussions": [
+    {
+      "source": "hackernews",
+      "title": "FTLC is a _fast_ C and C++ compiler",
+      "url": "https://news.ycombinator.com/item?id=51056627"
+    }
+  ],
+  "score": 71.6,
+  "first_seen": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "stars_history": [
+    {
+      "date": "2026-12-26",
+      "stars": 301
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}
