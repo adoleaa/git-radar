@@ -177,7 +177,7 @@ def run() -> dict:
 
     snapshot_path = DATA / "snapshots" / f"{day}.json"
     snapshot = read_json(snapshot_path, {}) or {}
-    for rid, r in merged.items():
+    for rid, r in [*repos.items(), *merged.items()]:  # a renamed repo keeps its history under the name we published
         if r.get("stargazers_count") is not None:
             snapshot[rid] = r["stargazers_count"]
     write_json(snapshot_path, dict(sorted(snapshot.items())))

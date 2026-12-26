@@ -89,9 +89,9 @@ def test_the_longest_unrefreshed_come_first(site):
 
 
 def test_a_run_snapshots_every_published_repo_and_follows_renames(site, monkeypatch):
-    github(monkeypatch, renamed={"hn/before": "hn/after"})
+    github(monkeypatch, renamed={"hn/before": "hn/after", "acme/old": "acme/moved"})
     monkeypatch.setattr(collect, "gather", lambda cfg: [{"id": "hn/before", "source": "hackernews"}])
     pool = collect.run()
     snap = json.loads((site / "snapshots" / "2026-12-26.json").read_text())
-    assert {"acme/old", "acme/mid", "acme/new", "hn/after"} <= set(snap)
+    assert {"acme/old", "acme/mid", "acme/new", "acme/moved", "hn/after"} <= set(snap)
     assert "hn/after" in pool["signals"]
