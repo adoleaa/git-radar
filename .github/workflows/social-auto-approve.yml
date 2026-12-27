@@ -1,0 +1,26 @@
+name: Social thread auto-approve wait
+
+# Started by the social workflow when it opens a review issue. It waits out the review window,
+# then runs the social workflow again; that run approves the issue only if it is still open,
+# unlabelled and not on hold (see social.auto_approve_minutes). A label added by the bot would
+# not start a workflow by itself, because GitHub ignores events made with GITHUB_TOKEN, so this
+# starts the run directly. Every scheduled social run makes the same check, so a dropped wait
+# only delays the post.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+jobs:
+  wait:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Wait out the review window
+        run: sleep 630  # ten minutes and a half, so the issue is past the window when checked
+      - name: Run the social workflow
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh api -X POST "repos/${{ github.repository }}/actions/workflows/social.yml/dispatches" -f ref=main

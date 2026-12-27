@@ -14,6 +14,9 @@ from the post after the last one that went out.
 Review mode (`social.mode` = "review" in config/radar.json) holds every thread for a person:
 the run opens a GitHub issue showing the posts, and nothing is posted until that issue has
 the `approve-social` label. Approval counts for that day's thread only.
+With `social.auto_approve_minutes` set, a thread nobody has acted on by then is approved by
+the bot: it adds the label and says so on the issue, so the record shows who approved what.
+Closing the issue or adding the `hold` label first stops that.
 
 Each platform is used only when its credentials are set, so a missing secret skips that
 platform and never stops the others.
@@ -36,6 +39,8 @@ APPROVE_LABEL = "approve-social"
 # Stands in for utm_source until a post is rendered for one platform.
 PLATFORM = "__platform__"
 REVIEW_LABEL = "social-review"
+# Added within the wait, this stops the automatic approval of that day's thread.
+HOLD_LABEL = "hold"
 SLEEP: Callable[[float], None] = time.sleep
 
 
@@ -54,6 +59,26 @@ Part = Union[str, Link]
 
 def social_config() -> dict:
     return config().get("social", {}) or {}
+
+
+def auto_approve_minutes() -> int:
+    """Minutes a review issue waits for a person before the bot approves it; 0 turns it off."""
+    try:
+        return max(0, int(social_config().get("auto_approve_minutes", 0) or 0))
+    except (TypeError, ValueError):
+        return 0
+
+
+def now() -> dt.datetime:
+    return dt.datetime.now(dt.timezone.utc)
+
+
+def _output(name: str, value: str) -> None:
+    """Hands a value to the next workflow step, when running in GitHub Actions."""
+    target = os.environ.get("GITHUB_OUTPUT")
+    if target:
+        with open(target, "a", encoding="utf-8") as f:
+            f.write(f"{name}={value}\n")
 
 
 def _promoted_repos(day: str) -> set:
@@ -309,8 +334,12 @@ def _gh(path: str, method: str = "GET", payload: Optional[dict] = None):
 
 def review_body(day: str, posts: List[List[Part]], platforms: List[str]) -> str:
     lines = [f"The social thread for {day} is waiting for you. Nothing is posted until this issue has "
-             f"the `{APPROVE_LABEL}` label; adding it posts the thread within a few minutes.",
-             "", f"Platforms with credentials set: {', '.join(platforms) or 'none yet'}.", ""]
+             f"the `{APPROVE_LABEL}` label; adding it posts the thread within a few minutes."]
+    wait = auto_approve_minutes()
+    if wait:
+        lines += ["", f"If nobody acts on this issue within {wait} minutes, the bot adds the label itself and "
+                      f"posts the thread. To stop that, close this issue or add the `{HOLD_LABEL}` label."]
+    lines += ["", f"Platforms with credentials set: {', '.join(platforms) or 'none yet'}.", ""]
     for i, post in enumerate(posts, 1):
         lines += [f"**Post {i}**", "", "```", plain(post, "review").strip(), "```", ""]
     lines += ["To skip today, close this issue. To edit, change `data/social/" + day + ".json` on main before approving."]
@@ -328,7 +357,8 @@ def approved(ledger: dict, platforms: List[str]) -> bool:
         return False
     if not review.get("issue"):
         for name, color, desc in ((REVIEW_LABEL, "c5def5", "A social thread waiting for review"),
-                                  (APPROVE_LABEL, "0e8a16", "Post this social thread")):
+                                  (APPROVE_LABEL, "0e8a16", "Post this social thread"),
+                                  (HOLD_LABEL, "d93f0b", "Do not approve this social thread automatically")):
             try:
                 _gh("/labels", "POST", {"name": name, "color": color, "description": desc})
             except HttpError as e:
@@ -339,6 +369,7 @@ def approved(ledger: dict, platforms: List[str]) -> bool:
                                         "labels": [REVIEW_LABEL]})
         review["issue"] = issue["number"]
         log(f"social: opened issue #{issue['number']} for review")
+        _output("review_opened", str(issue["number"]))
         return False
     issue = _gh(f"/issues/{review['issue']}")
     # The label is the decision. It counts even on an issue that was closed first, because
@@ -349,7 +380,32 @@ def approved(ledger: dict, platforms: List[str]) -> bool:
         return True
     if issue.get("state") == "closed":
         review["skipped"] = True
+        return False
+    if auto_approved(review, issue):
+        return True
     return False
+
+
+def auto_approved(review: dict, issue: dict) -> bool:
+    """Approves an open, unlabelled review issue once it has waited long enough. The label and
+    a comment go on the issue, so it is plain afterwards that the bot approved it, not a person."""
+    wait = auto_approve_minutes()
+    names = {lb.get("name") for lb in issue.get("labels", [])}
+    if not wait or HOLD_LABEL in names or not issue.get("created_at"):
+        return False
+    opened = dt.datetime.fromisoformat(issue["created_at"].replace("Z", "+00:00"))
+    waited = (now() - opened).total_seconds() / 60
+    if waited < wait:
+        return False
+    number = review["issue"]
+    _gh(f"/issues/{number}/labels", "POST", {"labels": [APPROVE_LABEL]})
+    _gh(f"/issues/{number}/comments", "POST", {
+        "body": f"Auto-approved: nobody acted on this issue within {wait} minutes, so the bot added "
+                f"`{APPROVE_LABEL}`. Add `{HOLD_LABEL}` within the wait to stop this on a later day."})
+    review["approved"] = True
+    review["auto_approved"] = now().isoformat(timespec="seconds")
+    log(f"social: auto-approved issue #{number} after {int(waited)} minutes with no review")
+    return True
 
 
 def close_review(ledger: dict) -> None:
@@ -422,7 +478,9 @@ def run() -> dict:
     if ledger.get("mode", "review") == "review" and not approved(ledger, ready):
         write_json(path, ledger)
         if not ledger.get("review", {}).get("skipped"):
-            log(f"social: waiting for the {APPROVE_LABEL} label on issue #{ledger.get('review', {}).get('issue')}")
+            wait = auto_approve_minutes()
+            log(f"social: waiting for the {APPROVE_LABEL} label on issue #{ledger.get('review', {}).get('issue')}"
+                + (f" (approved automatically {wait} minutes after it opened, unless held)" if wait else ""))
         return ledger
     for n in ready:
         state = ledger.get("platforms", {}).get(n, {})

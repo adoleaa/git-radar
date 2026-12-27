@@ -1,5 +1,6 @@
 """The daily social thread: what it may say, and that repeat runs never post twice."""
 
+import datetime as dt
 import json
 
 import pytest
@@ -160,7 +161,7 @@ def test_too_few_entries_waits_for_a_later_run(data):
 
 # --- review mode -------------------------------------------------------------------------
 
-def review_setup(monkeypatch, labels, state="open"):
+def review_setup(monkeypatch, labels, state="open", created_at=None):
     monkeypatch.setenv("GITHUB_TOKEN", "x")
     monkeypatch.setenv("GITHUB_REPOSITORY", "adoleaa/git-radar")
     calls = []
@@ -170,7 +171,7 @@ def review_setup(monkeypatch, labels, state="open"):
         if path == "/issues" and method == "POST":
             return {"number": 7}
         if path == "/issues/7" and method == "GET":
-            return {"state": state, "labels": [{"name": n} for n in labels]}
+            return {"state": state, "labels": [{"name": n} for n in labels], "created_at": created_at}
         return {}
 
     monkeypatch.setattr(social, "_gh", gh)
@@ -278,3 +279,65 @@ def test_the_opening_post_links_to_the_dated_edition(data):
     posts = social.compose("2026-12-20", social.pick("2026-12-20", 2))
     assert "https://git-radar.com/edition/2026-12-20/?utm_source=threads" in social.plain(posts[0], "threads")
     assert "git-radar.com/edition/2026-12-20" in social.bluesky_record(posts[0], "x")["text"]
+
+
+# --- automatic approval --------------------------------------------------------------------
+
+def at(monkeypatch, iso):
+    monkeypatch.setattr(social, "now", lambda: dt.datetime.fromisoformat(iso))
+
+
+def test_an_unreviewed_issue_is_approved_by_the_bot_after_the_wait(data, monkeypatch):
+    calls, fake = review_setup(monkeypatch, labels=[social.REVIEW_LABEL], created_at="2026-12-27T14:45:00Z")
+    at(monkeypatch, "2026-12-27T14:56:00+00:00")
+    social.run()  # opens the issue
+    social.run()  # 11 minutes on, nobody acted
+    assert ("POST", "/issues/7/labels") in calls
+    assert ("POST", "/issues/7/comments") in calls
+    assert len(fake.sent) == 5
+    review = ledger(data)["review"]
+    assert review["approved"] is True and review["auto_approved"]
+
+
+def test_within_the_wait_nothing_is_posted(data, monkeypatch):
+    calls, fake = review_setup(monkeypatch, labels=[social.REVIEW_LABEL], created_at="2026-12-27T14:45:00Z")
+    at(monkeypatch, "2026-12-27T14:52:00+00:00")
+    social.run()
+    social.run()
+    assert fake.sent == [] and ("POST", "/issues/7/labels") not in calls
+
+
+def test_the_hold_label_stops_the_automatic_approval(data, monkeypatch):
+    calls, fake = review_setup(monkeypatch, labels=[social.REVIEW_LABEL, social.HOLD_LABEL],
+                               created_at="2026-12-27T10:00:00Z")
+    at(monkeypatch, "2026-12-27T23:00:00+00:00")
+    social.run()
+    social.run()
+    assert fake.sent == [] and ("POST", "/issues/7/labels") not in calls
+
+
+def test_a_closed_issue_is_never_approved_by_the_bot(data, monkeypatch):
+    calls, fake = review_setup(monkeypatch, labels=[social.REVIEW_LABEL], state="closed",
+                               created_at="2026-12-27T10:00:00Z")
+    at(monkeypatch, "2026-12-27T23:00:00+00:00")
+    social.run()
+    social.run()
+    assert fake.sent == [] and ledger(data)["review"]["skipped"] is True
+
+
+def test_zero_minutes_turns_automatic_approval_off(data, monkeypatch):
+    calls, fake = review_setup(monkeypatch, labels=[social.REVIEW_LABEL], created_at="2026-12-27T10:00:00Z")
+    cfg = social.config()
+    cfg["social"]["auto_approve_minutes"] = 0
+    at(monkeypatch, "2026-12-27T23:00:00+00:00")
+    social.run()
+    social.run()
+    assert fake.sent == []
+
+
+def test_opening_an_issue_tells_the_workflow_to_start_the_wait(data, monkeypatch, tmp_path):
+    out = tmp_path / "out.txt"
+    monkeypatch.setenv("GITHUB_OUTPUT", str(out))
+    review_setup(monkeypatch, labels=[social.REVIEW_LABEL])
+    social.run()
+    assert "review_opened=7" in out.read_text()

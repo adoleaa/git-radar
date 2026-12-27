@@ -323,6 +323,7 @@
   },
   "social": {
     "mode": "review",
+    "auto_approve_minutes": 10,
     "platforms": [
       "bluesky",
       "threads",
