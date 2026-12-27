@@ -39,7 +39,7 @@
   "homepage": "https://treg.to",
   "install_command": "",
   "alternatives": [],
-  "stars": 11313,
+  "stars": 11316,
   "stars_7d": 0,
   "forks": 1344,
   "created_at": "2026-07-15T13:38:07Z",
@@ -50,7 +50,7 @@
   "discussions": [],
   "score": 26.0,
   "first_seen": "2026-12-23",
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "stars_history": [
     {
       "date": "2026-12-23",
@@ -67,6 +67,10 @@
     {
       "date": "2026-12-26",
       "stars": 11313
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 11316
     }
   ],
   "kind": "directory",

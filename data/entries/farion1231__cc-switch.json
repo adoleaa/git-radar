@@ -47,7 +47,7 @@
   "homepage": "https://ccswitch.io",
   "install_command": "",
   "alternatives": [],
-  "stars": 164250,
+  "stars": 164304,
   "stars_7d": 1480,
   "forks": 10608,
   "created_at": "2025-08-04T14:16:16Z",
@@ -58,7 +58,7 @@
   "discussions": [],
   "score": 52.9,
   "first_seen": "2026-12-24",
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "stars_history": [
     {
       "date": "2026-12-24",
@@ -71,6 +71,10 @@
     {
       "date": "2026-12-26",
       "stars": 164250
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 164304
     }
   ],
   "written_by": {

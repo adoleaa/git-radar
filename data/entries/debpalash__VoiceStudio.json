@@ -47,8 +47,8 @@
   "homepage": "https://voicestudio.sh",
   "install_command": "",
   "alternatives": [],
-  "stars": 136062,
-  "stars_7d": 3295,
+  "stars": 136174,
+  "stars_7d": 4843,
   "forks": 14893,
   "created_at": "2026-04-09T21:40:26Z",
   "pushed_at": "2026-12-21T11:50:24Z",
@@ -58,7 +58,7 @@
   "discussions": [],
   "score": 60.0,
   "first_seen": "2026-12-21",
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "stars_history": [
     {
       "date": "2026-12-20",
@@ -87,6 +87,10 @@
     {
       "date": "2026-12-26",
       "stars": 136062
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 136174
     }
   ],
   "written_by": {

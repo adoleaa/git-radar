@@ -38,8 +38,8 @@
   "homepage": "https://ponytail.dev",
   "install_command": "",
   "alternatives": [],
-  "stars": 220075,
-  "stars_7d": 3508,
+  "stars": 220163,
+  "stars_7d": 3010,
   "forks": 12777,
   "created_at": "2026-06-12T00:52:37Z",
   "pushed_at": "2026-12-14T17:44:57Z",
@@ -49,7 +49,7 @@
   "discussions": [],
   "score": 61.6,
   "first_seen": "2026-12-20",
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -82,6 +82,10 @@
     {
       "date": "2026-12-26",
       "stars": 220075
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 220163
     }
   ],
   "written_by": {

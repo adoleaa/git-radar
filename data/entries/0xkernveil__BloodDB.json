@@ -41,7 +41,7 @@
     "lancedb/lancedb",
     "dolthub/dolt"
   ],
-  "stars": 96,
+  "stars": 100,
   "stars_7d": 58,
   "forks": 3,
   "created_at": "2026-12-23T07:23:52Z",
@@ -52,7 +52,7 @@
   "discussions": [],
   "score": 65.9,
   "first_seen": "2026-12-24",
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "stars_history": [
     {
       "date": "2026-12-24",
@@ -65,6 +65,10 @@
     {
       "date": "2026-12-26",
       "stars": 96
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 100
     }
   ],
   "written_by": {

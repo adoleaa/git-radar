@@ -50,7 +50,7 @@
   "alternatives": [
     "penpot/penpot"
   ],
-  "stars": 8086,
+  "stars": 8094,
   "stars_7d": 399,
   "forks": 695,
   "created_at": "2026-02-17T10:51:46Z",
@@ -61,7 +61,7 @@
   "discussions": [],
   "score": 52.8,
   "first_seen": "2026-12-25",
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "stars_history": [
     {
       "date": "2026-12-22",
@@ -82,6 +82,10 @@
     {
       "date": "2026-12-26",
       "stars": 8086
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 8094
     }
   ],
   "written_by": {

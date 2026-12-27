@@ -39,8 +39,8 @@
   "homepage": "https://playhorizon.dev",
   "install_command": "",
   "alternatives": [],
-  "stars": 16151,
-  "stars_7d": 805,
+  "stars": 16168,
+  "stars_7d": 735,
   "forks": 2592,
   "created_at": "2026-10-03T17:08:48Z",
   "pushed_at": "2026-12-20T12:23:16Z",
@@ -50,7 +50,7 @@
   "discussions": [],
   "score": 64.7,
   "first_seen": "2026-12-20",
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -83,6 +83,10 @@
     {
       "date": "2026-12-26",
       "stars": 16151
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 16168
     }
   ],
   "written_by": {

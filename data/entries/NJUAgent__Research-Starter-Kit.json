@@ -37,7 +37,7 @@
   "alternatives": [
     "pengsida/learning_research"
   ],
-  "stars": 11256,
+  "stars": 11257,
   "stars_7d": 0,
   "forks": 426,
   "created_at": "2026-08-29T06:04:35Z",
@@ -48,7 +48,7 @@
   "discussions": [],
   "score": 16.0,
   "first_seen": "2026-12-23",
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "stars_history": [
     {
       "date": "2026-12-23",
@@ -65,6 +65,10 @@
     {
       "date": "2026-12-26",
       "stars": 11256
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 11257
     }
   ],
   "kind": "directory",

@@ -47,7 +47,7 @@
   "homepage": "https://www.uupm.cc/",
   "install_command": "",
   "alternatives": [],
-  "stars": 172896,
+  "stars": 173262,
   "stars_7d": 6275,
   "forks": 17558,
   "created_at": "2025-11-30T11:36:31Z",
@@ -58,7 +58,7 @@
   "discussions": [],
   "score": 57.7,
   "first_seen": "2026-12-23",
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "stars_history": [
     {
       "date": "2026-12-22",
@@ -79,6 +79,10 @@
     {
       "date": "2026-12-26",
       "stars": 172896
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 173262
     }
   ],
   "written_by": {

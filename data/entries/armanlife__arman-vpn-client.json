@@ -36,7 +36,7 @@
   "homepage": "https://t.me/ArmanVPNClient",
   "install_command": "",
   "alternatives": [],
-  "stars": 2807,
+  "stars": 2833,
   "stars_7d": 315,
   "forks": 140,
   "created_at": "2026-10-18T11:20:02Z",
@@ -47,7 +47,7 @@
   "discussions": [],
   "score": 55.8,
   "first_seen": "2026-12-22",
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "stars_history": [
     {
       "date": "2026-12-22",
@@ -68,6 +68,10 @@
     {
       "date": "2026-12-26",
       "stars": 2807
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 2833
     }
   ],
   "written_by": {

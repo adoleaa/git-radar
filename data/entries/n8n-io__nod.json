@@ -51,7 +51,7 @@
     "browserbase/stagehand",
     "vercel/ai"
   ],
-  "stars": 8071,
+  "stars": 8079,
   "stars_7d": 0,
   "forks": 1213,
   "created_at": "2026-09-25T13:46:42Z",
@@ -62,11 +62,15 @@
   "discussions": [],
   "score": 31.0,
   "first_seen": "2026-12-26",
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "stars_history": [
     {
       "date": "2026-12-26",
       "stars": 8071
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 8079
     }
   ],
   "kind": "directory",

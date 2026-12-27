@@ -50,7 +50,7 @@
   "install_command": "",
   "alternatives": [],
   "stars": 1023,
-  "stars_7d": 497,
+  "stars_7d": 479,
   "forks": 813,
   "created_at": "2026-12-06T09:09:07Z",
   "pushed_at": "2026-12-25T05:28:34Z",
@@ -60,7 +60,7 @@
   "discussions": [],
   "score": 70.9,
   "first_seen": "2026-12-26",
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -92,6 +92,10 @@
     },
     {
       "date": "2026-12-26",
+      "stars": 1023
+    },
+    {
+      "date": "2026-12-27",
       "stars": 1023
     }
   ],

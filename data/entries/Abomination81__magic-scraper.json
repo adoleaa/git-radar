@@ -42,7 +42,7 @@
     "scrapy/scrapy",
     "apify/crawlee-python"
   ],
-  "stars": 591,
+  "stars": 595,
   "stars_7d": 295,
   "forks": 38,
   "created_at": "2026-12-24T22:23:31Z",
@@ -53,7 +53,7 @@
   "discussions": [],
   "score": 75.4,
   "first_seen": "2026-12-25",
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "stars_history": [
     {
       "date": "2026-12-25",
@@ -62,6 +62,10 @@
     {
       "date": "2026-12-26",
       "stars": 591
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 595
     }
   ],
   "written_by": {
