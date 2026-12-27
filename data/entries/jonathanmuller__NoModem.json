@@ -1,0 +1,87 @@
+{
+  "id": "jonathanmuller/NoModem",
+  "url": "https://github.com/jonathanmuller/NoModem",
+  "owner": "jonathanmuller",
+  "name": "NoModem",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/2054002?v=4",
+  "title": "NoModem",
+  "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+  "summary": "Implement LTE and 5G protocols entirely in software on an ESP32-S3 microcontroller without any external modem chip or physical SIM card.",
+  "why_trending": "Developers are exploring this project for turning the Wi-Fi radio of an inexpensive microcontroller into a software-defined cellular phone and network scanner using a SoftSIM.",
+  "highlights": [
+    "Software-defined radio approach using the ESP32-S3 Wi-Fi peripheral",
+    "Supports TCP and UDP sockets over real cellular networks",
+    "Includes a receive-only cell scanner for 4G and 5G bands"
+  ],
+  "category": "systems",
+  "tags": [
+    "esp32",
+    "lte",
+    "cellular",
+    "sdr",
+    "embedded",
+    "iot"
+  ],
+  "language": "C",
+  "license": "AGPL-3.0",
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 11947,
+  "stars_7d": 4495,
+  "forks": 1633,
+  "created_at": "2026-12-17T08:51:46Z",
+  "pushed_at": "2026-12-27T00:08:36Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 79.1,
+  "first_seen": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 5108
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 7452
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 9384
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 10567
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 11023
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 11249
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 11607
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 11883
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 11942
+    }
+  ],
+  "kind": "directory",
+  "launch_month": "2026-12",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

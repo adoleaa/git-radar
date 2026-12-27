@@ -1,53 +1,55 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "added": [
     {
-      "id": "drumih/turbo-fieldfare",
-      "stars": 7514
+      "id": "HuhDept/WinRust",
+      "stars": 16636
     },
     {
-      "id": "elder-plinius/T3MP3ST",
-      "stars": 7615
+      "id": "Leonxlnx/cinetic",
+      "stars": 13873
     },
     {
-      "id": "Mak5er/AirCard",
-      "stars": 7418
+      "id": "NVIDIA/NOCA",
+      "stars": 13432
     },
     {
-      "id": "deepseek-ai/DeepSpec",
-      "stars": 7375
+      "id": "jonathanmuller/NoModem",
+      "stars": 11947
     },
     {
-      "id": "harry0703/MangoDisk",
-      "stars": 7675
+      "id": "Clash-Projects/LastWave-Native",
+      "stars": 8012
     },
     {
-      "id": "truefoundry/trueforge",
-      "stars": 7369
-    },
-    {
-      "id": "PC2005-cloud/dsh-pet",
-      "stars": 7441
-    },
-    {
-      "id": "bilalgursen/liquid-glass",
-      "stars": 8167
+      "id": "mromidev/claude-animated-shorts",
+      "stars": 7823
     }
   ],
   "rejected": [
     {
-      "id": "Leonxlnx/earshot",
+      "id": "the-shop/mitnc",
       "by": "fact-checker",
-      "reason": "The claim in why_trending that developers are using it to equip coding agents is not supported by the README, metadata, or SIGNALS data."
+      "reason": "The entry's claim in 'why_trending' that developers are discussing this alternative license model is not supported by the README, metadata, or SIGNALS data."
     },
     {
-      "id": "Likely7/Veyra-NRVideo",
+      "id": "PopostAI/popost",
       "by": "fact-checker",
-      "reason": "The claim in \"why_trending\" that developers are exploring its real-time GPU enhancement pipeline is not supported by the README, metadata, or SIGNALS data."
+      "reason": "The entry claims the project supports 'over 20 agents including Codex and Claude Code', but this information is not present in the provided README or SIGNALS block."
+    },
+    {
+      "id": "TeamBitChord/BitChord",
+      "by": "fact-checker",
+      "reason": "The entry categorizes the project as \"ai-apps\" but the repository is a YouTube music client with no AI functionality, which is not supported by the README or metadata."
+    },
+    {
+      "id": "saadkamal/opensky",
+      "by": "fact-checker",
+      "reason": "The entry claims support for local AI integration via Ollama, which is not mentioned in the README or metadata; this claim is unsupported."
     }
   ],
   "errors": [],
   "stopped": null,
-  "directory_total": 175,
-  "remaining": 370
+  "directory_total": 181,
+  "remaining": 365
 }

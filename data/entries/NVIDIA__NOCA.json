@@ -1,0 +1,70 @@
+{
+  "id": "NVIDIA/NOCA",
+  "url": "https://github.com/NVIDIA/NOCA",
+  "owner": "NVIDIA",
+  "name": "NOCA",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/1728152?v=4",
+  "title": "NVIDIA NOCA",
+  "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+  "summary": "An experimental toolkit and computer-use agent for researchers studying secure desktop, browser, and terminal automation.",
+  "why_trending": "Researchers use it to run sandboxed AI agents across multiple target machines while managing security controls and tool approvals.",
+  "highlights": [
+    "Run tasks across isolated target virtual machines or SSH hosts",
+    "Configure separate models for planning, execution, and assessment",
+    "Inspect recorded actions, intermediate states, and outcomes"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "automation",
+    "security",
+    "cli",
+    "python"
+  ],
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [],
+  "homepage": "https://docs.nvidia.com/noca/docs/overview",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 13432,
+  "stars_7d": 0,
+  "forks": 1181,
+  "created_at": "2026-07-21T22:04:12Z",
+  "pushed_at": "2026-12-23T04:48:08Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 31.0,
+  "first_seen": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "stars_history": [
+    {
+      "date": "2026-12-21",
+      "stars": 6072
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 8614
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 11107
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 12107
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 12541
+    }
+  ],
+  "kind": "directory",
+  "launch_month": "2026-07",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}
