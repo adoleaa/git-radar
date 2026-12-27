@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-27",
+  "mode": "review",
+  "posts": [
+    [
+      "Git Radar, Sun 27 Dec 2026. Three projects from today's edition of the open-source repos developers are starting to use.\n\nThe full edition: ",
+      {
+        "link": "git-radar.com/edition/2026-12-27",
+        "url": "https://git-radar.com/edition/2026-12-27/?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-27"
+      },
+      "\n\n#opensource"
+    ],
+    [
+      "1/3 CyberTofue/Superintelligence-1 · Python",
+      "\n\n",
+      "A 72.9M parameter reasoning language model designed for math and science tasks, featuring a deep-and-thin transformer architecture.",
+      "\n\n",
+      {
+        "link": "git-radar.com/repo/CyberTofue/Superintelligence-1",
+        "url": "https://git-radar.com/repo/CyberTofue/Superintelligence-1?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-27"
+      }
+    ],
+    [
+      "2/3 anomalyco/bloodshot · C",
+      "\n\n",
+      "A code-first film studio that combines 3D modeling, path tracing, simulation, editing, and sound mixing into a single codebase.",
+      "\n\n",
+      {
+        "link": "git-radar.com/repo/anomalyco/bloodshot",
+        "url": "https://git-radar.com/repo/anomalyco/bloodshot?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-27"
+      }
+    ],
+    [
+      "3/3 stencil-hq/tern · Rust",
+      "\n\n",
+      "A native workspace and terminal multiplexer built in Rust without Electron, featuring persistent sessions and a GPU-accelerated UI stack.",
+      "\n\n",
+      {
+        "link": "git-radar.com/repo/stencil-hq/tern",
+        "url": "https://git-radar.com/repo/stencil-hq/tern?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-27"
+      }
+    ],
+    [
+      "Each summary is written by an AI model and checked against the project's README and GitHub data before it is published. One email a morning: ",
+      {
+        "link": "git-radar.com/newsletter",
+        "url": "https://git-radar.com/newsletter?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-27"
+      }
+    ]
+  ],
+  "ids": [
+    "CyberTofue/Superintelligence-1",
+    "anomalyco/bloodshot",
+    "stencil-hq/tern"
+  ],
+  "warnings": [],
+  "review": {
+    "issue": 19
+  }
+}
