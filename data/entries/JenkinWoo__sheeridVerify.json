@@ -1,0 +1,49 @@
+{
+  "id": "JenkinWoo/sheeridVerify",
+  "url": "https://github.com/JenkinWoo/sheeridVerify",
+  "owner": "JenkinWoo",
+  "name": "sheeridVerify",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/51308528?v=4",
+  "title": "SheeridVerify",
+  "description": "",
+  "summary": "A Node.js-based local web workbench and task queue designed for managing verification workflows, browser interactions, and status tracking.",
+  "why_trending": "Developers are using this workbench to locally coordinate browser automation and fetch-based status checks for educational verification testing.",
+  "highlights": [
+    "Local web workbench with task queue and concurrency control",
+    "Supports file uploads for document processing workflows",
+    "Session and password protection for API endpoints"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "nodejs",
+    "automation",
+    "workflow",
+    "web-workbench",
+    "verification"
+  ],
+  "language": "JavaScript",
+  "license": "ISC",
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 7114,
+  "stars_7d": 0,
+  "forks": 2587,
+  "created_at": "2026-11-06T09:28:09Z",
+  "pushed_at": "2026-11-06T09:54:37Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 22.0,
+  "first_seen": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-11",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

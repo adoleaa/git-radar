@@ -1,0 +1,49 @@
+{
+  "id": "elripalda/RecompLauncher",
+  "url": "https://github.com/elripalda/RecompLauncher",
+  "owner": "elripalda",
+  "name": "RecompLauncher",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/224081549?v=4",
+  "title": "RecompLauncher",
+  "description": "PC recomps, all in one place. Find, install, update and play PC recomps from one launcher.",
+  "summary": "A cross-platform launcher designed to find, install, update, and play native PC game re-compilations.",
+  "why_trending": "It provides a centralized interface for managing native PC game ports directly from developer releases while handling asset setup and cloud saves.",
+  "highlights": [
+    "One-click install and update directly from developer GitHub releases",
+    "Automatic backup of saves before every update with cloud sync support",
+    "Includes a full-screen Big Picture mode designed for controllers and TVs"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "launcher",
+    "gaming",
+    "rust",
+    "desktop",
+    "cross-platform"
+  ],
+  "language": "Rust",
+  "license": "GPL-3.0",
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 7246,
+  "stars_7d": 0,
+  "forks": 186,
+  "created_at": "2026-10-29T06:03:48Z",
+  "pushed_at": "2026-12-27T10:30:53Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

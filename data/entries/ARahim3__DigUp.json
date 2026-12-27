@@ -1,0 +1,64 @@
+{
+  "id": "ARahim3/DigUp",
+  "url": "https://github.com/ARahim3/DigUp",
+  "owner": "ARahim3",
+  "name": "DigUp",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/41390319?v=4",
+  "title": "DigUp",
+  "description": "Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.",
+  "summary": "Search local files on Mac, Windows, and Linux using natural language descriptions, powered by Google DeepMind's EmbeddingGemma 2.",
+  "why_trending": "It brings multimodal on-device search to local files, allowing users to query images, documents, audio, and video using natural language descriptions.",
+  "highlights": [
+    "Searches across photos, PDFs, documents, audio recordings, and videos",
+    "Runs entirely on-device with zero data leaving your computer",
+    "Supports cross-lingual search across more than 100 languages"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "semantic-search",
+    "embeddings",
+    "local-first",
+    "multimodal",
+    "swift"
+  ],
+  "language": "Swift",
+  "license": "MIT",
+  "topics": [
+    "embeddinggemma",
+    "embeddings",
+    "file-search",
+    "linux",
+    "llama-cpp",
+    "local-first",
+    "macos",
+    "menubar-app",
+    "multimodal",
+    "on-device",
+    "semantic-search",
+    "swift",
+    "tauri",
+    "windows"
+  ],
+  "homepage": "https://digup.arahim.dev",
+  "install_command": "brew install --cask arahim3/tap/digup",
+  "alternatives": [],
+  "stars": 7201,
+  "stars_7d": 0,
+  "forks": 562,
+  "created_at": "2026-10-08T20:37:51Z",
+  "pushed_at": "2026-10-26T20:44:04Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 27.0,
+  "first_seen": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

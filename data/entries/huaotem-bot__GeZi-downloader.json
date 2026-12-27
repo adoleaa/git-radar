@@ -1,0 +1,49 @@
+{
+  "id": "huaotem-bot/GeZi-downloader",
+  "url": "https://github.com/huaotem-bot/GeZi-downloader",
+  "owner": "huaotem-bot",
+  "name": "GeZi-downloader",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/336880705?v=4",
+  "title": "GeZi Downloader",
+  "description": "鸽子下载 —— Windows 上的四网盘下载器，支持夸克、UC、阿里云盘、迅雷云盘，可分享链接解析、免转存直链、多连接并发、边下边播与断点续传。",
+  "summary": "A Windows desktop downloader built with .NET Framework and WPF that supports multiple cloud storage providers with high-concurrency downloads.",
+  "why_trending": "Developers are exploring this utility for its multi-provider cloud storage support, high-concurrency connection handling, and embedded login management.",
+  "highlights": [
+    "Supports multiple major cloud storage providers and direct download links",
+    "High-concurrency multi-connection downloading with resume capabilities",
+    "Built-in WebView2 integration for automated account authentication"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "downloader",
+    "windows",
+    "wpf",
+    "dotnet",
+    "csharp"
+  ],
+  "language": "C#",
+  "license": "AGPL-3.0",
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 7246,
+  "stars_7d": 0,
+  "forks": 668,
+  "created_at": "2026-10-04T07:16:03Z",
+  "pushed_at": "2026-12-27T15:00:39Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

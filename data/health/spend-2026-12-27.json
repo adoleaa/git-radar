@@ -1,11 +1,11 @@
 {
   "usd": 0.0,
-  "calls": 109,
-  "input_tokens": 332639,
-  "output_tokens": 18103,
+  "calls": 129,
+  "input_tokens": 396746,
+  "output_tokens": 21238,
   "by_provider": {
-    "gemini/gemini-3.5-flash-lite": 56,
-    "groq/openai/gpt-oss-120b": 38,
-    "gemini/gemini-3.1-flash-lite": 15
+    "gemini/gemini-3.5-flash-lite": 66,
+    "groq/openai/gpt-oss-120b": 46,
+    "gemini/gemini-3.1-flash-lite": 17
   }
 }

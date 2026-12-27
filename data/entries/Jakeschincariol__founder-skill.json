@@ -1,0 +1,56 @@
+{
+  "id": "Jakeschincariol/founder-skill",
+  "url": "https://github.com/Jakeschincariol/founder-skill",
+  "owner": "Jakeschincariol",
+  "name": "founder-skill",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/196724947?v=4",
+  "title": "Founder Skill",
+  "description": "Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Jobs, a marketing director, a CFO, and a consumer panel of 100 buyer agents. Free, MIT.",
+  "summary": "Eleven Claude skills that test business ideas, unit economics, marketing, and pricing before launch.",
+  "why_trending": "Developers are using these structured Claude sub-agents and Python scripts to simulate consumer panels and analyze unit economics for new business ideas.",
+  "highlights": [
+    "Simulates a consumer panel of buyer agents to test pitches",
+    "Calculates unit economics, profit margins, and break-even points",
+    "Combines published frameworks from Hormozi, Thiel, and Jobs"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "claude-skills",
+    "startup",
+    "unit-economics",
+    "subagents",
+    "business-plan"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "business-plan",
+    "claude-code",
+    "claude-skills",
+    "startup",
+    "subagents",
+    "unit-economics"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 7225,
+  "stars_7d": 0,
+  "forks": 963,
+  "created_at": "2026-10-07T01:07:13Z",
+  "pushed_at": "2026-10-07T01:07:17Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 27.0,
+  "first_seen": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

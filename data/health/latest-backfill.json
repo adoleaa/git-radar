@@ -2,53 +2,51 @@
   "date": "2026-12-27",
   "added": [
     {
-      "id": "nexu-io/opengame",
-      "stars": 7836
+      "id": "Jakeschincariol/founder-skill",
+      "stars": 7225
     },
     {
-      "id": "EL4CTEO/blender-skills",
-      "stars": 7792
+      "id": "ARahim3/DigUp",
+      "stars": 7201
     },
     {
-      "id": "WhiteBr1ck/agy-powertools",
-      "stars": 7460
+      "id": "DEEIX-AI/Winc",
+      "stars": 7336
     },
     {
-      "id": "simbasjungles/free-my-tv",
-      "stars": 7383
+      "id": "mizorewww/laya-mlx",
+      "stars": 7166
     },
     {
-      "id": "larashero3-dotcom/lieflat-charts",
-      "stars": 7275
+      "id": "elripalda/RecompLauncher",
+      "stars": 7246
     },
     {
-      "id": "simplexai-labs/linger",
-      "stars": 7265
+      "id": "bashalarmistalt/decimen-optical-transfer",
+      "stars": 7140
     },
     {
-      "id": "Hisn00w/ASu-skills",
-      "stars": 7204
+      "id": "QingYunA/answer-me-with-html",
+      "stars": 7140
+    },
+    {
+      "id": "JenkinWoo/sheeridVerify",
+      "stars": 7114
+    },
+    {
+      "id": "huaotem-bot/GeZi-downloader",
+      "stars": 7246
     }
   ],
   "rejected": [
     {
-      "id": "mmparko/dsh-purge",
-      "by": "editor",
-      "reason": "Tool whose main purpose is harness jailbreak and bypassing AI restrictions."
-    },
-    {
-      "id": "yangbin1322/hongguo-player",
+      "id": "Tencent/LoopForge",
       "by": "fact-checker",
-      "reason": "The entry lists the category as \"web-frontend\", but the README describes the project as a desktop client for Windows/macOS, not a web‑frontend; this claim is not supported by the provided data."
-    },
-    {
-      "id": "FortoGraphy/prism-download-manager",
-      "by": "filters",
-      "reason": "filler topics typical of download lures: download-accelerator, download-manager"
+      "reason": "License claim \"NOASSERTION\" is not supported; README indicates MIT license"
     }
   ],
   "errors": [],
   "stopped": null,
-  "directory_total": 188,
-  "remaining": 349
+  "directory_total": 197,
+  "remaining": 339
 }

@@ -1,0 +1,59 @@
+{
+  "id": "DEEIX-AI/Winc",
+  "url": "https://github.com/DEEIX-AI/Winc",
+  "owner": "DEEIX-AI",
+  "name": "Winc",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/282221413?v=4",
+  "title": "Winc",
+  "description": "winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.",
+  "summary": "A desktop editor built with Rust and a custom UI toolkit, designed for fast startup, low memory usage, and smooth scrolling through large files.",
+  "why_trending": "Developers are exploring Winc for its custom CPUI toolkit, achieving rapid cold starts and high performance when handling large codebases.",
+  "highlights": [
+    "Cold starts in under a hundred milliseconds",
+    "Handles gigabyte-sized files smoothly",
+    "Includes built-in LSP, Git, and terminal support"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "editor",
+    "rust",
+    "ide",
+    "git",
+    "terminal"
+  ],
+  "language": "Rust",
+  "license": "GPL-3.0",
+  "topics": [
+    "cpui",
+    "editor",
+    "git",
+    "ide",
+    "rust",
+    "terminal"
+  ],
+  "homepage": "https://winc.si",
+  "install_command": "brew install --cask winc",
+  "alternatives": [
+    "zed-industries/zed",
+    "neovim/neovim"
+  ],
+  "stars": 7336,
+  "stars_7d": 0,
+  "forks": 601,
+  "created_at": "2026-11-04T06:14:04Z",
+  "pushed_at": "2026-12-27T17:14:33Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-11",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

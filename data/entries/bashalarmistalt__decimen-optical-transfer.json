@@ -1,0 +1,53 @@
+{
+  "id": "bashalarmistalt/decimen-optical-transfer",
+  "url": "https://github.com/bashalarmistalt/decimen-optical-transfer",
+  "owner": "bashalarmistalt",
+  "name": "decimen-optical-transfer",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/311128416?v=4",
+  "title": "Decimen Optical Transfer",
+  "description": "",
+  "summary": "Transfer files between devices using an animated stream of QR codes displayed on a screen and captured by a camera.",
+  "why_trending": "Developers are exploring this project for its browser-based implementation of fountain-coded optical file transfers that operate entirely without a network path.",
+  "highlights": [
+    "Transfers files up to 64 MB using animated QR codes",
+    "Uses Luby transform fountain codes so dropped frames never hurt correctness",
+    "Works offline after the first visit with no app installation required"
+  ],
+  "category": "web-frontend",
+  "tags": [
+    "qr-code",
+    "file-transfer",
+    "fountain-codes",
+    "air-gapped",
+    "typescript"
+  ],
+  "language": "TypeScript",
+  "license": "AGPL-3.0",
+  "topics": [],
+  "homepage": "https://decimen.app/",
+  "install_command": "",
+  "alternatives": [
+    "mohankumarelec/airgapped-qr-code-transfer",
+    "divan/txqr",
+    "sz3/libcimbar"
+  ],
+  "stars": 7140,
+  "stars_7d": 0,
+  "forks": 849,
+  "created_at": "2026-07-30T18:17:54Z",
+  "pushed_at": "2026-11-25T23:54:48Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 16.0,
+  "first_seen": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-07",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}
