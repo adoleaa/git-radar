@@ -32,7 +32,7 @@
   "homepage": "https://dsbot.app",
   "install_command": "npx @deepseek-ai/dsh@0.2.2-rc.5 plugin --profile web add ds-bot",
   "alternatives": [],
-  "stars": 11076,
+  "stars": 11080,
   "stars_7d": 0,
   "forks": 1141,
   "created_at": "2026-10-07T15:37:36Z",
@@ -59,7 +59,7 @@
     },
     {
       "date": "2026-12-27",
-      "stars": 11076
+      "stars": 11080
     }
   ],
   "kind": "directory",

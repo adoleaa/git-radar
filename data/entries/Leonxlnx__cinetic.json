@@ -34,8 +34,8 @@
   "homepage": "",
   "install_command": "npx skills add Leonxlnx/cinetic --skill cinetic-studio",
   "alternatives": [],
-  "stars": 14072,
-  "stars_7d": 7366,
+  "stars": 14170,
+  "stars_7d": 7464,
   "forks": 875,
   "created_at": "2026-09-28T22:57:22Z",
   "pushed_at": "2026-12-26T18:28:23Z",
@@ -81,7 +81,7 @@
     },
     {
       "date": "2026-12-27",
-      "stars": 14072
+      "stars": 14170
     }
   ],
   "kind": "directory",
