@@ -1,142 +1,162 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "published": [
     {
-      "id": "anomalyco/blood",
+      "id": "CyberTofue/Superintelligence-1",
+      "score": 86.6
+    },
+    {
+      "id": "anomalyco/bloodshot",
       "score": 82.0
     },
     {
-      "id": "future-agi/omega",
-      "score": 82.0
+      "id": "stencil-hq/tern",
+      "score": 78.5
     },
     {
-      "id": "pingdotgg/t3os",
-      "score": 82.0
+      "id": "Mukicheung/SymHost",
+      "score": 74.6
     },
     {
-      "id": "context-dot-dev/blood-browser",
-      "score": 82.0
+      "id": "Heman10x-NGU/llama.blood",
+      "score": 72.7
     },
     {
-      "id": "codeWithNitish01/OpenUltron",
-      "score": 80.5
+      "id": "EynaExp/reva",
+      "score": 72.1
     },
     {
-      "id": "LewisOrton/tailremote",
-      "score": 78.2
-    },
-    {
-      "id": "NVlabs/nanolize",
-      "score": 77.7
-    },
-    {
-      "id": "danielwh2/dormer",
-      "score": 77.5
-    },
-    {
-      "id": "doorlessai/explainer-video",
-      "score": 77.3
-    },
-    {
-      "id": "yushui2022/Moltskin-Browser",
-      "score": 77.0
-    },
-    {
-      "id": "ACE-Music/ACE-Music-V1-Flash",
-      "score": 76.1
-    },
-    {
-      "id": "mirabase/mirabase",
-      "score": 72.6
-    },
-    {
-      "id": "dyno-lang/dyno",
-      "score": 72.4
-    },
-    {
-      "id": "hg552/magpie-armor",
+      "id": "resarytrew/bookworm",
       "score": 71.9
     },
     {
-      "id": "synvia-corp/Open-Higgsfield",
-      "score": 71.7
+      "id": "DerpcatMusic/KONTRA",
+      "score": 71.0
     },
     {
-      "id": "rysana-os/ftlc",
-      "score": 71.6
+      "id": "sergebulaev/linkedin-skills",
+      "score": 68.2
     },
     {
-      "id": "clipy-recorder/video-to-markdown",
-      "score": 70.9
+      "id": "mrnote-ai/MRNote",
+      "score": 67.4
     },
     {
-      "id": "hawerjamon/gpt-pojia",
-      "score": 70.2
+      "id": "zhengnanli/round-gauge",
+      "score": 67.4
     },
     {
-      "id": "Audrey-cn/agent-dispatch",
-      "score": 69.7
+      "id": "Nwflower/Reims-Go",
+      "score": 67.2
     },
     {
-      "id": "abdelrahmanwesamgad/agentaudit",
-      "score": 69.5
+      "id": "bpx03/QEngine",
+      "score": 67.0
     },
     {
-      "id": "HyunSeob/droidpod",
-      "score": 69.2
+      "id": "Joker-x-dev/DeftHand",
+      "score": 66.8
     },
     {
-      "id": "EstebanPdN/twilight-princess-3d",
-      "score": 68.1
+      "id": "daugf2527/maiyulao-cad",
+      "score": 66.7
     },
     {
-      "id": "picogeeks/blip",
-      "score": 67.6
+      "id": "Offgrid-Research/awesome-abliterated-models",
+      "score": 65.6
     },
     {
-      "id": "O2eg/prompt-and-agent-engineering",
-      "score": 67.5
+      "id": "SuhZhang/AsyncRUA",
+      "score": 65.3
     },
     {
-      "id": "alexistb2904/DashHub",
-      "score": 67.5
+      "id": "Misakago/langcore-live2d-studio",
+      "score": 64.0
+    },
+    {
+      "id": "matheusmongarde/zapflow",
+      "score": 63.9
+    },
+    {
+      "id": "Tencent-Hunyuan/Hy4.1-flash",
+      "score": 63.7
+    },
+    {
+      "id": "ibelick/skills",
+      "score": 63.3
+    },
+    {
+      "id": "oktin-labs/oktin",
+      "score": 63.0
+    },
+    {
+      "id": "dialectmaterial/extensa",
+      "score": 62.8
+    },
+    {
+      "id": "Panniantong/Agent-Reach",
+      "score": 62.5
+    },
+    {
+      "id": "nrdxp/grounding-necessity",
+      "score": 62.1
     }
   ],
   "rejected": [
     {
-      "id": "fursonek/smooth",
+      "id": "Aero-by-AI/live-weights",
       "by": "fact-checker",
-      "reason": "The entry categorizes the project as \"web-frontend\", but the repository is a native Windows 11 shell replacement written in Rust, not a web frontend."
+      "reason": "The claim in 'why_trending' that the project is gaining attention for providing a gdb-style external debugger is not supported by the README, metadata, or SIGNALS data."
     },
     {
-      "id": "sai2fast/zword",
+      "id": "huggingface/funes",
       "by": "fact-checker",
-      "reason": "The claim that the project is gaining traction following discussion on Hacker News is not supported by the README, metadata, or SIGNALS data."
+      "reason": "The entry's why_trending claim about recent Hacker News discussions is not supported by the README, metadata, or SIGNALS data."
     },
     {
-      "id": "hridaya423/kelvin",
+      "id": "villevu/UnhobbleX",
       "by": "fact-checker",
-      "reason": "The claim in 'why_trending' about recent discussions around Model Context Protocol integration and AI‑assisted circuit design is not supported by the README, repository metadata, or SIGNALS data."
+      "reason": "The claim that the project gained attention on Hacker News is not supported by the README, metadata, or SIGNALS data"
     },
     {
-      "id": "zach0028/oxil",
+      "id": "vzdr/cantic-maze",
+      "by": "fact-checker",
+      "reason": "The claim that the project gained traction on Hacker News is not supported by the provided SIGNALS or README."
+    },
+    {
+      "id": "corpdock-ai/corpdock",
       "by": "editor",
-      "reason": "The repository name and description contain likely fictional elements and inflated benchmarks (such as M1 to M6 support and unverified Qwen4/Mistral 5 models that do not exist), indicating a low-quality or speculative project."
+      "reason": "The README is truncated/incomplete and ends abruptly."
     },
     {
-      "id": "gogoymh/ontology-anything",
+      "id": "erkamyaman/sleepytoken",
       "by": "fact-checker",
-      "reason": "The entry claims the project gained traction on Hacker News, but neither the README nor the SIGNALS data mention Hacker News, so this claim is unsupported."
+      "reason": "The claim in \"why_trending\" that developers are talking about it is not supported by the README, repository metadata, or the SIGNALS block."
     },
     {
-      "id": "khang99kl/antigravity-pojia",
-      "by": "editor",
-      "reason": "Tool whose main purpose is jailbreaking or bypassing AI restrictions."
-    },
-    {
-      "id": "dreamshiftdev/dreamshift",
+      "id": "MassLab-SII/WorldAAKit",
       "by": "fact-checker",
-      "reason": "The highlights section claims support for 'Codex', but the README lists 'Claude Code, Codex, Antigravity or a model of your choice'. While Codex is mentioned, the entry omits 'Antigravity' and implies a limited list, which is slightly misleading.; The highlights section claims support for 'WhatsApp', but the README does not explicitly mention WhatsApp as a supported notification channel; it only m"
+      "reason": "The claim that the repository is trending due to recent discussion on Hacker News is not supported by the README, metadata, or SIGNALS data."
+    },
+    {
+      "id": "svviitzerland/nginr",
+      "by": "fact-checker",
+      "reason": "The why_trending statement is speculative and not supported by the README, metadata, or SIGNALS data"
+    },
+    {
+      "id": "xikhar/pixelcore",
+      "by": "fact-checker",
+      "reason": "The claim in why_trending that developers are trying it out to empower AI coding agents to plan, build, and iteratively refine complex pixel art assets and mini-games is not supported by the README, repository metadata, or SIGNALS."
+    },
+    {
+      "id": "QazSmartVision-AI/PalmSDK-Android-iOS",
+      "by": "fact-checker",
+      "reason": "The entry states the project has no license, but the README clearly indicates the SDK requires a license to run, contradicting the claim."
+    },
+    {
+      "id": "AYproject/XIAO-Robot-Lab",
+      "by": "fact-checker",
+      "reason": "The claim in why_trending about developers exploring the project for embodied desktop robots is not supported by the README, metadata, or SIGNALS data; The entry's highlights mention \"BLE integration with ESP32‑S3 differential drive chassis\" which is not explicitly confirmed in the provided README excerpt (the README mentions ESP32‑S3 controller but does not state BLE integration with a differenti"
     }
   ],
   "errors": [],

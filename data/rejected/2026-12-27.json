@@ -1,0 +1,57 @@
+[
+  {
+    "id": "Aero-by-AI/live-weights",
+    "by": "fact-checker",
+    "reason": "The claim in 'why_trending' that the project is gaining attention for providing a gdb-style external debugger is not supported by the README, metadata, or SIGNALS data."
+  },
+  {
+    "id": "huggingface/funes",
+    "by": "fact-checker",
+    "reason": "The entry's why_trending claim about recent Hacker News discussions is not supported by the README, metadata, or SIGNALS data."
+  },
+  {
+    "id": "villevu/UnhobbleX",
+    "by": "fact-checker",
+    "reason": "The claim that the project gained attention on Hacker News is not supported by the README, metadata, or SIGNALS data"
+  },
+  {
+    "id": "vzdr/cantic-maze",
+    "by": "fact-checker",
+    "reason": "The claim that the project gained traction on Hacker News is not supported by the provided SIGNALS or README."
+  },
+  {
+    "id": "corpdock-ai/corpdock",
+    "by": "editor",
+    "reason": "The README is truncated/incomplete and ends abruptly."
+  },
+  {
+    "id": "erkamyaman/sleepytoken",
+    "by": "fact-checker",
+    "reason": "The claim in \"why_trending\" that developers are talking about it is not supported by the README, repository metadata, or the SIGNALS block."
+  },
+  {
+    "id": "MassLab-SII/WorldAAKit",
+    "by": "fact-checker",
+    "reason": "The claim that the repository is trending due to recent discussion on Hacker News is not supported by the README, metadata, or SIGNALS data."
+  },
+  {
+    "id": "svviitzerland/nginr",
+    "by": "fact-checker",
+    "reason": "The why_trending statement is speculative and not supported by the README, metadata, or SIGNALS data"
+  },
+  {
+    "id": "xikhar/pixelcore",
+    "by": "fact-checker",
+    "reason": "The claim in why_trending that developers are trying it out to empower AI coding agents to plan, build, and iteratively refine complex pixel art assets and mini-games is not supported by the README, repository metadata, or SIGNALS."
+  },
+  {
+    "id": "QazSmartVision-AI/PalmSDK-Android-iOS",
+    "by": "fact-checker",
+    "reason": "The entry states the project has no license, but the README clearly indicates the SDK requires a license to run, contradicting the claim."
+  },
+  {
+    "id": "AYproject/XIAO-Robot-Lab",
+    "by": "fact-checker",
+    "reason": "The claim in why_trending about developers exploring the project for embodied desktop robots is not supported by the README, metadata, or SIGNALS data; The entry's highlights mention \"BLE integration with ESP32‑S3 differential drive chassis\" which is not explicitly confirmed in the provided README excerpt (the README mentions ESP32‑S3 controller but does not state BLE integration with a differenti"
+  }
+]

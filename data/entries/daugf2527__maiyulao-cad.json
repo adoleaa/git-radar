@@ -1,0 +1,105 @@
+{
+  "id": "daugf2527/maiyulao-cad",
+  "url": "https://github.com/daugf2527/maiyulao-cad",
+  "owner": "daugf2527",
+  "name": "maiyulao-cad",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/206500558?v=4",
+  "title": "Maiyulao CAD",
+  "description": "Maiyulao CAD（卖鱼佬看图王）: AI画CAD图·DeepSeek画CAD·不装AutoCAD/天正看DWG·焊点图·一句话生成户型图·DWG批量转PDF·自动算量·AI审图查假尺寸 | Let any AI read, draw & measure DWG/DXF, text to CAD, DWG MCP, quantity takeoff. Free, local, Mac/Win/Linux/Android | QQ群450053762",
+  "summary": "An open-source tool enabling AI models to read, draw, and measure DWG and DXF files locally without AutoCAD.",
+  "why_trending": "It is gaining traction as developers use it to connect local AI agents and Model Context Protocol (MCP) servers directly to computer-aided design files.",
+  "highlights": [
+    "Supports local DWG and DXF reading, measuring, and drawing via AI",
+    "Performs automatic quantity takeoff and fake dimension audits",
+    "Operates across Windows, macOS, Linux, and Android without external CAD dependencies"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "cad",
+    "ai-agents",
+    "mcp",
+    "deepseek",
+    "rust"
+  ],
+  "language": "Rust",
+  "license": "AGPL-3.0",
+  "topics": [
+    "ai-agents",
+    "autocad-alternative",
+    "bom",
+    "cad",
+    "cad-automation",
+    "claude-code",
+    "codex",
+    "cursor",
+    "deepseek",
+    "drawing-review",
+    "dwg",
+    "dwg-to-pdf",
+    "dwg-viewer",
+    "dxf",
+    "floor-plan",
+    "mcp",
+    "mcp-server",
+    "quantity-takeoff",
+    "rust",
+    "text-to-cad"
+  ],
+  "homepage": "https://github.com/daugf2527/maiyulao-cad#readme",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 940,
+  "stars_7d": 312,
+  "forks": 145,
+  "created_at": "2026-12-09T00:13:59Z",
+  "pushed_at": "2026-12-27T11:40:57Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 66.7,
+  "first_seen": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 598
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 628
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 671
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 721
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 748
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 775
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 835
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 895
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 940
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "Tencent-Hunyuan/Hy4.1-flash",
+  "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+  "owner": "Tencent-Hunyuan",
+  "name": "Hy4.1-flash",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/210980732?v=4",
+  "title": "Hy4.1 Flash",
+  "description": "",
+  "summary": "A cost-effective multimodal mixture-of-experts model featuring 220B total parameters, native vision support, and a 1M token context window.",
+  "why_trending": "The model is gaining attention following discussions on Hacker News for its hybrid attention architecture and latent mixture-of-experts design.",
+  "highlights": [
+    "Supports a context window of up to 1M tokens",
+    "Natively accepts text and image inputs",
+    "Includes a built-in drafter for speculative decoding"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "artificial-intelligence",
+    "large-language-models",
+    "mixture-of-experts",
+    "multimodal",
+    "machine-learning"
+  ],
+  "language": null,
+  "license": "NOASSERTION",
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [
+    "deepseek-ai/DeepSeek-V3"
+  ],
+  "stars": 112,
+  "stars_7d": 112,
+  "forks": 7,
+  "created_at": "2026-12-22T07:17:17Z",
+  "pushed_at": "2026-12-24T08:06:13Z",
+  "sources": [
+    "hackernews"
+  ],
+  "discussions": [
+    {
+      "source": "hackernews",
+      "title": "Hy4.1 Flash",
+      "url": "https://news.ycombinator.com/item?id=51053113"
+    }
+  ],
+  "score": 63.7,
+  "first_seen": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "stars_history": [
+    {
+      "date": "2026-12-26",
+      "stars": 111
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 112
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

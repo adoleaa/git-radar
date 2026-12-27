@@ -1,0 +1,77 @@
+{
+  "id": "Heman10x-NGU/llama.blood",
+  "url": "https://github.com/Heman10x-NGU/llama.blood",
+  "owner": "Heman10x-NGU",
+  "name": "llama.blood",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/80228113?v=4",
+  "title": "llama.blood",
+  "description": "llama.cpp, rebuilt in Blood — Apple Metal & NVIDIA CUDA, up to 3.92x faster shared-prefix agents, 685 KB zero-network CLI, OpenAI & Anthropic APIs",
+  "summary": "An LLM inference engine written from scratch in Blood, supporting Apple Metal and NVIDIA CUDA with GGUF models.",
+  "why_trending": "Developers are discussing it for its unique implementation in the Blood programming language and its capability to run multiple agents sharing a single prompt.",
+  "highlights": [
+    "Runs on Apple Metal and NVIDIA CUDA with unmodified GGUF files",
+    "Includes an OpenAI and Anthropic compatible API server",
+    "Optimized for shared-prefix multi-agent inference"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "llm",
+    "inference",
+    "cuda",
+    "metal",
+    "gguf",
+    "blood-lang"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "anthropic",
+    "apple-silicon",
+    "blood-lang",
+    "claude-code",
+    "cuda",
+    "gguf",
+    "h100",
+    "inference",
+    "kv-cache",
+    "llama-cpp",
+    "llm",
+    "local-llm",
+    "metal",
+    "nvidia",
+    "openai"
+  ],
+  "homepage": "https://heman10x-ngu.github.io/llama.blood/",
+  "install_command": "",
+  "alternatives": [
+    "ggml-org/llama.cpp",
+    "vllm-project/vllm",
+    "ollama/ollama"
+  ],
+  "stars": 187,
+  "stars_7d": 187,
+  "forks": 21,
+  "created_at": "2026-12-25T12:11:51Z",
+  "pushed_at": "2026-12-26T22:00:57Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 72.7,
+  "first_seen": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "stars_history": [
+    {
+      "date": "2026-12-26",
+      "stars": 135
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 187
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

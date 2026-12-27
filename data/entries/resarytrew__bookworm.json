@@ -1,0 +1,77 @@
+{
+  "id": "resarytrew/bookworm",
+  "url": "https://github.com/resarytrew/bookworm",
+  "owner": "resarytrew",
+  "name": "bookworm",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/173765881?v=4",
+  "title": "Bookworm",
+  "description": "Bookworm is a 3D PDF, EPUB, FB2, TXT reader with realistic page turns, handwritten annotations, adjustable lighting and a browser-local bookshelf.",
+  "summary": "A 3D browser-based reader for PDF, EPUB, FB2, TXT, and CBZ files with realistic page turns, annotations, and a local bookshelf.",
+  "why_trending": "It gained attention following discussions on Hacker News for its realistic three-dimensional rendering and browser-local document management.",
+  "highlights": [
+    "Renders books in 3D with page bending and stack physics",
+    "Supports PDF, EPUB, FB2, TXT, and CBZ formats locally",
+    "Includes annotation tools like highlighting and margin notes"
+  ],
+  "category": "web-frontend",
+  "tags": [
+    "pdf-reader",
+    "ebook-reader",
+    "threejs",
+    "react",
+    "typescript",
+    "annotations"
+  ],
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "annotations",
+    "bookworm",
+    "ebook-reader",
+    "github-pages",
+    "indexeddb",
+    "nextjs",
+    "page-flip",
+    "pdf-reader",
+    "pdfjs",
+    "react",
+    "threejs",
+    "typescript",
+    "webgl"
+  ],
+  "homepage": "https://resarytrew.github.io/bookworm/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 114,
+  "stars_7d": 114,
+  "forks": 4,
+  "created_at": "2026-12-26T03:27:41Z",
+  "pushed_at": "2026-12-27T09:14:54Z",
+  "sources": [
+    "hackernews"
+  ],
+  "discussions": [
+    {
+      "source": "hackernews",
+      "title": "Bookworm is a 3D PDF reader",
+      "url": "https://news.ycombinator.com/item?id=51058093"
+    }
+  ],
+  "score": 71.9,
+  "first_seen": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "stars_history": [
+    {
+      "date": "2026-12-26",
+      "stars": 99
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 114
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "Panniantong/Agent-Reach",
+  "url": "https://github.com/Panniantong/Agent-Reach",
+  "owner": "Panniantong",
+  "name": "Agent-Reach",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/73925474?u=2686ba4dd12c5f75509c0cee611efb37b25fb0b6&v=4",
+  "title": "Agent Reach",
+  "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+  "summary": "An open-source tool that gives AI agents access to search and read content across platforms like Twitter, Reddit, YouTube, and GitHub.",
+  "why_trending": "The project is gaining significant traction on GitHub for providing local and cloud-based AI agents with comprehensive internet reading capabilities without requiring paid APIs.",
+  "highlights": [
+    "Supports multiple platforms including Bilibili, V2EX, Reddit, and GitHub",
+    "Integrates with popular agents like Claude Code, Cursor, and Codex",
+    "Provides zero API fee local usage and optional cloud integration"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agent",
+    "cli",
+    "web-scraper",
+    "python",
+    "mcp"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "agent-infrastructure",
+    "ai-agent",
+    "ai-search",
+    "automation",
+    "bilibili",
+    "claude-code",
+    "cli",
+    "cursor",
+    "free-api",
+    "llm-tools",
+    "mcp",
+    "python",
+    "reddit-scraper",
+    "twitter-scraper",
+    "web-scraper",
+    "xiaohongshu",
+    "youtube-transcript"
+  ],
+  "homepage": "https://agent-reach.ai",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 125745,
+  "stars_7d": 9625,
+  "forks": 11403,
+  "created_at": "2026-02-24T02:10:24Z",
+  "pushed_at": "2026-12-24T13:38:02Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 62.5,
+  "first_seen": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "stars_history": [
+    {
+      "date": "2026-12-27",
+      "stars": 125745
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

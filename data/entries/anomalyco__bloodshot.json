@@ -1,0 +1,56 @@
+{
+  "id": "anomalyco/bloodshot",
+  "url": "https://github.com/anomalyco/bloodshot",
+  "owner": "anomalyco",
+  "name": "bloodshot",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/66570915?v=4",
+  "title": "Bloodshot",
+  "description": "A code-first film studio written in Blood",
+  "summary": "A code-first film studio that combines 3D modeling, path tracing, simulation, editing, and sound mixing into a single codebase.",
+  "why_trending": "Gained sudden attention on GitHub as a new release for writing films directly in code instead of traditional video editing applications.",
+  "highlights": [
+    "Hardware-accelerated path tracing and 3D modeling in code",
+    "Multi-track timeline and sound synthesis on a unified beat grid",
+    "Compiles to a single standalone binary with deterministic frame rendering"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "film-studio",
+    "path-tracing",
+    "graphics",
+    "animation",
+    "audio"
+  ],
+  "language": "C",
+  "license": "MIT",
+  "topics": [],
+  "homepage": "",
+  "install_command": "brew install anomalyco/tap/bloodshot",
+  "alternatives": [],
+  "stars": 3665,
+  "stars_7d": 3665,
+  "forks": 173,
+  "created_at": "2026-12-25T22:13:37Z",
+  "pushed_at": "2026-12-27T11:32:29Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 82.0,
+  "first_seen": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "stars_history": [
+    {
+      "date": "2026-12-26",
+      "stars": 2741
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 3665
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

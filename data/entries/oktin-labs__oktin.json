@@ -1,0 +1,80 @@
+{
+  "id": "oktin-labs/oktin",
+  "url": "https://github.com/oktin-labs/oktin",
+  "owner": "oktin-labs",
+  "name": "oktin",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/370742390?v=4",
+  "title": "Oktin",
+  "description": "Headless LLM inference engine (Rust runtime + native GPU kernels) — 1.13 MiB, direct SafeTensors, private by default.",
+  "summary": "A headless, lightweight LLM inference engine written in Rust with native GPU kernels, designed to run standard SafeTensors models directly.",
+  "why_trending": "The project is gaining traction as a new and rising tool in the local LLM space for offering a tiny footprint without requiring GGUF conversion or Python dependencies.",
+  "highlights": [
+    "Direct execution of Hugging Face SafeTensors without conversion",
+    "Extremely small binary size with CPU and NVIDIA GPU support",
+    "Embeddable via Rust, C ABI, or an OpenAI-compatible local edge server"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "rust",
+    "llm",
+    "ai-inference",
+    "safetensors",
+    "cuda"
+  ],
+  "language": "Rust",
+  "license": "NOASSERTION",
+  "topics": [
+    "ai-inference",
+    "ai-runtime",
+    "anthropic",
+    "c-abi",
+    "cuda",
+    "edge-ai",
+    "llm",
+    "llm-inference",
+    "local-llm",
+    "metal",
+    "openai-compatible",
+    "quantization",
+    "reproducible-builds",
+    "rocm",
+    "rust",
+    "safetensors",
+    "sbom",
+    "simd",
+    "vulkan",
+    "zero-data-retention"
+  ],
+  "homepage": "https://oktin-labs.github.io/",
+  "install_command": "",
+  "alternatives": [
+    "ggml-org/llama.cpp",
+    "vllm-project/vllm"
+  ],
+  "stars": 83,
+  "stars_7d": 83,
+  "forks": 10,
+  "created_at": "2026-12-21T15:13:28Z",
+  "pushed_at": "2026-12-27T11:11:23Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 63.0,
+  "first_seen": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "stars_history": [
+    {
+      "date": "2026-12-26",
+      "stars": 65
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 83
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "DerpcatMusic/KONTRA",
+  "url": "https://github.com/DerpcatMusic/KONTRA",
+  "owner": "DerpcatMusic",
+  "name": "KONTRA",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/35739233?u=a0ba30434f836f4b844d582235b04947e22ede2e&v=4",
+  "title": "KONTRA",
+  "description": "Free, open-source sampler that plays Kontakt and UVI / Falcon libraries. CLAP, VST3, AU and standalone for Windows, macOS and Linux.",
+  "summary": "Free, open-source sampler written in Rust that plays Kontakt and UVI/Falcon sample libraries as a CLAP, VST3, AU, or standalone application.",
+  "why_trending": "Gained attention for its rapid release cadence and open-source approach to supporting proprietary sample library formats.",
+  "highlights": [
+    "Supports CLAP, VST3, AU, and standalone formats across major operating systems",
+    "Translates library zones, effects, and scripts into a shared instrument model",
+    "Built entirely in Rust for audio performance"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "audio",
+    "sampler",
+    "rust",
+    "vst3",
+    "clap",
+    "music-production"
+  ],
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "topics": [
+    "audio",
+    "audio-plugin",
+    "clap",
+    "dsp",
+    "kontakt",
+    "linux-audio",
+    "music-production",
+    "open-source",
+    "rust",
+    "sampler",
+    "virtual-instrument",
+    "vst3"
+  ],
+  "homepage": "https://derpcatmusic.github.io/KONTRA/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 228,
+  "stars_7d": 325,
+  "forks": 27,
+  "created_at": "2026-10-01T14:44:53Z",
+  "pushed_at": "2026-12-27T10:04:45Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 71.0,
+  "first_seen": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "stars_history": [
+    {
+      "date": "2026-12-27",
+      "stars": 228
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

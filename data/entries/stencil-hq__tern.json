@@ -1,0 +1,94 @@
+{
+  "id": "stencil-hq/tern",
+  "url": "https://github.com/stencil-hq/tern",
+  "owner": "stencil-hq",
+  "name": "tern",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/290938359?v=4",
+  "title": "Tern",
+  "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
+  "summary": "A native workspace and terminal multiplexer built in Rust without Electron, featuring persistent sessions and a GPU-accelerated UI stack.",
+  "why_trending": "It gained significant attention on GitHub as a new and rising developer tool for its novel approach to combining terminal emulation with native GUI blocks.",
+  "highlights": [
+    "Per-user session daemon ensures work survives restarts and window closures",
+    "Supports native UI blocks like markdown editors, kanban boards, and agent chats",
+    "Compatible with kitty terminal and tmux control protocols"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "terminal",
+    "rust",
+    "developer-tools",
+    "terminal-emulator",
+    "gpu-rendering"
+  ],
+  "language": "Rust",
+  "license": "MIT",
+  "topics": [
+    "ai-agents",
+    "cross-platform",
+    "developer-tools",
+    "gpu-rendering",
+    "remote-terminal",
+    "rust",
+    "terminal",
+    "terminal-emulator",
+    "terminal-multiplexer"
+  ],
+  "homepage": "https://stencil.so/tern",
+  "install_command": "",
+  "alternatives": [
+    "ghostty-org/ghostty",
+    "zellij-org/zellij",
+    "wezterm/wezterm"
+  ],
+  "stars": 3388,
+  "stars_7d": 1895,
+  "forks": 377,
+  "created_at": "2026-12-08T23:15:03Z",
+  "pushed_at": "2026-12-27T11:42:13Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 78.5,
+  "first_seen": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "stars_history": [
+    {
+      "date": "2026-12-20",
+      "stars": 1493
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 2495
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 2860
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 3026
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 3170
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 3278
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 3355
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 3388
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

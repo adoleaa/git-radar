@@ -1,0 +1,104 @@
+{
+  "id": "Offgrid-Research/awesome-abliterated-models",
+  "url": "https://github.com/Offgrid-Research/awesome-abliterated-models",
+  "owner": "Offgrid-Research",
+  "name": "awesome-abliterated-models",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/363902790?v=4",
+  "title": "Awesome Abliterated Models",
+  "description": "Abliterated and uncensored AI models: Kimi K3.1 Pro, DeepSeek 1017, Deepseek 1214, GLM 5.4, GLM 5.3, Gemma and Qwen. Compare benchmarks and find Hugging Face weights, Heretic builds, GGUF, FP8 and MLX downloads.",
+  "summary": "A community directory for abliterated and uncensored AI models, providing checkpoints, GGUF and MLX builds, and benchmark rankings.",
+  "why_trending": "Gained attention on GitHub as a curated index for downloading and comparing uncensored versions of major open and proprietary-derived language models.",
+  "highlights": [
+    "Indexes Hugging Face checkpoints, GGUF, and MLX formats",
+    "Provides benchmark rankings and model comparison data",
+    "Covers popular model families like DeepSeek, GLM, Kimi, and Gemma"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "ai",
+    "llm",
+    "uncensored",
+    "machine-learning",
+    "models"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "abliterated",
+    "abliterated-models",
+    "deepseek-abliterated",
+    "deepseek-uncensored",
+    "fp8",
+    "gemma",
+    "glm",
+    "glm-5-3-abliterated",
+    "glm-5-3-abliterated-api",
+    "heretic",
+    "huggingface",
+    "kimi",
+    "kimi-abliterated",
+    "local-llm",
+    "mlx",
+    "model-comparison",
+    "open-weights",
+    "qwen",
+    "uncensored-ai-model"
+  ],
+  "homepage": "https://offgrid-research.github.io/awesome-abliterated-models/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 379,
+  "stars_7d": 171,
+  "forks": 8,
+  "created_at": "2026-12-02T13:29:40Z",
+  "pushed_at": "2026-12-24T21:07:12Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 65.6,
+  "first_seen": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 205
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 208
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 209
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 215
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 260
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 299
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 341
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 366
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 379
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

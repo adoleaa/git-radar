@@ -1,0 +1,104 @@
+{
+  "id": "Misakago/langcore-live2d-studio",
+  "url": "https://github.com/Misakago/langcore-live2d-studio",
+  "owner": "Misakago",
+  "name": "langcore-live2d-studio",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/114428061?v=4",
+  "title": "LangCore Live2D Studio",
+  "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+  "summary": "An open-source WebGL2 animation and local face-tracking workbench built for VTubers and developers.",
+  "why_trending": "It gained widespread attention on GitHub as a rising JavaScript and TypeScript project for running interactive Live2D models with local face tracking.",
+  "highlights": [
+    "Supports WebGL2 rendering and Physics3 animation",
+    "Integrates MediaPipe and ARKit 52 for local face tracking",
+    "Includes multiple built-in character models and desktop pet mode"
+  ],
+  "category": "web-frontend",
+  "tags": [
+    "live2d",
+    "face-tracking",
+    "webgl2",
+    "typescript",
+    "vtuber",
+    "react"
+  ],
+  "language": "TypeScript",
+  "license": "AGPL-3.0",
+  "topics": [
+    "2d-animation",
+    "agent-skills",
+    "ai-agent",
+    "anime",
+    "arkit",
+    "avatar",
+    "cloudflare-workers",
+    "face-tracking",
+    "gemini",
+    "live2d",
+    "mediapipe",
+    "nano-banana-3",
+    "physics",
+    "react",
+    "typescript",
+    "vtuber",
+    "webgl2",
+    "zero-sdk"
+  ],
+  "homepage": "https://langcore-live2d-studio.togetherconsider.workers.dev",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 4139,
+  "stars_7d": 363,
+  "forks": 483,
+  "created_at": "2026-12-09T12:17:22Z",
+  "pushed_at": "2026-12-27T09:59:18Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 64.0,
+  "first_seen": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 3715
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 3776
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 3841
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 3912
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 3979
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 4019
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 4062
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 4115
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 4139
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

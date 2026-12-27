@@ -45,7 +45,7 @@
   "homepage": "https://trailhq.com/trail-code",
   "install_command": "npm install -g @trailhq/trail-code && trail init",
   "alternatives": [],
-  "stars": 11889,
+  "stars": 11888,
   "stars_7d": 0,
   "forks": 1067,
   "created_at": "2026-07-03T13:44:21Z",
@@ -76,7 +76,7 @@
     },
     {
       "date": "2026-12-27",
-      "stars": 11889
+      "stars": 11888
     }
   ],
   "kind": "directory",

@@ -1,0 +1,96 @@
+{
+  "id": "Joker-x-dev/DeftHand",
+  "url": "https://github.com/Joker-x-dev/DeftHand",
+  "owner": "Joker-x-dev",
+  "name": "DeftHand",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/177084133?v=4",
+  "title": "DeftHand",
+  "description": "An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and macros.",
+  "summary": "An all-purpose phone agent that interprets goals, operates your Android device, and automates repeated tasks using rules, macros, and local or cloud LLMs.",
+  "why_trending": "Recently gaining traction among developers exploring on-device AI agents and automation tools for Android.",
+  "highlights": [
+    "Breaks down goals into steps, calls tools, and reads screens to confirm results",
+    "Record and replay taps, swipes, and text input with adjustable parameters",
+    "Supports local on-device models or OpenAI, Anthropic, and Gemini APIs"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agent",
+    "android",
+    "automation",
+    "kotlin",
+    "local-llm",
+    "rule-engine"
+  ],
+  "language": "Kotlin",
+  "license": "GPL-3.0",
+  "topics": [
+    "ai-agent",
+    "android",
+    "automation",
+    "jetpack-compose",
+    "kotlin",
+    "llm",
+    "local-llm",
+    "macro",
+    "phone-agent",
+    "rule-engine"
+  ],
+  "homepage": "https://hand.jokerxdev.com",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 360,
+  "stars_7d": 187,
+  "forks": 12,
+  "created_at": "2026-12-12T03:41:07Z",
+  "pushed_at": "2026-12-26T18:22:28Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 66.8,
+  "first_seen": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 159
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 173
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 203
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 218
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 248
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 269
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 298
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 340
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 360
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

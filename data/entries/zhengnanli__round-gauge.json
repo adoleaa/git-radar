@@ -1,0 +1,70 @@
+{
+  "id": "zhengnanli/round-gauge",
+  "url": "https://github.com/zhengnanli/round-gauge",
+  "owner": "zhengnanli",
+  "name": "round-gauge",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/150824194?u=6b3267a6424918c9b9ef5862be961d03c1239960&v=4",
+  "title": "Round Gauge",
+  "description": "Round car gauge for an ESP32-S3 AMOLED display: sixteen faces, OBD data over Bluetooth LE, and an offline OpenStreetMap map",
+  "summary": "A customizable round car gauge for the ESP32-S3 AMOLED display, featuring live Bluetooth LE OBD engine data and offline OpenStreetMap support.",
+  "why_trending": "Featured on Hacker News, this project caught developers' attention for running offline maps and live car telemetry on low-cost hardware.",
+  "highlights": [
+    "Sixteen selectable display faces with touch and swipe controls",
+    "Offline map rendering using standard PMTiles format from an SD card",
+    "Bluetooth LE integration for real-time OBD2 vehicle data"
+  ],
+  "category": "systems",
+  "tags": [
+    "esp32-s3",
+    "embedded",
+    "lvgl",
+    "obd2",
+    "openstreetmap"
+  ],
+  "language": "C",
+  "license": "MIT",
+  "topics": [
+    "car-gauge",
+    "esp32-s3",
+    "lvgl",
+    "obd2",
+    "openstreetmap",
+    "pmtiles"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 60,
+  "stars_7d": 60,
+  "forks": 2,
+  "created_at": "2026-12-26T23:40:03Z",
+  "pushed_at": "2026-12-27T00:19:27Z",
+  "sources": [
+    "hackernews"
+  ],
+  "discussions": [
+    {
+      "source": "hackernews",
+      "title": "Show HN: An ESP32 Car Gauge",
+      "url": "https://news.ycombinator.com/item?id=51069573"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: An ESP32 Car Gauge",
+      "url": "https://news.ycombinator.com/item?id=51069573"
+    }
+  ],
+  "score": 67.4,
+  "first_seen": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "stars_history": [
+    {
+      "date": "2026-12-27",
+      "stars": 60
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}
