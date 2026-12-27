@@ -46,7 +46,7 @@
   "homepage": "",
   "install_command": "npx @el4cteo/blender-skills --project . --agent cursor --skills blender-core,blender-asset-qa",
   "alternatives": [],
-  "stars": 7828,
+  "stars": 7853,
   "stars_7d": 0,
   "forks": 666,
   "created_at": "2026-10-14T19:08:14Z",
@@ -61,7 +61,7 @@
   "stars_history": [
     {
       "date": "2026-12-27",
-      "stars": 7828
+      "stars": 7853
     }
   ],
   "kind": "directory",

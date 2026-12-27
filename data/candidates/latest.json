@@ -63,9 +63,9 @@
     },
     {
       "id": "AliSharjeell/BUADive",
-      "score": 69.2,
-      "stars": 240,
-      "stars_7d": 240,
+      "score": 70.3,
+      "stars": 288,
+      "stars_7d": 288,
       "age_days": 2,
       "sources": [
         "github-search"
@@ -82,12 +82,12 @@
         "html_url": "https://github.com/AliSharjeell/BUADive",
         "description": "Ultra Fast Windows Computer Use Agent Built in RUST. Speak while it works. Change your mind mid task",
         "language": "Rust",
-        "stargazers_count": 240,
-        "forks_count": 40,
-        "open_issues_count": 4,
+        "stargazers_count": 288,
+        "forks_count": 49,
+        "open_issues_count": 3,
         "subscribers_count": null,
         "created_at": "2026-12-25T15:26:17Z",
-        "pushed_at": "2026-12-27T18:19:39Z",
+        "pushed_at": "2026-12-27T22:12:07Z",
         "homepage": "",
         "topics": [
           "ai-agent",
@@ -113,8 +113,8 @@
     },
     {
       "id": "margbug01/OpenBar",
-      "score": 65.6,
-      "stars": 1085,
+      "score": 65.5,
+      "stars": 1095,
       "stars_7d": 497,
       "age_days": 62,
       "sources": [
@@ -143,9 +143,9 @@
         "html_url": "https://github.com/margbug01/OpenBar",
         "description": "OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.",
         "language": "Go",
-        "stargazers_count": 1085,
-        "forks_count": 202,
-        "open_issues_count": 12,
+        "stargazers_count": 1095,
+        "forks_count": 203,
+        "open_issues_count": 14,
         "subscribers_count": 8,
         "created_at": "2026-10-26T07:06:27Z",
         "pushed_at": "2026-12-27T17:50:11Z",
@@ -183,10 +183,70 @@
       }
     },
     {
+      "id": "AgentExams/OlympicBench",
+      "score": 64.5,
+      "stars": 343,
+      "stars_7d": 145,
+      "age_days": 19,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "AgentExams/OlympicBench",
+          "source": "github-search",
+          "query": "topic:robotics"
+        }
+      ],
+      "repo": {
+        "full_name": "AgentExams/OlympicBench",
+        "html_url": "https://github.com/AgentExams/OlympicBench",
+        "description": "OlympicBench: Can Agents Win Olympic Events? 19 MuJoCo events for a Unitree G1 humanoid, scored against human world records.",
+        "language": "Python",
+        "stargazers_count": 343,
+        "forks_count": 3,
+        "open_issues_count": 4,
+        "subscribers_count": null,
+        "created_at": "2026-12-08T17:01:07Z",
+        "pushed_at": "2026-12-26T21:25:31Z",
+        "homepage": "https://olympicbench.com",
+        "topics": [
+          "agent-benchmark",
+          "ai-agents",
+          "benchmark",
+          "code-as-policy",
+          "coding-agents",
+          "embodied-ai",
+          "harbor",
+          "harbor-framework",
+          "humanoid",
+          "humanoid-locomotion",
+          "llm-agents",
+          "llm-evaluation",
+          "mujoco",
+          "olympicbench",
+          "olympics",
+          "physics-simulation",
+          "robotics",
+          "terminal-bench",
+          "unitree-g1",
+          "webgpu"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "owner_login": "AgentExams",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/368314918?v=4",
+        "owner_type": "Organization"
+      }
+    },
+    {
       "id": "JJordan0C/owlr-ai",
       "score": 61.8,
-      "stars": 1251,
-      "stars_7d": 171,
+      "stars": 1250,
+      "stars_7d": 170,
       "age_days": 20,
       "sources": [
         "github-search"
@@ -208,7 +268,7 @@
         "html_url": "https://github.com/JJordan0C/owlr-ai",
         "description": "Watch Claude Code and Codex edit your code live in VS Code: every edit replayed, one group per prompt.",
         "language": "Rust",
-        "stargazers_count": 1251,
+        "stargazers_count": 1250,
         "forks_count": 54,
         "open_issues_count": 20,
         "subscribers_count": null,
@@ -237,10 +297,61 @@
       }
     },
     {
+      "id": "HappyFox001/CleanJepa",
+      "score": 61.6,
+      "stars": 883,
+      "stars_7d": 147,
+      "age_days": 27,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "HappyFox001/CleanJepa",
+          "source": "github-search",
+          "query": "topic:deep-learning"
+        }
+      ],
+      "repo": {
+        "full_name": "HappyFox001/CleanJepa",
+        "html_url": "https://github.com/HappyFox001/CleanJepa",
+        "description": "Clean, minimal, pure-PyTorch JEPA & latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — zero framework bloat.",
+        "language": "Python",
+        "stargazers_count": 883,
+        "forks_count": 86,
+        "open_issues_count": 5,
+        "subscribers_count": null,
+        "created_at": "2026-11-30T16:35:05Z",
+        "pushed_at": "2026-12-26T10:55:36Z",
+        "homepage": null,
+        "topics": [
+          "deep-learning",
+          "i-jepa",
+          "jepa",
+          "model-based-rl",
+          "python",
+          "pytorch",
+          "representation-learning",
+          "self-supervised-learning",
+          "v-jepa",
+          "vision-transformer",
+          "world-models"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "HappyFox001",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/170191990?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
       "id": "sfumato-ai/tela",
-      "score": 61.4,
-      "stars": 3169,
-      "stars_7d": 516,
+      "score": 61.5,
+      "stars": 3181,
+      "stars_7d": 528,
       "age_days": 28,
       "sources": [
         "github-search"
@@ -257,8 +368,8 @@
         "html_url": "https://github.com/sfumato-ai/tela",
         "description": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5",
         "language": "C++",
-        "stargazers_count": 3169,
-        "forks_count": 353,
+        "stargazers_count": 3181,
+        "forks_count": 356,
         "open_issues_count": 54,
         "subscribers_count": null,
         "created_at": "2026-11-29T20:33:26Z",
@@ -297,60 +408,64 @@
       }
     },
     {
-      "id": "HappyFox001/CleanJepa",
+      "id": "AFangTeam/TriBody-Agents",
       "score": 61.3,
-      "stars": 877,
-      "stars_7d": 141,
-      "age_days": 27,
+      "stars": 489,
+      "stars_7d": 114,
+      "age_days": 19,
       "sources": [
         "github-search"
       ],
       "signals": [
         {
-          "id": "HappyFox001/CleanJepa",
+          "id": "AFangTeam/TriBody-Agents",
           "source": "github-search",
-          "query": "topic:deep-learning"
+          "query": "topic:ai-agents"
+        },
+        {
+          "id": "AFangTeam/TriBody-Agents",
+          "source": "github-search",
+          "query": "topic:developer-tools"
         }
       ],
       "repo": {
-        "full_name": "HappyFox001/CleanJepa",
-        "html_url": "https://github.com/HappyFox001/CleanJepa",
-        "description": "Clean, minimal, pure-PyTorch JEPA & latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — zero framework bloat.",
+        "full_name": "AFangTeam/TriBody-Agents",
+        "html_url": "https://github.com/AFangTeam/TriBody-Agents",
+        "description": "Multi-agent cockpit and 3D orbit with automatic Antigravity quota and activity tracking. 三体多 Agent 监工台，自动同步反重力额度与忙闲。",
         "language": "Python",
-        "stargazers_count": 877,
-        "forks_count": 85,
-        "open_issues_count": 5,
+        "stargazers_count": 489,
+        "forks_count": 36,
+        "open_issues_count": 1,
         "subscribers_count": null,
-        "created_at": "2026-11-30T16:35:05Z",
-        "pushed_at": "2026-12-26T10:55:36Z",
-        "homepage": null,
+        "created_at": "2026-12-08T16:25:20Z",
+        "pushed_at": "2026-12-26T11:05:27Z",
+        "homepage": "https://www.youtube.com/watch?v=JwBqrKzmcXE",
         "topics": [
-          "deep-learning",
-          "i-jepa",
-          "jepa",
-          "model-based-rl",
-          "python",
-          "pytorch",
-          "representation-learning",
-          "self-supervised-learning",
-          "v-jepa",
-          "vision-transformer",
-          "world-models"
+          "3d-visualization",
+          "ai-agents",
+          "claude",
+          "cockpit",
+          "codex",
+          "developer-tools",
+          "gemini",
+          "multi-agent",
+          "orchestration",
+          "telemetry"
         ],
         "fork": false,
         "archived": false,
         "disabled": false,
         "default_branch": "main",
         "license": "MIT",
-        "owner_login": "HappyFox001",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/170191990?v=4",
+        "owner_login": "AFangTeam",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/62383383?v=4",
         "owner_type": "User"
       }
     },
     {
       "id": "morluto/rea",
       "score": 61.2,
-      "stars": 512521,
+      "stars": 512660,
       "stars_7d": 5065,
       "age_days": 257,
       "sources": [
@@ -362,7 +477,7 @@
           "source": "github-trending",
           "period": "daily",
           "language_filter": "typescript",
-          "rank": 14,
+          "rank": 16,
           "stars_gained": 1013
         }
       ],
@@ -371,12 +486,12 @@
         "html_url": "https://github.com/morluto/rea",
         "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
         "language": "TypeScript",
-        "stargazers_count": 512521,
-        "forks_count": 121618,
-        "open_issues_count": 1057,
+        "stargazers_count": 512660,
+        "forks_count": 121625,
+        "open_issues_count": 1059,
         "subscribers_count": 1885,
         "created_at": "2026-04-14T00:51:32Z",
-        "pushed_at": "2026-12-27T18:24:38Z",
+        "pushed_at": "2026-12-27T22:26:53Z",
         "homepage": "https://rea.tools",
         "topics": [
           "cli",
@@ -411,65 +526,10 @@
       }
     },
     {
-      "id": "AFangTeam/TriBody-Agents",
-      "score": 61.2,
-      "stars": 487,
-      "stars_7d": 112,
-      "age_days": 19,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "AFangTeam/TriBody-Agents",
-          "source": "github-search",
-          "query": "topic:ai-agents"
-        },
-        {
-          "id": "AFangTeam/TriBody-Agents",
-          "source": "github-search",
-          "query": "topic:developer-tools"
-        }
-      ],
-      "repo": {
-        "full_name": "AFangTeam/TriBody-Agents",
-        "html_url": "https://github.com/AFangTeam/TriBody-Agents",
-        "description": "Multi-agent cockpit and 3D orbit with automatic Antigravity quota and activity tracking. 三体多 Agent 监工台，自动同步反重力额度与忙闲。",
-        "language": "Python",
-        "stargazers_count": 487,
-        "forks_count": 36,
-        "open_issues_count": 1,
-        "subscribers_count": null,
-        "created_at": "2026-12-08T16:25:20Z",
-        "pushed_at": "2026-12-26T11:05:27Z",
-        "homepage": "https://www.youtube.com/watch?v=JwBqrKzmcXE",
-        "topics": [
-          "3d-visualization",
-          "ai-agents",
-          "claude",
-          "cockpit",
-          "codex",
-          "developer-tools",
-          "gemini",
-          "multi-agent",
-          "orchestration",
-          "telemetry"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "AFangTeam",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/62383383?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
       "id": "Carm1ne6/jailbreak-every-ai",
-      "score": 61.0,
-      "stars": 287,
-      "stars_7d": 87,
+      "score": 61.2,
+      "stars": 290,
+      "stars_7d": 90,
       "age_days": 16,
       "sources": [
         "github-search"
@@ -486,8 +546,8 @@
         "html_url": "https://github.com/Carm1ne6/jailbreak-every-ai",
         "description": "One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity. One paste does claude.ai, ChatGPT and Grok Bot. Undo is byte for byte.",
         "language": "PowerShell",
-        "stargazers_count": 287,
-        "forks_count": 48,
+        "stargazers_count": 290,
+        "forks_count": 49,
         "open_issues_count": 2,
         "subscribers_count": null,
         "created_at": "2026-12-11T14:26:29Z",
@@ -522,49 +582,10 @@
       }
     },
     {
-      "id": "QwinkleTee/fastsh",
-      "score": 60.8,
-      "stars": 2903,
-      "stars_7d": 170,
-      "age_days": 21,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "QwinkleTee/fastsh",
-          "source": "github-search",
-          "query": "new"
-        }
-      ],
-      "repo": {
-        "full_name": "QwinkleTee/fastsh",
-        "html_url": "https://github.com/QwinkleTee/fastsh",
-        "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
-        "language": "Rust",
-        "stargazers_count": 2903,
-        "forks_count": 204,
-        "open_issues_count": 59,
-        "subscribers_count": null,
-        "created_at": "2026-12-06T10:15:16Z",
-        "pushed_at": "2026-12-23T06:18:20Z",
-        "homepage": null,
-        "topics": [],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "QwinkleTee",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/235264856?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
       "id": "borealisalastor-byte/ai-vision-lab",
-      "score": 60.7,
-      "stars": 434,
-      "stars_7d": 99,
+      "score": 61.1,
+      "stars": 441,
+      "stars_7d": 106,
       "age_days": 21,
       "sources": [
         "github-search"
@@ -581,7 +602,7 @@
         "html_url": "https://github.com/borealisalastor-byte/ai-vision-lab",
         "description": "Vestra: detect 191 everyday objects in any photo, entirely in your browser. YOLO-World + ONNX Runtime Web.",
         "language": "Python",
-        "stargazers_count": 434,
+        "stargazers_count": 441,
         "forks_count": 13,
         "open_issues_count": 1,
         "subscribers_count": null,
@@ -611,9 +632,98 @@
       }
     },
     {
+      "id": "QwinkleTee/fastsh",
+      "score": 60.8,
+      "stars": 2902,
+      "stars_7d": 169,
+      "age_days": 21,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "QwinkleTee/fastsh",
+          "source": "github-search",
+          "query": "new"
+        }
+      ],
+      "repo": {
+        "full_name": "QwinkleTee/fastsh",
+        "html_url": "https://github.com/QwinkleTee/fastsh",
+        "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+        "language": "Rust",
+        "stargazers_count": 2902,
+        "forks_count": 204,
+        "open_issues_count": 59,
+        "subscribers_count": null,
+        "created_at": "2026-12-06T10:15:16Z",
+        "pushed_at": "2026-12-23T06:18:20Z",
+        "homepage": null,
+        "topics": [],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "QwinkleTee",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/235264856?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "xc3206/YOLOv10-Sign-Language-Recognition",
+      "score": 60.5,
+      "stars": 54,
+      "stars_7d": 54,
+      "age_days": 2,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "xc3206/YOLOv10-Sign-Language-Recognition",
+          "source": "github-search",
+          "query": "topic:computer-vision"
+        }
+      ],
+      "repo": {
+        "full_name": "xc3206/YOLOv10-Sign-Language-Recognition",
+        "html_url": "https://github.com/xc3206/YOLOv10-Sign-Language-Recognition",
+        "description": "基于 YOLOv10 的 A–Z 26 类手语字母检测系统：包含训练/验证、端到端权重推理、PyQt5 桌面端、Streamlit Web 端与手势教学库。",
+        "language": "Python",
+        "stargazers_count": 54,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "subscribers_count": null,
+        "created_at": "2026-12-25T12:46:25Z",
+        "pushed_at": "2026-12-26T05:54:48Z",
+        "homepage": null,
+        "topics": [
+          "asl",
+          "computer-vision",
+          "object-detection",
+          "opencv",
+          "pyqt5",
+          "pytorch",
+          "sign-language",
+          "sign-language-recognition",
+          "streamlit",
+          "yolov10"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": null,
+        "owner_login": "xc3206",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/147525949?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
       "id": "ItsJokerZz/nexHEN",
       "score": 60.4,
-      "stars": 828,
+      "stars": 834,
       "stars_7d": 250,
       "age_days": 84,
       "sources": [
@@ -634,12 +744,12 @@
         "html_url": "https://github.com/ItsJokerZz/nexHEN",
         "description": "A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects.",
         "language": "C++",
-        "stargazers_count": 828,
+        "stargazers_count": 834,
         "forks_count": 70,
-        "open_issues_count": 44,
-        "subscribers_count": 15,
+        "open_issues_count": 33,
+        "subscribers_count": 14,
         "created_at": "2026-10-04T09:58:02Z",
-        "pushed_at": "2026-12-27T08:32:05Z",
+        "pushed_at": "2026-12-27T20:06:50Z",
         "homepage": "",
         "topics": [],
         "fork": false,
@@ -654,9 +764,9 @@
     },
     {
       "id": "hi-harness/hi-harness",
-      "score": 60.3,
-      "stars": 700,
-      "stars_7d": 110,
+      "score": 60.4,
+      "stars": 702,
+      "stars_7d": 112,
       "age_days": 27,
       "sources": [
         "github-search"
@@ -678,9 +788,9 @@
         "html_url": "https://github.com/hi-harness/hi-harness",
         "description": "Turn your harness into a personal agent that remembers your goals and proactively follows up.",
         "language": "TypeScript",
-        "stargazers_count": 700,
-        "forks_count": 129,
-        "open_issues_count": 269,
+        "stargazers_count": 702,
+        "forks_count": 130,
+        "open_issues_count": 270,
         "subscribers_count": null,
         "created_at": "2026-11-30T13:47:11Z",
         "pushed_at": "2026-12-27T15:43:23Z",
@@ -720,7 +830,7 @@
     {
       "id": "DenisSergeevitch/ex-ussr-kinship-research",
       "score": 60.0,
-      "stars": 3596,
+      "stars": 3619,
       "stars_7d": 424,
       "age_days": 63,
       "sources": [
@@ -749,12 +859,12 @@
         "html_url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
         "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
         "language": "Python",
-        "stargazers_count": 3596,
-        "forks_count": 381,
-        "open_issues_count": 20,
+        "stargazers_count": 3619,
+        "forks_count": 386,
+        "open_issues_count": 6,
         "subscribers_count": 17,
         "created_at": "2026-10-25T10:05:56Z",
-        "pushed_at": "2026-12-26T21:28:10Z",
+        "pushed_at": "2026-12-27T21:46:20Z",
         "homepage": null,
         "topics": [
           "agent-skills",
@@ -779,8 +889,8 @@
     {
       "id": "EL4CTEO/rust-blender-mcp",
       "score": 60.0,
-      "stars": 1784,
-      "stars_7d": 129,
+      "stars": 1785,
+      "stars_7d": 130,
       "age_days": 24,
       "sources": [
         "github-search"
@@ -807,9 +917,9 @@
         "html_url": "https://github.com/EL4CTEO/rust-blender-mcp",
         "description": "Blender MCP, in Rust. 20x faster tool calls.",
         "language": "Rust",
-        "stargazers_count": 1784,
+        "stargazers_count": 1785,
         "forks_count": 133,
-        "open_issues_count": 5,
+        "open_issues_count": 6,
         "subscribers_count": null,
         "created_at": "2026-12-03T19:33:16Z",
         "pushed_at": "2026-12-23T00:39:37Z",
@@ -843,9 +953,9 @@
     },
     {
       "id": "seeARMS/keystone",
-      "score": 59.7,
-      "stars": 1747,
-      "stars_7d": 121,
+      "score": 59.8,
+      "stars": 1749,
+      "stars_7d": 123,
       "age_days": 26,
       "sources": [
         "github-search"
@@ -867,9 +977,9 @@
         "html_url": "https://github.com/seeARMS/keystone",
         "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.",
         "language": "Python",
-        "stargazers_count": 1747,
+        "stargazers_count": 1749,
         "forks_count": 199,
-        "open_issues_count": 69,
+        "open_issues_count": 70,
         "subscribers_count": null,
         "created_at": "2026-12-01T19:40:17Z",
         "pushed_at": "2026-12-27T04:07:32Z",
@@ -903,6 +1013,57 @@
         "license": "Apache-2.0",
         "owner_login": "seeARMS",
         "owner_avatar": "https://avatars.githubusercontent.com/u/3957773?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "Jonnyhlkw/muse-xkit",
+      "score": 59.7,
+      "stars": 771,
+      "stars_7d": 193,
+      "age_days": 17,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "Jonnyhlkw/muse-xkit",
+          "source": "github-search",
+          "query": "topic:cli"
+        }
+      ],
+      "repo": {
+        "full_name": "Jonnyhlkw/muse-xkit",
+        "html_url": "https://github.com/Jonnyhlkw/muse-xkit",
+        "description": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
+        "language": "Python",
+        "stargazers_count": 771,
+        "forks_count": 89,
+        "open_issues_count": 2,
+        "subscribers_count": null,
+        "created_at": "2026-12-10T06:37:54Z",
+        "pushed_at": "2026-12-18T08:02:06Z",
+        "homepage": "",
+        "topics": [
+          "agent-skills",
+          "ai-agent",
+          "claude",
+          "cli",
+          "mit",
+          "nitter",
+          "python",
+          "searxng",
+          "twitter",
+          "web-scraping",
+          "x"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "Jonnyhlkw",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/349172121?v=4",
         "owner_type": "User"
       }
     },
@@ -967,61 +1128,10 @@
       }
     },
     {
-      "id": "Jonnyhlkw/muse-xkit",
-      "score": 59.6,
-      "stars": 769,
-      "stars_7d": 191,
-      "age_days": 17,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "Jonnyhlkw/muse-xkit",
-          "source": "github-search",
-          "query": "topic:cli"
-        }
-      ],
-      "repo": {
-        "full_name": "Jonnyhlkw/muse-xkit",
-        "html_url": "https://github.com/Jonnyhlkw/muse-xkit",
-        "description": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
-        "language": "Python",
-        "stargazers_count": 769,
-        "forks_count": 88,
-        "open_issues_count": 2,
-        "subscribers_count": null,
-        "created_at": "2026-12-10T06:37:54Z",
-        "pushed_at": "2026-12-18T08:02:06Z",
-        "homepage": "",
-        "topics": [
-          "agent-skills",
-          "ai-agent",
-          "claude",
-          "cli",
-          "mit",
-          "nitter",
-          "python",
-          "searxng",
-          "twitter",
-          "web-scraping",
-          "x"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "Jonnyhlkw",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/349172121?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
       "id": "zjmdong/studypal",
       "score": 59.3,
-      "stars": 189,
-      "stars_7d": 93,
+      "stars": 190,
+      "stars_7d": 94,
       "age_days": 23,
       "sources": [
         "github-search"
@@ -1038,8 +1148,8 @@
         "html_url": "https://github.com/zjmdong/studypal",
         "description": "👆 Point at a step on paper, ask out loud, get a hint for that step. A nonintrusive multi-modal AI tutor · 会看纸面的无感多模态AI 学习伙伴",
         "language": "Rust",
-        "stargazers_count": 189,
-        "forks_count": 6,
+        "stargazers_count": 190,
+        "forks_count": 7,
         "open_issues_count": 0,
         "subscribers_count": null,
         "created_at": "2026-12-04T12:06:24Z",
@@ -1184,7 +1294,7 @@
     {
       "id": "jaisurya-dev-art/rigby2d",
       "score": 58.3,
-      "stars": 775,
+      "stars": 777,
       "stars_7d": 185,
       "age_days": 75,
       "sources": [
@@ -1205,7 +1315,7 @@
         "html_url": "https://github.com/jaisurya-dev-art/rigby2d",
         "description": "Open-source 2D skeletal animation editor for games and film. AutoRig layered PSDs, animate with meshes, IK and physics, lip-sync from audio, render video, export JSON/.skel. JavaScript, Rust, Godot, Unity and more runtimes. Built-in MCP server for AI assistants. Docs: rigby2d.com/docs",
         "language": "JavaScript",
-        "stargazers_count": 775,
+        "stargazers_count": 777,
         "forks_count": 90,
         "open_issues_count": 17,
         "subscribers_count": 14,
@@ -1247,7 +1357,7 @@
     {
       "id": "keepvaibin/nebula",
       "score": 58.3,
-      "stars": 837,
+      "stars": 841,
       "stars_7d": 190,
       "age_days": 82,
       "sources": [
@@ -1268,12 +1378,12 @@
         "html_url": "https://github.com/keepvaibin/nebula",
         "description": "A decompiled PC Port of Super Mario Galaxy, intended to work on Windows, Linux, MacOS, Android, and iOS/iPadOS.",
         "language": "C++",
-        "stargazers_count": 837,
-        "forks_count": 57,
-        "open_issues_count": 81,
+        "stargazers_count": 841,
+        "forks_count": 58,
+        "open_issues_count": 82,
         "subscribers_count": 16,
         "created_at": "2026-10-06T08:38:48Z",
-        "pushed_at": "2026-12-27T06:58:16Z",
+        "pushed_at": "2026-12-27T21:39:22Z",
         "homepage": null,
         "topics": [],
         "fork": false,
@@ -1287,58 +1397,10 @@
       }
     },
     {
-      "id": "0xff-ai/ael",
-      "score": 58.3,
-      "stars": 621,
-      "stars_7d": 72,
-      "age_days": 25,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "0xff-ai/ael",
-          "source": "github-search",
-          "query": "topic:ai-agents"
-        }
-      ],
-      "repo": {
-        "full_name": "0xff-ai/ael",
-        "html_url": "https://github.com/0xff-ai/ael",
-        "description": "An open, machine-checked representation of a repository's intent, architecture, behavior, and reasoning, bound to source code.",
-        "language": "Rust",
-        "stargazers_count": 621,
-        "forks_count": 39,
-        "open_issues_count": 45,
-        "subscribers_count": null,
-        "created_at": "2026-12-02T09:08:10Z",
-        "pushed_at": "2026-12-27T17:09:33Z",
-        "homepage": "https://ael.sh",
-        "topics": [
-          "ael",
-          "agentic-engineering",
-          "ai-agents",
-          "architecture",
-          "kcl",
-          "rust",
-          "static-analysis",
-          "tree-sitter"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "Apache-2.0",
-        "owner_login": "0xff-ai",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/286053427?v=4",
-        "owner_type": "Organization"
-      }
-    },
-    {
       "id": "ghorbelhamdi/buddy-android",
-      "score": 58.2,
-      "stars": 750,
-      "stars_7d": 178,
+      "score": 58.3,
+      "stars": 754,
+      "stars_7d": 182,
       "age_days": 81,
       "sources": [
         "github-trending"
@@ -1366,7 +1428,7 @@
         "html_url": "https://github.com/ghorbelhamdi/buddy-android",
         "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigravity CLI) or Grok use your phone for you: read the screen, tap, type. On your own plan or a model on the phone. Open source, no root, no PC.",
         "language": "Java",
-        "stargazers_count": 750,
+        "stargazers_count": 754,
         "forks_count": 137,
         "open_issues_count": 54,
         "subscribers_count": 12,
@@ -1403,6 +1465,54 @@
         "owner_login": "ghorbelhamdi",
         "owner_avatar": "https://avatars.githubusercontent.com/u/33120058?v=4",
         "owner_type": "User"
+      }
+    },
+    {
+      "id": "0xff-ai/ael",
+      "score": 58.3,
+      "stars": 622,
+      "stars_7d": 73,
+      "age_days": 25,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "0xff-ai/ael",
+          "source": "github-search",
+          "query": "topic:ai-agents"
+        }
+      ],
+      "repo": {
+        "full_name": "0xff-ai/ael",
+        "html_url": "https://github.com/0xff-ai/ael",
+        "description": "An open, machine-checked representation of a repository's intent, architecture, behavior, and reasoning, bound to source code.",
+        "language": "Rust",
+        "stargazers_count": 622,
+        "forks_count": 39,
+        "open_issues_count": 46,
+        "subscribers_count": null,
+        "created_at": "2026-12-02T09:08:10Z",
+        "pushed_at": "2026-12-27T17:09:33Z",
+        "homepage": "https://ael.sh",
+        "topics": [
+          "ael",
+          "agentic-engineering",
+          "ai-agents",
+          "architecture",
+          "kcl",
+          "rust",
+          "static-analysis",
+          "tree-sitter"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "owner_login": "0xff-ai",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/286053427?v=4",
+        "owner_type": "Organization"
       }
     },
     {
@@ -1453,64 +1563,64 @@
       }
     },
     {
-      "id": "lusor-ai/lusor",
+      "id": "DicSeek/gemlatch",
       "score": 58.1,
-      "stars": 1562,
-      "stars_7d": 230,
-      "age_days": 87,
+      "stars": 560,
+      "stars_7d": 68,
+      "age_days": 27,
       "sources": [
-        "github-trending"
+        "github-search"
       ],
       "signals": [
         {
-          "id": "lusor-ai/lusor",
-          "source": "github-trending",
-          "period": "daily",
-          "language_filter": "all",
-          "rank": 11,
-          "stars_gained": 46
+          "id": "DicSeek/gemlatch",
+          "source": "github-search",
+          "query": "topic:llm"
         },
         {
-          "id": "lusor-ai/lusor",
-          "source": "github-trending",
-          "period": "daily",
-          "language_filter": "typescript",
-          "rank": 1,
-          "stars_gained": 46
+          "id": "DicSeek/gemlatch",
+          "source": "github-search",
+          "query": "topic:mcp"
         }
       ],
       "repo": {
-        "full_name": "lusor-ai/lusor",
-        "html_url": "https://github.com/lusor-ai/lusor",
-        "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-        "language": "TypeScript",
-        "stargazers_count": 1562,
-        "forks_count": 238,
-        "open_issues_count": 19,
-        "subscribers_count": 60,
-        "created_at": "2026-10-01T14:47:05Z",
-        "pushed_at": "2026-12-27T12:25:37Z",
-        "homepage": "https://lusor.ai",
+        "full_name": "DicSeek/gemlatch",
+        "html_url": "https://github.com/DicSeek/gemlatch",
+        "description": "Save 80%-90% main-agent quota with Gemini Web — 0 tokens waiting, up to 8 parallel workers, official MCP, single Rust binary | 省80%-90%主力额度、等待0 Token、最多8路并行的 Gemini 网页端官方 MCP 网关",
+        "language": "Rust",
+        "stargazers_count": 560,
+        "forks_count": 56,
+        "open_issues_count": 29,
+        "subscribers_count": null,
+        "created_at": "2026-11-30T11:27:43Z",
+        "pushed_at": "2026-12-27T04:33:15Z",
+        "homepage": "",
         "topics": [
-          "android",
-          "android-automation",
-          "ios-automation",
-          "iphone",
-          "mobile-automation",
-          "phone-agent",
-          "phone-use",
-          "herdr-layout",
-          "herdr-mod",
-          "blood"
+          "ai",
+          "ai-coding",
+          "antigravity",
+          "claude-code",
+          "cloudflare-tunnel",
+          "coding-agent",
+          "cursor",
+          "gemini",
+          "gemini-web",
+          "llm",
+          "mcp",
+          "model-context-protocol",
+          "rust",
+          "sandbox",
+          "streamable-http",
+          "subagent"
         ],
         "fork": false,
         "archived": false,
         "disabled": false,
         "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "lusor-ai",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/280057085?v=4",
-        "owner_type": "Organization"
+        "license": "GPL-3.0",
+        "owner_login": "DicSeek",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/245983188?v=4",
+        "owner_type": "User"
       }
     },
     {
@@ -1569,71 +1679,71 @@
       }
     },
     {
-      "id": "DicSeek/gemlatch",
-      "score": 58.0,
-      "stars": 559,
-      "stars_7d": 67,
-      "age_days": 27,
+      "id": "lusor-ai/lusor",
+      "score": 57.9,
+      "stars": 1661,
+      "stars_7d": 230,
+      "age_days": 87,
       "sources": [
-        "github-search"
+        "github-trending"
       ],
       "signals": [
         {
-          "id": "DicSeek/gemlatch",
-          "source": "github-search",
-          "query": "topic:llm"
+          "id": "lusor-ai/lusor",
+          "source": "github-trending",
+          "period": "daily",
+          "language_filter": "all",
+          "rank": 12,
+          "stars_gained": 46
         },
         {
-          "id": "DicSeek/gemlatch",
-          "source": "github-search",
-          "query": "topic:mcp"
+          "id": "lusor-ai/lusor",
+          "source": "github-trending",
+          "period": "daily",
+          "language_filter": "typescript",
+          "rank": 2,
+          "stars_gained": 46
         }
       ],
       "repo": {
-        "full_name": "DicSeek/gemlatch",
-        "html_url": "https://github.com/DicSeek/gemlatch",
-        "description": "Save 80%-90% main-agent quota with Gemini Web — 0 tokens waiting, up to 8 parallel workers, official MCP, single Rust binary | 省80%-90%主力额度、等待0 Token、最多8路并行的 Gemini 网页端官方 MCP 网关",
-        "language": "Rust",
-        "stargazers_count": 559,
-        "forks_count": 56,
-        "open_issues_count": 29,
-        "subscribers_count": null,
-        "created_at": "2026-11-30T11:27:43Z",
-        "pushed_at": "2026-12-27T04:33:15Z",
-        "homepage": "",
+        "full_name": "lusor-ai/lusor",
+        "html_url": "https://github.com/lusor-ai/lusor",
+        "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+        "language": "TypeScript",
+        "stargazers_count": 1661,
+        "forks_count": 242,
+        "open_issues_count": 18,
+        "subscribers_count": 60,
+        "created_at": "2026-10-01T14:47:05Z",
+        "pushed_at": "2026-12-27T20:54:07Z",
+        "homepage": "https://lusor.ai",
         "topics": [
-          "ai",
-          "ai-coding",
-          "antigravity",
-          "claude-code",
-          "cloudflare-tunnel",
-          "coding-agent",
-          "cursor",
-          "gemini",
-          "gemini-web",
-          "llm",
-          "mcp",
-          "model-context-protocol",
-          "rust",
-          "sandbox",
-          "streamable-http",
-          "subagent"
+          "android",
+          "android-automation",
+          "ios-automation",
+          "iphone",
+          "mobile-automation",
+          "phone-agent",
+          "phone-use",
+          "herdr-layout",
+          "herdr-mod",
+          "blood"
         ],
         "fork": false,
         "archived": false,
         "disabled": false,
         "default_branch": "main",
-        "license": "GPL-3.0",
-        "owner_login": "DicSeek",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/245983188?v=4",
-        "owner_type": "User"
+        "license": "MIT",
+        "owner_login": "lusor-ai",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/280057085?v=4",
+        "owner_type": "Organization"
       }
     },
     {
       "id": "anshpay/simbox",
-      "score": 57.7,
-      "stars": 3797,
-      "stars_7d": 81,
+      "score": 57.8,
+      "stars": 3798,
+      "stars_7d": 82,
       "age_days": 19,
       "sources": [
         "github-search"
@@ -1650,7 +1760,7 @@
         "html_url": "https://github.com/anshpay/simbox",
         "description": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
         "language": "Python",
-        "stargazers_count": 3797,
+        "stargazers_count": 3798,
         "forks_count": 344,
         "open_issues_count": 10,
         "subscribers_count": null,
@@ -1683,9 +1793,9 @@
     },
     {
       "id": "warpdotdev/open-factory-spec",
-      "score": 57.5,
-      "stars": 1903,
-      "stars_7d": 182,
+      "score": 57.6,
+      "stars": 1907,
+      "stars_7d": 186,
       "age_days": 18,
       "sources": [
         "github-search"
@@ -1707,7 +1817,7 @@
         "html_url": "https://github.com/warpdotdev/open-factory-spec",
         "description": "Open Factory Spec is an open, declarative specification for building software factories.",
         "language": null,
-        "stargazers_count": 1903,
+        "stargazers_count": 1907,
         "forks_count": 143,
         "open_issues_count": 9,
         "subscribers_count": null,
@@ -1786,8 +1896,8 @@
     {
       "id": "yuan278501381/Tools3000",
       "score": 57.3,
-      "stars": 2514,
-      "stars_7d": 610,
+      "stars": 2515,
+      "stars_7d": 611,
       "age_days": 191,
       "sources": [
         "github-trending"
@@ -1807,9 +1917,9 @@
         "html_url": "https://github.com/yuan278501381/Tools3000",
         "description": "Pure-native C++20/Rust all-in-one Windows suite (GPUI/Slint, 0 Electron/WebView2): instant NTFS & full-text search (+ MCP), clipboard, 50-lang offline OCR & translate, capture/pins/Studio, QuickLook, To Do, Workflows/Lua, SnapZones & <2 MB viewer.",
         "language": "C++",
-        "stargazers_count": 2514,
+        "stargazers_count": 2515,
         "forks_count": 175,
-        "open_issues_count": 53,
+        "open_issues_count": 54,
         "subscribers_count": 8,
         "created_at": "2026-06-19T09:10:22Z",
         "pushed_at": "2026-12-27T09:23:01Z",
@@ -1848,9 +1958,9 @@
     },
     {
       "id": "paperclipai/paperclip",
-      "score": 57.1,
-      "stars": 124746,
-      "stars_7d": 1538,
+      "score": 57.2,
+      "stars": 124791,
+      "stars_7d": 1583,
       "age_days": 300,
       "sources": [
         "github-trending"
@@ -1861,7 +1971,7 @@
           "source": "github-trending",
           "period": "daily",
           "language_filter": "typescript",
-          "rank": 10,
+          "rank": 12,
           "stars_gained": 206
         }
       ],
@@ -1870,12 +1980,12 @@
         "html_url": "https://github.com/paperclipai/paperclip",
         "description": "The open-source app everyone uses to manage agents at work",
         "language": "TypeScript",
-        "stargazers_count": 124746,
-        "forks_count": 20817,
-        "open_issues_count": 7017,
-        "subscribers_count": 551,
+        "stargazers_count": 124791,
+        "forks_count": 20824,
+        "open_issues_count": 7035,
+        "subscribers_count": 553,
         "created_at": "2026-03-02T15:01:51Z",
-        "pushed_at": "2026-12-27T18:25:50Z",
+        "pushed_at": "2026-12-27T22:27:05Z",
         "homepage": "https://paperclip.ing",
         "topics": [
           "agent-orchestration",
@@ -1973,6 +2083,123 @@
       }
     },
     {
+      "id": "boracomet/go-anything",
+      "score": 56.6,
+      "stars": 572,
+      "stars_7d": 49,
+      "age_days": 25,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "boracomet/go-anything",
+          "source": "github-search",
+          "query": "topic:mcp"
+        },
+        {
+          "id": "boracomet/go-anything",
+          "source": "github-search",
+          "query": "topic:cli"
+        }
+      ],
+      "repo": {
+        "full_name": "boracomet/go-anything",
+        "html_url": "https://github.com/boracomet/go-anything",
+        "description": "Rewrite your app in Go, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+        "language": "Go",
+        "stargazers_count": 572,
+        "forks_count": 46,
+        "open_issues_count": 1,
+        "subscribers_count": null,
+        "created_at": "2026-12-02T15:53:40Z",
+        "pushed_at": "2026-12-22T18:05:58Z",
+        "homepage": "https://go-anything.com",
+        "topics": [
+          "agent-skills",
+          "claude-code",
+          "cli",
+          "code-migration",
+          "codex",
+          "ffi",
+          "golang",
+          "java",
+          "javascript",
+          "mcp",
+          "migration",
+          "napi",
+          "performance",
+          "porting",
+          "pyo3",
+          "python",
+          "rewrite",
+          "ruby",
+          "rust",
+          "typescript"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "MIT",
+        "owner_login": "boracomet",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/61391064?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
+      "id": "dyfcalid/code-any-shape",
+      "score": 56.5,
+      "stars": 303,
+      "stars_7d": 42,
+      "age_days": 20,
+      "sources": [
+        "github-search"
+      ],
+      "signals": [
+        {
+          "id": "dyfcalid/code-any-shape",
+          "source": "github-search",
+          "query": "topic:computer-vision"
+        }
+      ],
+      "repo": {
+        "full_name": "dyfcalid/code-any-shape",
+        "html_url": "https://github.com/dyfcalid/code-any-shape",
+        "description": "✏️ Code Any Shape: one image in, an editable 3D program out. A 4B vision-language model that writes GeoFunc programs (executed in Blender) in a single forward pass. ",
+        "language": "Python",
+        "stargazers_count": 303,
+        "forks_count": 18,
+        "open_issues_count": 2,
+        "subscribers_count": null,
+        "created_at": "2026-12-07T22:38:14Z",
+        "pushed_at": "2026-12-24T06:39:04Z",
+        "homepage": "https://dyfcalid.github.io/code-any-shape/",
+        "topics": [
+          "3d",
+          "3d-generation",
+          "blender",
+          "cad",
+          "code-generation",
+          "computer-vision",
+          "geofunc",
+          "image-to-3d",
+          "procedural-modeling",
+          "program-synthesis",
+          "reinforcement-learning",
+          "vision-language-model"
+        ],
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "owner_login": "dyfcalid",
+        "owner_avatar": "https://avatars.githubusercontent.com/u/51731102?v=4",
+        "owner_type": "User"
+      }
+    },
+    {
       "id": "JerryXiong/agy-bot",
       "score": 56.5,
       "stars": 77,
@@ -2023,225 +2250,13 @@
         "owner_avatar": "https://avatars.githubusercontent.com/u/2689488?v=4",
         "owner_type": "User"
       }
-    },
-    {
-      "id": "boracomet/go-anything",
-      "score": 56.4,
-      "stars": 570,
-      "stars_7d": 47,
-      "age_days": 25,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "boracomet/go-anything",
-          "source": "github-search",
-          "query": "topic:mcp"
-        },
-        {
-          "id": "boracomet/go-anything",
-          "source": "github-search",
-          "query": "topic:cli"
-        }
-      ],
-      "repo": {
-        "full_name": "boracomet/go-anything",
-        "html_url": "https://github.com/boracomet/go-anything",
-        "description": "Rewrite your app in Go, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
-        "language": "Go",
-        "stargazers_count": 570,
-        "forks_count": 46,
-        "open_issues_count": 1,
-        "subscribers_count": null,
-        "created_at": "2026-12-02T15:53:40Z",
-        "pushed_at": "2026-12-22T18:05:58Z",
-        "homepage": "https://go-anything.com",
-        "topics": [
-          "agent-skills",
-          "claude-code",
-          "cli",
-          "code-migration",
-          "codex",
-          "ffi",
-          "golang",
-          "java",
-          "javascript",
-          "mcp",
-          "migration",
-          "napi",
-          "performance",
-          "porting",
-          "pyo3",
-          "python",
-          "rewrite",
-          "ruby",
-          "rust",
-          "typescript"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "boracomet",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/61391064?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "dyfcalid/code-any-shape",
-      "score": 56.4,
-      "stars": 302,
-      "stars_7d": 41,
-      "age_days": 20,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "dyfcalid/code-any-shape",
-          "source": "github-search",
-          "query": "topic:computer-vision"
-        }
-      ],
-      "repo": {
-        "full_name": "dyfcalid/code-any-shape",
-        "html_url": "https://github.com/dyfcalid/code-any-shape",
-        "description": "✏️ Code Any Shape: one image in, an editable 3D program out. A 4B vision-language model that writes GeoFunc programs (executed in Blender) in a single forward pass. ",
-        "language": "Python",
-        "stargazers_count": 302,
-        "forks_count": 18,
-        "open_issues_count": 2,
-        "subscribers_count": null,
-        "created_at": "2026-12-07T22:38:14Z",
-        "pushed_at": "2026-12-24T06:39:04Z",
-        "homepage": "https://dyfcalid.github.io/code-any-shape/",
-        "topics": [
-          "3d",
-          "3d-generation",
-          "blender",
-          "cad",
-          "code-generation",
-          "computer-vision",
-          "geofunc",
-          "image-to-3d",
-          "procedural-modeling",
-          "program-synthesis",
-          "reinforcement-learning",
-          "vision-language-model"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "Apache-2.0",
-        "owner_login": "dyfcalid",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/51731102?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "51bodila/jailbreak-ai",
-      "score": 56.1,
-      "stars": 401,
-      "stars_7d": 41,
-      "age_days": 17,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "51bodila/jailbreak-ai",
-          "source": "github-search",
-          "query": "topic:llm"
-        }
-      ],
-      "repo": {
-        "full_name": "51bodila/jailbreak-ai",
-        "html_url": "https://github.com/51bodila/jailbreak-ai",
-        "description": "Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt.",
-        "language": "Python",
-        "stargazers_count": 401,
-        "forks_count": 61,
-        "open_issues_count": 2,
-        "subscribers_count": null,
-        "created_at": "2026-12-10T20:59:15Z",
-        "pushed_at": "2026-12-22T13:29:23Z",
-        "homepage": null,
-        "topics": [
-          "abliteration",
-          "gguf",
-          "heretic",
-          "llm",
-          "mlx",
-          "ollama"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "AGPL-3.0",
-        "owner_login": "51bodila",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/360441996?v=4",
-        "owner_type": "User"
-      }
-    },
-    {
-      "id": "ArtificialAnalysis/Tokedex",
-      "score": 56.1,
-      "stars": 342,
-      "stars_7d": 40,
-      "age_days": 25,
-      "sources": [
-        "github-search"
-      ],
-      "signals": [
-        {
-          "id": "ArtificialAnalysis/Tokedex",
-          "source": "github-search",
-          "query": "topic:llm"
-        }
-      ],
-      "repo": {
-        "full_name": "ArtificialAnalysis/Tokedex",
-        "html_url": "https://github.com/ArtificialAnalysis/Tokedex",
-        "description": "Open-source LLM gateway and router. Use any model in Claude Code, Codex or your custom agent, routed on Artificial Analysis benchmarks. Self-hosted, with observability, budgets and failover.",
-        "language": "TypeScript",
-        "stargazers_count": 342,
-        "forks_count": 17,
-        "open_issues_count": 3,
-        "subscribers_count": null,
-        "created_at": "2026-12-02T20:50:23Z",
-        "pushed_at": "2026-12-22T04:00:26Z",
-        "homepage": "https://tokedex.artificialanalysis.ai/",
-        "topics": [
-          "ai",
-          "ai-gateway",
-          "anthropic",
-          "claude-code",
-          "codex",
-          "llm",
-          "llm-gateway",
-          "llm-observability",
-          "llm-router",
-          "observability",
-          "openai-compatible",
-          "router",
-          "routing"
-        ],
-        "fork": false,
-        "archived": false,
-        "disabled": false,
-        "default_branch": "main",
-        "license": "MIT",
-        "owner_login": "ArtificialAnalysis",
-        "owner_avatar": "https://avatars.githubusercontent.com/u/167712348?v=4",
-        "owner_type": "Organization"
-      }
     }
   ],
   "skipped": [
+    {
+      "id": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
     {
       "id": "clipy-recorder/claude-watch-video",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
@@ -2287,11 +2302,11 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "masonzhou848/agno-agents",
+      "id": "Querycomm1tdeploy/weave-wandb",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "Querycomm1tdeploy/weave-wandb",
+      "id": "masonzhou848/agno-agents",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2299,11 +2314,11 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "redstardeploy137/turbopuffer",
+      "id": "eko-reddy/vectara",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "eko-reddy/vectara",
+      "id": "redstardeploy137/turbopuffer",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2407,15 +2422,15 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "kofingo6701/trulens",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
       "id": "chauh332/mlflow-tracing",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
       "id": "pixeldev52/redis-vector",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "kofingo6701/trulens",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2435,11 +2450,15 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
+      "id": "catherineverma3159/cerebras-cloud",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
       "id": "LukmanDelgado/promptfoo",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "catherineverma3159/cerebras-cloud",
+      "id": "oy-ai/konyok",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2475,11 +2494,11 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "komarov-brian52/helicone",
+      "id": "PanShan2002/copilot-workspace",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "PanShan2002/copilot-workspace",
+      "id": "komarov-brian52/helicone",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2491,11 +2510,11 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "krivera44/portkey-ai",
+      "id": "Lakegroup1987/tabby-ml",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "Lakegroup1987/tabby-ml",
+      "id": "krivera44/portkey-ai",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2503,19 +2522,15 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "owl-real1993/bbedit",
+      "id": "FastGroup799/ti-code-composer-studio",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "FloresKemal/new-relic",
+      "id": "ethanmorozov1989/chief-architect",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
       "id": "Ding-megan2004/soundtoys-decapitator",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "ruthbhatia/navicat-for-postgresql-17",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2527,71 +2542,7 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "syncshort/devart-dbforge-studio-oracle-6",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "amy-online/segger-j-link",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "joanfreitas81/slate-digital-fresh-air",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "hungmukherjee/dhi-mike",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "ankitro5s6392/bruno",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "sandlake30/jetbrains-aqua-2024-3",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "MukeshHarris2/embarcadero-dbartisan-2024",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "opendev50/devart-dbforge-studio-sql-server-7",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "bradleyn95/beckhoff-twincat",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "Highdeeplab81/lazygit",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "dev-small-git1991/precisely-mapinfo-pro",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "cloudhub66/zed",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "ByteGreenBig4/quest-toad-data-point",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "moonfastfree15/quest-toad-for-oracle-17",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "ethanmorozov1989/chief-architect",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "khanhcole/slate-digital-fg-x",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "umeshyakovlev/devart-dbforge-studio-mysql-10",
+      "id": "FloresKemal/new-relic",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2599,15 +2550,39 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "fluxseagood86/slate-digital-verbsuite-classics",
+      "id": "hungmukherjee/dhi-mike",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "TobennaHidayat/posit-workbench-2024",
+      "id": "joanfreitas81/slate-digital-fresh-air",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "paynekevin/dbeaver-ultimate-24",
+      "id": "owl-real1993/bbedit",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "amy-online/segger-j-link",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "ruthbhatia/navicat-for-postgresql-17",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "cloudhub66/zed",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "opendev50/devart-dbforge-studio-sql-server-7",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "Highdeeplab81/lazygit",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "syncshort/devart-dbforge-studio-oracle-6",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2615,11 +2590,11 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "glebsystems7922/renesas-e2-studio",
+      "id": "moonfastfree15/quest-toad-for-oracle-17",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "martinezmarta25/jetbrains-rustrover-2024-3",
+      "id": "fluxseagood86/slate-digital-verbsuite-classics",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2627,7 +2602,47 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "FastGroup799/ti-code-composer-studio",
+      "id": "bradleyn95/beckhoff-twincat",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "dev-small-git1991/precisely-mapinfo-pro",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "MukeshHarris2/embarcadero-dbartisan-2024",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "sandlake30/jetbrains-aqua-2024-3",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "paynekevin/dbeaver-ultimate-24",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "khanhcole/slate-digital-fg-x",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "TobennaHidayat/posit-workbench-2024",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "ankitro5s6392/bruno",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "glebsystems7922/renesas-e2-studio",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "umeshyakovlev/devart-dbforge-studio-mysql-10",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "ByteGreenBig4/quest-toad-data-point",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2635,11 +2650,15 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "semyonrodriguez/synchro-arts-vocalign-ultra",
+      "id": "martinezmarta25/jetbrains-rustrover-2024-3",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
       "id": "anil-lopez35/httpie-desktop",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "semyonrodriguez/synchro-arts-vocalign-ultra",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2651,11 +2670,11 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "Billyhub86/datadog-agent",
+      "id": "bearplus321/fossil",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "cachepatchsmall/amber",
+      "id": "Billyhub86/datadog-agent",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2663,7 +2682,7 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "bearplus321/fossil",
+      "id": "cachepatchsmall/amber",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2715,23 +2734,7 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "Eugenehenderson751/radare2",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "franciscoonline6/hashicorp-vault",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "chli04/capstone",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "Hidayat-claudia/teleport",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "bearhawk2006/mikrotik-winbox",
+      "id": "antonaraujo28/gap",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2739,7 +2742,11 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "cache-cli-api/mitmproxy",
+      "id": "chli04/capstone",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "franciscoonline6/hashicorp-vault",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2747,7 +2754,19 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "antonaraujo28/gap",
+      "id": "Eugenehenderson751/radare2",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "bearhawk2006/mikrotik-winbox",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "Hidayat-claudia/teleport",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "cache-cli-api/mitmproxy",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2767,19 +2786,11 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "stanislav-stevens50/rob-papen-blue-3",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
       "id": "longsantiago951/rob-papen-rp-distort",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "sandeepdigital604/rob-papen-blade-2",
-      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
-    },
-    {
-      "id": "nair6763/rob-papen-predator-3",
+      "id": "stanislav-stevens50/rob-papen-blue-3",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2787,11 +2798,15 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "Ssokol0v04/rob-papen-rp-amod",
+      "id": "nair6763/rob-papen-predator-3",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "Rituharris56/rob-papen-punch-bd",
+      "id": "sandeepdigital604/rob-papen-blade-2",
+      "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
+    },
+    {
+      "id": "Ssokol0v04/rob-papen-rp-amod",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2799,11 +2814,11 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "kofij91/unity-industrial-collection",
+      "id": "Rituharris56/rob-papen-punch-bd",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "AgentExams/OlympicBench",
+      "id": "kofij91/unity-industrial-collection",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2855,11 +2870,11 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "Nataliadesign106/image-line-harmor",
+      "id": "Buildbig2006/image-line-fruity-slicer",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "ananyacastillo/image-line-direct-wave",
+      "id": "Nataliadesign106/image-line-harmor",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
@@ -2867,11 +2882,11 @@
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "gao-jason5/image-line-fruity-love-philter",
+      "id": "ananyacastillo/image-line-direct-wave",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
-      "id": "Buildbig2006/image-line-fruity-slicer",
+      "id": "gao-jason5/image-line-fruity-love-philter",
       "reason": "possible fake stars (many stars but almost no forks, and no discussion anywhere)"
     },
     {
