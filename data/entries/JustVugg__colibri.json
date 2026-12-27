@@ -32,8 +32,8 @@
     "vllm-project/vllm",
     "ollama/ollama"
   ],
-  "stars": 57795,
-  "stars_7d": 508,
+  "stars": 57802,
+  "stars_7d": 515,
   "forks": 6910,
   "created_at": "2026-07-01T12:27:49Z",
   "pushed_at": "2026-12-19T01:00:01Z",
@@ -79,7 +79,7 @@
     },
     {
       "date": "2026-12-27",
-      "stars": 57795
+      "stars": 57802
     }
   ],
   "kind": "directory",
