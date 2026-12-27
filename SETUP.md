@@ -121,6 +121,8 @@ Every platform is optional. One without credentials is skipped and the others st
 
 **Review first.** `social.mode` in `config/radar.json` starts as `review`: each day's thread opens a GitHub issue showing every post, and nothing is posted until you add the `approve-social` label, which posts it within minutes. Close the issue without the label to skip a day; the label posts the thread even on a closed issue. Approve on the same UTC day; the next day starts a new thread. When you trust it, set `social.mode` to `auto`.
 
+**Automatic approval.** With `social.auto_approve_minutes` set (10 by default), an issue nobody acts on within that time is approved by the bot: it adds `approve-social`, comments that it did so, and posts the thread. Your review issues stay as they are, so you can see afterwards which threads you approved and which the bot did. To stop a thread, close the issue or add the `hold` label within the wait. Set the value to `0` to turn this off. The wait runs as the separate "Social thread auto-approve wait" workflow; if GitHub drops it, the next scheduled social run makes the same check.
+
 Every post id is kept in `data/social/<date>.json`, so a repeat run posts nothing twice and a thread that broke half way resumes from the next post. Links back to the site carry `utm_source=bluesky`, `threads` or `mastodon`. Bluesky and Mastodon follower counts join the daily audience numbers on `/status/`.
 
 ## Selling a sponsorship
