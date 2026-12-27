@@ -1,8 +1,8 @@
 {
   "last_run": "2026-12-27",
-  "total": 181,
+  "total": 188,
   "target": 200,
-  "remaining_candidates": 355,
+  "remaining_candidates": 339,
   "window_from": "2026-06-27",
   "complete": false,
   "rejected": [
@@ -14,6 +14,7 @@
     "DuarteSantos8/openGym",
     "Ebony-Vinyl/dsh-our-free-model",
     "Eynnzerr/TelemetryCleaner",
+    "FortoGraphy/prism-download-manager",
     "KKKKhazix/AIHOT",
     "KnifeLemon/Filee",
     "Leonxlnx/earshot",
@@ -43,6 +44,7 @@
     "lnkiai/m3e-canvas",
     "microsoft/FreeHand",
     "miqdadbadjuber/anti-slop",
+    "mmparko/dsh-purge",
     "openfilm/openfilm",
     "patch-gg/pixelfx",
     "qingjian-team/qingjian",
@@ -55,6 +57,7 @@
     "unicity-aos/aos-ce",
     "withmarbleapp/os-taxonomy",
     "xerj-org/xerj",
+    "yangbin1322/hongguo-player",
     "yetone/magpie"
   ]
 }

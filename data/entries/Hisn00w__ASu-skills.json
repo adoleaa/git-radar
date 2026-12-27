@@ -1,0 +1,49 @@
+{
+  "id": "Hisn00w/ASu-skills",
+  "url": "https://github.com/Hisn00w/ASu-skills",
+  "owner": "Hisn00w",
+  "name": "ASu-skills",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/212549348?v=4",
+  "title": "ASu-skills",
+  "description": "🚀面向求职与开发场景的实用 AI Skills 集合，支持简历优化、岗位投递、面试准备与开发提效。",
+  "summary": "A collection of AI skills designed for job hunting and software development workflows, supporting tasks from resume optimization to interview preparation.",
+  "why_trending": "Developers are using this tool to structure job search workflows across multiple AI coding assistants with nine distinct entry points.",
+  "highlights": [
+    "Provides nine distinct entry points for resume crafting, job matching, and interview prep",
+    "Integrates with Codex, Claude Code, Cursor, and other AI coding assistants",
+    "Generates editable HTML resumes with PDF export and optional LaTeX source files"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-assistants",
+    "job-hunting",
+    "resume-builder",
+    "workflow",
+    "developer-tools"
+  ],
+  "language": "HTML",
+  "license": "MIT",
+  "topics": [],
+  "homepage": "",
+  "install_command": "npx github:Hisn00w/ASu-skills install --codex",
+  "alternatives": [],
+  "stars": 7204,
+  "stars_7d": 0,
+  "forks": 368,
+  "created_at": "2026-08-12T07:12:05Z",
+  "pushed_at": "2026-12-25T02:35:32Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 31.0,
+  "first_seen": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-08",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "larashero3-dotcom/lieflat-charts",
+  "url": "https://github.com/larashero3-dotcom/lieflat-charts",
+  "owner": "larashero3-dotcom",
+  "name": "lieflat-charts",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/260030037?v=4",
+  "title": "Lieflat Charts",
+  "description": "Data visualization Skill for AI Agents, turning data into polished, interactive HTML charts. 面向 AI Agents 的数据可视化 Skill，将数据快速生成精致、可交互的 HTML 图表。",
+  "summary": "A data visualization skill for AI agents that turns structured data into polished, interactive HTML charts, presentations, and reports.",
+  "why_trending": "It provides a set of design-focused chart and report templates for AI agents like Claude Code and Codex to generate consistent, visually distinct HTML data displays.",
+  "highlights": [
+    "Supports Lupi, Glance, and Basics visual styles",
+    "Includes presentation and full-page report templates",
+    "Compatible with AI agents via the SKILL.md format"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "charts",
+    "data-visualization",
+    "html",
+    "svg"
+  ],
+  "language": "HTML",
+  "license": "NOASSERTION",
+  "topics": [
+    "agent-skills",
+    "charts",
+    "claude-code",
+    "codex",
+    "data-visualization",
+    "html",
+    "moxt",
+    "svg"
+  ],
+  "homepage": "https://lieflat.work/skills/charts/",
+  "install_command": "npx skills add https://github.com/larashero3-dotcom/lieflat-charts --skill lieflat-charts",
+  "alternatives": [],
+  "stars": 7275,
+  "stars_7d": 0,
+  "forks": 437,
+  "created_at": "2026-07-16T11:17:49Z",
+  "pushed_at": "2026-11-12T08:29:24Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 16.0,
+  "first_seen": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-07",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "simbasjungles/free-my-tv",
+  "url": "https://github.com/simbasjungles/free-my-tv",
+  "owner": "simbasjungles",
+  "name": "free-my-tv",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/192837953?v=4",
+  "title": "Free My TV",
+  "description": "A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. One button to undo.",
+  "summary": "A fast, ad-free home screen replacement for Google TV, LG webOS, and Samsung Tizen devices.",
+  "why_trending": "Developers are using this open-source launcher to replace vendor home screens with an ad-free interface featuring customizable app shelves, trending media picks, and quick access to weather and inputs.",
+  "highlights": [
+    "Completely ad-free interface with custom app shelves",
+    "Integrates trending picks, weather, and live inputs",
+    "Supports Google TV, LG webOS, and Samsung Tizen"
+  ],
+  "category": "self-hosted",
+  "tags": [
+    "android-tv",
+    "google-tv",
+    "launcher",
+    "webos",
+    "samsung-tizen",
+    "open-source"
+  ],
+  "language": "Java",
+  "license": "MIT",
+  "topics": [
+    "android-tv",
+    "claude-code",
+    "google-tv",
+    "home-screen",
+    "launcher",
+    "no-ads",
+    "open-source",
+    "samsung-tizen",
+    "tizen",
+    "tmdb",
+    "webos"
+  ],
+  "homepage": "https://freemytv.io",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 7383,
+  "stars_7d": 0,
+  "forks": 1338,
+  "created_at": "2026-10-19T19:29:01Z",
+  "pushed_at": "2026-12-22T05:42:06Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "stars_history": [
+    {
+      "date": "2026-12-21",
+      "stars": 7287
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 7290
+    }
+  ],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

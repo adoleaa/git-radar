@@ -1,0 +1,68 @@
+{
+  "id": "EL4CTEO/blender-skills",
+  "url": "https://github.com/EL4CTEO/blender-skills",
+  "owner": "EL4CTEO",
+  "name": "blender-skills",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/215285446?v=4",
+  "title": "Blender Skills",
+  "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
+  "summary": "Agent skills and headless tools for coding assistants to build, animate, and export 3D scenes in Blender.",
+  "why_trending": "It provides 28 specialized workflows and 45 headless tools that teach AI coding agents how to handle complex Blender tasks like modeling, rigging, and rendering.",
+  "highlights": [
+    "Supports scene setup, hardsurface modeling, sculpting, and retopology",
+    "Handles character rigging, animation, clothing fit, and hair grooming",
+    "Integrates with Claude Code, Codex, Cursor, and other coding agents"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "blender",
+    "ai-agents",
+    "3d",
+    "animation",
+    "game-assets"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "3d",
+    "agent-skills",
+    "ai-agents",
+    "blender",
+    "blender-python",
+    "bpy",
+    "claude-code",
+    "claude-skills",
+    "codex",
+    "game-assets",
+    "gemini-cli",
+    "godot",
+    "mcp",
+    "pbr",
+    "rigging",
+    "roblox",
+    "unity",
+    "unreal-engine"
+  ],
+  "homepage": "",
+  "install_command": "npx @el4cteo/blender-skills --project . --agent cursor --skills blender-core,blender-asset-qa",
+  "alternatives": [],
+  "stars": 7792,
+  "stars_7d": 0,
+  "forks": 666,
+  "created_at": "2026-10-14T19:08:14Z",
+  "pushed_at": "2026-12-26T20:33:30Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-10",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

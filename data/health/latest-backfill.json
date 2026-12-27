@@ -2,54 +2,53 @@
   "date": "2026-12-27",
   "added": [
     {
-      "id": "HuhDept/WinRust",
-      "stars": 16636
+      "id": "nexu-io/opengame",
+      "stars": 7836
     },
     {
-      "id": "Leonxlnx/cinetic",
-      "stars": 13873
+      "id": "EL4CTEO/blender-skills",
+      "stars": 7792
     },
     {
-      "id": "NVIDIA/NOCA",
-      "stars": 13432
+      "id": "WhiteBr1ck/agy-powertools",
+      "stars": 7460
     },
     {
-      "id": "jonathanmuller/NoModem",
-      "stars": 11947
+      "id": "simbasjungles/free-my-tv",
+      "stars": 7383
     },
     {
-      "id": "Clash-Projects/LastWave-Native",
-      "stars": 8012
+      "id": "larashero3-dotcom/lieflat-charts",
+      "stars": 7275
     },
     {
-      "id": "mromidev/claude-animated-shorts",
-      "stars": 7823
+      "id": "simplexai-labs/linger",
+      "stars": 7265
+    },
+    {
+      "id": "Hisn00w/ASu-skills",
+      "stars": 7204
     }
   ],
   "rejected": [
     {
-      "id": "the-shop/mitnc",
-      "by": "fact-checker",
-      "reason": "The entry's claim in 'why_trending' that developers are discussing this alternative license model is not supported by the README, metadata, or SIGNALS data."
+      "id": "mmparko/dsh-purge",
+      "by": "editor",
+      "reason": "Tool whose main purpose is harness jailbreak and bypassing AI restrictions."
     },
     {
-      "id": "PopostAI/popost",
+      "id": "yangbin1322/hongguo-player",
       "by": "fact-checker",
-      "reason": "The entry claims the project supports 'over 20 agents including Codex and Claude Code', but this information is not present in the provided README or SIGNALS block."
+      "reason": "The entry lists the category as \"web-frontend\", but the README describes the project as a desktop client for Windows/macOS, not a web‑frontend; this claim is not supported by the provided data."
     },
     {
-      "id": "TeamBitChord/BitChord",
-      "by": "fact-checker",
-      "reason": "The entry categorizes the project as \"ai-apps\" but the repository is a YouTube music client with no AI functionality, which is not supported by the README or metadata."
-    },
-    {
-      "id": "saadkamal/opensky",
-      "by": "fact-checker",
-      "reason": "The entry claims support for local AI integration via Ollama, which is not mentioned in the README or metadata; this claim is unsupported."
+      "id": "FortoGraphy/prism-download-manager",
+      "by": "filters",
+      "reason": "filler topics typical of download lures: download-accelerator, download-manager"
     }
   ],
   "errors": [],
   "stopped": null,
-  "directory_total": 181,
-  "remaining": 365
+  "directory_total": 188,
+  "remaining": 349
 }

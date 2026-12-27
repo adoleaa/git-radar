@@ -1,0 +1,68 @@
+{
+  "id": "simplexai-labs/linger",
+  "url": "https://github.com/simplexai-labs/linger",
+  "owner": "simplexai-labs",
+  "name": "linger",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/257494383?v=4",
+  "title": "Linger",
+  "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
+  "summary": "An open-source personal AI agent that runs fully on consumer PCs and Macs using efficient model-harness co-design.",
+  "why_trending": "It provides local inference for large models on consumer hardware by keeping active experts on the GPU and offloading the rest to RAM or SSD.",
+  "highlights": [
+    "Runs large models locally on consumer GPUs with limited VRAM",
+    "Uses sparse KV offload for long-context conversations",
+    "Keeps all data entirely on your device with zero token fees"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agent",
+    "local-ai",
+    "desktop-app",
+    "self-hosted",
+    "typescript"
+  ],
+  "language": "TypeScript",
+  "license": "NOASSERTION",
+  "topics": [
+    "agent-teams",
+    "ai-agent",
+    "desktop-app",
+    "local-ai",
+    "local-llm",
+    "mcp",
+    "memory",
+    "open-source",
+    "personal-agent",
+    "polystrata",
+    "proactive-agent",
+    "proactive-ai",
+    "self-hosted",
+    "voice-assistant"
+  ],
+  "homepage": "https://heylinger.com",
+  "install_command": "",
+  "alternatives": [
+    "ollama/ollama",
+    "lm-sys/FastChat",
+    "ggml-org/llama.cpp"
+  ],
+  "stars": 7265,
+  "stars_7d": 0,
+  "forks": 639,
+  "created_at": "2026-11-10T03:50:38Z",
+  "pushed_at": "2026-12-27T13:40:47Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 32.0,
+  "first_seen": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-11",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}
