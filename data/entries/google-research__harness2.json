@@ -26,8 +26,8 @@
   "homepage": "",
   "install_command": "uv pip install -e '.[render]'",
   "alternatives": [],
-  "stars": 33677,
-  "stars_7d": 2849,
+  "stars": 33695,
+  "stars_7d": 2867,
   "forks": 3033,
   "created_at": "2026-10-06T21:48:11Z",
   "pushed_at": "2026-11-02T02:17:27Z",
@@ -73,7 +73,7 @@
     },
     {
       "date": "2026-12-27",
-      "stars": 33677
+      "stars": 33695
     }
   ],
   "kind": "directory",

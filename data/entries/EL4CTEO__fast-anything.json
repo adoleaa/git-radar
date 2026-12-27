@@ -48,8 +48,8 @@
   "homepage": "https://fastanything.com",
   "install_command": "npm install -g @el4cteo/fast-anything",
   "alternatives": [],
-  "stars": 8338,
-  "stars_7d": 288,
+  "stars": 8340,
+  "stars_7d": 290,
   "forks": 666,
   "created_at": "2026-11-21T14:40:27Z",
   "pushed_at": "2026-12-24T12:33:42Z",
@@ -75,7 +75,7 @@
     },
     {
       "date": "2026-12-27",
-      "stars": 8338
+      "stars": 8340
     }
   ],
   "kind": "directory",
