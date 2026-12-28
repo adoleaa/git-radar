@@ -1,0 +1,55 @@
+{
+  "id": "s1dashu/ip-as-logo-skill",
+  "url": "https://github.com/s1dashu/ip-as-logo-skill",
+  "owner": "s1dashu",
+  "name": "ip-as-logo-skill",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/129982137?v=4",
+  "title": "IP as Logo Skill",
+  "description": "A compact Agent Skill for highly simplified, rounded, subtly neo-skeuomorphic IP mascot logos.",
+  "summary": "An agent skill that translates product briefs into simplified mascot logos or app icons using supported coding agents and image models.",
+  "why_trending": "Developers use this skill to generate consistent mascot and app icon designs from product briefs across various AI agent platforms.",
+  "highlights": [
+    "Supports mascot and app icon design styles",
+    "Integrates with multiple coding agents and image models",
+    "Installs easily via the Agent Skills CLI"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "codex",
+    "image-generation",
+    "logo-design",
+    "mascot-design",
+    "ai-agents"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "codex",
+    "codex-skill",
+    "image-generation",
+    "logo-design",
+    "mascot-design"
+  ],
+  "homepage": "https://visualskills.dev/ip-as-logo",
+  "install_command": "npx skills@latest add s1dashu/ip-as-logo-skill",
+  "alternatives": [],
+  "stars": 7052,
+  "stars_7d": 0,
+  "forks": 337,
+  "created_at": "2026-08-18T13:59:23Z",
+  "pushed_at": "2026-12-22T21:22:33Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 31.0,
+  "first_seen": "2026-12-28",
+  "last_updated": "2026-12-28",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-08",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

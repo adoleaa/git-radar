@@ -1,52 +1,33 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "added": [
     {
-      "id": "Jakeschincariol/founder-skill",
-      "stars": 7225
+      "id": "s1dashu/ip-as-logo-skill",
+      "stars": 7052
     },
     {
-      "id": "ARahim3/DigUp",
-      "stars": 7201
+      "id": "omlahore/RemoveMacAI",
+      "stars": 7005
     },
     {
-      "id": "DEEIX-AI/Winc",
-      "stars": 7336
-    },
-    {
-      "id": "mizorewww/laya-mlx",
-      "stars": 7166
-    },
-    {
-      "id": "elripalda/RecompLauncher",
-      "stars": 7246
-    },
-    {
-      "id": "bashalarmistalt/decimen-optical-transfer",
-      "stars": 7140
-    },
-    {
-      "id": "QingYunA/answer-me-with-html",
-      "stars": 7140
-    },
-    {
-      "id": "JenkinWoo/sheeridVerify",
-      "stars": 7114
-    },
-    {
-      "id": "huaotem-bot/GeZi-downloader",
-      "stars": 7246
+      "id": "AFK-surf/xnulinux",
+      "stars": 6982
     }
   ],
   "rejected": [
     {
-      "id": "Tencent/LoopForge",
+      "id": "yi1108/printfilm",
       "by": "fact-checker",
-      "reason": "License claim \"NOASSERTION\" is not supported; README indicates MIT license"
+      "reason": "The entry's 'why_trending' claim about developers using it to build automated workflows is not supported by the README, metadata, or SIGNALS data."
+    },
+    {
+      "id": "CopilotKit/OpenDots",
+      "by": "fact-checker",
+      "reason": "The claim in why_trending that developers are exploring this template for building customizable agent workspaces is not supported by the README, metadata, or SIGNALS data."
     }
   ],
   "errors": [],
   "stopped": null,
-  "directory_total": 197,
-  "remaining": 339
+  "directory_total": 200,
+  "remaining": 329
 }

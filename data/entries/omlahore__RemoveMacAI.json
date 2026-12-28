@@ -1,0 +1,61 @@
+{
+  "id": "omlahore/RemoveMacAI",
+  "url": "https://github.com/omlahore/RemoveMacAI",
+  "owner": "omlahore",
+  "name": "RemoveMacAI",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/119071446?v=4",
+  "title": "RemoveMacAI",
+  "description": "Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone.",
+  "summary": "A native app and command-line tool to turn off Apple Intelligence, delete its models, and clean up macOS storage.",
+  "why_trending": "Featured on technology sites like The Verge and Ars Technica for providing a straightforward way to remove Apple Intelligence features and reclaim disk space on macOS.",
+  "highlights": [
+    "Deletes Apple Intelligence models and blocks redownloads",
+    "Provides optional tweaks for privacy, ads, and system annoyances",
+    "Includes undo history for every change made"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "macos",
+    "privacy",
+    "cli",
+    "swift",
+    "debloat"
+  ],
+  "language": "Swift",
+  "license": "MIT",
+  "topics": [
+    "ai-blocker",
+    "anti-ai",
+    "apple-intelligence",
+    "cli",
+    "debloat",
+    "hacktoberfest",
+    "macos",
+    "macos-27",
+    "privacy",
+    "siri",
+    "swift"
+  ],
+  "homepage": "https://omlahore.github.io/RemoveMacAI/",
+  "install_command": "brew install --cask removemacai",
+  "alternatives": [],
+  "stars": 7005,
+  "stars_7d": 0,
+  "forks": 201,
+  "created_at": "2026-09-29T11:02:39Z",
+  "pushed_at": "2026-12-28T03:05:57Z",
+  "sources": [
+    "github-backfill"
+  ],
+  "discussions": [],
+  "score": 37.0,
+  "first_seen": "2026-12-28",
+  "last_updated": "2026-12-28",
+  "stars_history": [],
+  "kind": "directory",
+  "launch_month": "2026-09",
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}
