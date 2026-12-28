@@ -1,0 +1,60 @@
+{
+  "id": "AMAP-ML/ASM",
+  "url": "https://github.com/AMAP-ML/ASM",
+  "owner": "AMAP-ML",
+  "name": "ASM",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/202896035?v=4",
+  "title": "Angle-Scheduled Muon (ASM)",
+  "description": "[ICLR 2027] Angle-Scheduled Muon (ASM) — An explicit relative step-size schedule for Muon that improves language and vision model training.",
+  "summary": "An explicit relative step-size schedule for the Muon optimizer that improves language and vision model training.",
+  "why_trending": "Trending as researchers discuss its paper and results showing improved validation loss and token efficiency over standard Muon.",
+  "highlights": [
+    "Schedules each matrix relative step size based on Frobenius norms",
+    "Includes recipes for training language models and vision architectures",
+    "Provides CUDA Graph implementation for efficient execution"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "deep-learning",
+    "pytorch",
+    "optimizer",
+    "llm-training",
+    "cuda-graphs"
+  ],
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "cuda-graphs",
+    "deep-learning",
+    "llm-training",
+    "muon",
+    "optimizer",
+    "pytorch",
+    "self-supervised-learning"
+  ],
+  "homepage": "https://huggingface.co/papers/2612.34357",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 60,
+  "stars_7d": 60,
+  "forks": 0,
+  "created_at": "2026-12-23T07:21:00Z",
+  "pushed_at": "2026-12-28T08:43:34Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 66.1,
+  "first_seen": "2026-12-28",
+  "last_updated": "2026-12-28",
+  "stars_history": [
+    {
+      "date": "2026-12-28",
+      "stars": 60
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

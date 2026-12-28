@@ -1,0 +1,73 @@
+{
+  "id": "sherwinvishesh/bungee",
+  "url": "https://github.com/sherwinvishesh/bungee",
+  "owner": "sherwinvishesh",
+  "name": "bungee",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/60791187?v=4",
+  "title": "Bungee",
+  "description": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
+  "summary": "An open-source desktop agent for macOS and Linux that can perform actions in your apps and reverse them with a snap back feature.",
+  "why_trending": "It is gaining traction as a new and rising AI agent project that lets users control their desktop applications via voice or text using local or cloud models.",
+  "highlights": [
+    "Supports local models through Ollama and LM Studio or cloud models",
+    "Provides a snap back feature to reverse actions taken by the agent",
+    "Integrates with coding tools like Claude Code and Codex via MCP"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "desktop-automation",
+    "mcp",
+    "typescript",
+    "llm"
+  ],
+  "language": "TypeScript",
+  "license": "Apache-2.0",
+  "topics": [
+    "accessibility",
+    "ai-agent",
+    "ai-agents",
+    "anthropic",
+    "automation",
+    "claude-code",
+    "codex",
+    "computer-use",
+    "desktop-agent",
+    "desktop-automation",
+    "gui-agent",
+    "linux",
+    "llm",
+    "macos",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "ollama",
+    "openai",
+    "voice-control"
+  ],
+  "homepage": "https://sherwinvishesh.github.io/bungee/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 547,
+  "stars_7d": 547,
+  "forks": 106,
+  "created_at": "2026-12-23T04:07:08Z",
+  "pushed_at": "2026-12-28T00:52:59Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 79.0,
+  "first_seen": "2026-12-28",
+  "last_updated": "2026-12-28",
+  "stars_history": [
+    {
+      "date": "2026-12-28",
+      "stars": 547
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

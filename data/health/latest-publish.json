@@ -1,162 +1,137 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "published": [
     {
-      "id": "CyberTofue/Superintelligence-1",
-      "score": 86.6
+      "id": "sherwinvishesh/bungee",
+      "score": 79.0
     },
     {
-      "id": "anomalyco/bloodshot",
-      "score": 82.0
+      "id": "realMatthewhsu/folkbench-mcp",
+      "score": 79.0
     },
     {
-      "id": "stencil-hq/tern",
-      "score": 78.5
+      "id": "erkamyaman/blood-native",
+      "score": 78.1
     },
     {
-      "id": "Mukicheung/SymHost",
-      "score": 74.6
+      "id": "lusor-ai/lusor",
+      "score": 77.0
     },
     {
-      "id": "Heman10x-NGU/llama.blood",
-      "score": 72.7
+      "id": "AliSharjeell/BUADive",
+      "score": 72.9
     },
     {
-      "id": "EynaExp/reva",
-      "score": 72.1
+      "id": "bharinosha/security-audit-skill",
+      "score": 68.3
     },
     {
-      "id": "resarytrew/bookworm",
-      "score": 71.9
+      "id": "margbug01/OpenBar",
+      "score": 66.1
     },
     {
-      "id": "DerpcatMusic/KONTRA",
-      "score": 71.0
+      "id": "AMAP-ML/ASM",
+      "score": 66.1
     },
     {
-      "id": "sergebulaev/linkedin-skills",
-      "score": 68.2
-    },
-    {
-      "id": "mrnote-ai/MRNote",
-      "score": 67.4
-    },
-    {
-      "id": "zhengnanli/round-gauge",
-      "score": 67.4
-    },
-    {
-      "id": "Nwflower/Reims-Go",
-      "score": 67.2
-    },
-    {
-      "id": "bpx03/QEngine",
-      "score": 67.0
-    },
-    {
-      "id": "Joker-x-dev/DeftHand",
-      "score": 66.8
-    },
-    {
-      "id": "daugf2527/maiyulao-cad",
-      "score": 66.7
-    },
-    {
-      "id": "Offgrid-Research/awesome-abliterated-models",
+      "id": "Qianchangrui/EvoTerra",
       "score": 65.6
     },
     {
-      "id": "SuhZhang/AsyncRUA",
-      "score": 65.3
+      "id": "AgentExams/OlympicBench",
+      "score": 64.1
     },
     {
-      "id": "Misakago/langcore-live2d-studio",
+      "id": "tongchen126/LiteNPU",
       "score": 64.0
     },
     {
-      "id": "matheusmongarde/zapflow",
-      "score": 63.9
+      "id": "petergpt/cpp-3d-styles",
+      "score": 62.3
     },
     {
-      "id": "Tencent-Hunyuan/Hy4.1-flash",
-      "score": 63.7
+      "id": "borealisalastor-byte/ai-vision-lab",
+      "score": 62.2
     },
     {
-      "id": "ibelick/skills",
-      "score": 63.3
+      "id": "xc3206/YOLOv10-Sign-Language-Recognition",
+      "score": 61.8
     },
     {
-      "id": "oktin-labs/oktin",
-      "score": 63.0
+      "id": "Carm1ne6/jailbreak-every-ai",
+      "score": 61.6
     },
     {
-      "id": "dialectmaterial/extensa",
-      "score": 62.8
+      "id": "AFangTeam/TriBody-Agents",
+      "score": 61.4
     },
     {
-      "id": "Panniantong/Agent-Reach",
-      "score": 62.5
+      "id": "HappyFox001/CleanJepa",
+      "score": 61.1
     },
     {
-      "id": "nrdxp/grounding-necessity",
-      "score": 62.1
+      "id": "CodingLikeCoking/MIT-No-Proprietary-AI",
+      "score": 60.8
+    },
+    {
+      "id": "DenisSergeevitch/ex-ussr-kinship-research",
+      "score": 60.1
+    },
+    {
+      "id": "QwinkleTee/fastsh",
+      "score": 59.9
+    },
+    {
+      "id": "seeARMS/keystone",
+      "score": 59.5
+    },
+    {
+      "id": "Jonnyhlkw/muse-xkit",
+      "score": 59.5
+    },
+    {
+      "id": "Falknat/VoxAuth",
+      "score": 59.5
+    },
+    {
+      "id": "nomukii/Mitmora",
+      "score": 59.3
+    },
+    {
+      "id": "hi-harness/hi-harness",
+      "score": 59.1
     }
   ],
   "rejected": [
     {
-      "id": "Aero-by-AI/live-weights",
-      "by": "fact-checker",
-      "reason": "The claim in 'why_trending' that the project is gaining attention for providing a gdb-style external debugger is not supported by the README, metadata, or SIGNALS data."
-    },
-    {
-      "id": "huggingface/funes",
-      "by": "fact-checker",
-      "reason": "The entry's why_trending claim about recent Hacker News discussions is not supported by the README, metadata, or SIGNALS data."
-    },
-    {
-      "id": "villevu/UnhobbleX",
-      "by": "fact-checker",
-      "reason": "The claim that the project gained attention on Hacker News is not supported by the README, metadata, or SIGNALS data"
-    },
-    {
-      "id": "vzdr/cantic-maze",
-      "by": "fact-checker",
-      "reason": "The claim that the project gained traction on Hacker News is not supported by the provided SIGNALS or README."
-    },
-    {
-      "id": "corpdock-ai/corpdock",
+      "id": "yyexee/fanzhongli-pojia",
       "by": "editor",
-      "reason": "The README is truncated/incomplete and ends abruptly."
+      "reason": "Tool whose main purpose is getting paid services free or bypassing limits (jailbreak/bypass prompt tool)"
     },
     {
-      "id": "erkamyaman/sleepytoken",
-      "by": "fact-checker",
-      "reason": "The claim in \"why_trending\" that developers are talking about it is not supported by the README, repository metadata, or the SIGNALS block."
+      "id": "yyexee/pyrit",
+      "by": "editor",
+      "reason": "The install command uses git clone which is not allowed, and the repository appears to be an unofficial mirror or fork of the official Microsoft PyRIT repository with suspicious contact links (Telegram group for a beta)."
     },
     {
-      "id": "MassLab-SII/WorldAAKit",
+      "id": "sfumato-ai/tela",
       "by": "fact-checker",
-      "reason": "The claim that the repository is trending due to recent discussion on Hacker News is not supported by the README, metadata, or SIGNALS data."
+      "reason": "The entry claims \"+81% faster than ComfyUI\" which is not supported by the README or SIGNALS (README cites 2.7–4.0× speedup, i.e., 170‑300% faster); The entry’s summary adds \"Ideogram 4.6 image editing, and upscaling\" which is accurate, but the unsupported speedup claim is enough to fail"
     },
     {
-      "id": "svviitzerland/nginr",
+      "id": "ZIDAN44/mailcraft",
       "by": "fact-checker",
-      "reason": "The why_trending statement is speculative and not supported by the README, metadata, or SIGNALS data"
+      "reason": "The entry categorizes MailCraft as \"self-hosted\", which is not supported by the README or metadata; MailCraft is an email client, not a self‑hosted service."
     },
     {
-      "id": "xikhar/pixelcore",
+      "id": "EL4CTEO/rust-blender-mcp",
       "by": "fact-checker",
-      "reason": "The claim in why_trending that developers are trying it out to empower AI coding agents to plan, build, and iteratively refine complex pixel art assets and mini-games is not supported by the README, repository metadata, or SIGNALS."
+      "reason": "The entry claims \"20x faster tool calls\" but the README advertises \"30x faster tool calls\", a discrepancy not supported by the SIGNALS or metadata."
     },
     {
-      "id": "QazSmartVision-AI/PalmSDK-Android-iOS",
+      "id": "JJordan0C/owlr-ai",
       "by": "fact-checker",
-      "reason": "The entry states the project has no license, but the README clearly indicates the SDK requires a license to run, contradicting the claim."
-    },
-    {
-      "id": "AYproject/XIAO-Robot-Lab",
-      "by": "fact-checker",
-      "reason": "The claim in why_trending about developers exploring the project for embodied desktop robots is not supported by the README, metadata, or SIGNALS data; The entry's highlights mention \"BLE integration with ESP32‑S3 differential drive chassis\" which is not explicitly confirmed in the provided README excerpt (the README mentions ESP32‑S3 controller but does not state BLE integration with a differenti"
+      "reason": "The claim in why_trending that developers are discussing this tool for its live visual replay is not supported by the README, metadata, or SIGNALS data."
     }
   ],
   "errors": [],

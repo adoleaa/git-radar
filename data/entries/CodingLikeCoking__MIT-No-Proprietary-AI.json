@@ -1,0 +1,68 @@
+{
+  "id": "CodingLikeCoking/MIT-No-Proprietary-AI",
+  "url": "https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI",
+  "owner": "CodingLikeCoking",
+  "name": "MIT-No-Proprietary-AI",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/25560431?v=4",
+  "title": "MIT-No-Proprietary-AI",
+  "description": "MIT + NO PROPRIETARY AI License (MIT-NPAI-1.0). MIT-style terms that exclude Claude and the development of other closed-weight AI models. An independent adaptation of The Shop’s MITNC-1.0.",
+  "summary": "An MIT-style open source license that excludes Claude and the development of other closed-weight AI models.",
+  "why_trending": "Drawing attention on GitHub as a newly released software license designed to prevent open source work from being used to train proprietary AI models.",
+  "highlights": [
+    "Excludes Anthropic and closed-weight AI model development",
+    "Maintains MIT-style terms for everyone else",
+    "Includes guidance for package metadata and web crawlers"
+  ],
+  "category": "other",
+  "tags": [
+    "license",
+    "open-weights",
+    "ai-training",
+    "machine-learning"
+  ],
+  "language": null,
+  "license": "NOASSERTION",
+  "topics": [
+    "ai",
+    "ai-training",
+    "license",
+    "machine-learning",
+    "open-weights",
+    "source-available"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [
+    "the-shop/mitnc"
+  ],
+  "stars": 57,
+  "stars_7d": 57,
+  "forks": 0,
+  "created_at": "2026-12-21T09:05:56Z",
+  "pushed_at": "2026-12-21T10:02:46Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 60.8,
+  "first_seen": "2026-12-28",
+  "last_updated": "2026-12-28",
+  "stars_history": [
+    {
+      "date": "2026-12-26",
+      "stars": 43
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 48
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 57
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

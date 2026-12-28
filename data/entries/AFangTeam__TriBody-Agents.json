@@ -1,0 +1,102 @@
+{
+  "id": "AFangTeam/TriBody-Agents",
+  "url": "https://github.com/AFangTeam/TriBody-Agents",
+  "owner": "AFangTeam",
+  "name": "TriBody-Agents",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/62383383?v=4",
+  "title": "TriBody Agents",
+  "description": "Multi-agent cockpit and 3D orbit with automatic Antigravity quota and activity tracking. 三体多 Agent 监工台，自动同步反重力额度与忙闲。",
+  "summary": "Multi-agent cockpit and 3D orbit interface with automatic quota and activity tracking for development workflows.",
+  "why_trending": "Developers are exploring the repository for its multi-agent orchestration and live quota monitoring web app.",
+  "highlights": [
+    "Web cockpit and 3D orbit visualization for multi-agent workflows",
+    "Automatic Antigravity quota and activity tracking",
+    "Role-based task routing across Gemini, GPT, and Claude"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "cockpit",
+    "developer-tools",
+    "orchestration",
+    "3d-visualization"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "3d-visualization",
+    "ai-agents",
+    "claude",
+    "cockpit",
+    "codex",
+    "developer-tools",
+    "gemini",
+    "multi-agent",
+    "orchestration",
+    "telemetry"
+  ],
+  "homepage": "https://www.youtube.com/watch?v=JwBqrKzmcXE",
+  "install_command": "",
+  "alternatives": [
+    "Significant-Gravitas/AutoGPT",
+    "langchain-ai/langgraph"
+  ],
+  "stars": 507,
+  "stars_7d": 118,
+  "forks": 37,
+  "created_at": "2026-12-08T16:25:20Z",
+  "pushed_at": "2026-12-26T11:05:27Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 61.4,
+  "first_seen": "2026-12-28",
+  "last_updated": "2026-12-28",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 370
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 375
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 389
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 398
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 417
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 440
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 459
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 476
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 489
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 507
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

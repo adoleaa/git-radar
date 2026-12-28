@@ -1,0 +1,91 @@
+{
+  "id": "nomukii/Mitmora",
+  "url": "https://github.com/nomukii/Mitmora",
+  "owner": "nomukii",
+  "name": "Mitmora",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/308278355?v=4",
+  "title": "Mitmora",
+  "description": "Cross-platform interactive HTTP(S), WebSocket & TCP debugging proxy in Rust — native desktop UI, CLI, plugin sandbox, and MCP server.",
+  "summary": "A cross-platform HTTP, WebSocket, and TCP debugging proxy built in Rust, featuring a native desktop UI, CLI, plugin sandbox, and built-in MCP server.",
+  "why_trending": "Gaining attention as a new security and debugging tool that integrates an MCP server for AI-assisted traffic analysis.",
+  "highlights": [
+    "Native desktop UI built with egui and Rust",
+    "Built-in MCP server for AI session analysis",
+    "Supports HTTP, HTTPS, SOCKS5, and process-specific capture"
+  ],
+  "category": "security",
+  "tags": [
+    "security",
+    "debugging",
+    "proxy",
+    "rust",
+    "mcp",
+    "websocket"
+  ],
+  "language": "Rust",
+  "license": "MIT",
+  "topics": [
+    "cross-platform",
+    "debugging",
+    "egui",
+    "http-proxy",
+    "mcp",
+    "mitm",
+    "proxy",
+    "rust",
+    "security",
+    "websocket"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [
+    "mitmproxy/mitmproxy",
+    "localtunnel/localtunnel"
+  ],
+  "stars": 110,
+  "stars_7d": 46,
+  "forks": 11,
+  "created_at": "2026-12-15T11:38:01Z",
+  "pushed_at": "2026-12-23T11:52:27Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 59.3,
+  "first_seen": "2026-12-28",
+  "last_updated": "2026-12-28",
+  "stars_history": [
+    {
+      "date": "2026-12-21",
+      "stars": 64
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 66
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 66
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 70
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 75
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 105
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 110
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

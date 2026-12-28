@@ -1,0 +1,109 @@
+{
+  "id": "seeARMS/keystone",
+  "url": "https://github.com/seeARMS/keystone",
+  "owner": "seeARMS",
+  "name": "keystone",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/3957773?v=4",
+  "title": "Keystone",
+  "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.",
+  "summary": "Free virtual AI Key and AI Port for UniFi Protect, enabling plain-English search, event descriptions, and local model detections.",
+  "why_trending": "Developers are adopting it to add advanced AI capabilities and third-party camera support to UniFi Protect without requiring proprietary hardware.",
+  "highlights": [
+    "Plain-English and photo search directly inside UniFi Protect",
+    "Smart detections and recognition for third-party ONVIF cameras",
+    "Runs locally on your own hardware with no cloud subscription"
+  ],
+  "category": "self-hosted",
+  "tags": [
+    "unifi",
+    "homelab",
+    "self-hosted",
+    "computer-vision",
+    "local-ai"
+  ],
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "ai-key",
+    "ai-port",
+    "computer-vision",
+    "face-recognition",
+    "home-assistant",
+    "homelab",
+    "license-plate-recognition",
+    "local-ai",
+    "nvr",
+    "ollama",
+    "onvif",
+    "pgvector",
+    "proxmox",
+    "security-camera",
+    "self-hosted",
+    "semantic-search",
+    "ubiquiti",
+    "unifi",
+    "unifi-protect",
+    "unraid"
+  ],
+  "homepage": "https://keystone.armstr.ng",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 1752,
+  "stars_7d": 115,
+  "forks": 201,
+  "created_at": "2026-12-01T19:40:17Z",
+  "pushed_at": "2026-12-27T04:07:32Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 59.5,
+  "first_seen": "2026-12-28",
+  "last_updated": "2026-12-28",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 1613
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 1626
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 1637
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 1645
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 1670
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 1716
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 1731
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 1744
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 1749
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 1752
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

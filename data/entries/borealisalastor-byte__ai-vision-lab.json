@@ -1,0 +1,99 @@
+{
+  "id": "borealisalastor-byte/ai-vision-lab",
+  "url": "https://github.com/borealisalastor-byte/ai-vision-lab",
+  "owner": "borealisalastor-byte",
+  "name": "ai-vision-lab",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/254399535?v=4",
+  "title": "Vestra Studio",
+  "description": "Vestra: detect 191 everyday objects in any photo, entirely in your browser. YOLO-World + ONNX Runtime Web.",
+  "summary": "Detect 191 everyday objects in images, live camera streams, or batch folders entirely within your browser.",
+  "why_trending": "Gained traction on GitHub as a new computer-vision repository for local browser-based object detection using YOLO-World and ONNX Runtime Web.",
+  "highlights": [
+    "Runs detection and tracking locally using ONNX Runtime Web and WebAssembly",
+    "Supports image, live camera, and batch folder scanning workflows",
+    "Includes Python CLI scripts for detection, tracking, and benchmarking"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "computer-vision",
+    "object-detection",
+    "onnx",
+    "webassembly",
+    "browser-demo"
+  ],
+  "language": "Python",
+  "license": "AGPL-3.0",
+  "topics": [
+    "browser-demo",
+    "computer-vision",
+    "everyday-objects",
+    "github-pages",
+    "object-detection",
+    "onnx",
+    "open-vocabulary",
+    "pytorch",
+    "webassembly",
+    "yolo-world"
+  ],
+  "homepage": "https://borealisalastor-byte.github.io/ai-vision-lab/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 462,
+  "stars_7d": 127,
+  "forks": 13,
+  "created_at": "2026-12-06T09:33:49Z",
+  "pushed_at": "2026-12-28T11:38:05Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 62.2,
+  "first_seen": "2026-12-28",
+  "last_updated": "2026-12-28",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 335
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 335
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 335
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 335
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 335
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 351
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 377
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 409
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 441
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 462
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

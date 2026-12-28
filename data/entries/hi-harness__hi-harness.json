@@ -1,0 +1,109 @@
+{
+  "id": "hi-harness/hi-harness",
+  "url": "https://github.com/hi-harness/hi-harness",
+  "owner": "hi-harness",
+  "name": "hi-harness",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/362896040?v=4",
+  "title": "hi-harness",
+  "description": "Turn your harness into a personal agent that remembers your goals and proactively follows up.",
+  "summary": "Turn your existing AI harness into a proactive personal assistant that remembers goals and follows up.",
+  "why_trending": "Developers are exploring hi-harness for its ability to add continuous goal tracking, persistent memory, and proactive notifications to existing command-line interfaces.",
+  "highlights": [
+    "Supports multiple AI harnesses like Claude Code and Codex",
+    "Persistent memory extraction and context retrieval",
+    "Notification gating and background goal monitoring"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "self-hosted",
+    "typescript",
+    "personal-agent",
+    "desktop-app"
+  ],
+  "language": "TypeScript",
+  "license": "Apache-2.0",
+  "topics": [
+    "agent-harness",
+    "agent-memory",
+    "agent-skills",
+    "ai-agents",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "codex-cli",
+    "deepseek-harness",
+    "desktop-app",
+    "gemini-decision2",
+    "openclaw",
+    "opencode",
+    "personal-agent",
+    "personal-ai",
+    "pi-agent",
+    "proactive-agent",
+    "proactive-ai",
+    "self-hosted",
+    "typescript"
+  ],
+  "homepage": "https://hi-harness.com/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 707,
+  "stars_7d": 88,
+  "forks": 131,
+  "created_at": "2026-11-30T13:47:11Z",
+  "pushed_at": "2026-12-28T12:44:10Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 59.1,
+  "first_seen": "2026-12-28",
+  "last_updated": "2026-12-28",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 582
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 590
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 619
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 644
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 668
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 684
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 696
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 697
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 702
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 707
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

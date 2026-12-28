@@ -1,0 +1,62 @@
+{
+  "id": "Qianchangrui/EvoTerra",
+  "url": "https://github.com/Qianchangrui/EvoTerra",
+  "owner": "Qianchangrui",
+  "name": "EvoTerra",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/305698971?v=4",
+  "title": "EvoTerra",
+  "description": "A 3D VLN simulator for vision-language navigation. Give a six-wheel rover one instruction, compare navigation policies, and explore changing worlds.",
+  "summary": "A 3D vision-language navigation simulator for testing six-wheel rover policies in changing open-world environments.",
+  "why_trending": "New and rising in the robotics topic, developers are exploring its browser-based simulation for benchmarking navigation policies and open-world exploration.",
+  "highlights": [
+    "Test vision-language navigation policies with a six-wheel rover",
+    "Compare algorithms in controlled laboratory and open-world modes",
+    "Export routes, CSV data, and JSON reports offline"
+  ],
+  "category": "science-robotics",
+  "tags": [
+    "robotics",
+    "simulation",
+    "embodied-ai",
+    "navigation",
+    "threejs"
+  ],
+  "language": "HTML",
+  "license": "MIT",
+  "topics": [
+    "embodied-ai",
+    "embodied-navigation",
+    "robot-navigation",
+    "robot-simulation",
+    "robotics",
+    "threejs",
+    "vision-language-navigation",
+    "vln",
+    "vln-simulator"
+  ],
+  "homepage": "https://qianchangrui.github.io/EvoTerra/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 55,
+  "stars_7d": 55,
+  "forks": 0,
+  "created_at": "2026-12-26T10:22:25Z",
+  "pushed_at": "2026-12-26T15:52:17Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 65.6,
+  "first_seen": "2026-12-28",
+  "last_updated": "2026-12-28",
+  "stars_history": [
+    {
+      "date": "2026-12-28",
+      "stars": 55
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "id": "AgentExams/OlympicBench",
+  "url": "https://github.com/AgentExams/OlympicBench",
+  "owner": "AgentExams",
+  "name": "OlympicBench",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/368314918?v=4",
+  "title": "OlympicBench",
+  "description": "OlympicBench: Can Agents Win Olympic Events? 19 MuJoCo events for a Unitree G1 humanoid, scored against human world records.",
+  "summary": "A 3D full-body humanoid physics benchmark evaluating coding agents on 19 MuJoCo Olympic events.",
+  "why_trending": "Gained traction recently as a new robotics benchmark testing whether AI agents can write successful motion controllers for a humanoid robot.",
+  "highlights": [
+    "Includes 19 Summer and Winter Olympic events for the Unitree G1 humanoid",
+    "Integrates with the Harbor task framework and MuJoCo physics",
+    "Provides a WebGPU broadcast replay viewer for visual evaluation"
+  ],
+  "category": "science-robotics",
+  "tags": [
+    "robotics",
+    "ai-agents",
+    "benchmark",
+    "mujoco",
+    "humanoid",
+    "embodied-ai"
+  ],
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "agent-benchmark",
+    "ai-agents",
+    "benchmark",
+    "code-as-policy",
+    "coding-agents",
+    "embodied-ai",
+    "harbor",
+    "harbor-framework",
+    "humanoid",
+    "humanoid-locomotion",
+    "llm-agents",
+    "llm-evaluation",
+    "mujoco",
+    "olympicbench",
+    "olympics",
+    "physics-simulation",
+    "robotics",
+    "terminal-bench",
+    "unitree-g1",
+    "webgpu"
+  ],
+  "homepage": "https://olympicbench.com",
+  "install_command": "pip install olympicbench",
+  "alternatives": [],
+  "stars": 362,
+  "stars_7d": 143,
+  "forks": 3,
+  "created_at": "2026-12-08T17:01:07Z",
+  "pushed_at": "2026-12-26T21:25:31Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 64.1,
+  "first_seen": "2026-12-28",
+  "last_updated": "2026-12-28",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 185
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 198
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 219
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 240
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 267
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 281
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 301
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 319
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 343
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 362
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

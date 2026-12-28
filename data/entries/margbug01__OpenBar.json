@@ -1,0 +1,81 @@
+{
+  "id": "margbug01/OpenBar",
+  "url": "https://github.com/margbug01/OpenBar",
+  "owner": "margbug01",
+  "name": "OpenBar",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/130819525?u=267d532a3e56715aaba4901f75bb4f6a56bab0cb&v=4",
+  "title": "OpenBar",
+  "description": "OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.",
+  "summary": "An open-source native desktop charting application built in Go, designed as a lightweight alternative to TradingView for various financial markets.",
+  "why_trending": "Gained attention following recent discussions and interest around its lightweight native performance and support for multiple markets without relying on Electron or subscriptions.",
+  "highlights": [
+    "Native desktop app built with Go and MyGo",
+    "Supports crypto, CME futures, forex, and stocks",
+    "Includes Pine Script v5/v6 indicators and bar replay"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "golang",
+    "tradingview",
+    "desktop-app",
+    "candlestick-chart",
+    "technical-analysis"
+  ],
+  "language": "Go",
+  "license": "MIT",
+  "topics": [
+    "binance",
+    "candlestick-chart",
+    "golang",
+    "mygo",
+    "technical-analysis",
+    "windows",
+    "macos",
+    "bar-replay",
+    "crypto-charts",
+    "desktop-app",
+    "forex",
+    "futures",
+    "market-charts",
+    "open-source",
+    "pine-script",
+    "price-alerts",
+    "stock-charts",
+    "trading-app",
+    "tradingview",
+    "tradingview-alternative"
+  ],
+  "homepage": "https://margbug01.github.io/OpenBar/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 1147,
+  "stars_7d": 539,
+  "forks": 211,
+  "created_at": "2026-10-26T07:06:27Z",
+  "pushed_at": "2026-12-28T05:23:18Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 66.1,
+  "first_seen": "2026-12-28",
+  "last_updated": "2026-12-28",
+  "stars_history": [
+    {
+      "date": "2026-12-26",
+      "stars": 946
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 1095
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 1147
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

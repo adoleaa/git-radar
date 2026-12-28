@@ -1,0 +1,88 @@
+{
+  "id": "QwinkleTee/fastsh",
+  "url": "https://github.com/QwinkleTee/fastsh",
+  "owner": "QwinkleTee",
+  "name": "fastsh",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/235264856?v=4",
+  "title": "fastsh",
+  "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+  "summary": "A fast native Windows command runner, web distiller, and MCP server packaged as a standalone Rust executable.",
+  "why_trending": "Developers are discussing its ability to speed up AI coding agents on Windows by eliminating repeated shell process startup overhead.",
+  "highlights": [
+    "Eliminates per-command shell startup overhead on Windows",
+    "Includes 59 built-in developer tools and commands",
+    "Provides parallel batch execution and smart output distillation"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "rust",
+    "windows",
+    "cli",
+    "ai-agents",
+    "mcp"
+  ],
+  "language": "Rust",
+  "license": "MIT",
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 2908,
+  "stars_7d": 138,
+  "forks": 205,
+  "created_at": "2026-12-06T10:15:16Z",
+  "pushed_at": "2026-12-23T06:18:20Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 59.9,
+  "first_seen": "2026-12-28",
+  "last_updated": "2026-12-28",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 2676
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 2733
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 2770
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 2793
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 2809
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 2826
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 2881
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 2894
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 2902
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 2908
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

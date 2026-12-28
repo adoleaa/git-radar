@@ -1,0 +1,70 @@
+{
+  "id": "xc3206/YOLOv10-Sign-Language-Recognition",
+  "url": "https://github.com/xc3206/YOLOv10-Sign-Language-Recognition",
+  "owner": "xc3206",
+  "name": "YOLOv10-Sign-Language-Recognition",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/147525949?v=4",
+  "title": "YOLOv10 Sign Language Recognition",
+  "description": "基于 YOLOv10 的 A–Z 26 类手语字母检测系统：包含训练/验证、端到端权重推理、PyQt5 桌面端、Streamlit Web 端与手势教学库。",
+  "summary": "A computer vision system using YOLOv10 to detect and classify 26 static American Sign Language alphabet letters, featuring PyQt5 and Streamlit interfaces.",
+  "why_trending": "The repository is gaining attention for combining a YOLOv10 object detection model with both a desktop application and a web interface for sign language recognition.",
+  "highlights": [
+    "YOLOv10-based detection for 26 static sign language letters",
+    "Includes both a PyQt5 desktop application and a Streamlit web interface",
+    "Provides a built-in gesture learning library with visual references"
+  ],
+  "category": "science-robotics",
+  "tags": [
+    "yolov10",
+    "object-detection",
+    "sign-language",
+    "pyqt5",
+    "streamlit",
+    "pytorch"
+  ],
+  "language": "Python",
+  "license": null,
+  "topics": [
+    "asl",
+    "computer-vision",
+    "object-detection",
+    "opencv",
+    "pyqt5",
+    "pytorch",
+    "sign-language",
+    "sign-language-recognition",
+    "streamlit",
+    "yolov10"
+  ],
+  "homepage": "",
+  "install_command": "pip install -r requirements.txt",
+  "alternatives": [
+    "ultralytics/ultralytics"
+  ],
+  "stars": 67,
+  "stars_7d": 67,
+  "forks": 0,
+  "created_at": "2026-12-25T12:46:25Z",
+  "pushed_at": "2026-12-26T05:54:48Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 61.8,
+  "first_seen": "2026-12-28",
+  "last_updated": "2026-12-28",
+  "stars_history": [
+    {
+      "date": "2026-12-27",
+      "stars": 54
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 67
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

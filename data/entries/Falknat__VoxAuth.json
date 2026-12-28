@@ -1,0 +1,112 @@
+{
+  "id": "Falknat/VoxAuth",
+  "url": "https://github.com/Falknat/VoxAuth",
+  "owner": "Falknat",
+  "name": "VoxAuth",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/120692299?v=4",
+  "title": "VoxAuth",
+  "description": "Confirm logins and actions on your site from your phone — with one swipe.",
+  "summary": "A self-hosted push authentication server and cross-platform app that lets users confirm logins and actions with a single swipe.",
+  "why_trending": "Gaining attention for offering a self-hosted alternative to TOTP and SMS authentication with cryptographic proof and rich push prompts.",
+  "highlights": [
+    "Confirm actions and logins with a single swipe on mobile or desktop apps",
+    "Device-signed answers using ECDSA P-256 for cryptographic non-repudiation",
+    "SDKs available for PHP, Go, Python, and Node.js"
+  ],
+  "category": "security",
+  "tags": [
+    "security",
+    "mfa",
+    "self-hosted",
+    "authentication",
+    "go"
+  ],
+  "language": "Go",
+  "license": "MIT",
+  "topics": [
+    "2fa",
+    "android",
+    "aunthentication",
+    "golang",
+    "ios",
+    "linux",
+    "macos",
+    "mfa",
+    "nodejs",
+    "passwordless",
+    "php",
+    "push-authentication",
+    "security",
+    "self-hosted",
+    "socks5",
+    "ssh",
+    "totp-alternative",
+    "two-factor-authentication",
+    "vue",
+    "windows"
+  ],
+  "homepage": "https://vserf.ru",
+  "install_command": "",
+  "alternatives": [
+    "authelia/authelia",
+    "glauth/glauth"
+  ],
+  "stars": 344,
+  "stars_7d": 130,
+  "forks": 8,
+  "created_at": "2026-12-11T01:26:37Z",
+  "pushed_at": "2026-12-17T10:41:05Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 59.5,
+  "first_seen": "2026-12-28",
+  "last_updated": "2026-12-28",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 212
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 212
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 214
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 216
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 222
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 225
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 349
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 349
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 346
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 344
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

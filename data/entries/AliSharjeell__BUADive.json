@@ -1,0 +1,67 @@
+{
+  "id": "AliSharjeell/BUADive",
+  "url": "https://github.com/AliSharjeell/BUADive",
+  "owner": "AliSharjeell",
+  "name": "BUADive",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/141981610?v=4",
+  "title": "BUA Dive",
+  "description": "Ultra Fast Windows Computer Use Agent Built in RUST. Speak while it works. Change your mind mid task",
+  "summary": "An ultra-fast desktop automation agent for Windows and macOS built in Rust, supporting voice control and mid-task steering.",
+  "why_trending": "Trending rapidly on GitHub as a newly released local-first computer use agent that lets users interrupt and steer tasks via voice.",
+  "highlights": [
+    "Voice control with partial transcript streaming for live task steering",
+    "Integrates with existing provider CLIs like Codex, Claude Code, and Cursor",
+    "Uses local Windows UI automation and computer vision for fast feedback"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agent",
+    "computer-use",
+    "rust",
+    "desktop-automation",
+    "voice-control"
+  ],
+  "language": "Rust",
+  "license": null,
+  "topics": [
+    "ai-agent",
+    "computer-use",
+    "computer-vision",
+    "desktop-automation",
+    "local-first",
+    "rust",
+    "speech-recognition",
+    "ui-automation",
+    "voice-control",
+    "windows"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 455,
+  "stars_7d": 455,
+  "forks": 73,
+  "created_at": "2026-12-25T15:26:17Z",
+  "pushed_at": "2026-12-28T12:51:56Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 72.9,
+  "first_seen": "2026-12-28",
+  "last_updated": "2026-12-28",
+  "stars_history": [
+    {
+      "date": "2026-12-27",
+      "stars": 288
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 455
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "yyexee/fanzhongli-pojia",
+    "by": "editor",
+    "reason": "Tool whose main purpose is getting paid services free or bypassing limits (jailbreak/bypass prompt tool)"
+  },
+  {
+    "id": "yyexee/pyrit",
+    "by": "editor",
+    "reason": "The install command uses git clone which is not allowed, and the repository appears to be an unofficial mirror or fork of the official Microsoft PyRIT repository with suspicious contact links (Telegram group for a beta)."
+  },
+  {
+    "id": "sfumato-ai/tela",
+    "by": "fact-checker",
+    "reason": "The entry claims \"+81% faster than ComfyUI\" which is not supported by the README or SIGNALS (README cites 2.7–4.0× speedup, i.e., 170‑300% faster); The entry’s summary adds \"Ideogram 4.6 image editing, and upscaling\" which is accurate, but the unsupported speedup claim is enough to fail"
+  },
+  {
+    "id": "ZIDAN44/mailcraft",
+    "by": "fact-checker",
+    "reason": "The entry categorizes MailCraft as \"self-hosted\", which is not supported by the README or metadata; MailCraft is an email client, not a self‑hosted service."
+  },
+  {
+    "id": "EL4CTEO/rust-blender-mcp",
+    "by": "fact-checker",
+    "reason": "The entry claims \"20x faster tool calls\" but the README advertises \"30x faster tool calls\", a discrepancy not supported by the SIGNALS or metadata."
+  },
+  {
+    "id": "JJordan0C/owlr-ai",
+    "by": "fact-checker",
+    "reason": "The claim in why_trending that developers are discussing this tool for its live visual replay is not supported by the README, metadata, or SIGNALS data."
+  }
+]

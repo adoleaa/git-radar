@@ -1,0 +1,59 @@
+{
+  "id": "bharinosha/security-audit-skill",
+  "url": "https://github.com/bharinosha/security-audit-skill",
+  "owner": "bharinosha",
+  "name": "security-audit-skill",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/272133226?v=4",
+  "title": "Security Audit Skill",
+  "description": "What is security-audit-skill?",
+  "summary": "A six-stage adversarial verification security audit framework designed to turn coding agents into security reviewers.",
+  "why_trending": "Featured on GitHub as a new and rising project in the security topic, gaining attention for its sandbox-isolated audit workflow.",
+  "highlights": [
+    "Six-phase adversarial verification workflow",
+    "Sandboxed reproduction of security findings",
+    "CI integration for reviewing changes"
+  ],
+  "category": "security",
+  "tags": [
+    "security",
+    "audit",
+    "cli",
+    "python",
+    "coding-agent"
+  ],
+  "language": "Python",
+  "license": "NOASSERTION",
+  "topics": [
+    "audit",
+    "cli",
+    "coding-agent",
+    "python",
+    "security",
+    "security-audit"
+  ],
+  "homepage": "https://bharinosha.github.io/security-audit-skill/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 205,
+  "stars_7d": 205,
+  "forks": 11,
+  "created_at": "2026-12-26T20:19:41Z",
+  "pushed_at": "2026-12-26T20:20:03Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 68.3,
+  "first_seen": "2026-12-28",
+  "last_updated": "2026-12-28",
+  "stars_history": [
+    {
+      "date": "2026-12-28",
+      "stars": 205
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

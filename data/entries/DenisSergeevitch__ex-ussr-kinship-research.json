@@ -1,0 +1,65 @@
+{
+  "id": "DenisSergeevitch/ex-ussr-kinship-research",
+  "url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
+  "owner": "DenisSergeevitch",
+  "name": "ex-ussr-kinship-research",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/2140110?u=bedf9acdae4c4eb92ae42c178c7c57295cab405b&v=4",
+  "title": "ex-USSR Kinship Research",
+  "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
+  "summary": "An evidence-first genealogy skill for AI agents focusing on church, civil, military, and repression records across the former USSR.",
+  "why_trending": "Developers are exploring this project for its structured approach to handling historical jurisdictions, name variants, and evidence protocols within AI agent workflows.",
+  "highlights": [
+    "Covers all fifteen former Soviet republics and historical jurisdictions",
+    "Uses a strict evidence protocol with explicit claim statuses",
+    "Builds search logs and exports comprehensive HTML reports"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "genealogy",
+    "ai-agents",
+    "archives",
+    "family-history",
+    "python"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "agent-skills",
+    "archives",
+    "claude-code",
+    "codex",
+    "family-history",
+    "familysearch",
+    "genealogy",
+    "ussr"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 3696,
+  "stars_7d": 438,
+  "forks": 389,
+  "created_at": "2026-10-25T10:05:56Z",
+  "pushed_at": "2026-12-27T21:46:20Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 60.1,
+  "first_seen": "2026-12-28",
+  "last_updated": "2026-12-28",
+  "stars_history": [
+    {
+      "date": "2026-12-27",
+      "stars": 3619
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 3696
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}
