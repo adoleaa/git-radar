@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-28",
+  "mode": "review",
+  "posts": [
+    [
+      "Git Radar, Mon 28 Dec 2026. Three projects from today's edition of the open-source repos developers are starting to use.\n\nThe full edition: ",
+      {
+        "link": "git-radar.com/edition/2026-12-28",
+        "url": "https://git-radar.com/edition/2026-12-28/?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-28"
+      },
+      "\n\n#opensource"
+    ],
+    [
+      "1/3 sherwinvishesh/bungee · TypeScript",
+      "\n\n",
+      "An open-source desktop agent for macOS and Linux that can perform actions in your apps and reverse them with a snap back feature.",
+      "\n\n",
+      {
+        "link": "git-radar.com/repo/sherwinvishesh/bungee",
+        "url": "https://git-radar.com/repo/sherwinvishesh/bungee?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-28"
+      }
+    ],
+    [
+      "2/3 realMatthewhsu/folkbench-mcp · TypeScript",
+      "\n\n",
+      "A Model Context Protocol server that brings AI API relay benchmarks, pricing comparisons, and stability leaderboards directly into coding assistants.",
+      "\n\n",
+      {
+        "link": "git-radar.com/repo/realMatthewhsu/folkbench-mcp",
+        "url": "https://git-radar.com/repo/realMatthewhsu/folkbench-mcp?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-28"
+      }
+    ],
+    [
+      "3/3 erkamyaman/blood-native · TypeScript",
+      "\n\n",
+      "Build cross-platform native iOS and Android applications using the Blood programming language and Expo.",
+      "\n\n",
+      {
+        "link": "git-radar.com/repo/erkamyaman/blood-native",
+        "url": "https://git-radar.com/repo/erkamyaman/blood-native?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-28"
+      }
+    ],
+    [
+      "Each summary is written by an AI model and checked against the project's README and GitHub data before it is published. One email a morning: ",
+      {
+        "link": "git-radar.com/newsletter",
+        "url": "https://git-radar.com/newsletter?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-28"
+      }
+    ]
+  ],
+  "ids": [
+    "sherwinvishesh/bungee",
+    "realMatthewhsu/folkbench-mcp",
+    "erkamyaman/blood-native"
+  ],
+  "warnings": [],
+  "review": {
+    "issue": 21
+  }
+}
