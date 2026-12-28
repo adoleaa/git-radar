@@ -82,5 +82,6 @@
   "written_by": {
     "editor": "gemini/gemini-3.5-flash-lite",
     "checker": "groq/openai/gpt-oss-120b"
-  }
+  },
+  "gone_since": "2026-12-28"
 }
