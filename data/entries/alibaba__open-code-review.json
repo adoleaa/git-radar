@@ -34,7 +34,7 @@
   "homepage": "https://open-codereview.ai",
   "install_command": "",
   "alternatives": [],
-  "stars": 62134,
+  "stars": 62177,
   "stars_7d": 2095,
   "forks": 4666,
   "created_at": "2026-05-18T02:16:36Z",
@@ -45,7 +45,7 @@
   "discussions": [],
   "score": 58.6,
   "first_seen": "2026-12-23",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "stars_history": [
     {
       "date": "2026-12-22",
@@ -70,6 +70,10 @@
     {
       "date": "2026-12-27",
       "stars": 62134
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 62177
     }
   ],
   "written_by": {

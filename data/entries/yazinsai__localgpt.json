@@ -46,7 +46,7 @@
     "ollama/ollama"
   ],
   "stars": 68,
-  "stars_7d": 11,
+  "stars_7d": 7,
   "forks": 2,
   "created_at": "2026-12-15T05:25:36Z",
   "pushed_at": "2026-12-19T04:43:25Z",
@@ -56,7 +56,7 @@
   "discussions": [],
   "score": 65.6,
   "first_seen": "2026-12-20",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -92,6 +92,10 @@
     },
     {
       "date": "2026-12-27",
+      "stars": 68
+    },
+    {
+      "date": "2026-12-28",
       "stars": 68
     }
   ],

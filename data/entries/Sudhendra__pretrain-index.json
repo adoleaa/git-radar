@@ -38,8 +38,8 @@
   "homepage": "https://pretrain-index.pages.dev",
   "install_command": "",
   "alternatives": [],
-  "stars": 1824,
-  "stars_7d": 1144,
+  "stars": 1826,
+  "stars_7d": 207,
   "forks": 34,
   "created_at": "2026-12-19T21:14:14Z",
   "pushed_at": "2026-12-20T12:11:52Z",
@@ -49,7 +49,7 @@
   "discussions": [],
   "score": 66.0,
   "first_seen": "2026-12-20",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "stars_history": [
     {
       "date": "2026-12-20",
@@ -82,6 +82,10 @@
     {
       "date": "2026-12-27",
       "stars": 1824
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 1826
     }
   ],
   "written_by": {

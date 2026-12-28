@@ -52,8 +52,8 @@
     "ggml-org/whisper.cpp",
     "huggingface/transformers"
   ],
-  "stars": 728,
-  "stars_7d": 430,
+  "stars": 732,
+  "stars_7d": 182,
   "forks": 34,
   "created_at": "2026-07-01T15:30:22Z",
   "pushed_at": "2026-12-20T22:11:34Z",
@@ -63,7 +63,7 @@
   "discussions": [],
   "score": 64.0,
   "first_seen": "2026-12-21",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "stars_history": [
     {
       "date": "2026-12-21",
@@ -92,6 +92,10 @@
     {
       "date": "2026-12-27",
       "stars": 728
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 732
     }
   ],
   "written_by": {

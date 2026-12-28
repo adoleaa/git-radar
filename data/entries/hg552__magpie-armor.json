@@ -46,8 +46,8 @@
   "homepage": "https://github.com/hg552/magpie-armor/releases",
   "install_command": "",
   "alternatives": [],
-  "stars": 887,
-  "stars_7d": 200,
+  "stars": 894,
+  "stars_7d": 125,
   "forks": 195,
   "created_at": "2026-12-10T08:32:12Z",
   "pushed_at": "2026-12-25T13:58:49Z",
@@ -57,7 +57,7 @@
   "discussions": [],
   "score": 71.9,
   "first_seen": "2026-12-26",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -94,6 +94,10 @@
     {
       "date": "2026-12-27",
       "stars": 887
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 894
     }
   ],
   "written_by": {

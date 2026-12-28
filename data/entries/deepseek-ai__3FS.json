@@ -36,8 +36,8 @@
     "milvus-io/milvus",
     "cockroachdb/cockroach"
   ],
-  "stars": 12956,
-  "stars_7d": 1839,
+  "stars": 12996,
+  "stars_7d": 1447,
   "forks": 1250,
   "created_at": "2025-02-27T13:36:53Z",
   "pushed_at": "2026-12-21T10:01:44Z",
@@ -54,7 +54,7 @@
   ],
   "score": 61.5,
   "first_seen": "2026-12-21",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -91,6 +91,10 @@
     {
       "date": "2026-12-27",
       "stars": 12956
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 12996
     }
   ],
   "written_by": {

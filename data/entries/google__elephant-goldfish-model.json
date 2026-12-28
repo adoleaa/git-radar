@@ -44,8 +44,8 @@
   "homepage": "https://egm.dev",
   "install_command": "",
   "alternatives": [],
-  "stars": 28470,
-  "stars_7d": 719,
+  "stars": 28492,
+  "stars_7d": 665,
   "forks": 2058,
   "created_at": "2026-09-13T16:31:06Z",
   "pushed_at": "2026-12-19T01:41:07Z",
@@ -55,7 +55,7 @@
   "discussions": [],
   "score": 31.0,
   "first_seen": "2026-12-19",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -92,6 +92,10 @@
     {
       "date": "2026-12-27",
       "stars": 28470
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 28492
     }
   ],
   "kind": "directory",

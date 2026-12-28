@@ -48,8 +48,8 @@
     "puppeteer/puppeteer",
     "cypress-io/cypress"
   ],
-  "stars": 15408,
-  "stars_7d": 0,
+  "stars": 15413,
+  "stars_7d": 144,
   "forks": 893,
   "created_at": "2026-07-22T09:29:04Z",
   "pushed_at": "2026-12-21T15:22:26Z",
@@ -59,7 +59,7 @@
   "discussions": [],
   "score": 31.0,
   "first_seen": "2026-12-21",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "stars_history": [
     {
       "date": "2026-12-21",
@@ -88,6 +88,10 @@
     {
       "date": "2026-12-27",
       "stars": 15408
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 15413
     }
   ],
   "kind": "directory",

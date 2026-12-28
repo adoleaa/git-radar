@@ -47,7 +47,7 @@
   "homepage": "https://cognitum.one",
   "install_command": "",
   "alternatives": [],
-  "stars": 110583,
+  "stars": 110632,
   "stars_7d": 6185,
   "forks": 14118,
   "created_at": "2025-06-07T04:32:30Z",
@@ -58,7 +58,7 @@
   "discussions": [],
   "score": 58.1,
   "first_seen": "2026-12-22",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "stars_history": [
     {
       "date": "2026-12-22",
@@ -83,6 +83,10 @@
     {
       "date": "2026-12-27",
       "stars": 110583
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 110632
     }
   ],
   "written_by": {

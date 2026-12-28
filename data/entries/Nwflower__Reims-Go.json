@@ -39,8 +39,8 @@
   "homepage": "reims.dev",
   "install_command": "",
   "alternatives": [],
-  "stars": 5726,
-  "stars_7d": 757,
+  "stars": 5760,
+  "stars_7d": 664,
   "forks": 462,
   "created_at": "2026-11-28T10:38:22Z",
   "pushed_at": "2026-12-26T19:57:24Z",
@@ -50,7 +50,7 @@
   "discussions": [],
   "score": 67.2,
   "first_seen": "2026-12-27",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -87,6 +87,10 @@
     {
       "date": "2026-12-27",
       "stars": 5726
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 5760
     }
   ],
   "written_by": {

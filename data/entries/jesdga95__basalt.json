@@ -38,8 +38,8 @@
     "ggml-org/llama.cpp",
     "vllm-project/vllm"
   ],
-  "stars": 10466,
-  "stars_7d": 1592,
+  "stars": 10570,
+  "stars_7d": 1420,
   "forks": 1705,
   "created_at": "2026-10-06T22:17:02Z",
   "pushed_at": "2026-12-25T05:54:29Z",
@@ -49,7 +49,7 @@
   "discussions": [],
   "score": 37.0,
   "first_seen": "2026-12-25",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -86,6 +86,10 @@
     {
       "date": "2026-12-27",
       "stars": 10466
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 10570
     }
   ],
   "kind": "directory",

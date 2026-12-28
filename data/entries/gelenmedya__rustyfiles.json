@@ -48,8 +48,8 @@
   "homepage": "https://rustyfiles.com",
   "install_command": "",
   "alternatives": [],
-  "stars": 24393,
-  "stars_7d": 0,
+  "stars": 24712,
+  "stars_7d": 6917,
   "forks": 1041,
   "created_at": "2026-11-07T19:58:59Z",
   "pushed_at": "2026-12-21T15:49:59Z",
@@ -59,7 +59,7 @@
   "discussions": [],
   "score": 37.0,
   "first_seen": "2026-12-21",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "stars_history": [
     {
       "date": "2026-12-21",
@@ -88,6 +88,10 @@
     {
       "date": "2026-12-27",
       "stars": 24393
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 24712
     }
   ],
   "kind": "directory",

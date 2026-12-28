@@ -36,7 +36,7 @@
   "homepage": "https://mikaphone.com",
   "install_command": "",
   "alternatives": [],
-  "stars": 12226,
+  "stars": 12245,
   "stars_7d": 0,
   "forks": 2680,
   "created_at": "2026-10-29T14:34:07Z",
@@ -47,7 +47,7 @@
   "discussions": [],
   "score": 37.0,
   "first_seen": "2026-12-23",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "stars_history": [
     {
       "date": "2026-12-23",
@@ -68,6 +68,10 @@
     {
       "date": "2026-12-27",
       "stars": 12226
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 12245
     }
   ],
   "kind": "directory",

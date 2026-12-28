@@ -38,7 +38,7 @@
   "homepage": "https://dshdesktop.com",
   "install_command": "",
   "alternatives": [],
-  "stars": 19192,
+  "stars": 19196,
   "stars_7d": 0,
   "forks": 704,
   "created_at": "2026-08-13T13:45:50Z",
@@ -49,7 +49,7 @@
   "discussions": [],
   "score": 31.0,
   "first_seen": "2026-12-20",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "stars_history": [
     {
       "date": "2026-12-20",
@@ -82,6 +82,10 @@
     {
       "date": "2026-12-27",
       "stars": 19192
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 19196
     }
   ],
   "kind": "directory",
