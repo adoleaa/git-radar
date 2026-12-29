@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-29",
+  "mode": "review",
+  "posts": [
+    [
+      "Git Radar, Tue 29 Dec 2026. Three projects from today's edition of the open-source repos developers are starting to use.\n\nThe full edition: ",
+      {
+        "link": "git-radar.com/edition/2026-12-29",
+        "url": "https://git-radar.com/edition/2026-12-29/?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-29"
+      },
+      "\n\n#opensource"
+    ],
+    [
+      "1/3 LiteLoaderCC/LiteloaderCC · JavaScript",
+      "\n\n",
+      "An open-source plugin framework and anti-check toolkit for the Claude Desktop application.",
+      "\n\n",
+      {
+        "link": "git-radar.com/repo/LiteLoaderCC/LiteloaderCC",
+        "url": "https://git-radar.com/repo/LiteLoaderCC/LiteloaderCC?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-29"
+      }
+    ],
+    [
+      "2/3 andrew-babo/gflow4ai · TypeScript",
+      "\n\n",
+      "A Windows studio that lets AI agents generate images and videos using your personal Google Flow accounts.",
+      "\n\n",
+      {
+        "link": "git-radar.com/repo/andrew-babo/gflow4ai",
+        "url": "https://git-radar.com/repo/andrew-babo/gflow4ai?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-29"
+      }
+    ],
+    [
+      "3/3 oy-ai/konyok · Rust",
+      "\n\n",
+      "A local LLM inference engine written in Rust, built specifically for Macs with Apple silicon.",
+      "\n\n",
+      {
+        "link": "git-radar.com/repo/oy-ai/konyok",
+        "url": "https://git-radar.com/repo/oy-ai/konyok?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-29"
+      }
+    ],
+    [
+      "Each summary is written by an AI model and checked against the project's README and GitHub data before it is published. One email a morning: ",
+      {
+        "link": "git-radar.com/newsletter",
+        "url": "https://git-radar.com/newsletter?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-29"
+      }
+    ]
+  ],
+  "ids": [
+    "LiteLoaderCC/LiteloaderCC",
+    "andrew-babo/gflow4ai",
+    "oy-ai/konyok"
+  ],
+  "warnings": [],
+  "review": {
+    "issue": 22
+  }
+}
