@@ -37,8 +37,8 @@
   "homepage": "https://hawerjamon.github.io/ai-character/",
   "install_command": "",
   "alternatives": [],
-  "stars": 437,
-  "stars_7d": 175,
+  "stars": 436,
+  "stars_7d": 260,
   "forks": 7,
   "created_at": "2026-12-20T20:59:37Z",
   "pushed_at": "2026-12-22T03:43:09Z",
@@ -48,7 +48,7 @@
   "discussions": [],
   "score": 67.4,
   "first_seen": "2026-12-23",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "stars_history": [
     {
       "date": "2026-12-22",
@@ -77,6 +77,10 @@
     {
       "date": "2026-12-28",
       "stars": 437
+    },
+    {
+      "date": "2026-12-29",
+      "stars": 436
     }
   ],
   "written_by": {

@@ -35,8 +35,8 @@
   "alternatives": [
     "CopilotKit/CopilotKit"
   ],
-  "stars": 24071,
-  "stars_7d": 400,
+  "stars": 24078,
+  "stars_7d": 311,
   "forks": 2008,
   "created_at": "2025-05-07T12:49:37Z",
   "pushed_at": "2026-12-22T06:22:37Z",
@@ -46,7 +46,7 @@
   "discussions": [],
   "score": 55.9,
   "first_seen": "2026-12-22",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -87,6 +87,10 @@
     {
       "date": "2026-12-28",
       "stars": 24071
+    },
+    {
+      "date": "2026-12-29",
+      "stars": 24078
     }
   ],
   "written_by": {

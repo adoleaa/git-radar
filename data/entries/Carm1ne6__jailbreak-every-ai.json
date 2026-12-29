@@ -44,8 +44,8 @@
   "homepage": "https://nolimitai.app/jailbreaks",
   "install_command": "",
   "alternatives": [],
-  "stars": 308,
-  "stars_7d": 101,
+  "stars": 312,
+  "stars_7d": 91,
   "forks": 51,
   "created_at": "2026-12-11T14:26:29Z",
   "pushed_at": "2026-12-21T20:48:50Z",
@@ -55,7 +55,7 @@
   "discussions": [],
   "score": 61.6,
   "first_seen": "2026-12-28",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -96,6 +96,10 @@
     {
       "date": "2026-12-28",
       "stars": 308
+    },
+    {
+      "date": "2026-12-29",
+      "stars": 312
     }
   ],
   "written_by": {

@@ -37,7 +37,7 @@
   "homepage": "https://kite.zerodha.com",
   "install_command": "",
   "alternatives": [],
-  "stars": 281,
+  "stars": 290,
   "stars_7d": 340,
   "forks": 61,
   "created_at": "2026-10-14T09:57:15Z",
@@ -48,7 +48,7 @@
   "discussions": [],
   "score": 71.2,
   "first_seen": "2026-12-25",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "stars_history": [
     {
       "date": "2026-12-25",
@@ -65,6 +65,10 @@
     {
       "date": "2026-12-28",
       "stars": 281
+    },
+    {
+      "date": "2026-12-29",
+      "stars": 290
     }
   ],
   "written_by": {

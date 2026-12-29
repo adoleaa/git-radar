@@ -38,8 +38,8 @@
   "homepage": "https://agx.cool",
   "install_command": "npx --yes game-anything@latest init",
   "alternatives": [],
-  "stars": 9878,
-  "stars_7d": 1031,
+  "stars": 9919,
+  "stars_7d": 889,
   "forks": 925,
   "created_at": "2026-12-06T05:12:35Z",
   "pushed_at": "2026-12-24T17:48:17Z",
@@ -49,7 +49,7 @@
   "discussions": [],
   "score": 42.0,
   "first_seen": "2026-12-25",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -90,6 +90,10 @@
     {
       "date": "2026-12-28",
       "stars": 9878
+    },
+    {
+      "date": "2026-12-29",
+      "stars": 9919
     }
   ],
   "kind": "directory",

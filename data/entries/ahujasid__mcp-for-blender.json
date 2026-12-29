@@ -39,8 +39,8 @@
   "homepage": "https://www.mcp-for-blender.com/",
   "install_command": "",
   "alternatives": [],
-  "stars": 42192,
-  "stars_7d": 1971,
+  "stars": 42265,
+  "stars_7d": 2044,
   "forks": 3911,
   "created_at": "2025-03-07T09:58:58Z",
   "pushed_at": "2026-12-21T11:01:24Z",
@@ -50,7 +50,7 @@
   "discussions": [],
   "score": 53.4,
   "first_seen": "2026-12-25",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -75,6 +75,10 @@
     {
       "date": "2026-12-28",
       "stars": 42192
+    },
+    {
+      "date": "2026-12-29",
+      "stars": 42265
     }
   ],
   "written_by": {

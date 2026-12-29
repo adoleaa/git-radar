@@ -48,7 +48,7 @@
   "homepage": "https://cccrafts.ai",
   "install_command": "npx skills add sergebulaev/linkedin-skills",
   "alternatives": [],
-  "stars": 8897,
+  "stars": 9165,
   "stars_7d": 3395,
   "forks": 1129,
   "created_at": "2026-04-14T16:35:45Z",
@@ -59,7 +59,7 @@
   "discussions": [],
   "score": 68.2,
   "first_seen": "2026-12-27",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "stars_history": [
     {
       "date": "2026-12-25",
@@ -76,6 +76,10 @@
     {
       "date": "2026-12-28",
       "stars": 8897
+    },
+    {
+      "date": "2026-12-29",
+      "stars": 9165
     }
   ],
   "written_by": {

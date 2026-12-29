@@ -31,8 +31,8 @@
     "emilk/egui",
     "DioxusLabs/dioxus"
   ],
-  "stars": 15214,
-  "stars_7d": 3009,
+  "stars": 15261,
+  "stars_7d": 1245,
   "forks": 618,
   "created_at": "2026-10-22T05:51:40Z",
   "pushed_at": "2026-12-22T12:37:52Z",
@@ -42,7 +42,7 @@
   "discussions": [],
   "score": 69.3,
   "first_seen": "2026-12-22",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "stars_history": [
     {
       "date": "2026-12-22",
@@ -71,6 +71,10 @@
     {
       "date": "2026-12-28",
       "stars": 15214
+    },
+    {
+      "date": "2026-12-29",
+      "stars": 15261
     }
   ],
   "written_by": {
