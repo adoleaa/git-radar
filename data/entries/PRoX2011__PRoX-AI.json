@@ -1,0 +1,65 @@
+{
+  "id": "PRoX2011/PRoX-AI",
+  "url": "https://github.com/PRoX2011/PRoX-AI",
+  "owner": "PRoX2011",
+  "name": "PRoX-AI",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/168980588?v=4",
+  "title": "PRoX-AI",
+  "description": "Training and inference codebase for small LLMs trained from scratch",
+  "summary": "A minimal PyTorch codebase for training and running small language models from scratch on a single consumer GPU.",
+  "why_trending": "It is gaining attention for providing a complete, accessible framework to train and run custom language models locally.",
+  "highlights": [
+    "Trains models from scratch with 8 GB+ VRAM",
+    "Includes chat and long-context model variants",
+    "Supports optional Wikipedia search integration"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "llm",
+    "pytorch",
+    "machine-learning",
+    "python",
+    "deep-learning"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "llm",
+    "llm-inference",
+    "machine-learning",
+    "python",
+    "pytorch"
+  ],
+  "homepage": "",
+  "install_command": "pip install -r requirements.txt",
+  "alternatives": [
+    "karpathy/nanoGPT",
+    "karpathy/llm.c"
+  ],
+  "stars": 141,
+  "stars_7d": 141,
+  "forks": 2,
+  "created_at": "2026-12-26T07:15:29Z",
+  "pushed_at": "2026-12-28T08:08:33Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 71.1,
+  "first_seen": "2026-12-29",
+  "last_updated": "2026-12-29",
+  "stars_history": [
+    {
+      "date": "2026-12-28",
+      "stars": 111
+    },
+    {
+      "date": "2026-12-29",
+      "stars": 141
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "id": "boracomet/go-anything",
+  "url": "https://github.com/boracomet/go-anything",
+  "owner": "boracomet",
+  "name": "go-anything",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/61391064?v=4",
+  "title": "Go Anything",
+  "description": "Rewrite your app in Go, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+  "summary": "Migrate applications from various programming languages to Go piece by piece with automated behavior verification.",
+  "why_trending": "Developers are using it to systematically port applications to Go while validating correctness against the original implementation.",
+  "highlights": [
+    "Records original app behavior to verify ported Go code",
+    "Supports step-by-step migration for CLIs and web servers",
+    "Integrates with popular coding agents and development tools"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "golang",
+    "migration",
+    "cli",
+    "agent-skills",
+    "refactoring"
+  ],
+  "language": "Go",
+  "license": "MIT",
+  "topics": [
+    "agent-skills",
+    "claude-code",
+    "cli",
+    "code-migration",
+    "codex",
+    "ffi",
+    "golang",
+    "java",
+    "javascript",
+    "mcp",
+    "migration",
+    "napi",
+    "performance",
+    "porting",
+    "pyo3",
+    "python",
+    "rewrite",
+    "ruby",
+    "rust",
+    "typescript"
+  ],
+  "homepage": "https://go-anything.com",
+  "install_command": "go install github.com/boracomet/go-anything/cmd/go-anything@latest",
+  "alternatives": [],
+  "stars": 583,
+  "stars_7d": 45,
+  "forks": 47,
+  "created_at": "2026-12-02T15:53:40Z",
+  "pushed_at": "2026-12-22T18:05:58Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 56.2,
+  "first_seen": "2026-12-29",
+  "last_updated": "2026-12-29",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 517
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 523
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 532
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 538
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 541
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 547
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 549
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 559
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 572
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 580
+    },
+    {
+      "date": "2026-12-29",
+      "stars": 583
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "LiteLoaderCC/LiteloaderCC",
+  "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+  "owner": "LiteLoaderCC",
+  "name": "LiteloaderCC",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/373443172?v=4",
+  "title": "LiteLoaderCC",
+  "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+  "summary": "An open-source plugin framework and anti-check toolkit for the Claude Desktop application.",
+  "why_trending": "Gained attention following security analyses and community discussions on Hacker News regarding telemetry and device checks in the Claude Desktop app.",
+  "highlights": [
+    "Includes an anti-check plugin to inspect local device checks",
+    "Provides a management panel for desktop plugins and settings",
+    "Includes a network inspector and developer tools toggles"
+  ],
+  "category": "security",
+  "tags": [
+    "claude",
+    "desktop",
+    "plugin-framework",
+    "security",
+    "reverse-engineering"
+  ],
+  "language": "JavaScript",
+  "license": "NOASSERTION",
+  "topics": [
+    "anthropic",
+    "anthropic-claude",
+    "claude",
+    "claude-code",
+    "network",
+    "network-analysis",
+    "network-security",
+    "reverse-enginnering"
+  ],
+  "homepage": "https://liteloadercc.github.io/LiteloaderCC/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 2940,
+  "stars_7d": 2940,
+  "forks": 298,
+  "created_at": "2026-12-23T04:35:10Z",
+  "pushed_at": "2026-12-29T13:15:17Z",
+  "sources": [
+    "github-search",
+    "hackernews"
+  ],
+  "discussions": [
+    {
+      "source": "hackernews",
+      "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
+      "url": "https://news.ycombinator.com/item?id=51081082"
+    }
+  ],
+  "score": 84.8,
+  "first_seen": "2026-12-29",
+  "last_updated": "2026-12-29",
+  "stars_history": [
+    {
+      "date": "2026-12-28",
+      "stars": 2443
+    },
+    {
+      "date": "2026-12-29",
+      "stars": 2940
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

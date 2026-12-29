@@ -1,0 +1,68 @@
+{
+  "id": "andrew-babo/gflow4ai",
+  "url": "https://github.com/andrew-babo/gflow4ai",
+  "owner": "andrew-babo",
+  "name": "gflow4ai",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/204065716?v=4",
+  "title": "GFlow4AI",
+  "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+  "summary": "A Windows studio that lets AI agents generate images and videos using your personal Google Flow accounts.",
+  "why_trending": "Developers are exploring it as a way to integrate video and image generation capabilities into Claude, ChatGPT, and Cursor via MCP and REST APIs.",
+  "highlights": [
+    "Drives local instances of Google Chrome for automated creation",
+    "Supports multiple Google accounts with individual proxies",
+    "Provides an MCP server and REST API for external AI agents"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "mcp",
+    "image-generation",
+    "video-generation",
+    "desktop-app"
+  ],
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "ai-agents",
+    "chatgpt",
+    "claude",
+    "cursor",
+    "desktop-app",
+    "electron",
+    "google-flow",
+    "image-generation",
+    "mcp",
+    "mcp-server",
+    "open-source",
+    "rest-api",
+    "veo",
+    "video-generation",
+    "windows"
+  ],
+  "homepage": "https://gflow4ai.andrewbabo.com",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 1456,
+  "stars_7d": 1456,
+  "forks": 36,
+  "created_at": "2026-12-29T09:47:29Z",
+  "pushed_at": "2026-12-29T10:59:01Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 82.0,
+  "first_seen": "2026-12-29",
+  "last_updated": "2026-12-29",
+  "stars_history": [
+    {
+      "date": "2026-12-29",
+      "stars": 1456
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

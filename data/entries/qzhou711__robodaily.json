@@ -1,0 +1,97 @@
+{
+  "id": "qzhou711/robodaily",
+  "url": "https://github.com/qzhou711/robodaily",
+  "owner": "qzhou711",
+  "name": "robodaily",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/23361079?v=4",
+  "title": "RoboDaily",
+  "description": "Every morning RoboDaily reads the new arXiv announcement (all of cs.RO, plus cs.CV / cs.LG / cs.AI papers matching embodied keywords) and Hugging Face Daily Papers. A local LLM screens about 170 candidates, reads the first pages of the top 36, and publishes a static page with the 10 best.",
+  "summary": "An automated pipeline that screens daily arXiv and Hugging Face papers to publish a static site of top embodied AI research.",
+  "why_trending": "Featured on GitHub as a rising robotics tool, gaining traction for its transparent LLM scoring and static site generation.",
+  "highlights": [
+    "Screens arXiv announcements and Hugging Face Daily Papers",
+    "Performs pairwise comparisons with Bradley-Terry percentiles",
+    "Generates a static site with search and embeddings"
+  ],
+  "category": "science-robotics",
+  "tags": [
+    "robotics",
+    "embodied-ai",
+    "arxiv",
+    "llm",
+    "python"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "agentic-ai",
+    "embodied-ai",
+    "robot",
+    "robotics"
+  ],
+  "homepage": "https://daily.leanrobo.com/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 142,
+  "stars_7d": 69,
+  "forks": 2,
+  "created_at": "2026-12-12T03:52:30Z",
+  "pushed_at": "2026-12-25T07:17:49Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 61.8,
+  "first_seen": "2026-12-29",
+  "last_updated": "2026-12-29",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 100
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 101
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 101
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 73
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 75
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 75
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 75
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 74
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 94
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 126
+    },
+    {
+      "date": "2026-12-29",
+      "stars": 142
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

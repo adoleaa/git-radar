@@ -1,0 +1,57 @@
+[
+  {
+    "id": "hemantpowell66/1password-individual-8",
+    "by": "editor",
+    "reason": "The repository is a reference write-up/unofficial guide rather than an actual open-source tool, application, or library."
+  },
+  {
+    "id": "Leafplus/mysql-workbench-se-9",
+    "by": "editor",
+    "reason": "The repository contains no source code and serves only as a landing page for an external download, classifying it as a placeholder project."
+  },
+  {
+    "id": "olgatang/mcafee-plus-advanced",
+    "by": "editor",
+    "reason": "The repository is a personal write-up/reference guide for a commercial product (McAfee Plus Advanced), not an open-source tool or library."
+  },
+  {
+    "id": "Dogan-girish8/navicat-for-postgresql-17-full",
+    "by": "editor",
+    "reason": "The repository is a reference page and promotional material for a commercial proprietary software (Navicat for PostgreSQL), not an open-source tool."
+  },
+  {
+    "id": "shinyobjectz/raea",
+    "by": "fact-checker",
+    "reason": "The claim in why_trending about developers exploring it due to recent discussions and interest around AI agents is not supported by the README, metadata, or SIGNALS data."
+  },
+  {
+    "id": "ghorbelhamdi/buddy-android",
+    "by": "fact-checker",
+    "reason": "The entry claims the repo gained traction on Hacker News, but neither the README nor the SIGNALS block provide any evidence for Hacker News coverage. This unsupported claim leads to failure."
+  },
+  {
+    "id": "Bennettxai/FounderOS",
+    "by": "fact-checker",
+    "reason": "The claim that the project is trending on Hacker News is not supported by the provided SIGNALS or metadata."
+  },
+  {
+    "id": "DicSeek/gemlatch",
+    "by": "fact-checker",
+    "reason": "The claim in why_trending that developers are discussing this tool as a way to delegate tasks to Gemini Web and save main-agent quotas is not supported by the README, metadata, or SIGNALS data."
+  },
+  {
+    "id": "mingzi206-gh/GemBridge",
+    "by": "fact-checker",
+    "reason": "The entry's claim in why_trending that developers are using GemBridge to connect cloud AI tools is not supported by the README, repository metadata, or the SIGNALS data"
+  },
+  {
+    "id": "0xff-ai/ael",
+    "by": "fact-checker",
+    "reason": "The claim in why_trending that \"Developers are exploring AEL as a way to maintain clear architectural boundaries and enforce specifications when working with coding agents\" is not directly supported by the README, repository metadata, or the SIGNALS block."
+  },
+  {
+    "id": "jaisurya-dev-art/rigby2d",
+    "by": "fact-checker",
+    "reason": "The entry's claim in why_trending about gaining attention due to the release of version 0.6 and its integration with game engine runtimes is not supported by the README, repository metadata, or the SIGNALS block"
+  }
+]

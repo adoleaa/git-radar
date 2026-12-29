@@ -1,0 +1,68 @@
+{
+  "id": "DaxPerera/after-effects-mcp",
+  "url": "https://github.com/DaxPerera/after-effects-mcp",
+  "owner": "DaxPerera",
+  "name": "after-effects-mcp",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/155803241?u=b838073ae70abb8b36c96bda396af0013ad57548&v=4",
+  "title": "After Effects MCP",
+  "description": "MCP Server for Adobe After Effects. Enables remote control (compositions, text, shapes, solids, properties) via the Model Context Protocol using ExtendScript.",
+  "summary": "A Model Context Protocol server that allows AI assistants to remotely control Adobe After Effects.",
+  "why_trending": "Featured on trending repositories following widespread developer interest in connecting local creative applications to AI workflows.",
+  "highlights": [
+    "Create and configure compositions and layers programmatically",
+    "Set keyframes and apply expressions for animations",
+    "Manage cameras, lights, masks, and null objects"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "model-context-protocol",
+    "after-effects",
+    "automation",
+    "ai-agents",
+    "motion-graphics"
+  ],
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "after-effects",
+    "ai",
+    "automation",
+    "javascript",
+    "mcp",
+    "model-context-protocol",
+    "motion-graphics",
+    "nodejs",
+    "remote-control",
+    "typescript",
+    "video-editing"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 1460,
+  "stars_7d": 1485,
+  "forks": 209,
+  "created_at": "2025-04-12T17:48:12Z",
+  "pushed_at": "2026-04-01T03:23:05Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 57.0,
+  "first_seen": "2026-12-29",
+  "last_updated": "2026-12-29",
+  "stars_history": [
+    {
+      "date": "2026-12-28",
+      "stars": 1427
+    },
+    {
+      "date": "2026-12-29",
+      "stars": 1460
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

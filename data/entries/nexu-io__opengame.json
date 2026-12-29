@@ -49,8 +49,8 @@
   "homepage": "https://open-design.ai/studio/game",
   "install_command": "npx skills add https://github.com/nexu-io/opengame/tree/skills --skill opengame",
   "alternatives": [],
-  "stars": 7993,
-  "stars_7d": 521,
+  "stars": 8015,
+  "stars_7d": 543,
   "forks": 1166,
   "created_at": "2026-11-25T10:35:45Z",
   "pushed_at": "2026-12-27T13:10:57Z",
@@ -96,7 +96,7 @@
     },
     {
       "date": "2026-12-29",
-      "stars": 7993
+      "stars": 8015
     }
   ],
   "kind": "directory",

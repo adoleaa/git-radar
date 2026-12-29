@@ -1,0 +1,61 @@
+{
+  "id": "kklemon/gpucc",
+  "url": "https://github.com/kklemon/gpucc",
+  "owner": "kklemon",
+  "name": "gpucc",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/1430243?u=9ba4f3d7dbea00a663e9e4e2e8eab9d0e5de08d6&v=4",
+  "title": "gpucc",
+  "description": "An experimental fully GPU-based C compiler",
+  "summary": "An experimental C99 and GNU-C compiler that runs its entire compilation pipeline directly on an NVIDIA GPU.",
+  "why_trending": "Trending following a discussion on Hacker News highlighting its ability to compile complex codebases like the Linux kernel entirely on the GPU.",
+  "highlights": [
+    "Executes preprocessing, parsing, IR optimization, and ELF64 emission on GPU",
+    "Compiles the Linux kernel and SQLite entirely on VRAM",
+    "Achieves significant speedups over multi-core CPU compilation"
+  ],
+  "category": "systems",
+  "tags": [
+    "compiler",
+    "cuda",
+    "c",
+    "gpu",
+    "systems"
+  ],
+  "language": "Cuda",
+  "license": "MIT",
+  "topics": [],
+  "homepage": "https://github.com/kklemon/gpucc",
+  "install_command": "",
+  "alternatives": [
+    "llvm/llvm-project",
+    "gcc-mirror/gcc"
+  ],
+  "stars": 266,
+  "stars_7d": 266,
+  "forks": 19,
+  "created_at": "2026-12-25T22:15:27Z",
+  "pushed_at": "2026-12-27T22:41:20Z",
+  "sources": [
+    "hackernews"
+  ],
+  "discussions": [
+    {
+      "source": "hackernews",
+      "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
+      "url": "https://news.ycombinator.com/item?id=51079151"
+    }
+  ],
+  "score": 76.5,
+  "first_seen": "2026-12-29",
+  "last_updated": "2026-12-29",
+  "stars_history": [
+    {
+      "date": "2026-12-29",
+      "stars": 266
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "nickhuuu/OfferBuddy",
+  "url": "https://github.com/nickhuuu/OfferBuddy",
+  "owner": "nickhuuu",
+  "name": "OfferBuddy",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/138836552?v=4",
+  "title": "OfferBuddy",
+  "description": "AI Technical Interview Coach powered by Multi-Agent, GraphRAG & MCP — Resume deep-dives, live coding judge & recording review | 基于 Multi-Agent、GraphRAG 与 MCP 的 AI 技术面试与实战复盘平台",
+  "summary": "An AI technical interview coach that provides resume-driven deep dives, mock interviews, and live coding evaluation for developers.",
+  "why_trending": "Developers are exploring the repository for its multi-agent orchestration, GraphRAG question retrieval, and Model Context Protocol (MCP) integration for reviewing interview recordings.",
+  "highlights": [
+    "Multi-agent architecture managing interview state, follow-up questions, and evaluation",
+    "GraphRAG dual-path retrieval for matching questions to resume projects",
+    "Integrated Monaco code editor supporting multiple programming languages and test cases"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "ai-agent",
+    "interview-prep",
+    "graphrag",
+    "fastapi",
+    "nextjs"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "ai-agent",
+    "ai-interview",
+    "career-coach",
+    "code-judge",
+    "coding-interview",
+    "docker",
+    "fastapi",
+    "graphrag",
+    "interview-prep",
+    "llm",
+    "mcp",
+    "mock-interview",
+    "multi-agent",
+    "nextjs",
+    "openai",
+    "python",
+    "rag",
+    "resume-parser",
+    "technical-interview",
+    "typescript"
+  ],
+  "homepage": "https://nickhuuu.github.io/OfferBuddy/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 293,
+  "stars_7d": 109,
+  "forks": 52,
+  "created_at": "2026-12-04T10:41:32Z",
+  "pushed_at": "2026-12-24T05:06:18Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 62.7,
+  "first_seen": "2026-12-29",
+  "last_updated": "2026-12-29",
+  "stars_history": [
+    {
+      "date": "2026-12-22",
+      "stars": 184
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 255
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 279
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 284
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 284
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 288
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 290
+    },
+    {
+      "date": "2026-12-29",
+      "stars": 293
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}
