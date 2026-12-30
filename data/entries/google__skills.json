@@ -30,8 +30,8 @@
   "homepage": "",
   "install_command": "npx skills add google/skills",
   "alternatives": [],
-  "stars": 27963,
-  "stars_7d": 811,
+  "stars": 27979,
+  "stars_7d": 827,
   "forks": 2249,
   "created_at": "2026-03-31T19:02:20Z",
   "pushed_at": "2026-12-23T02:03:06Z",
@@ -77,7 +77,7 @@
     },
     {
       "date": "2026-12-30",
-      "stars": 27963
+      "stars": 27979
     }
   ],
   "written_by": {

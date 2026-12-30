@@ -32,8 +32,8 @@
   "homepage": "https://skills.wheresryan.sh/anatomy",
   "install_command": "npx skills add wheresryan22/anatomy -g",
   "alternatives": [],
-  "stars": 33495,
-  "stars_7d": 628,
+  "stars": 33523,
+  "stars_7d": 656,
   "forks": 2751,
   "created_at": "2026-10-08T10:12:49Z",
   "pushed_at": "2026-10-18T20:20:24Z",
@@ -91,7 +91,7 @@
     },
     {
       "date": "2026-12-30",
-      "stars": 33495
+      "stars": 33523
     }
   ],
   "kind": "directory",

@@ -26,8 +26,8 @@
   "homepage": "",
   "install_command": "npm install -g openwiki",
   "alternatives": [],
-  "stars": 18501,
-  "stars_7d": 47,
+  "stars": 18506,
+  "stars_7d": 52,
   "forks": 1354,
   "created_at": "2026-06-22T23:48:26Z",
   "pushed_at": "2026-12-20T20:41:20Z",
@@ -77,7 +77,7 @@
     },
     {
       "date": "2026-12-30",
-      "stars": 18501
+      "stars": 18506
     }
   ],
   "kind": "directory",

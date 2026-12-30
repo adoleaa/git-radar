@@ -1,0 +1,74 @@
+{
+  "id": "colombo-77/Trapman",
+  "url": "https://github.com/colombo-77/Trapman",
+  "owner": "colombo-77",
+  "name": "Trapman",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/62880703?v=4",
+  "title": "Trapman",
+  "description": "Endless honeypot maze for AI attack agents",
+  "summary": "An endless honeypot maze designed to waste the time and tokens of automated AI attack agents.",
+  "why_trending": "Featured on Hacker News for its novel approach to trapping AI agents in a deterministic, low-interaction honeynet.",
+  "highlights": [
+    "Computes a consistent, endless network of services from a secret without local storage",
+    "Offers thirteen distinct service types including APIs, vaults, and dashboards",
+    "Includes a read-only dashboard and visitor tracking capabilities"
+  ],
+  "category": "security",
+  "tags": [
+    "honeypot",
+    "cybersecurity",
+    "ai-agents",
+    "nodejs",
+    "threat-intelligence"
+  ],
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "ai-agents",
+    "ai-security",
+    "cyber-deception",
+    "cybersecurity",
+    "deception",
+    "honeynet",
+    "honeypot",
+    "nodejs",
+    "tarpit",
+    "threat-intelligence"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 240,
+  "stars_7d": 240,
+  "forks": 23,
+  "created_at": "2026-12-28T20:59:58Z",
+  "pushed_at": "2026-12-30T10:08:11Z",
+  "sources": [
+    "hackernews"
+  ],
+  "discussions": [
+    {
+      "source": "hackernews",
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://news.ycombinator.com/item?id=51102137"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://news.ycombinator.com/item?id=51102137"
+    }
+  ],
+  "score": 76.9,
+  "first_seen": "2026-12-30",
+  "last_updated": "2026-12-30",
+  "stars_history": [
+    {
+      "date": "2026-12-30",
+      "stars": 240
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "future-agi/trajectdb",
+  "url": "https://github.com/future-agi/trajectdb",
+  "owner": "future-agi",
+  "name": "trajectdb",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/147392366?v=4",
+  "title": "TrajectDB",
+  "description": "Petabyte-scale Rust database for AI agent trajectories, voice/multimodal telemetry, 2000-attr wide traces, cognitive memory, MCP, and RLVR/evals.",
+  "summary": "A single-binary Rust database designed for AI agent trajectories, multimodal telemetry, and agent analytics.",
+  "why_trending": "Developers are exploring TrajectDB following recent discussions highlighting its ability to combine vector search, telemetry, and agent trajectory pattern matching into a single database.",
+  "highlights": [
+    "Agent Trajectory Query Language (ATQL) for multi-step agent pattern matching",
+    "Hybrid BM25 and vector search using Reciprocal Rank Fusion",
+    "Zero-ETL joins with external Parquet and Apache Iceberg tables"
+  ],
+  "category": "backend-databases",
+  "tags": [
+    "rust",
+    "database",
+    "ai-agents",
+    "observability",
+    "opentelemetry",
+    "multimodal"
+  ],
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "topics": [
+    "ai-agents",
+    "clickhouse",
+    "database",
+    "mcp",
+    "multimodal",
+    "observability",
+    "opentelemetry",
+    "postgresql",
+    "rlvr",
+    "rust"
+  ],
+  "homepage": "https://future-agi.github.io/trajectdb/",
+  "install_command": "brew install future-agi/tap/trajectdb",
+  "alternatives": [
+    "ClickHouse/ClickHouse",
+    "postgres/postgres",
+    "milvus-io/milvus"
+  ],
+  "stars": 434,
+  "stars_7d": 386,
+  "forks": 18,
+  "created_at": "2026-12-14T13:27:06Z",
+  "pushed_at": "2026-12-30T09:49:33Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 75.4,
+  "first_seen": "2026-12-30",
+  "last_updated": "2026-12-30",
+  "stars_history": [
+    {
+      "date": "2026-12-23",
+      "stars": 48
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 109
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 169
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 213
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 268
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 291
+    },
+    {
+      "date": "2026-12-29",
+      "stars": 380
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 434
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

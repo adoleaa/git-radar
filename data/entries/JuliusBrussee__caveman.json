@@ -1,0 +1,79 @@
+{
+  "id": "JuliusBrussee/caveman",
+  "url": "https://github.com/JuliusBrussee/caveman",
+  "owner": "JuliusBrussee",
+  "name": "caveman",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/104168679?u=54b2493b3221267dc64b709b068565bc757633ba&v=4",
+  "title": "Caveman",
+  "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+  "summary": "A skill and local proxy for coding agents that reduces token usage through shorter answers and compressed tool outputs.",
+  "why_trending": "Trending on GitHub and Hacker News for reducing token costs and session overhead across popular coding agents like Claude Code.",
+  "highlights": [
+    "Shortens agent answers while keeping code precise",
+    "Compresses logs, diffs, and test output before model reads",
+    "Supports multiple AI coding agents and custom prompt skills"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai",
+    "llm",
+    "prompt-engineering",
+    "cli",
+    "proxy"
+  ],
+  "language": "Go",
+  "license": "Apache-2.0",
+  "topics": [
+    "ai",
+    "anthropic",
+    "caveman",
+    "claude",
+    "claude-code",
+    "llm",
+    "meme",
+    "prompt-engineering",
+    "skill",
+    "tokens"
+  ],
+  "homepage": "https://docs.caveman.so/caveman",
+  "install_command": "npx @caveman-ai/cli@latest",
+  "alternatives": [],
+  "stars": 129551,
+  "stars_7d": 1401,
+  "forks": 7598,
+  "created_at": "2026-04-04T10:03:00Z",
+  "pushed_at": "2026-12-29T21:35:16Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 56.7,
+  "first_seen": "2026-12-30",
+  "last_updated": "2026-12-30",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 127650
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 127763
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 128052
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 128150
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 129551
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "zerx-lab/FluxDown",
+  "url": "https://github.com/zerx-lab/FluxDown",
+  "owner": "zerx-lab",
+  "name": "FluxDown",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/161401688?u=dc6d9ad5e6e52bd9668e54e306a66d4534aaac63&v=4",
+  "title": "FluxDown",
+  "description": "Rust 驱动的多协议下载管理器，支持 HTTP/FTP/BitTorrent 磁力链接及 HLS/DASH 流媒体，智能多线程加速与浏览器无缝集成。精美界面，极致性能，永久免费，零广告。",
+  "summary": "A multi-protocol download manager powered by a Rust and Tokio engine, featuring dynamic segmentation, browser integration, and cross-platform clients.",
+  "why_trending": "The repository is gaining traction on GitHub for providing a high-performance, open-source download manager supporting multiple protocols and AI agent integration.",
+  "highlights": [
+    "Supports HTTP, FTP, BitTorrent, eD2K, HLS, and DASH protocols",
+    "Shared Rust and Tokio core engine for desktop, mobile, and CLI hosts",
+    "Built-in Model Context Protocol server for AI assistant integration"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "rust",
+    "download-manager",
+    "bittorrent",
+    "tokio",
+    "cross-platform"
+  ],
+  "language": "Rust",
+  "license": "AGPL-3.0",
+  "topics": [],
+  "homepage": "https://fluxdown.com",
+  "install_command": "",
+  "alternatives": [
+    "aria2/aria2",
+    "qbittorrent/qBittorrent"
+  ],
+  "stars": 7152,
+  "stars_7d": 695,
+  "forks": 388,
+  "created_at": "2026-07-03T01:00:17Z",
+  "pushed_at": "2026-12-30T12:32:09Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 55.5,
+  "first_seen": "2026-12-30",
+  "last_updated": "2026-12-30",
+  "stars_history": [
+    {
+      "date": "2026-12-30",
+      "stars": 7152
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

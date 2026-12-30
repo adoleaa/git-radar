@@ -1,0 +1,67 @@
+{
+  "id": "bikinmotion/bloodmotion",
+  "url": "https://github.com/bikinmotion/bloodmotion",
+  "owner": "bikinmotion",
+  "name": "bloodmotion",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/373781727?v=4",
+  "title": "Bloodmotion",
+  "description": "Hyperframes alternative, written in blood language, HTML to video engine, without a browser",
+  "summary": "An HTML-to-video rendering engine that converts web pages, animations, and graphics into video formats without needing a browser.",
+  "why_trending": "Drawing attention for its ability to render HTML, CSS, SVG, and WebGL animations to video from the command line without Chrome, Puppeteer, or a GPU.",
+  "highlights": [
+    "Renders HTML, CSS, SVG, canvas, WebGL, and GSAP animations directly to video",
+    "Optimized for incremental builds, re-rendering only changed frames",
+    "Built-in support for coding agents via JSON reports and command-line interfaces"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "html-to-video",
+    "motion-graphics",
+    "cli",
+    "gsap",
+    "webgl"
+  ],
+  "language": "HTML",
+  "license": "Apache-2.0",
+  "topics": [
+    "ai-agents",
+    "claude-code",
+    "cli",
+    "css-animations",
+    "gsap",
+    "h264",
+    "html-to-video",
+    "hyperframes",
+    "motion-graphics",
+    "programmatic-video",
+    "video-rendering",
+    "webgl"
+  ],
+  "homepage": "https://bikinmotion.id/motion-engine",
+  "install_command": "",
+  "alternatives": [
+    "heygen-com/hyperframes"
+  ],
+  "stars": 294,
+  "stars_7d": 294,
+  "forks": 30,
+  "created_at": "2026-12-26T07:11:59Z",
+  "pushed_at": "2026-12-30T09:19:06Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 75.4,
+  "first_seen": "2026-12-30",
+  "last_updated": "2026-12-30",
+  "stars_history": [
+    {
+      "date": "2026-12-30",
+      "stars": 294
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

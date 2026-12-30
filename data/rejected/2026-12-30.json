@@ -1,0 +1,77 @@
+[
+  {
+    "id": "simeronAI/marlin",
+    "by": "editor",
+    "reason": "Contains fictional or future model references (e.g. Qwen3.5, Gemma 4, Mistral 24B, etc.) which indicate speculative, synthetic, or benchmark-fabricated content not supported by standard open-source realities."
+  },
+  {
+    "id": "TargetZero1/paperbat",
+    "by": "fact-checker",
+    "reason": "The entry claims integration with AI agents via a \"Model Context Protocol\" server, which is not mentioned in the README, metadata, or SIGNALS and thus is unsupported."
+  },
+  {
+    "id": "pepedd864/open-remote",
+    "by": "checks",
+    "reason": "text states a number that the data does not support"
+  },
+  {
+    "id": "Dan1-brooks/kaspersky-internet-security-2026-full",
+    "by": "editor",
+    "reason": "Suspicious repository mimicking a commercial security suite, likely used for malware or phishing distribution."
+  },
+  {
+    "id": "vadim-ozcan/f-secure-id-protection-pro",
+    "by": "editor",
+    "reason": "The repository is a reference page for a commercial, proprietary product (F-Secure ID Protection Pro) rather than a software project with code or an installable package."
+  },
+  {
+    "id": "togg53192-cmd/jailbreaks",
+    "by": "editor",
+    "reason": "The repository's main purpose is providing jailbreaks and prompt bypasses for AI models, which violates safety and policy guidelines regarding security circumvention."
+  },
+  {
+    "id": "flectar/mail",
+    "by": "fact-checker",
+    "reason": "The entry categorizes the project as \"self-hosted\", but the README and metadata describe it as a native email client, not a self‑hosted service; The \"why_trending\" explanation attributes popularity to specific features (native alternative, IMAP/JMAP support) which are not supported by the SIGNALS block or README"
+  },
+  {
+    "id": "google/or-tools",
+    "by": "fact-checker",
+    "reason": "The entry categorizes the project as \"science-robotics\", which is not supported by the repository's description or README (the project is an optimization/operations research library, not robotics)."
+  },
+  {
+    "id": "G0ldd1/ruby-gfx906",
+    "by": "fact-checker",
+    "reason": "The entry claims support for Gemini API, but the README only lists OpenAI, Ollama, Anthropic, and Gemini APIs in the text, while the SIGNALS block does not verify this. However, the README text explicitly says 'speaks the OpenAI, Ollama, Anthropic and Gemini APIs'. Wait, checking the README again: 'speaks the OpenAI, Ollama, Anthropic and Gemini APIs'. The entry claims 'Supports OpenAI, Ollama, An"
+  },
+  {
+    "id": "dyfcalid/code-any-shape",
+    "by": "fact-checker",
+    "reason": "The claim in why_trending that \"developers are trying the model for converting 2D images and 3D meshes into editable code\" is not supported by the README, metadata, or SIGNALS data."
+  },
+  {
+    "id": "t8y2/dbx",
+    "by": "fact-checker",
+    "reason": "The claim that the project is trending due to 'recent discussion on Hacker News' is not supported by the provided SIGNALS block."
+  },
+  {
+    "id": "vercel-labs/skills",
+    "by": "fact-checker",
+    "reason": "The claim in why_trending about developers using it to manage and sync agent instructions across multiple AI coding assistants is not directly supported by the README, metadata, or SIGNALS data"
+  },
+  {
+    "id": "obra/superpowers",
+    "by": "fact-checker",
+    "reason": "The entry's claim about why the repository is trending (adoption across multiple coding agent harnesses to enforce disciplined workflows) is not supported by the README, metadata, or SIGNALS data."
+  },
+  {
+    "id": "NVIDIA/warp",
+    "by": "fact-checker",
+    "reason": "The claim in 'why_trending' about developers exploring Warp due to recent updates and tutorials is not supported by the README, metadata, or SIGNALS data."
+  },
+  {
+    "id": "huanfeng/WindInput",
+    "by": "fact-checker",
+    "reason": "The entry claims the project gained traction on Hacker News, which is not supported by the README, metadata, or SIGNALS data."
+  }
+]

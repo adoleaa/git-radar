@@ -27,8 +27,8 @@
   "homepage": "https://creatoreconomy.so/p/use-my-no-ai-slop-skill-to-remove-20-ai-slop-patterns",
   "install_command": "npx skills add petergyang/no-ai-slop --skill no-ai-slop --global --yes",
   "alternatives": [],
-  "stars": 14474,
-  "stars_7d": 92,
+  "stars": 14484,
+  "stars_7d": 102,
   "forks": 1020,
   "created_at": "2026-07-07T05:05:58Z",
   "pushed_at": "2026-09-02T04:19:00Z",
@@ -74,7 +74,7 @@
     },
     {
       "date": "2026-12-30",
-      "stars": 14474
+      "stars": 14484
     }
   ],
   "kind": "directory",

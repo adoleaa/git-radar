@@ -1,0 +1,52 @@
+{
+  "id": "cursor/plugins",
+  "url": "https://github.com/cursor/plugins",
+  "owner": "cursor",
+  "name": "plugins",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/126759922?v=4",
+  "title": "Cursor Plugins",
+  "description": "Cursor plugin specification and official plugins",
+  "summary": "Official specification and plugins for the Cursor editor, integrating developer tools, frameworks, and third-party services.",
+  "why_trending": "Trending rapidly on GitHub as developers explore the newly released official collection of agent skills, integrations, and automation tools for Cursor.",
+  "highlights": [
+    "Includes standalone plugins for GitHub, Google Workspace, and project management tools",
+    "Provides a TypeScript SDK for building custom apps and editor scripts",
+    "Features agentic workflows for branch reviews, documentation, and iterative tasks"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "cursor",
+    "plugins",
+    "ai",
+    "developer-tools",
+    "typescript"
+  ],
+  "language": "TypeScript",
+  "license": null,
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 31686,
+  "stars_7d": 13155,
+  "forks": 3368,
+  "created_at": "2026-01-23T01:57:42Z",
+  "pushed_at": "2026-12-30T03:15:08Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 64.3,
+  "first_seen": "2026-12-30",
+  "last_updated": "2026-12-30",
+  "stars_history": [
+    {
+      "date": "2026-12-30",
+      "stars": 31686
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

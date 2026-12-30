@@ -44,8 +44,8 @@
   "homepage": "https://databrokers.dev",
   "install_command": "pip install fuck-data-brokers",
   "alternatives": [],
-  "stars": 14438,
-  "stars_7d": 2899,
+  "stars": 14503,
+  "stars_7d": 2964,
   "forks": 836,
   "created_at": "2026-11-26T17:53:07Z",
   "pushed_at": "2026-12-23T14:06:25Z",
@@ -103,7 +103,7 @@
     },
     {
       "date": "2026-12-30",
-      "stars": 14438
+      "stars": 14503
     }
   ],
   "kind": "directory",

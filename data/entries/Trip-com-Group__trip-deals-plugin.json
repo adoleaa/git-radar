@@ -1,0 +1,89 @@
+{
+  "id": "Trip-com-Group/trip-deals-plugin",
+  "url": "https://github.com/Trip-com-Group/trip-deals-plugin",
+  "owner": "Trip-com-Group",
+  "name": "trip-deals-plugin",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/355707580?v=4",
+  "title": "Trip Deals Plugin",
+  "description": "Trip.com hotel and flight search plugin for AI agents (Agent Plugins v1)",
+  "summary": "A travel search plugin allowing AI agents to query hotels, flights, trains, and car rentals via the Model Context Protocol.",
+  "why_trending": "Featured as a new and rising Model Context Protocol integration, drawing developer interest for agent-driven travel planning.",
+  "highlights": [
+    "Supports multiple AI agents and Model Context Protocol clients",
+    "Queries hotels, flights, trains, and car rentals",
+    "Requires no local server, API key, or account setup"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "mcp",
+    "travel",
+    "hotels",
+    "flights"
+  ],
+  "language": null,
+  "license": "Apache-2.0",
+  "topics": [
+    "agent-plugins",
+    "flights",
+    "gemini-cli-extension",
+    "hermes-agent",
+    "hotels",
+    "mcp",
+    "openclaw",
+    "travel"
+  ],
+  "homepage": "https://www.trip.com",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 646,
+  "stars_7d": 160,
+  "forks": 28,
+  "created_at": "2026-12-07T11:34:12Z",
+  "pushed_at": "2026-12-23T12:38:12Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 62.9,
+  "first_seen": "2026-12-30",
+  "last_updated": "2026-12-30",
+  "stars_history": [
+    {
+      "date": "2026-12-23",
+      "stars": 486
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 559
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 578
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 586
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 588
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 615
+    },
+    {
+      "date": "2026-12-29",
+      "stars": 641
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 646
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

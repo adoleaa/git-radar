@@ -1,0 +1,67 @@
+{
+  "id": "harryzhangzhx/FlashSfM",
+  "url": "https://github.com/harryzhangzhx/FlashSfM",
+  "owner": "harryzhangzhx",
+  "name": "FlashSfM",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/91305938?v=4",
+  "title": "FlashSfM",
+  "description": "Structure from motion in CUDA: photos to camera poses in a fraction of a second, and to trained 3D Gaussians in about one second",
+  "summary": "A CUDA-accelerated structure-from-motion pipeline that computes camera poses and trains 3D Gaussians rapidly.",
+  "why_trending": "The project is gaining traction for its ability to bypass traditional CPU-heavy steps and output trained 3D Gaussian Splatting models in about one second.",
+  "highlights": [
+    "Complete structure-from-motion pipeline in CUDA with a thin PyTorch layer",
+    "Integrates InstantGS as a submodule to train 3D Gaussians in the same process",
+    "Supports estimating focal length and radial distortion directly from raw photos"
+  ],
+  "category": "science-robotics",
+  "tags": [
+    "3d-reconstruction",
+    "computer-vision",
+    "cuda",
+    "photogrammetry",
+    "sfm"
+  ],
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "3d-gaussian-splatting",
+    "3d-reconstruction",
+    "computer-vision",
+    "cuda",
+    "photogrammetry",
+    "sfm",
+    "structure-from-motion"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [
+    "colmap/colmap",
+    "nerfstudio-project/nerfstudio"
+  ],
+  "stars": 76,
+  "stars_7d": 76,
+  "forks": 3,
+  "created_at": "2026-12-26T03:21:00Z",
+  "pushed_at": "2026-12-29T22:26:30Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 67.5,
+  "first_seen": "2026-12-30",
+  "last_updated": "2026-12-30",
+  "stars_history": [
+    {
+      "date": "2026-12-29",
+      "stars": 41
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 76
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

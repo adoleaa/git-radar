@@ -1,0 +1,64 @@
+{
+  "id": "ItsJokerZz/nexHEN",
+  "url": "https://github.com/ItsJokerZz/nexHEN",
+  "owner": "ItsJokerZz",
+  "name": "nexHEN",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/47442947?u=8ed715ec0adf2653a66a611e9de559e1056da6ae&v=4",
+  "title": "nexHEN",
+  "description": "A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects.",
+  "summary": "A unified homebrew enabler for PS4 and PS5 consoles, featuring a native toolbox, plugin loader, and custom patches.",
+  "why_trending": "Developers and homebrew enthusiasts are trying out nexHEN for its unified support across both PlayStation 4 and PlayStation 5 consoles with a built-in native toolbox.",
+  "highlights": [
+    "Unified homebrew enabler for both PS4 and PS5",
+    "Native toolbox accessible directly from console settings and quick menu",
+    "Supports loading plugins before games run with per-game configuration"
+  ],
+  "category": "systems",
+  "tags": [
+    "playstation",
+    "ps4",
+    "ps5",
+    "homebrew",
+    "cpp"
+  ],
+  "language": "C++",
+  "license": "GPL-3.0",
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 888,
+  "stars_7d": 252,
+  "forks": 80,
+  "created_at": "2026-10-04T09:58:02Z",
+  "pushed_at": "2026-12-30T03:03:45Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 60.2,
+  "first_seen": "2026-12-30",
+  "last_updated": "2026-12-30",
+  "stars_history": [
+    {
+      "date": "2026-12-26",
+      "stars": 802
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 834
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 845
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 888
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

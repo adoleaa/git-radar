@@ -1,0 +1,110 @@
+{
+  "id": "l0K1ngg/how-to-train-your-gpt-zh",
+  "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+  "owner": "l0K1ngg",
+  "name": "how-to-train-your-gpt-zh",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/91655766?v=4",
+  "title": "How to Train Your GPT ZH",
+  "description": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+  "summary": "A fully translated and expanded Chinese edition of the guide on building, training, and fine-tuning a GPT model from scratch.",
+  "why_trending": "Gaining attention for its comprehensive Chinese translation, local cloud notebook support, and additional tutorials on Chinese tokenization, LoRA, and DPO.",
+  "highlights": [
+    "Includes 12 chapters and 31 deep-dive topic guides in Chinese",
+    "Adds custom Chinese BPE tokenization and training scripts",
+    "Provides Jupyter notebooks for ModelScope free GPU execution"
+  ],
+  "category": "learning",
+  "tags": [
+    "gpt",
+    "transformer",
+    "pytorch",
+    "llm",
+    "lora",
+    "tutorial"
+  ],
+  "language": "Jupyter Notebook",
+  "license": "MIT",
+  "topics": [
+    "chinese",
+    "deep-learning",
+    "from-scratch",
+    "gpt",
+    "llm",
+    "lora",
+    "pytorch",
+    "transformer",
+    "tutorial"
+  ],
+  "homepage": "https://space.bilibili.com/20607571",
+  "install_command": "pip install -r requirements.txt",
+  "alternatives": [
+    "raiyanyahya/how-to-train-your-gpt",
+    "karpathy/nanoGPT"
+  ],
+  "stars": 841,
+  "stars_7d": 34,
+  "forks": 69,
+  "created_at": "2026-12-01T09:45:30Z",
+  "pushed_at": "2026-12-28T11:13:07Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 54.9,
+  "first_seen": "2026-12-30",
+  "last_updated": "2026-12-30",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 782
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 784
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 795
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 799
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 807
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 813
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 819
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 823
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 827
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 834
+    },
+    {
+      "date": "2026-12-29",
+      "stars": 838
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 841
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

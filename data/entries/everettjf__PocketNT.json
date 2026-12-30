@@ -1,0 +1,66 @@
+{
+  "id": "everettjf/PocketNT",
+  "url": "https://github.com/everettjf/PocketNT",
+  "owner": "everettjf",
+  "name": "PocketNT",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/1665109?v=4",
+  "title": "PocketNT",
+  "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+  "summary": "Run Windows programs natively on ARM64 Android devices and via Windows translation for x64 and x86, without using a virtual machine.",
+  "why_trending": "Developers are exploring PocketNT for its ability to load unmodified Windows programs and Microsoft DLLs directly into Android processes.",
+  "highlights": [
+    "Runs ARM64, x64, and 32-bit x86 Windows applications on Android",
+    "Translates system calls using a user-mode NT kernel without a VM",
+    "Provides Direct3D 11 graphics support on the phone GPU via Vulkan"
+  ],
+  "category": "systems",
+  "tags": [
+    "android",
+    "arm64",
+    "windows",
+    "emulation",
+    "kernel"
+  ],
+  "language": "C++",
+  "license": "GPL-3.0",
+  "topics": [
+    "android",
+    "arm64",
+    "compatibility-layer",
+    "direct3d",
+    "emulation",
+    "kernel",
+    "nt-kernel",
+    "vulkan",
+    "windows",
+    "windows-11",
+    "windows-on-arm",
+    "x64",
+    "x86"
+  ],
+  "homepage": "https://pocketnt.com",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 2940,
+  "stars_7d": 2940,
+  "forks": 188,
+  "created_at": "2026-12-26T01:02:34Z",
+  "pushed_at": "2026-12-30T11:25:58Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 82.0,
+  "first_seen": "2026-12-30",
+  "last_updated": "2026-12-30",
+  "stars_history": [
+    {
+      "date": "2026-12-30",
+      "stars": 2940
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "jub0t/Concat",
+  "url": "https://github.com/jub0t/Concat",
+  "owner": "jub0t",
+  "name": "Concat",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/57962439?u=5f07c018b153cdd1c4e40903fe89f9df380a96a0&v=4",
+  "title": "Concat",
+  "description": "The open-source CapCut alternative (with MCP).",
+  "summary": "An open-source, offline-first video editor with a built-in Model Context Protocol server for automated editing workflows.",
+  "why_trending": "Developers are exploring Concat for its offline-first architecture, local AI capabilities, and built-in Model Context Protocol server that allows AI agents to edit video.",
+  "highlights": [
+    "Edit videos by modifying transcripts directly",
+    "Built-in Model Context Protocol server for AI agent workflows",
+    "Cross-platform support for Windows, macOS, Linux, and Android"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "video-editor",
+    "rust",
+    "ai-agents",
+    "model-context-protocol",
+    "offline-first",
+    "self-hosted"
+  ],
+  "language": "Rust",
+  "license": "AGPL-3.0",
+  "topics": [
+    "free-video-editor",
+    "non-linear-editor",
+    "open-source-video-editor",
+    "video-editing-software",
+    "video-editing",
+    "video-editing-automation",
+    "video-editing-tools",
+    "video-editor",
+    "ffmpeg",
+    "model-context-protocol",
+    "voice-cloning",
+    "offline-first",
+    "self-hosted",
+    "youtube-shorts",
+    "youtube-automation"
+  ],
+  "homepage": "https://concatapp.com",
+  "install_command": "",
+  "alternatives": [
+    "OpenShot/openshot-qt"
+  ],
+  "stars": 30610,
+  "stars_7d": 1510,
+  "forks": 3734,
+  "created_at": "2026-08-25T18:34:47Z",
+  "pushed_at": "2026-12-30T11:16:38Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 57.6,
+  "first_seen": "2026-12-30",
+  "last_updated": "2026-12-30",
+  "stars_history": [
+    {
+      "date": "2026-12-30",
+      "stars": 30610
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

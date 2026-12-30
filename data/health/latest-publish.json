@@ -1,162 +1,182 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "published": [
     {
-      "id": "LiteLoaderCC/LiteloaderCC",
-      "score": 84.8
-    },
-    {
-      "id": "andrew-babo/gflow4ai",
+      "id": "everettjf/PocketNT",
       "score": 82.0
     },
     {
-      "id": "oy-ai/konyok",
-      "score": 81.2
+      "id": "farrashaykar/not-just-x",
+      "score": 80.1
     },
     {
-      "id": "facebookresearch/stem-fission",
-      "score": 78.9
+      "id": "every-app/openhawk",
+      "score": 79.2
     },
     {
-      "id": "LayoutXML/Umber-Finch-check",
-      "score": 78.7
+      "id": "wellmade-play/deepseek-jailbreak-proxy",
+      "score": 77.9
     },
     {
-      "id": "kklemon/gpucc",
-      "score": 76.5
+      "id": "zhinea/tinydroid",
+      "score": 77.0
     },
     {
-      "id": "alesha-pro/Tundra",
-      "score": 76.4
+      "id": "colombo-77/Trapman",
+      "score": 76.9
     },
     {
-      "id": "JacksonDam/32Silicon",
-      "score": 75.0
+      "id": "Fluxdeskk/FluxDesk",
+      "score": 76.7
     },
     {
-      "id": "physicsdolphin/nv-uefi-unlocker",
-      "score": 74.5
+      "id": "future-agi/trajectdb",
+      "score": 75.4
     },
     {
-      "id": "PRoX2011/PRoX-AI",
-      "score": 71.1
+      "id": "bikinmotion/bloodmotion",
+      "score": 75.4
     },
     {
-      "id": "KyokoTanaami/strata-relic",
-      "score": 68.3
+      "id": "kpdyer/dualcoll",
+      "score": 72.1
     },
     {
-      "id": "bubugx/lumo",
-      "score": 64.4
+      "id": "liuguowei4/LocalDoc",
+      "score": 68.7
     },
     {
-      "id": "nickhuuu/OfferBuddy",
-      "score": 62.7
+      "id": "harryzhangzhx/FlashSfM",
+      "score": 67.5
     },
     {
-      "id": "ricardo-komarov02/sql-server-management-express",
-      "score": 62.0
+      "id": "AmaLS367/AmaFloat",
+      "score": 67.1
     },
     {
-      "id": "putraxu/comodo-antivirus-free",
-      "score": 61.8
+      "id": "cursor/plugins",
+      "score": 64.3
     },
     {
-      "id": "qzhou711/robodaily",
-      "score": 61.8
+      "id": "Trip-com-Group/trip-deals-plugin",
+      "score": 62.9
     },
     {
-      "id": "tashfeenahmed/freellmapi",
-      "score": 58.9
+      "id": "morluto/rea",
+      "score": 61.3
     },
     {
-      "id": "coreyhaines31/marketingskills",
-      "score": 57.5
+      "id": "ItsJokerZz/nexHEN",
+      "score": 60.2
     },
     {
-      "id": "priyankavergadia/fde-cookbook",
-      "score": 57.3
+      "id": "nanafy/memhole",
+      "score": 59.9
     },
     {
-      "id": "DaxPerera/after-effects-mcp",
-      "score": 57.0
+      "id": "cyberplayground-bench/cyberplayground",
+      "score": 59.0
     },
     {
-      "id": "primorLee/JEV-WAM",
-      "score": 56.8
+      "id": "jub0t/Concat",
+      "score": 57.6
     },
     {
-      "id": "anshpay/simbox",
-      "score": 56.6
+      "id": "JuliusBrussee/caveman",
+      "score": 56.7
     },
     {
-      "id": "warpdotdev/open-factory-spec",
-      "score": 56.6
-    },
-    {
-      "id": "mosyahi/mydevice",
-      "score": 56.5
-    },
-    {
-      "id": "boracomet/go-anything",
+      "id": "keepvaibin/nebula",
       "score": 56.2
+    },
+    {
+      "id": "directed-games/charbaby",
+      "score": 56.0
+    },
+    {
+      "id": "zerx-lab/FluxDown",
+      "score": 55.5
+    },
+    {
+      "id": "l0K1ngg/how-to-train-your-gpt-zh",
+      "score": 54.9
     }
   ],
   "rejected": [
     {
-      "id": "hemantpowell66/1password-individual-8",
+      "id": "simeronAI/marlin",
       "by": "editor",
-      "reason": "The repository is a reference write-up/unofficial guide rather than an actual open-source tool, application, or library."
+      "reason": "Contains fictional or future model references (e.g. Qwen3.5, Gemma 4, Mistral 24B, etc.) which indicate speculative, synthetic, or benchmark-fabricated content not supported by standard open-source realities."
     },
     {
-      "id": "Leafplus/mysql-workbench-se-9",
+      "id": "TargetZero1/paperbat",
+      "by": "fact-checker",
+      "reason": "The entry claims integration with AI agents via a \"Model Context Protocol\" server, which is not mentioned in the README, metadata, or SIGNALS and thus is unsupported."
+    },
+    {
+      "id": "pepedd864/open-remote",
+      "by": "checks",
+      "reason": "text states a number that the data does not support"
+    },
+    {
+      "id": "Dan1-brooks/kaspersky-internet-security-2026-full",
       "by": "editor",
-      "reason": "The repository contains no source code and serves only as a landing page for an external download, classifying it as a placeholder project."
+      "reason": "Suspicious repository mimicking a commercial security suite, likely used for malware or phishing distribution."
     },
     {
-      "id": "olgatang/mcafee-plus-advanced",
+      "id": "vadim-ozcan/f-secure-id-protection-pro",
       "by": "editor",
-      "reason": "The repository is a personal write-up/reference guide for a commercial product (McAfee Plus Advanced), not an open-source tool or library."
+      "reason": "The repository is a reference page for a commercial, proprietary product (F-Secure ID Protection Pro) rather than a software project with code or an installable package."
     },
     {
-      "id": "Dogan-girish8/navicat-for-postgresql-17-full",
+      "id": "togg53192-cmd/jailbreaks",
       "by": "editor",
-      "reason": "The repository is a reference page and promotional material for a commercial proprietary software (Navicat for PostgreSQL), not an open-source tool."
+      "reason": "The repository's main purpose is providing jailbreaks and prompt bypasses for AI models, which violates safety and policy guidelines regarding security circumvention."
     },
     {
-      "id": "shinyobjectz/raea",
+      "id": "flectar/mail",
       "by": "fact-checker",
-      "reason": "The claim in why_trending about developers exploring it due to recent discussions and interest around AI agents is not supported by the README, metadata, or SIGNALS data."
+      "reason": "The entry categorizes the project as \"self-hosted\", but the README and metadata describe it as a native email client, not a self‑hosted service; The \"why_trending\" explanation attributes popularity to specific features (native alternative, IMAP/JMAP support) which are not supported by the SIGNALS block or README"
     },
     {
-      "id": "ghorbelhamdi/buddy-android",
+      "id": "google/or-tools",
       "by": "fact-checker",
-      "reason": "The entry claims the repo gained traction on Hacker News, but neither the README nor the SIGNALS block provide any evidence for Hacker News coverage. This unsupported claim leads to failure."
+      "reason": "The entry categorizes the project as \"science-robotics\", which is not supported by the repository's description or README (the project is an optimization/operations research library, not robotics)."
     },
     {
-      "id": "Bennettxai/FounderOS",
+      "id": "G0ldd1/ruby-gfx906",
       "by": "fact-checker",
-      "reason": "The claim that the project is trending on Hacker News is not supported by the provided SIGNALS or metadata."
+      "reason": "The entry claims support for Gemini API, but the README only lists OpenAI, Ollama, Anthropic, and Gemini APIs in the text, while the SIGNALS block does not verify this. However, the README text explicitly says 'speaks the OpenAI, Ollama, Anthropic and Gemini APIs'. Wait, checking the README again: 'speaks the OpenAI, Ollama, Anthropic and Gemini APIs'. The entry claims 'Supports OpenAI, Ollama, An"
     },
     {
-      "id": "DicSeek/gemlatch",
+      "id": "dyfcalid/code-any-shape",
       "by": "fact-checker",
-      "reason": "The claim in why_trending that developers are discussing this tool as a way to delegate tasks to Gemini Web and save main-agent quotas is not supported by the README, metadata, or SIGNALS data."
+      "reason": "The claim in why_trending that \"developers are trying the model for converting 2D images and 3D meshes into editable code\" is not supported by the README, metadata, or SIGNALS data."
     },
     {
-      "id": "mingzi206-gh/GemBridge",
+      "id": "t8y2/dbx",
       "by": "fact-checker",
-      "reason": "The entry's claim in why_trending that developers are using GemBridge to connect cloud AI tools is not supported by the README, repository metadata, or the SIGNALS data"
+      "reason": "The claim that the project is trending due to 'recent discussion on Hacker News' is not supported by the provided SIGNALS block."
     },
     {
-      "id": "0xff-ai/ael",
+      "id": "vercel-labs/skills",
       "by": "fact-checker",
-      "reason": "The claim in why_trending that \"Developers are exploring AEL as a way to maintain clear architectural boundaries and enforce specifications when working with coding agents\" is not directly supported by the README, repository metadata, or the SIGNALS block."
+      "reason": "The claim in why_trending about developers using it to manage and sync agent instructions across multiple AI coding assistants is not directly supported by the README, metadata, or SIGNALS data"
     },
     {
-      "id": "jaisurya-dev-art/rigby2d",
+      "id": "obra/superpowers",
       "by": "fact-checker",
-      "reason": "The entry's claim in why_trending about gaining attention due to the release of version 0.6 and its integration with game engine runtimes is not supported by the README, repository metadata, or the SIGNALS block"
+      "reason": "The entry's claim about why the repository is trending (adoption across multiple coding agent harnesses to enforce disciplined workflows) is not supported by the README, metadata, or SIGNALS data."
+    },
+    {
+      "id": "NVIDIA/warp",
+      "by": "fact-checker",
+      "reason": "The claim in 'why_trending' about developers exploring Warp due to recent updates and tutorials is not supported by the README, metadata, or SIGNALS data."
+    },
+    {
+      "id": "huanfeng/WindInput",
+      "by": "fact-checker",
+      "reason": "The entry claims the project gained traction on Hacker News, which is not supported by the README, metadata, or SIGNALS data."
     }
   ],
   "errors": [],

@@ -1,0 +1,83 @@
+{
+  "id": "liuguowei4/LocalDoc",
+  "url": "https://github.com/liuguowei4/LocalDoc",
+  "owner": "liuguowei4",
+  "name": "LocalDoc",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/36540865?v=4",
+  "title": "LocalDoc",
+  "description": "🔒 Seven offline PDF & image tools in one HTML file. Compare contracts, redact sensitive data in batches, run multi-page OCR, merge, split, compress, convert and watermark. No uploads. | 免费开源，解压即用。合同逐字对比、批量脱敏、印度卢比金额识别、多页 OCR 字符统计、PDF 合并拆分、图片与 PDF 互转、压缩和水印。文件不上传。",
+  "summary": "An offline, client-side PDF and image toolkit running entirely in the browser or via a portable HTML file, designed for privacy-first document processing.",
+  "why_trending": "Gained traction as a privacy-focused, self-hosted alternative for everyday document tasks like OCR, merging, and redaction.",
+  "highlights": [
+    "Seven local offline tools including contract comparison and batch redaction",
+    "Available as a single portable HTML file requiring no setup",
+    "100 percent local processing with zero cloud uploads"
+  ],
+  "category": "self-hosted",
+  "tags": [
+    "pdf",
+    "ocr",
+    "privacy",
+    "self-hosted",
+    "react",
+    "typescript"
+  ],
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "docker",
+    "ilovepdf-alternative",
+    "image-compression",
+    "local-first",
+    "ocr",
+    "offline",
+    "pdf",
+    "pdf-compressor",
+    "pdf-editor",
+    "pdf-merger",
+    "pdf-redaction",
+    "pdf-tools",
+    "privacy-first",
+    "react",
+    "self-hosted",
+    "smallpdf-alternative",
+    "typescript"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 442,
+  "stars_7d": 247,
+  "forks": 51,
+  "created_at": "2026-12-12T18:45:09Z",
+  "pushed_at": "2026-12-30T08:30:55Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 68.7,
+  "first_seen": "2026-12-30",
+  "last_updated": "2026-12-30",
+  "stars_history": [
+    {
+      "date": "2026-12-23",
+      "stars": 195
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 266
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 282
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 442
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

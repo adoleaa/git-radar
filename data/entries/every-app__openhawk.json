@@ -1,0 +1,70 @@
+{
+  "id": "every-app/openhawk",
+  "url": "https://github.com/every-app/openhawk",
+  "owner": "every-app",
+  "name": "openhawk",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/240383020?v=4",
+  "title": "OpenHawk",
+  "description": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
+  "summary": "An open source, self-hosted product analytics and error tracking alternative designed to be compatible with PostHog's SDKs.",
+  "why_trending": "Gaining attention as a new and rising tool on GitHub for developers looking to self-host analytics on Cloudflare.",
+  "highlights": [
+    "Compatible with PostHog SDKs and API",
+    "Supports session replays and error tracking",
+    "Stores data in your own Cloudflare account"
+  ],
+  "category": "self-hosted",
+  "tags": [
+    "analytics",
+    "error-tracking",
+    "session-replay",
+    "self-hosted",
+    "cloudflare-workers"
+  ],
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "analytics",
+    "cloudflare-workers",
+    "error-tracking",
+    "mcp",
+    "posthog-alternative",
+    "product-analytics",
+    "self-hosted",
+    "session-replay",
+    "web-analytics"
+  ],
+  "homepage": "",
+  "install_command": "npm install -g everyapp",
+  "alternatives": [
+    "PostHog/posthog",
+    "umami-software/umami",
+    "openreplay/openreplay"
+  ],
+  "stars": 560,
+  "stars_7d": 560,
+  "forks": 33,
+  "created_at": "2026-12-28T18:16:03Z",
+  "pushed_at": "2026-12-30T04:54:46Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 79.2,
+  "first_seen": "2026-12-30",
+  "last_updated": "2026-12-30",
+  "stars_history": [
+    {
+      "date": "2026-12-29",
+      "stars": 461
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 560
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

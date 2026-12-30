@@ -1,0 +1,77 @@
+{
+  "id": "farrashaykar/not-just-x",
+  "url": "https://github.com/farrashaykar/not-just-x",
+  "owner": "farrashaykar",
+  "name": "not-just-x",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/278965131?v=4",
+  "title": "Not Just X",
+  "description": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required.",
+  "summary": "An anti-slop and humanization tool that detects machine-made text habits and rewrites drafts while preserving facts and voice.",
+  "why_trending": "Gained traction as a newly released developer tool and MCP skill for eliminating generic AI phrasing across multiple languages without requiring a frontier model.",
+  "highlights": [
+    "Detects machine-made writing patterns and rewrites text",
+    "Preserves original facts, numbers, and voice",
+    "Available as an npm CLI, Claude Code plugin, and MCP server"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "ai-writing",
+    "anti-slop",
+    "developer-tools",
+    "mcp",
+    "prompt-engineering"
+  ],
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "agent-skills",
+    "ai-writing",
+    "anti-slop",
+    "chinese",
+    "claude-code-plugin",
+    "claude-skills",
+    "developer-tools",
+    "humanizer",
+    "indonesian",
+    "mandarin",
+    "mcp",
+    "multilingual",
+    "nlp",
+    "prompt-engineering",
+    "skill",
+    "ux-writing"
+  ],
+  "homepage": "",
+  "install_command": "npm install -g not-just-x",
+  "alternatives": [],
+  "stars": 663,
+  "stars_7d": 663,
+  "forks": 57,
+  "created_at": "2026-12-28T07:09:24Z",
+  "pushed_at": "2026-12-30T12:41:18Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 80.1,
+  "first_seen": "2026-12-30",
+  "last_updated": "2026-12-30",
+  "stars_history": [
+    {
+      "date": "2026-12-28",
+      "stars": 633
+    },
+    {
+      "date": "2026-12-29",
+      "stars": 657
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 663
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "wellmade-play/deepseek-jailbreak-proxy",
+  "url": "https://github.com/wellmade-play/deepseek-jailbreak-proxy",
+  "owner": "wellmade-play",
+  "name": "deepseek-jailbreak-proxy",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/223859378?v=4",
+  "title": "DeepSeek Jailbreak Proxy",
+  "description": " Jailbreak proxy for DeepSeek V4.1 Flash 1214 — OpenAI-compatible local proxy with refusal detection, retry pipeline, and opencode support.",
+  "summary": "An OpenAI-compatible local proxy designed for DeepSeek V4.1 Flash 1214, featuring automated refusal detection and retry pipelines.",
+  "why_trending": "Gained attention for providing an automated proxy pipeline focused on handling refusals and cleaning thinking tokens for DeepSeek models.",
+  "highlights": [
+    "OpenAI-compatible endpoints for chat and responses",
+    "Built-in refusal detection and automated retry pipeline",
+    "Strips thinking leaks and prompt echoes from responses"
+  ],
+  "category": "security",
+  "tags": [
+    "deepseek",
+    "jailbreak",
+    "proxy",
+    "llm",
+    "security"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "deepseek",
+    "jailbreak",
+    "llm",
+    "openai-compatible",
+    "opencode",
+    "proxy",
+    "red-teaming"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 455,
+  "stars_7d": 455,
+  "forks": 78,
+  "created_at": "2026-12-25T09:04:29Z",
+  "pushed_at": "2026-12-30T08:24:06Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 77.9,
+  "first_seen": "2026-12-30",
+  "last_updated": "2026-12-30",
+  "stars_history": [
+    {
+      "date": "2026-12-29",
+      "stars": 309
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 455
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

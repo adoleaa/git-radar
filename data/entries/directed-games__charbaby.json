@@ -1,0 +1,92 @@
+{
+  "id": "directed-games/charbaby",
+  "url": "https://github.com/directed-games/charbaby",
+  "owner": "directed-games",
+  "name": "charbaby",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/246751557?v=4",
+  "title": "Charbaby",
+  "description": "Local, headless image-to-3D realistic character creation engine for Three.js/WebGPU, Blender, and Unreal. MIT.",
+  "summary": "A local, headless Python engine that converts reference photos into rigged, textured 3D characters for web and game engines.",
+  "why_trending": "Gaining attention as a new and rising AI agent tool for automated 3D character generation and rigging workflows.",
+  "highlights": [
+    "Converts multi-view reference photos into rigged 3D models",
+    "Supports export to Three.js, Blender, and Unreal Engine",
+    "Includes an MCP server for agent-driven build pipelines"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "3d-character",
+    "blender",
+    "ai-agents",
+    "python",
+    "threejs",
+    "unreal-engine"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "3d-character",
+    "ai-agents",
+    "blender",
+    "game-dev",
+    "image-to-3d",
+    "python",
+    "rigging",
+    "threejs",
+    "unreal-engine",
+    "webgpu"
+  ],
+  "homepage": "https://directedgames.com/tools/charbaby/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 462,
+  "stars_7d": 91,
+  "forks": 43,
+  "created_at": "2026-12-14T19:01:49Z",
+  "pushed_at": "2026-12-20T19:59:36Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 56.0,
+  "first_seen": "2026-12-30",
+  "last_updated": "2026-12-30",
+  "stars_history": [
+    {
+      "date": "2026-12-23",
+      "stars": 371
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 403
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 413
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 427
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 432
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 442
+    },
+    {
+      "date": "2026-12-29",
+      "stars": 456
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 462
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

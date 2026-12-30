@@ -1,0 +1,73 @@
+{
+  "id": "Fluxdeskk/FluxDesk",
+  "url": "https://github.com/Fluxdeskk/FluxDesk",
+  "owner": "Fluxdeskk",
+  "name": "FluxDesk",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/370684931?v=4",
+  "title": "FluxDesk",
+  "description": "Free, open-source remote desktop for Windows, macOS and Linux. No account needed, encrypted end to end. Sharp text and quick response even on slow connections, with files, sound, SSH and a Teams server you run yourself.",
+  "summary": "Free, open-source remote desktop software for Windows, macOS, and Linux that operates with end-to-end encryption and requires no account.",
+  "why_trending": "Developers are exploring this newly released self-hosted remote access alternative for its built-in SSH capabilities and support for AI agents.",
+  "highlights": [
+    "End-to-end encrypted remote desktop with multi-monitor support",
+    "Built-in SSH terminal access and file transfer capabilities",
+    "Self-hosted team server option with audit logs and policies"
+  ],
+  "category": "self-hosted",
+  "tags": [
+    "remote-desktop",
+    "self-hosted",
+    "end-to-end-encryption",
+    "p2p",
+    "ssh-client"
+  ],
+  "language": "C++",
+  "license": "AGPL-3.0",
+  "topics": [
+    "anydesk-alternative",
+    "computer-use",
+    "end-to-end-encryption",
+    "file-transfer",
+    "mcp-server",
+    "p2p",
+    "remote-access",
+    "remote-control",
+    "remote-desktop",
+    "remote-desktop-software",
+    "remote-support",
+    "screensharing",
+    "self-hosted",
+    "ssh-client",
+    "teamviewer-alternative",
+    "unattended-access",
+    "vnc-client"
+  ],
+  "homepage": "https://fluxdeskk.github.io",
+  "install_command": "",
+  "alternatives": [
+    "rustdesk/rustdesk",
+    "LibVNC/libvncserver"
+  ],
+  "stars": 365,
+  "stars_7d": 365,
+  "forks": 45,
+  "created_at": "2026-12-23T04:54:36Z",
+  "pushed_at": "2026-12-29T05:19:44Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 76.7,
+  "first_seen": "2026-12-30",
+  "last_updated": "2026-12-30",
+  "stars_history": [
+    {
+      "date": "2026-12-30",
+      "stars": 365
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

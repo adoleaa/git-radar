@@ -30,8 +30,8 @@
     "BerriAI/litellm",
     "vllm-project/vllm"
   ],
-  "stars": 26776,
-  "stars_7d": 1062,
+  "stars": 26834,
+  "stars_7d": 1120,
   "forks": 389,
   "created_at": "2026-06-24T22:40:57Z",
   "pushed_at": "2026-12-20T05:12:02Z",
@@ -85,7 +85,7 @@
     },
     {
       "date": "2026-12-30",
-      "stars": 26776
+      "stars": 26834
     }
   ],
   "kind": "directory",
