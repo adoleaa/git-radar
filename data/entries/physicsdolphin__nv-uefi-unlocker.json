@@ -40,7 +40,7 @@
   "homepage": "https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html",
   "install_command": "",
   "alternatives": [],
-  "stars": 4317,
+  "stars": 4788,
   "stars_7d": 2260,
   "forks": 346,
   "created_at": "2026-10-26T06:22:24Z",
@@ -51,11 +51,15 @@
   "discussions": [],
   "score": 74.5,
   "first_seen": "2026-12-29",
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "stars_history": [
     {
       "date": "2026-12-29",
       "stars": 4317
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 4788
     }
   ],
   "written_by": {

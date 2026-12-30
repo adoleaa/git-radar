@@ -27,7 +27,7 @@
   "homepage": "",
   "install_command": "pip install google-colab-cli",
   "alternatives": [],
-  "stars": 5339,
+  "stars": 5365,
   "stars_7d": 555,
   "forks": 584,
   "created_at": "2026-04-17T22:12:32Z",
@@ -38,7 +38,7 @@
   "discussions": [],
   "score": 54.9,
   "first_seen": "2026-12-25",
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "stars_history": [
     {
       "date": "2026-12-25",
@@ -59,6 +59,10 @@
     {
       "date": "2026-12-29",
       "stars": 5339
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 5365
     }
   ],
   "written_by": {

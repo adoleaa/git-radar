@@ -29,7 +29,7 @@
   "alternatives": [
     "containers/bubblewrap"
   ],
-  "stars": 8736,
+  "stars": 8781,
   "stars_7d": 2145,
   "forks": 738,
   "created_at": "2025-10-20T02:52:10Z",
@@ -40,7 +40,7 @@
   "discussions": [],
   "score": 58.8,
   "first_seen": "2026-12-24",
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "stars_history": [
     {
       "date": "2026-12-24",
@@ -65,6 +65,10 @@
     {
       "date": "2026-12-29",
       "stars": 8736
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 8781
     }
   ],
   "written_by": {

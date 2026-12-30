@@ -28,8 +28,8 @@
   "alternatives": [
     "leanprover/lean4"
   ],
-  "stars": 22358,
-  "stars_7d": 392,
+  "stars": 22374,
+  "stars_7d": 373,
   "forks": 2300,
   "created_at": "2026-10-06T21:47:02Z",
   "pushed_at": "2026-12-20T01:19:38Z",
@@ -39,7 +39,7 @@
   "discussions": [],
   "score": 32.0,
   "first_seen": "2026-12-20",
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "stars_history": [
     {
       "date": "2026-12-20",
@@ -80,6 +80,10 @@
     {
       "date": "2026-12-29",
       "stars": 22358
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 22374
     }
   ],
   "kind": "directory",

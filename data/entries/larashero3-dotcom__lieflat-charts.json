@@ -36,7 +36,7 @@
   "homepage": "https://lieflat.work/skills/charts/",
   "install_command": "npx skills add https://github.com/larashero3-dotcom/lieflat-charts --skill lieflat-charts",
   "alternatives": [],
-  "stars": 7291,
+  "stars": 7292,
   "stars_7d": 0,
   "forks": 437,
   "created_at": "2026-07-16T11:17:49Z",
@@ -47,7 +47,7 @@
   "discussions": [],
   "score": 16.0,
   "first_seen": "2026-12-27",
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "stars_history": [
     {
       "date": "2026-12-27",
@@ -60,6 +60,10 @@
     {
       "date": "2026-12-29",
       "stars": 7291
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 7292
     }
   ],
   "kind": "directory",

@@ -46,8 +46,8 @@
   "homepage": "https://www.reavideo.ai/",
   "install_command": "",
   "alternatives": [],
-  "stars": 22797,
-  "stars_7d": 1690,
+  "stars": 22900,
+  "stars_7d": 1509,
   "forks": 2895,
   "created_at": "2026-10-29T16:15:01Z",
   "pushed_at": "2026-12-19T02:03:40Z",
@@ -57,7 +57,7 @@
   "discussions": [],
   "score": 37.0,
   "first_seen": "2026-12-20",
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "stars_history": [
     {
       "date": "2026-12-20",
@@ -98,6 +98,10 @@
     {
       "date": "2026-12-29",
       "stars": 22797
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 22900
     }
   ],
   "kind": "directory",

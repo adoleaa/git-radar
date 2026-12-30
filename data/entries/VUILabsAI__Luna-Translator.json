@@ -48,7 +48,7 @@
   "homepage": "https://simultrans.vuilabs.ai/welcome/en/?utm_source=github",
   "install_command": "",
   "alternatives": [],
-  "stars": 8650,
+  "stars": 8563,
   "stars_7d": 0,
   "forks": 161,
   "created_at": "2026-10-28T09:55:27Z",
@@ -59,7 +59,7 @@
   "discussions": [],
   "score": 37.0,
   "first_seen": "2026-12-25",
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "stars_history": [
     {
       "date": "2026-12-25",
@@ -80,6 +80,10 @@
     {
       "date": "2026-12-29",
       "stars": 8650
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 8563
     }
   ],
   "kind": "directory",

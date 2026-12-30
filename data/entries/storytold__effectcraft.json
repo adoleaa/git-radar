@@ -33,8 +33,8 @@
   "homepage": "https://getartcraft.com/apps/effectcraft",
   "install_command": "",
   "alternatives": [],
-  "stars": 10281,
-  "stars_7d": 186,
+  "stars": 10294,
+  "stars_7d": 159,
   "forks": 4892,
   "created_at": "2026-10-01T14:24:46Z",
   "pushed_at": "2026-12-22T12:33:10Z",
@@ -44,7 +44,7 @@
   "discussions": [],
   "score": 56.1,
   "first_seen": "2026-12-22",
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "stars_history": [
     {
       "date": "2026-12-22",
@@ -77,6 +77,10 @@
     {
       "date": "2026-12-29",
       "stars": 10281
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 10294
     }
   ],
   "written_by": {

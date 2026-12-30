@@ -29,8 +29,8 @@
     "coder/code-server",
     "Aider-AI/aider"
   ],
-  "stars": 237584,
-  "stars_7d": 2922,
+  "stars": 237730,
+  "stars_7d": 3068,
   "forks": 32576,
   "created_at": "2025-04-30T20:08:00Z",
   "pushed_at": "2026-12-24T12:21:14Z",
@@ -40,7 +40,7 @@
   "discussions": [],
   "score": 54.5,
   "first_seen": "2026-12-24",
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -73,6 +73,10 @@
     {
       "date": "2026-12-29",
       "stars": 237584
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 237730
     }
   ],
   "written_by": {

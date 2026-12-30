@@ -42,8 +42,8 @@
     "mitmproxy/mitmproxy",
     "localtunnel/localtunnel"
   ],
-  "stars": 117,
-  "stars_7d": 51,
+  "stars": 120,
+  "stars_7d": 54,
   "forks": 11,
   "created_at": "2026-12-15T11:38:01Z",
   "pushed_at": "2026-12-23T11:52:27Z",
@@ -53,7 +53,7 @@
   "discussions": [],
   "score": 59.3,
   "first_seen": "2026-12-28",
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "stars_history": [
     {
       "date": "2026-12-21",
@@ -86,6 +86,10 @@
     {
       "date": "2026-12-29",
       "stars": 117
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 120
     }
   ],
   "written_by": {
