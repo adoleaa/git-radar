@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-30",
+  "mode": "review",
+  "posts": [
+    [
+      "Git Radar, Wed 30 Dec 2026. Three projects from today's edition of the open-source repos developers are starting to use.\n\nThe full edition: ",
+      {
+        "link": "git-radar.com/edition/2026-12-30",
+        "url": "https://git-radar.com/edition/2026-12-30/?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-30"
+      },
+      "\n\n#opensource"
+    ],
+    [
+      "1/3 everettjf/PocketNT · C++",
+      "\n\n",
+      "Run Windows programs natively on ARM64 Android devices and via Windows translation for x64 and x86, without using a virtual machine.",
+      "\n\n",
+      {
+        "link": "git-radar.com/repo/everettjf/PocketNT",
+        "url": "https://git-radar.com/repo/everettjf/PocketNT?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-30"
+      }
+    ],
+    [
+      "2/3 farrashaykar/not-just-x · JavaScript",
+      "\n\n",
+      "An anti-slop and humanization tool that detects machine-made text habits and rewrites drafts while preserving facts and voice.",
+      "\n\n",
+      {
+        "link": "git-radar.com/repo/farrashaykar/not-just-x",
+        "url": "https://git-radar.com/repo/farrashaykar/not-just-x?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-30"
+      }
+    ],
+    [
+      "3/3 every-app/openhawk · TypeScript",
+      "\n\n",
+      "An open source, self-hosted product analytics and error tracking alternative designed to be compatible with PostHog's SDKs.",
+      "\n\n",
+      {
+        "link": "git-radar.com/repo/every-app/openhawk",
+        "url": "https://git-radar.com/repo/every-app/openhawk?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-30"
+      }
+    ],
+    [
+      "Each summary is written by an AI model and checked against the project's README and GitHub data before it is published. One email a morning: ",
+      {
+        "link": "git-radar.com/newsletter",
+        "url": "https://git-radar.com/newsletter?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2026-12-30"
+      }
+    ]
+  ],
+  "ids": [
+    "everettjf/PocketNT",
+    "farrashaykar/not-just-x",
+    "every-app/openhawk"
+  ],
+  "warnings": [],
+  "review": {
+    "issue": 23
+  }
+}
