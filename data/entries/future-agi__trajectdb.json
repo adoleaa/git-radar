@@ -43,8 +43,8 @@
     "postgres/postgres",
     "milvus-io/milvus"
   ],
-  "stars": 434,
-  "stars_7d": 386,
+  "stars": 460,
+  "stars_7d": 412,
   "forks": 18,
   "created_at": "2026-12-14T13:27:06Z",
   "pushed_at": "2026-12-30T09:49:33Z",
@@ -86,7 +86,7 @@
     },
     {
       "date": "2026-12-30",
-      "stars": 434
+      "stars": 460
     }
   ],
   "written_by": {

@@ -27,8 +27,8 @@
   "homepage": "https://lee-xeo.github.io/Claude-Cage/",
   "install_command": "npm install -g claude-cage",
   "alternatives": [],
-  "stars": 12974,
-  "stars_7d": 513,
+  "stars": 12988,
+  "stars_7d": 527,
   "forks": 1432,
   "created_at": "2026-10-31T15:07:08Z",
   "pushed_at": "2026-12-22T13:13:14Z",
@@ -70,7 +70,7 @@
     },
     {
       "date": "2026-12-30",
-      "stars": 12974
+      "stars": 12988
     }
   ],
   "kind": "directory",
