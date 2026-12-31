@@ -34,8 +34,8 @@
   "homepage": "https://skills.addy.ie",
   "install_command": "npx skills add addyosmani/agent-skills",
   "alternatives": [],
-  "stars": 127689,
-  "stars_7d": 1084,
+  "stars": 127702,
+  "stars_7d": 1097,
   "forks": 13160,
   "created_at": "2026-02-15T20:20:26Z",
   "pushed_at": "2026-12-23T22:32:00Z",
@@ -77,7 +77,7 @@
     },
     {
       "date": "2026-12-31",
-      "stars": 127689
+      "stars": 127702
     }
   ],
   "written_by": {

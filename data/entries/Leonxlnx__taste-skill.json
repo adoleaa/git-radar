@@ -39,8 +39,8 @@
   "homepage": "https://tasteskill.dev",
   "install_command": "npx skills add Leonxlnx/taste-skill --skill design-taste-frontend",
   "alternatives": [],
-  "stars": 135824,
-  "stars_7d": 4316,
+  "stars": 135880,
+  "stars_7d": 4372,
   "forks": 9236,
   "created_at": "2026-02-19T21:44:05Z",
   "pushed_at": "2026-12-28T16:57:34Z",
@@ -62,7 +62,7 @@
     },
     {
       "date": "2026-12-31",
-      "stars": 135824
+      "stars": 135880
     }
   ],
   "written_by": {

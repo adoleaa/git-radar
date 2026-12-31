@@ -39,8 +39,8 @@
   "homepage": "https://vibetrading.wiki/",
   "install_command": "pip install vibe-trading-ai",
   "alternatives": [],
-  "stars": 45073,
-  "stars_7d": 1704,
+  "stars": 45080,
+  "stars_7d": 1711,
   "forks": 6601,
   "created_at": "2026-04-01T09:52:20Z",
   "pushed_at": "2026-12-19T05:01:04Z",
@@ -102,7 +102,7 @@
     },
     {
       "date": "2026-12-31",
-      "stars": 45073
+      "stars": 45080
     }
   ],
   "written_by": {
