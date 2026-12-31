@@ -1,0 +1,67 @@
+{
+  "id": "alphaXiv/OpenResearch",
+  "url": "https://github.com/alphaXiv/OpenResearch",
+  "owner": "alphaXiv",
+  "name": "OpenResearch",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/153782766?v=4",
+  "title": "OpenResearch",
+  "description": "Turn your coding agents into research agents",
+  "summary": "A local-first workspace and harness designed to turn standard coding agents into automated research assistants.",
+  "why_trending": "Developers are using OpenResearch to give AI agents the ability to review literature, formulate hypotheses, and execute experiments directly from their local machines.",
+  "highlights": [
+    "Supports multiple coding agents like Claude Code and OpenCode",
+    "Integrates literature sources including alphaXiv, bioRxiv, and PubMed",
+    "Records all experiment logs and artifacts locally in a SQL database"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "research",
+    "rust",
+    "machine-learning"
+  ],
+  "language": "Rust",
+  "license": "MIT",
+  "topics": [],
+  "homepage": "https://openresearch.sh/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 9800,
+  "stars_7d": 811,
+  "forks": 726,
+  "created_at": "2026-06-07T01:51:39Z",
+  "pushed_at": "2026-12-31T09:07:05Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 55.9,
+  "first_seen": "2026-12-31",
+  "last_updated": "2026-12-31",
+  "stars_history": [
+    {
+      "date": "2026-12-24",
+      "stars": 8989
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 9315
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 9335
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 9652
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 9800
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "firecrawl/firecrawl",
+  "url": "https://github.com/firecrawl/firecrawl",
+  "owner": "firecrawl",
+  "name": "firecrawl",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/135057108?v=4",
+  "title": "Firecrawl",
+  "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+  "summary": "Turn websites and documents into clean Markdown or structured data for AI agents.",
+  "why_trending": "Trending on GitHub as developers adopt its tools for connecting AI agents to web search, scraping, and external data sources.",
+  "highlights": [
+    "Scrapes JavaScript-heavy pages into clean Markdown or JSON",
+    "Provides web search and interaction capabilities for AI agents",
+    "Supports local execution via CLI alongside cloud and self-hosted options"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "scraper",
+    "crawler",
+    "markdown",
+    "web-scraping"
+  ],
+  "language": "TypeScript",
+  "license": "AGPL-3.0",
+  "topics": [
+    "ai",
+    "crawler",
+    "markdown",
+    "scraper",
+    "html-to-markdown",
+    "llm",
+    "scraping",
+    "web-crawler",
+    "ai-scraping",
+    "webscraping",
+    "web-scraping",
+    "web-data",
+    "web-data-extraction",
+    "ai-agents",
+    "data-extraction",
+    "ai-crawler",
+    "ai-search",
+    "web-scraper",
+    "web-search"
+  ],
+  "homepage": "https://firecrawl.dev",
+  "install_command": "npx -y firecrawl-cli@latest scrape https://firecrawl.dev",
+  "alternatives": [],
+  "stars": 226942,
+  "stars_7d": 5960,
+  "forks": 11828,
+  "created_at": "2024-04-15T21:02:29Z",
+  "pushed_at": "2026-12-31T12:58:47Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 57.5,
+  "first_seen": "2026-12-31",
+  "last_updated": "2026-12-31",
+  "stars_history": [
+    {
+      "date": "2026-12-30",
+      "stars": 226217
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 226942
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

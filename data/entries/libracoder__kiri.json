@@ -39,8 +39,8 @@
     "orbstack/orbstack",
     "lima-vm/lima"
   ],
-  "stars": 19856,
-  "stars_7d": 931,
+  "stars": 19901,
+  "stars_7d": 976,
   "forks": 926,
   "created_at": "2026-11-02T16:11:30Z",
   "pushed_at": "2026-12-20T11:23:56Z",
@@ -94,7 +94,7 @@
     },
     {
       "date": "2026-12-31",
-      "stars": 19856
+      "stars": 19901
     }
   ],
   "kind": "directory",

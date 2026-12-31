@@ -1,0 +1,71 @@
+{
+  "id": "HuskerMinion/techo5-dot",
+  "url": "https://github.com/HuskerMinion/techo5-dot",
+  "owner": "HuskerMinion",
+  "name": "techo5-dot",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/28571744?u=c2ba919d4e6fb4e05fbe80ade2deaa0ddf4e81db&v=4",
+  "title": "TECHO5 Dot",
+  "description": "Linux firmware for the Echo Dot 2nd to 5th gen, the Echo 2nd and 4th gen, the Echo Input and the Echo Pop: no Fire OS, no Alexa. A local Home Assistant voice satellite with on-device wake word, Bluetooth speaker mode and signed A/B updates.",
+  "summary": "Linux firmware for Amazon Echo devices that replaces Fire OS and Alexa with an Alpine Linux system and Home Assistant voice satellite integration.",
+  "why_trending": "Gaining attention for providing a local-first alternative to cloud-based voice assistants across a wide range of older and newer Echo hardware.",
+  "highlights": [
+    "Replaces Fire OS and Alexa with Alpine Linux",
+    "Local Home Assistant voice satellite with wake word",
+    "Supports multiple generations of Echo Dots and speakers"
+  ],
+  "category": "self-hosted",
+  "tags": [
+    "home-assistant",
+    "linux",
+    "alpine-linux",
+    "voice-assistant",
+    "privacy"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "alexa-alternative",
+    "alpine-linux",
+    "biscuit",
+    "bluetooth-speaker",
+    "echo-dot",
+    "esphome",
+    "firmware",
+    "home-assistant",
+    "linux",
+    "local-first",
+    "mt8163",
+    "privacy",
+    "voice-assistant",
+    "wake-word"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 796,
+  "stars_7d": 224,
+  "forks": 78,
+  "created_at": "2026-09-16T15:54:17Z",
+  "pushed_at": "2026-12-31T12:10:51Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 53.7,
+  "first_seen": "2026-12-31",
+  "last_updated": "2026-12-31",
+  "stars_history": [
+    {
+      "date": "2026-12-30",
+      "stars": 787
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 796
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

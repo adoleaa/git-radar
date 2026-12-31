@@ -1,0 +1,114 @@
+{
+  "id": "michaelheina/threejs-cinematic-skill-for-agents",
+  "url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
+  "owner": "michaelheina",
+  "name": "threejs-cinematic-skill-for-agents",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/154630151?v=4",
+  "title": "Three.js Cinematic Skill for Agents",
+  "description": "Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + two full trailer examples: Last Autumn on Earth and Last Harbor.",
+  "summary": "An open skill for coding agents that turns static reference images into real-time cinematic Three.js scenes.",
+  "why_trending": "Trending on GitHub with new interest in AI agent capabilities for creative coding and real-time graphics generation.",
+  "highlights": [
+    "Converts reference images into cinematic Three.js scenes",
+    "Includes full film post-processing chain and atmospheric effects",
+    "Provides instructions for Claude, Codex, and other coding agents"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "threejs",
+    "creative-coding",
+    "webgl",
+    "cinematic"
+  ],
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "cinematic",
+    "claude",
+    "codex",
+    "creative-coding",
+    "glsl",
+    "post-processing",
+    "sci-fi",
+    "threejs",
+    "volumetric-clouds",
+    "webcodecs",
+    "webgl"
+  ],
+  "homepage": "https://www.michaelheina.com/lab/last-autumn-on-earth/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 486,
+  "stars_7d": 64,
+  "forks": 63,
+  "created_at": "2026-12-04T14:33:25Z",
+  "pushed_at": "2026-12-10T16:16:14Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 54.0,
+  "first_seen": "2026-12-31",
+  "last_updated": "2026-12-31",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 389
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 396
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 402
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 408
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 412
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 422
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 430
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 446
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 454
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 465
+    },
+    {
+      "date": "2026-12-29",
+      "stars": 471
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 481
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 486
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

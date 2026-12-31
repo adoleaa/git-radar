@@ -1,0 +1,96 @@
+{
+  "id": "xingbofeng/HearthPilot-Client",
+  "url": "https://github.com/xingbofeng/HearthPilot-Client",
+  "owner": "xingbofeng",
+  "name": "HearthPilot-Client",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/15172026?v=4",
+  "title": "HearthPilot-Client",
+  "description": "HearthPilot-Client — HearthPilot 模型训练与评测客户端（PyTorch 强化学习、同种子配对评测、训练数据采集与 Electron 跨平台研究工作台）| Open-source model training, paired evaluation & data-collection client for HearthPilot | HearthStoneHelm",
+  "summary": "An open-source model training, paired evaluation, and data-collection client for HearthPilot built with Electron and PyTorch.",
+  "why_trending": "Gaining attention for providing a desktop research workbench for reinforcement learning, offline simulation, and game AI evaluation.",
+  "highlights": [
+    "PyTorch reinforcement learning and local model training centre",
+    "Electron cross-platform desktop interface with portless IPC",
+    "Same-seed paired evaluation and replay analysis tools"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "python",
+    "pytorch",
+    "reinforcement-learning",
+    "electron",
+    "game-ai",
+    "machine-learning"
+  ],
+  "language": "Python",
+  "license": "AGPL-3.0",
+  "topics": [
+    "dotnet",
+    "electron",
+    "game-ai",
+    "hearthpilot",
+    "machine-learning",
+    "python",
+    "pytorch",
+    "react",
+    "reinforcement-learning",
+    "typescript"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 97,
+  "stars_7d": 24,
+  "forks": 23,
+  "created_at": "2026-12-16T09:36:39Z",
+  "pushed_at": "2026-12-30T07:55:21Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 55.2,
+  "first_seen": "2026-12-31",
+  "last_updated": "2026-12-31",
+  "stars_history": [
+    {
+      "date": "2026-12-23",
+      "stars": 70
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 73
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 74
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 79
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 81
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 82
+    },
+    {
+      "date": "2026-12-29",
+      "stars": 83
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 91
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 97
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

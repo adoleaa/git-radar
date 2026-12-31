@@ -27,8 +27,8 @@
   "homepage": "https://docs.aws.amazon.com/emulator/latest/userguide/what-is-service.html",
   "install_command": "",
   "alternatives": [],
-  "stars": 11182,
-  "stars_7d": 55,
+  "stars": 11183,
+  "stars_7d": 56,
   "forks": 638,
   "created_at": "2026-09-11T19:01:12Z",
   "pushed_at": "2026-12-23T22:30:52Z",
@@ -70,7 +70,7 @@
     },
     {
       "date": "2026-12-31",
-      "stars": 11182
+      "stars": 11183
     }
   ],
   "kind": "directory",

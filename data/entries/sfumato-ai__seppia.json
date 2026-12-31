@@ -1,0 +1,105 @@
+{
+  "id": "sfumato-ai/seppia",
+  "url": "https://github.com/sfumato-ai/seppia",
+  "owner": "sfumato-ai",
+  "name": "seppia",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/357903575?v=4",
+  "title": "seppia",
+  "description": "Bare-metal C++20/CUDA LLM inference for Qwen4-35B-A3B, Qwen3.6-35B-A3B, NemoChonk-Nano-95B-A7B, Muse-Glimmer-1.5-30B & Inkling-2-Mini — 718 tok/s live chat (906 tok/s code DFlash2, 787 tok/s Native MTP), 1M context + Vision on one 24 GiB GPU, zero Python",
+  "summary": "A bare-metal C++20 and CUDA large language model inference engine for running advanced models locally without Python.",
+  "why_trending": "Gained attention on GitHub as a high-performance, single-binary inference engine designed for local hardware optimization.",
+  "highlights": [
+    "Bare-metal C++20 and CUDA implementation with zero runtime dependencies",
+    "Supports multiple quantization formats and local models",
+    "Optimized for high token-per-second generation on consumer GPUs"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "cplusplus",
+    "cuda",
+    "inference",
+    "llm",
+    "quantization",
+    "local-llm"
+  ],
+  "language": "C++",
+  "license": "NOASSERTION",
+  "topics": [
+    "blackwell",
+    "cplusplus",
+    "cuda",
+    "gguf",
+    "inference",
+    "inkling",
+    "llm",
+    "llm-inference",
+    "llm-serving",
+    "local-llm",
+    "mistral",
+    "moe",
+    "muse-glimmer",
+    "nemochonk",
+    "nvfp4",
+    "quantization",
+    "qwen",
+    "qwen4",
+    "speculative-decoding",
+    "vlm"
+  ],
+  "homepage": "https://sfumato-ai.com",
+  "install_command": "",
+  "alternatives": [
+    "ggml-org/llama.cpp",
+    "vllm-project/vllm"
+  ],
+  "stars": 1356,
+  "stars_7d": 241,
+  "forks": 164,
+  "created_at": "2026-12-02T09:00:23Z",
+  "pushed_at": "2026-12-31T12:50:44Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 58.6,
+  "first_seen": "2026-12-31",
+  "last_updated": "2026-12-31",
+  "stars_history": [
+    {
+      "date": "2026-12-24",
+      "stars": 1115
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 1166
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 1206
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 1238
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 1268
+    },
+    {
+      "date": "2026-12-29",
+      "stars": 1294
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 1327
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 1356
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

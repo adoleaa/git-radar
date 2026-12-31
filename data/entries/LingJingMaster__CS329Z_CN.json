@@ -1,0 +1,65 @@
+{
+  "id": "LingJingMaster/CS329Z_CN",
+  "url": "https://github.com/LingJingMaster/CS329Z_CN",
+  "owner": "LingJingMaster",
+  "name": "CS329Z_CN",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/151422197?v=4",
+  "title": "CS329Z_CN",
+  "description": "斯坦福Stanford CS329Z: Engineering AI Agents 中文学习资料与教程：涵盖全19讲深度中文讲义，中英双语PDF，57 篇原课程阅读清单与导读",
+  "summary": "A comprehensive Chinese study guide and localized reader for Stanford's CS329Z course on engineering AI agents, featuring lecture notes, slides, and reading lists.",
+  "why_trending": "Newly released and gaining traction as developers look for structured, translated materials on building production AI agents.",
+  "highlights": [
+    "19 detailed Chinese lecture notes with slide figures",
+    "Bilingual PDF slides and 57 curated reading guides",
+    "Interactive local HTML reader with embedded lecture videos"
+  ],
+  "category": "learning",
+  "tags": [
+    "ai-agents",
+    "llm",
+    "rag",
+    "chinese",
+    "stanford"
+  ],
+  "language": "HTML",
+  "license": null,
+  "topics": [
+    "agentic-ai",
+    "ai-agents",
+    "chinese",
+    "cs329z",
+    "llm",
+    "mcp",
+    "rag",
+    "stanford"
+  ],
+  "homepage": "https://cs329z.hacktheworld.cn",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 74,
+  "stars_7d": 74,
+  "forks": 19,
+  "created_at": "2026-12-26T15:11:19Z",
+  "pushed_at": "2026-12-28T05:08:07Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 62.3,
+  "first_seen": "2026-12-31",
+  "last_updated": "2026-12-31",
+  "stars_history": [
+    {
+      "date": "2026-12-30",
+      "stars": 74
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 74
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

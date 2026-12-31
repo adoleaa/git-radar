@@ -1,0 +1,76 @@
+{
+  "id": "Ebony-Vinyl/dsh-our-free-model",
+  "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+  "owner": "Ebony-Vinyl",
+  "name": "dsh-our-free-model",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/245557608?u=b375f79ea512632be8ca5b76c53dce1a8eb7ee47&v=4",
+  "title": "Our Free Model",
+  "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
+  "summary": "A local AI routing gateway and agent client for managing multiple LLM provider accounts, models, and usage limits.",
+  "why_trending": "Gained significant traction on GitHub for providing a unified local gateway to multiple AI model providers and managing login states.",
+  "highlights": [
+    "Local AI routing gateway and agent client",
+    "Multi-account management and usage reporting",
+    "Supports deployment of open source local models"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-gateway",
+    "ai-agents",
+    "llm",
+    "local-ai",
+    "self-hosted"
+  ],
+  "language": "JavaScript",
+  "license": "NOASSERTION",
+  "topics": [
+    "ai-agents",
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "llm",
+    "model-provider",
+    "openai-compatible",
+    "ai-gateway",
+    "desktop-app",
+    "llm-gateway",
+    "local-ai",
+    "model-router",
+    "self-hosted",
+    "trae",
+    "extension-marketplace",
+    "local-studio",
+    "macos",
+    "self-update",
+    "windows-desktop"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [
+    "BerriAI/litellm",
+    "open-webui/open-webui"
+  ],
+  "stars": 103701,
+  "stars_7d": 2525,
+  "forks": 3051,
+  "created_at": "2026-09-24T16:17:19Z",
+  "pushed_at": "2026-12-31T12:31:27Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 54.0,
+  "first_seen": "2026-12-31",
+  "last_updated": "2026-12-31",
+  "stars_history": [
+    {
+      "date": "2026-12-31",
+      "stars": 103701
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

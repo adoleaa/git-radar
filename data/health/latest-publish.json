@@ -1,182 +1,142 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "published": [
     {
-      "id": "everettjf/PocketNT",
+      "id": "xraymemory/shrooms.md",
+      "score": 96.9
+    },
+    {
+      "id": "DeadInternetStudios/wet-pixels",
       "score": 82.0
     },
     {
-      "id": "farrashaykar/not-just-x",
-      "score": 80.1
+      "id": "anomalyco/bleed",
+      "score": 78.6
     },
     {
-      "id": "every-app/openhawk",
-      "score": 79.2
+      "id": "sunmodza/picgrep",
+      "score": 78.5
     },
     {
-      "id": "wellmade-play/deepseek-jailbreak-proxy",
-      "score": 77.9
+      "id": "lusor-ai/phone-cli",
+      "score": 77.7
     },
     {
-      "id": "zhinea/tinydroid",
-      "score": 77.0
+      "id": "DavidBellamy/claude-sift-beacon-evidence",
+      "score": 71.8
     },
     {
-      "id": "colombo-77/Trapman",
-      "score": 76.9
+      "id": "iGerman00/spillover",
+      "score": 67.8
     },
     {
-      "id": "Fluxdeskk/FluxDesk",
-      "score": 76.7
+      "id": "T0705-314/StockModelMatch",
+      "score": 63.5
     },
     {
-      "id": "future-agi/trajectdb",
-      "score": 75.4
+      "id": "LingJingMaster/CS329Z_CN",
+      "score": 62.3
     },
     {
-      "id": "bikinmotion/bloodmotion",
-      "score": 75.4
+      "id": "Leonxlnx/taste-skill",
+      "score": 59.1
     },
     {
-      "id": "kpdyer/dualcoll",
-      "score": 72.1
+      "id": "sfumato-ai/seppia",
+      "score": 58.6
     },
     {
-      "id": "liuguowei4/LocalDoc",
-      "score": 68.7
+      "id": "firecrawl/firecrawl",
+      "score": 57.5
     },
     {
-      "id": "harryzhangzhx/FlashSfM",
-      "score": 67.5
+      "id": "liusheng22/wxkit",
+      "score": 57.5
     },
     {
-      "id": "AmaLS367/AmaFloat",
-      "score": 67.1
+      "id": "alphaXiv/OpenResearch",
+      "score": 55.9
     },
     {
-      "id": "cursor/plugins",
-      "score": 64.3
+      "id": "xingbofeng/HearthPilot-Client",
+      "score": 55.2
     },
     {
-      "id": "Trip-com-Group/trip-deals-plugin",
-      "score": 62.9
+      "id": "EthanYoQ/Pagekin",
+      "score": 55.1
     },
     {
-      "id": "morluto/rea",
-      "score": 61.3
+      "id": "google/osv-scanner",
+      "score": 55.1
     },
     {
-      "id": "ItsJokerZz/nexHEN",
-      "score": 60.2
+      "id": "MyLuxy/overdrive",
+      "score": 54.3
     },
     {
-      "id": "nanafy/memhole",
-      "score": 59.9
+      "id": "Solenvo/sparrow",
+      "score": 54.3
     },
     {
-      "id": "cyberplayground-bench/cyberplayground",
-      "score": 59.0
+      "id": "Ebony-Vinyl/dsh-our-free-model",
+      "score": 54.0
     },
     {
-      "id": "jub0t/Concat",
-      "score": 57.6
+      "id": "michaelheina/threejs-cinematic-skill-for-agents",
+      "score": 54.0
     },
     {
-      "id": "JuliusBrussee/caveman",
-      "score": 56.7
+      "id": "HuskerMinion/techo5-dot",
+      "score": 53.7
     },
     {
-      "id": "keepvaibin/nebula",
-      "score": 56.2
+      "id": "ArtificialAnalysis/Tokedex",
+      "score": 53.7
     },
     {
-      "id": "directed-games/charbaby",
-      "score": 56.0
+      "id": "nexu-io/openmotion",
+      "score": 53.4
     },
     {
-      "id": "zerx-lab/FluxDown",
-      "score": 55.5
-    },
-    {
-      "id": "l0K1ngg/how-to-train-your-gpt-zh",
-      "score": 54.9
+      "id": "DexRetargetBench/h2r-bench",
+      "score": 53.3
     }
   ],
   "rejected": [
     {
-      "id": "simeronAI/marlin",
-      "by": "editor",
-      "reason": "Contains fictional or future model references (e.g. Qwen3.5, Gemma 4, Mistral 24B, etc.) which indicate speculative, synthetic, or benchmark-fabricated content not supported by standard open-source realities."
-    },
-    {
-      "id": "TargetZero1/paperbat",
-      "by": "fact-checker",
-      "reason": "The entry claims integration with AI agents via a \"Model Context Protocol\" server, which is not mentioned in the README, metadata, or SIGNALS and thus is unsupported."
-    },
-    {
-      "id": "pepedd864/open-remote",
+      "id": "NarYuki/Droidmony",
       "by": "checks",
       "reason": "text states a number that the data does not support"
     },
     {
-      "id": "Dan1-brooks/kaspersky-internet-security-2026-full",
-      "by": "editor",
-      "reason": "Suspicious repository mimicking a commercial security suite, likely used for malware or phishing distribution."
-    },
-    {
-      "id": "vadim-ozcan/f-secure-id-protection-pro",
-      "by": "editor",
-      "reason": "The repository is a reference page for a commercial, proprietary product (F-Secure ID Protection Pro) rather than a software project with code or an installable package."
-    },
-    {
-      "id": "togg53192-cmd/jailbreaks",
-      "by": "editor",
-      "reason": "The repository's main purpose is providing jailbreaks and prompt bypasses for AI models, which violates safety and policy guidelines regarding security circumvention."
-    },
-    {
-      "id": "flectar/mail",
+      "id": "Aero-by-AI/demiurge",
       "by": "fact-checker",
-      "reason": "The entry categorizes the project as \"self-hosted\", but the README and metadata describe it as a native email client, not a self‑hosted service; The \"why_trending\" explanation attributes popularity to specific features (native alternative, IMAP/JMAP support) which are not supported by the SIGNALS block or README"
+      "reason": "The claim in why_trending that the project \"Gained attention for introducing Model Context Protocol tools\" is not supported by the README, metadata, or SIGNALS data"
     },
     {
-      "id": "google/or-tools",
+      "id": "gl00mt1t4n/bloodspark",
       "by": "fact-checker",
-      "reason": "The entry categorizes the project as \"science-robotics\", which is not supported by the repository's description or README (the project is an optimization/operations research library, not robotics)."
+      "reason": "The claim in \"why_trending\" that developers are exploring the library for its zero‑allocation arena memory approach is not directly supported by the README, metadata, or SIGNALS data."
     },
     {
-      "id": "G0ldd1/ruby-gfx906",
+      "id": "RL-MIND/LibRSI",
       "by": "fact-checker",
-      "reason": "The entry claims support for Gemini API, but the README only lists OpenAI, Ollama, Anthropic, and Gemini APIs in the text, while the SIGNALS block does not verify this. However, the README text explicitly says 'speaks the OpenAI, Ollama, Anthropic and Gemini APIs'. Wait, checking the README again: 'speaks the OpenAI, Ollama, Anthropic and Gemini APIs'. The entry claims 'Supports OpenAI, Ollama, An"
+      "reason": "The \"why_trending\" claim about developers exploring LibRSI due to recent interest is not directly supported by the README, repository metadata, or the SIGNALS data"
     },
     {
-      "id": "dyfcalid/code-any-shape",
+      "id": "cloudflare/kitesurf",
       "by": "fact-checker",
-      "reason": "The claim in why_trending that \"developers are trying the model for converting 2D images and 3D meshes into editable code\" is not supported by the README, metadata, or SIGNALS data."
+      "reason": "The entry claims the project gained attention on Hacker News, but neither the README nor the SIGNALS data mention Hacker News, so this claim is unsupported."
     },
     {
-      "id": "t8y2/dbx",
+      "id": "MiniMax-AI/MFlashKV",
       "by": "fact-checker",
-      "reason": "The claim that the project is trending due to 'recent discussion on Hacker News' is not supported by the provided SIGNALS block."
+      "reason": "The entry categorizes the project as \"llm-infra\", which is not supported by the README or metadata; the repository is about GPU-accelerated NVMe block access, not LLM infrastructure."
     },
     {
-      "id": "vercel-labs/skills",
+      "id": "sahenjp/mekiki",
       "by": "fact-checker",
-      "reason": "The claim in why_trending about developers using it to manage and sync agent instructions across multiple AI coding assistants is not directly supported by the README, metadata, or SIGNALS data"
-    },
-    {
-      "id": "obra/superpowers",
-      "by": "fact-checker",
-      "reason": "The entry's claim about why the repository is trending (adoption across multiple coding agent harnesses to enforce disciplined workflows) is not supported by the README, metadata, or SIGNALS data."
-    },
-    {
-      "id": "NVIDIA/warp",
-      "by": "fact-checker",
-      "reason": "The claim in 'why_trending' about developers exploring Warp due to recent updates and tutorials is not supported by the README, metadata, or SIGNALS data."
-    },
-    {
-      "id": "huanfeng/WindInput",
-      "by": "fact-checker",
-      "reason": "The entry claims the project gained traction on Hacker News, which is not supported by the README, metadata, or SIGNALS data."
+      "reason": "The claim 'Performs static audits across 15 ecosystems and 25 lockfile formats' is not supported by the README, which states it supports '15 ecosystems / 25 formats of lockfiles' but does not explicitly claim to perform static audits across all of them simultaneously in the way implied.; The claim 'Featured on Hacker News' is not supported by the provided signals or README.; The claim 'rising in p"
     }
   ],
   "errors": [],

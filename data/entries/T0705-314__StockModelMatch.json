@@ -1,0 +1,66 @@
+{
+  "id": "T0705-314/StockModelMatch",
+  "url": "https://github.com/T0705-314/StockModelMatch",
+  "owner": "T0705-314",
+  "name": "StockModelMatch",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/275470406?v=4",
+  "title": "StockModelMatch",
+  "description": "新能源股票选模研究｜基于 R 的买入信号分类与模型推荐。比较随机森林、XGBoost 和逻辑回归，提供 55 只股票的逐股评估、时间验证与交互报告。",
+  "summary": "An R-based research framework for predicting buy signals and evaluating classification models on new energy stocks.",
+  "why_trending": "Gained attention for comparing random forest, XGBoost, and logistic regression models using technical indicators across multiple stocks.",
+  "highlights": [
+    "Compares random forest, XGBoost, and logistic regression models",
+    "Includes temporal validation and interactive reports",
+    "Calculates features using R, TTR, and zoo"
+  ],
+  "category": "ml-data",
+  "tags": [
+    "r",
+    "machine-learning",
+    "time-series",
+    "financial-data",
+    "model-selection"
+  ],
+  "language": "R",
+  "license": null,
+  "topics": [
+    "financial-data",
+    "knn",
+    "machine-learning",
+    "model-selection",
+    "r",
+    "random-forest",
+    "time-series",
+    "tushare",
+    "xgboost"
+  ],
+  "homepage": "https://t0705-314.github.io/StockModelMatch/report.html",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 91,
+  "stars_7d": 91,
+  "forks": 22,
+  "created_at": "2026-12-27T10:16:44Z",
+  "pushed_at": "2026-12-27T11:09:50Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 63.5,
+  "first_seen": "2026-12-31",
+  "last_updated": "2026-12-31",
+  "stars_history": [
+    {
+      "date": "2026-12-30",
+      "stars": 68
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 91
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "lusor-ai/phone-cli",
+  "url": "https://github.com/lusor-ai/phone-cli",
+  "owner": "lusor-ai",
+  "name": "phone-cli",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/280057085?v=4",
+  "title": "phone-cli",
+  "description": "Control real iPhones (iOS 27+, zero Xcode) and Androids from the command line or MCP.",
+  "summary": "Control real iPhones, Android devices, and emulators from the command line or via MCP servers.",
+  "why_trending": "Trending on GitHub for providing coding agents with direct command-line and MCP control over mobile devices without requiring Xcode or cloud accounts.",
+  "highlights": [
+    "Supports real iPhones and Android devices with zero Xcode",
+    "Provides an MCP server for AI agents over stdio or HTTP",
+    "Runs locally with no telemetry or model API keys required"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "cli",
+    "mcp",
+    "android",
+    "ios",
+    "ai-agent",
+    "rust"
+  ],
+  "language": "Rust",
+  "license": "MIT",
+  "topics": [
+    "adb",
+    "ai-agent",
+    "android",
+    "android-automation",
+    "blood",
+    "claude-code",
+    "cli",
+    "codex",
+    "computer-use",
+    "cursor",
+    "ios",
+    "ios-automation",
+    "iphone",
+    "iphone-automation",
+    "mcp",
+    "mcp-server",
+    "mobile-agent",
+    "mobile-automation",
+    "phone-agent",
+    "rust"
+  ],
+  "homepage": "",
+  "install_command": "npm install -g phone-cli",
+  "alternatives": [],
+  "stars": 434,
+  "stars_7d": 434,
+  "forks": 35,
+  "created_at": "2026-12-25T19:42:26Z",
+  "pushed_at": "2026-12-31T05:56:25Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 77.7,
+  "first_seen": "2026-12-31",
+  "last_updated": "2026-12-31",
+  "stars_history": [
+    {
+      "date": "2026-12-31",
+      "stars": 434
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

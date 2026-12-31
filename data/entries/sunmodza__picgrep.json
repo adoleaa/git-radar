@@ -1,0 +1,85 @@
+{
+  "id": "sunmodza/picgrep",
+  "url": "https://github.com/sunmodza/picgrep",
+  "owner": "sunmodza",
+  "name": "picgrep",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/62195081?v=4",
+  "title": "picgrep",
+  "description": "Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents.",
+  "summary": "A command-line tool for searching local images by objects, layout, OCR text, and CLIP embeddings, designed for terminals and AI agents.",
+  "why_trending": "Gained traction following a discussion on Hacker News for bringing ripgrep-like search capabilities to local image directories.",
+  "highlights": [
+    "Supports object counting, spatial layout, and OCR text matching",
+    "Integrates with AI coding agents via CLI and Model Context Protocol",
+    "Runs 100 percent locally with zero telemetry"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "cli",
+    "computer-vision",
+    "image-search",
+    "rust",
+    "mcp-server"
+  ],
+  "language": "Rust",
+  "license": "MIT",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "cli",
+    "clip",
+    "computer-vision",
+    "dataset-curation",
+    "developer-tools",
+    "gemini-cli-extension",
+    "grep",
+    "image-search",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "ocr",
+    "onnx",
+    "playwright",
+    "rust",
+    "semantic-search",
+    "yolo"
+  ],
+  "homepage": "https://sunmodza.github.io/picgrep/",
+  "install_command": "brew install sunmodza/picgrep/picgrep",
+  "alternatives": [],
+  "stars": 116,
+  "stars_7d": 116,
+  "forks": 3,
+  "created_at": "2026-12-29T18:36:56Z",
+  "pushed_at": "2026-12-31T09:46:23Z",
+  "sources": [
+    "github-search",
+    "hackernews"
+  ],
+  "discussions": [
+    {
+      "source": "hackernews",
+      "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+      "url": "https://news.ycombinator.com/item?id=51129845"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+      "url": "https://news.ycombinator.com/item?id=51129845"
+    }
+  ],
+  "score": 78.5,
+  "first_seen": "2026-12-31",
+  "last_updated": "2026-12-31",
+  "stars_history": [
+    {
+      "date": "2026-12-31",
+      "stars": 116
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "NarYuki/Droidmony",
+    "by": "checks",
+    "reason": "text states a number that the data does not support"
+  },
+  {
+    "id": "Aero-by-AI/demiurge",
+    "by": "fact-checker",
+    "reason": "The claim in why_trending that the project \"Gained attention for introducing Model Context Protocol tools\" is not supported by the README, metadata, or SIGNALS data"
+  },
+  {
+    "id": "gl00mt1t4n/bloodspark",
+    "by": "fact-checker",
+    "reason": "The claim in \"why_trending\" that developers are exploring the library for its zero‑allocation arena memory approach is not directly supported by the README, metadata, or SIGNALS data."
+  },
+  {
+    "id": "RL-MIND/LibRSI",
+    "by": "fact-checker",
+    "reason": "The \"why_trending\" claim about developers exploring LibRSI due to recent interest is not directly supported by the README, repository metadata, or the SIGNALS data"
+  },
+  {
+    "id": "cloudflare/kitesurf",
+    "by": "fact-checker",
+    "reason": "The entry claims the project gained attention on Hacker News, but neither the README nor the SIGNALS data mention Hacker News, so this claim is unsupported."
+  },
+  {
+    "id": "MiniMax-AI/MFlashKV",
+    "by": "fact-checker",
+    "reason": "The entry categorizes the project as \"llm-infra\", which is not supported by the README or metadata; the repository is about GPU-accelerated NVMe block access, not LLM infrastructure."
+  },
+  {
+    "id": "sahenjp/mekiki",
+    "by": "fact-checker",
+    "reason": "The claim 'Performs static audits across 15 ecosystems and 25 lockfile formats' is not supported by the README, which states it supports '15 ecosystems / 25 formats of lockfiles' but does not explicitly claim to perform static audits across all of them simultaneously in the way implied.; The claim 'Featured on Hacker News' is not supported by the provided signals or README.; The claim 'rising in p"
+  }
+]

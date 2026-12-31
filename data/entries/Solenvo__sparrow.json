@@ -1,0 +1,107 @@
+{
+  "id": "Solenvo/sparrow",
+  "url": "https://github.com/Solenvo/sparrow",
+  "owner": "Solenvo",
+  "name": "sparrow",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/204748563?v=4",
+  "title": "Sparrow",
+  "description": "Real-time object detection and instance segmentation in just 2.72M parameters. Apache 2.0 code and weights",
+  "summary": "A lightweight model for object detection, instance segmentation, and video tracking designed for edge and server deployment.",
+  "why_trending": "Developers are exploring Sparrow for its compact parameter footprint and cross-platform support across Python, JavaScript, and mobile environments.",
+  "highlights": [
+    "Performs object detection and instance segmentation in 2.72M parameters",
+    "Supports video tracking and line crossing analysis",
+    "Runs locally via PyTorch, ONNX, WebGPU, and mobile runtimes"
+  ],
+  "category": "science-robotics",
+  "tags": [
+    "computer-vision",
+    "object-detection",
+    "image-segmentation",
+    "edge-ai",
+    "python"
+  ],
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "android",
+    "computer-vision",
+    "coreml",
+    "edge-ai",
+    "image-segmentation",
+    "instance-segmentation",
+    "ios",
+    "multi-object-tracking",
+    "object-detection",
+    "onnx",
+    "onnxruntime",
+    "openvino",
+    "python",
+    "pytorch",
+    "webassembly",
+    "webgpu"
+  ],
+  "homepage": "https://sparrow.solenvo.com/",
+  "install_command": "",
+  "alternatives": [
+    "ultralytics/ultralytics"
+  ],
+  "stars": 91,
+  "stars_7d": 20,
+  "forks": 5,
+  "created_at": "2026-12-12T17:49:37Z",
+  "pushed_at": "2026-12-29T15:54:50Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 54.3,
+  "first_seen": "2026-12-31",
+  "last_updated": "2026-12-31",
+  "stars_history": [
+    {
+      "date": "2026-12-22",
+      "stars": 70
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 70
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 71
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 71
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 77
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 82
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 85
+    },
+    {
+      "date": "2026-12-29",
+      "stars": 88
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 90
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 91
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

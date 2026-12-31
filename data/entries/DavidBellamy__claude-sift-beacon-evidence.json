@@ -1,0 +1,58 @@
+{
+  "id": "DavidBellamy/claude-sift-beacon-evidence",
+  "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+  "owner": "DavidBellamy",
+  "name": "claude-sift-beacon-evidence",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/12414531?u=7f5b0ddc8f2cbbfd9c426c65803fa54fe6e6799f&v=4",
+  "title": "Claude Sift Beacon Evidence",
+  "description": "",
+  "summary": "Raw Chromium cache evidence demonstrating telemetry data sent from the Claude Desktop app to a third-party fraud tracker.",
+  "why_trending": "Gained significant traction following discussions on Hacker News regarding telemetry practices in desktop applications.",
+  "highlights": [
+    "Includes raw cached HTTP beacon response files",
+    "Provides instructions to verify local Chromium cache files",
+    "Contains scripts to inspect compressed cached assets"
+  ],
+  "category": "security",
+  "tags": [
+    "security",
+    "telemetry",
+    "privacy",
+    "forensics",
+    "macos"
+  ],
+  "language": null,
+  "license": null,
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 223,
+  "stars_7d": 223,
+  "forks": 16,
+  "created_at": "2026-12-31T04:38:19Z",
+  "pushed_at": "2026-12-31T04:38:23Z",
+  "sources": [
+    "hackernews"
+  ],
+  "discussions": [
+    {
+      "source": "hackernews",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://news.ycombinator.com/item?id=51130170"
+    }
+  ],
+  "score": 71.8,
+  "first_seen": "2026-12-31",
+  "last_updated": "2026-12-31",
+  "stars_history": [
+    {
+      "date": "2026-12-31",
+      "stars": 223
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

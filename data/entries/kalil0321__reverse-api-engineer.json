@@ -27,8 +27,8 @@
   "homepage": "https://reverseapi.dev",
   "install_command": "uv tool install reverse-api-engineer",
   "alternatives": [],
-  "stars": 16266,
-  "stars_7d": 6523,
+  "stars": 16726,
+  "stars_7d": 6983,
   "forks": 732,
   "created_at": "2025-12-23T14:04:45Z",
   "pushed_at": "2026-12-21T16:40:03Z",
@@ -86,7 +86,7 @@
     },
     {
       "date": "2026-12-31",
-      "stars": 16266
+      "stars": 16726
     }
   ],
   "written_by": {

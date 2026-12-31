@@ -1,0 +1,77 @@
+{
+  "id": "MyLuxy/overdrive",
+  "url": "https://github.com/MyLuxy/overdrive",
+  "owner": "MyLuxy",
+  "name": "overdrive",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/240354279?u=fa250d4ce47e4682382f9652e4d3c0ff8a57e393&v=4",
+  "title": "Overdrive",
+  "description": "Overdrive, a PS5 homebrew game store with 3,000+ games.",
+  "summary": "A homebrew game store for jailbroken PS5 consoles with thousands of titles and community apps.",
+  "why_trending": "Gained attention on GitHub as a comprehensive storefront and management tool for PS5 homebrew development.",
+  "highlights": [
+    "Browse thousands of games and community homebrew apps",
+    "Direct downloads to internal storage or USB drives",
+    "Built-in integration with TorBox for source downloads"
+  ],
+  "category": "systems",
+  "tags": [
+    "ps5",
+    "homebrew",
+    "game-store",
+    "jailbreak",
+    "javascript"
+  ],
+  "language": "JavaScript",
+  "license": null,
+  "topics": [
+    "exfat",
+    "game-store",
+    "homebrew",
+    "jailbreak",
+    "ps5",
+    "ps5-homebrew",
+    "reverse-engineering",
+    "shadowmountplus"
+  ],
+  "homepage": "overdriveps5.dev",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 1913,
+  "stars_7d": 307,
+  "forks": 340,
+  "created_at": "2026-10-14T00:07:08Z",
+  "pushed_at": "2026-12-30T22:51:21Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 54.3,
+  "first_seen": "2026-12-31",
+  "last_updated": "2026-12-31",
+  "stars_history": [
+    {
+      "date": "2026-12-26",
+      "stars": 1764
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 1803
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 1818
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 1898
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 1913
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "EthanYoQ/Pagekin",
+  "url": "https://github.com/EthanYoQ/Pagekin",
+  "owner": "EthanYoQ",
+  "name": "Pagekin",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/257484394?u=8d71a2e282922f25c420eaddd8718fcd28feb7be&v=4",
+  "title": "Pagekin",
+  "description": "书童 Pagekin，免费 AI 小说写作软件，适合长篇小说和网文写作。Free, open-source AI novel writing software for Windows and macOS. 用章节蓝图、人物时间线和伏笔追踪推进连载，支持续写、审稿和修稿。作品存在本机，模型自行配置。Pagekin (formerly AI Novel Writer) helps you plan and revise long-form fiction and web novels. Bring your own model. 觉得有用请点右上角 ⭐ Star。If it helps, please star the repo.",
+  "summary": "Free, open-source local-first desktop application for planning and writing long-form fiction and web novels with AI assistance.",
+  "why_trending": "Gaining traction on GitHub for offering a local-first approach to long-form fiction writing that manages context through chapter blueprints, character timelines, and bring-your-own model support.",
+  "highlights": [
+    "Supports local models via Ollama as well as major cloud AI providers",
+    "Local-first storage using a local folder structure and SQLite database",
+    "Features chapter blueprints, character status timelines, and foreshadowing tracking"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "ai-writing",
+    "desktop-app",
+    "local-first",
+    "creative-writing",
+    "electron"
+  ],
+  "language": "TypeScript",
+  "license": "GPL-3.0",
+  "topics": [
+    "ai-writing",
+    "electron",
+    "fiction-writing",
+    "local-first",
+    "novel-writing",
+    "ollama",
+    "creative-writing",
+    "long-form-fiction",
+    "worldbuilding",
+    "ai-novel",
+    "ai-writing-assistant",
+    "chinese",
+    "deepseek",
+    "desktop-app",
+    "openai",
+    "webnovel",
+    "novel-writing-software",
+    "pagekin",
+    "writing-software",
+    "writing-tools"
+  ],
+  "homepage": "https://www.orz.md/ai-novel-writer/",
+  "install_command": "winget install --id EthanYoQ.Pagekin --exact --source winget",
+  "alternatives": [],
+  "stars": 4115,
+  "stars_7d": 540,
+  "forks": 464,
+  "created_at": "2026-06-20T17:27:16Z",
+  "pushed_at": "2026-12-31T12:56:20Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 55.1,
+  "first_seen": "2026-12-31",
+  "last_updated": "2026-12-31",
+  "stars_history": [
+    {
+      "date": "2026-12-29",
+      "stars": 3935
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 3983
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 4115
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

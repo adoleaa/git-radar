@@ -1,0 +1,68 @@
+{
+  "id": "xraymemory/shrooms.md",
+  "url": "https://github.com/xraymemory/shrooms.md",
+  "owner": "xraymemory",
+  "name": "shrooms.md",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/970291?v=4",
+  "title": "Shrooms.md",
+  "description": "LOG IN, TURN ON, FREAK OUT",
+  "summary": "A creative problem-solving prompt and skill set for AI agents to help break repetitive loops and stimulate fresh ideas.",
+  "why_trending": "Featured on Hacker News for its unconventional approach to recontextualizing AI agent prompts.",
+  "highlights": [
+    "Provides prompt-based doses to stimulate creative problem-solving",
+    "Integrates as a skill for assistant environments",
+    "Includes multiple dosage levels for different workflow needs"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "prompts",
+    "claude-code",
+    "agent-skills"
+  ],
+  "language": null,
+  "license": "MIT",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "prompts",
+    "soul-md"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 889,
+  "stars_7d": 889,
+  "forks": 31,
+  "created_at": "2026-12-30T15:46:02Z",
+  "pushed_at": "2026-12-31T06:50:12Z",
+  "sources": [
+    "github-search",
+    "hackernews"
+  ],
+  "discussions": [
+    {
+      "source": "hackernews",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://news.ycombinator.com/item?id=51120843"
+    }
+  ],
+  "score": 96.9,
+  "first_seen": "2026-12-31",
+  "last_updated": "2026-12-31",
+  "stars_history": [
+    {
+      "date": "2026-12-30",
+      "stars": 184
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 889
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

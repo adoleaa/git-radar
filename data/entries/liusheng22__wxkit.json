@@ -1,0 +1,112 @@
+{
+  "id": "liusheng22/wxkit",
+  "url": "https://github.com/liusheng22/wxkit",
+  "owner": "liusheng22",
+  "name": "wxkit",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/34677198?v=4",
+  "title": "wxkit",
+  "description": "为 AI Agent 打造的微信工具箱。覆盖聊天记录、联系人、朋友圈、公众号与收藏，支持数据检索、统计分析、媒体提取、数据导出及空间管理等功能。支持 CLI、MCP 和 Agent Skill，适用于 macOS、Windows 和 Linux。",
+  "summary": "A toolkit designed for AI agents to interact with desktop WeChat data, supporting CLI, MCP, and agent skills.",
+  "why_trending": "Gaining attention as a new CLI tool for integrating WeChat data access into AI agents and language model workflows.",
+  "highlights": [
+    "Supports data retrieval, analytics, media extraction, and export",
+    "Compatible with CLI, MCP, and Agent Skills",
+    "Works across macOS, Windows, and Linux"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agent",
+    "wechat",
+    "cli",
+    "mcp",
+    "rust",
+    "chat-export"
+  ],
+  "language": "Rust",
+  "license": "MIT",
+  "topics": [
+    "agent-skills",
+    "ai-agent",
+    "chat-export",
+    "chat-history",
+    "cli",
+    "cross-platform",
+    "disk-cleanup",
+    "disk-usage",
+    "mcp",
+    "mcp-server",
+    "offline-first",
+    "privacy",
+    "reverse-engineering",
+    "rust",
+    "sqlcipher",
+    "wechat",
+    "wechat-export",
+    "wechat-moments"
+  ],
+  "homepage": "https://liusheng22.github.io/wxkit/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 394,
+  "stars_7d": 55,
+  "forks": 152,
+  "created_at": "2026-12-02T15:27:54Z",
+  "pushed_at": "2026-12-31T01:58:54Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 57.5,
+  "first_seen": "2026-12-31",
+  "last_updated": "2026-12-31",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 178
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 209
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 257
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 294
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 329
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 339
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 354
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 358
+    },
+    {
+      "date": "2026-12-29",
+      "stars": 375
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 389
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 394
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}
