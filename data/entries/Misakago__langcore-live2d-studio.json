@@ -47,8 +47,8 @@
   "homepage": "https://langcore-live2d-studio.togetherconsider.workers.dev",
   "install_command": "",
   "alternatives": [],
-  "stars": 4290,
-  "stars_7d": 311,
+  "stars": 4298,
+  "stars_7d": 279,
   "forks": 483,
   "created_at": "2026-12-09T12:17:22Z",
   "pushed_at": "2026-12-27T09:59:18Z",
@@ -58,7 +58,7 @@
   "discussions": [],
   "score": 64.0,
   "first_seen": "2026-12-27",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -107,6 +107,10 @@
     {
       "date": "2026-12-30",
       "stars": 4290
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 4298
     }
   ],
   "written_by": {

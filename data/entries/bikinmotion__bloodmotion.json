@@ -42,7 +42,7 @@
   "alternatives": [
     "heygen-com/hyperframes"
   ],
-  "stars": 347,
+  "stars": 389,
   "stars_7d": 294,
   "forks": 30,
   "created_at": "2026-12-26T07:11:59Z",
@@ -53,11 +53,15 @@
   "discussions": [],
   "score": 75.4,
   "first_seen": "2026-12-30",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "stars_history": [
     {
       "date": "2026-12-30",
       "stars": 347
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 389
     }
   ],
   "written_by": {

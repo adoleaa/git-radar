@@ -27,8 +27,8 @@
   "homepage": "",
   "install_command": "npm install -g billion-context --prefix=~/.local",
   "alternatives": [],
-  "stars": 9850,
-  "stars_7d": 0,
+  "stars": 9862,
+  "stars_7d": 159,
   "forks": 777,
   "created_at": "2026-08-06T08:27:34Z",
   "pushed_at": "2026-12-24T13:45:15Z",
@@ -38,7 +38,7 @@
   "discussions": [],
   "score": 26.0,
   "first_seen": "2026-12-24",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "stars_history": [
     {
       "date": "2026-12-24",
@@ -67,6 +67,10 @@
     {
       "date": "2026-12-30",
       "stars": 9850
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 9862
     }
   ],
   "kind": "directory",

@@ -46,8 +46,8 @@
   "homepage": "freefall.run",
   "install_command": "",
   "alternatives": [],
-  "stars": 47656,
-  "stars_7d": 6088,
+  "stars": 47905,
+  "stars_7d": 5325,
   "forks": 5713,
   "created_at": "2026-12-15T00:03:35Z",
   "pushed_at": "2026-12-18T07:10:27Z",
@@ -57,7 +57,7 @@
   "discussions": [],
   "score": 82.0,
   "first_seen": "2026-12-19",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -106,6 +106,10 @@
     {
       "date": "2026-12-30",
       "stars": 47656
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 47905
     }
   ],
   "kind": "directory",

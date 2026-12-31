@@ -37,8 +37,8 @@
   "homepage": "https://ouranic.cn/?from=gh-about",
   "install_command": "",
   "alternatives": [],
-  "stars": 21971,
-  "stars_7d": 475,
+  "stars": 21980,
+  "stars_7d": 206,
   "forks": 4220,
   "created_at": "2026-05-01T05:09:59Z",
   "pushed_at": "2026-12-23T10:22:30Z",
@@ -48,7 +48,7 @@
   "discussions": [],
   "score": 53.0,
   "first_seen": "2026-12-24",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "stars_history": [
     {
       "date": "2026-12-24",
@@ -77,6 +77,10 @@
     {
       "date": "2026-12-30",
       "stars": 21971
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 21980
     }
   ],
   "written_by": {

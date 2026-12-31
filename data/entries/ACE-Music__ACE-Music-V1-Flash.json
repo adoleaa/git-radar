@@ -37,8 +37,8 @@
   "homepage": "https://acemusic.ai",
   "install_command": "",
   "alternatives": [],
-  "stars": 8467,
-  "stars_7d": 1483,
+  "stars": 8727,
+  "stars_7d": 723,
   "forks": 412,
   "created_at": "2026-12-11T04:21:45Z",
   "pushed_at": "2026-12-26T11:34:31Z",
@@ -48,7 +48,7 @@
   "discussions": [],
   "score": 76.1,
   "first_seen": "2026-12-26",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -97,6 +97,10 @@
     {
       "date": "2026-12-30",
       "stars": 8467
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 8727
     }
   ],
   "written_by": {

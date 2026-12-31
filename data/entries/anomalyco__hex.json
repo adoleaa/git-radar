@@ -44,8 +44,8 @@
   "homepage": "https://anoma.ly/hex",
   "install_command": "",
   "alternatives": [],
-  "stars": 12593,
-  "stars_7d": 895,
+  "stars": 12654,
+  "stars_7d": 871,
   "forks": 926,
   "created_at": "2026-07-17T23:48:56Z",
   "pushed_at": "2026-12-23T13:37:00Z",
@@ -55,7 +55,7 @@
   "discussions": [],
   "score": 31.0,
   "first_seen": "2026-12-23",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "stars_history": [
     {
       "date": "2026-12-23",
@@ -88,6 +88,10 @@
     {
       "date": "2026-12-30",
       "stars": 12593
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 12654
     }
   ],
   "kind": "directory",

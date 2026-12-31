@@ -27,7 +27,7 @@
   "homepage": "",
   "install_command": "uv tool install --python 3.12 git+https://github.com/facebookresearch/stem-fission",
   "alternatives": [],
-  "stars": 780,
+  "stars": 879,
   "stars_7d": 343,
   "forks": 23,
   "created_at": "2026-12-23T20:03:51Z",
@@ -49,7 +49,7 @@
   ],
   "score": 78.9,
   "first_seen": "2026-12-29",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "stars_history": [
     {
       "date": "2026-12-29",
@@ -58,6 +58,10 @@
     {
       "date": "2026-12-30",
       "stars": 780
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 879
     }
   ],
   "written_by": {

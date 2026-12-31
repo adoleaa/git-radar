@@ -43,8 +43,8 @@
     "postgres/postgres",
     "milvus-io/milvus"
   ],
-  "stars": 460,
-  "stars_7d": 412,
+  "stars": 463,
+  "stars_7d": 354,
   "forks": 18,
   "created_at": "2026-12-14T13:27:06Z",
   "pushed_at": "2026-12-30T09:49:33Z",
@@ -54,7 +54,7 @@
   "discussions": [],
   "score": 75.4,
   "first_seen": "2026-12-30",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "stars_history": [
     {
       "date": "2026-12-23",
@@ -87,6 +87,10 @@
     {
       "date": "2026-12-30",
       "stars": 460
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 463
     }
   ],
   "written_by": {

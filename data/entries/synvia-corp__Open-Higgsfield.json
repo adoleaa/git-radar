@@ -46,8 +46,8 @@
   "homepage": "https://videorouter.sh/open-higgsfield/docs",
   "install_command": "",
   "alternatives": [],
-  "stars": 855,
-  "stars_7d": 451,
+  "stars": 865,
+  "stars_7d": 216,
   "forks": 127,
   "created_at": "2026-12-04T00:36:38Z",
   "pushed_at": "2026-12-24T17:56:01Z",
@@ -57,7 +57,7 @@
   "discussions": [],
   "score": 71.7,
   "first_seen": "2026-12-26",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -106,6 +106,10 @@
     {
       "date": "2026-12-30",
       "stars": 855
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 865
     }
   ],
   "written_by": {

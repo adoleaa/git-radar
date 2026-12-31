@@ -27,8 +27,8 @@
   "homepage": "https://openui.lol/",
   "install_command": "",
   "alternatives": [],
-  "stars": 6637,
-  "stars_7d": 3060,
+  "stars": 6754,
+  "stars_7d": 2619,
   "forks": 350,
   "created_at": "2026-12-21T06:15:06Z",
   "pushed_at": "2026-12-23T03:56:02Z",
@@ -38,7 +38,7 @@
   "discussions": [],
   "score": 77.0,
   "first_seen": "2026-12-23",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "stars_history": [
     {
       "date": "2026-12-22",
@@ -75,6 +75,10 @@
     {
       "date": "2026-12-30",
       "stars": 6637
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 6754
     }
   ],
   "written_by": {

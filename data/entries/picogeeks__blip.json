@@ -39,8 +39,8 @@
   "alternatives": [
     "librespeed/speedtest-cli"
   ],
-  "stars": 543,
-  "stars_7d": 111,
+  "stars": 545,
+  "stars_7d": 89,
   "forks": 20,
   "created_at": "2026-12-02T23:22:33Z",
   "pushed_at": "2026-12-26T11:30:11Z",
@@ -50,7 +50,7 @@
   "discussions": [],
   "score": 67.6,
   "first_seen": "2026-12-26",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -99,6 +99,10 @@
     {
       "date": "2026-12-30",
       "stars": 543
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 545
     }
   ],
   "written_by": {

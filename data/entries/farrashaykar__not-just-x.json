@@ -44,7 +44,7 @@
   "homepage": "",
   "install_command": "npm install -g not-just-x",
   "alternatives": [],
-  "stars": 664,
+  "stars": 667,
   "stars_7d": 663,
   "forks": 57,
   "created_at": "2026-12-28T07:09:24Z",
@@ -55,7 +55,7 @@
   "discussions": [],
   "score": 80.1,
   "first_seen": "2026-12-30",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "stars_history": [
     {
       "date": "2026-12-28",
@@ -68,6 +68,10 @@
     {
       "date": "2026-12-30",
       "stars": 664
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 667
     }
   ],
   "written_by": {

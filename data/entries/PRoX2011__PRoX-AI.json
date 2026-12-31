@@ -36,7 +36,7 @@
     "karpathy/nanoGPT",
     "karpathy/llm.c"
   ],
-  "stars": 184,
+  "stars": 188,
   "stars_7d": 141,
   "forks": 2,
   "created_at": "2026-12-26T07:15:29Z",
@@ -47,7 +47,7 @@
   "discussions": [],
   "score": 71.1,
   "first_seen": "2026-12-29",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "stars_history": [
     {
       "date": "2026-12-28",
@@ -60,6 +60,10 @@
     {
       "date": "2026-12-30",
       "stars": 184
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 188
     }
   ],
   "written_by": {

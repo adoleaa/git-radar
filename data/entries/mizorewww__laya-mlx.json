@@ -38,7 +38,7 @@
   "homepage": "https://pypi.org/project/laya-mlx/",
   "install_command": "pip install laya-mlx",
   "alternatives": [],
-  "stars": 7167,
+  "stars": 7168,
   "stars_7d": 0,
   "forks": 572,
   "created_at": "2026-09-19T13:50:26Z",
@@ -49,7 +49,7 @@
   "discussions": [],
   "score": 31.0,
   "first_seen": "2026-12-27",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "stars_history": [
     {
       "date": "2026-12-28",
@@ -62,6 +62,10 @@
     {
       "date": "2026-12-30",
       "stars": 7167
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 7168
     }
   ],
   "kind": "directory",

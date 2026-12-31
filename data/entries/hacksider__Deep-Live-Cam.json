@@ -46,8 +46,8 @@
   "homepage": "https://deeplivecam.net/",
   "install_command": "pip install -r requirements.txt",
   "alternatives": [],
-  "stars": 103521,
-  "stars_7d": 2043,
+  "stars": 103621,
+  "stars_7d": 1816,
   "forks": 14786,
   "created_at": "2023-09-24T13:19:31Z",
   "pushed_at": "2026-12-20T02:03:05Z",
@@ -57,7 +57,7 @@
   "discussions": [],
   "score": 57.3,
   "first_seen": "2026-12-23",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "stars_history": [
     {
       "date": "2026-12-22",
@@ -94,6 +94,10 @@
     {
       "date": "2026-12-30",
       "stars": 103521
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 103621
     }
   ],
   "written_by": {

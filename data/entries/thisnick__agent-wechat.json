@@ -27,7 +27,7 @@
   "homepage": "https://thisnick.github.io/agent-wechat/",
   "install_command": "npm install -g --allow-scripts=@agent-wechat/cli @agent-wechat/cli",
   "alternatives": [],
-  "stars": 5764,
+  "stars": 5814,
   "stars_7d": 310,
   "forks": 283,
   "created_at": "2026-02-01T10:54:54Z",
@@ -38,7 +38,7 @@
   "discussions": [],
   "score": 57.2,
   "first_seen": "2026-12-25",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "stars_history": [
     {
       "date": "2026-12-25",
@@ -63,6 +63,10 @@
     {
       "date": "2026-12-30",
       "stars": 5764
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 5814
     }
   ],
   "written_by": {
