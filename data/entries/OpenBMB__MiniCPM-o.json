@@ -1,0 +1,64 @@
+{
+  "id": "OpenBMB/MiniCPM-o",
+  "url": "https://github.com/OpenBMB/MiniCPM-o",
+  "owner": "OpenBMB",
+  "name": "MiniCPM-o",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/89920203?v=4",
+  "title": "MiniCPM-o",
+  "description": "See, listen, and speak while thinking and acting.",
+  "summary": "A native full-duplex omni-modal agent model designed to process live video, audio, and text while thinking and acting.",
+  "why_trending": "Trending on GitHub as developers explore its newly released 5.5 version featuring native full-duplex tool calling and low-latency on-device inference.",
+  "highlights": [
+    "Native full-duplex omni-modal tool calling and interaction",
+    "Low-latency on-device inference optimized for local hardware",
+    "Supports vLLM, SGLang, and llama.cpp deployment ecosystems"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "multimodal",
+    "ai-agent",
+    "speech-recognition",
+    "vision-language",
+    "llm"
+  ],
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "minicpm",
+    "minicpm-v",
+    "multi-modal",
+    "minicpm-o"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [
+    "zai-org/GLM-4",
+    "OpenGVLab/InternVL"
+  ],
+  "stars": 28221,
+  "stars_7d": 1825,
+  "forks": 2221,
+  "created_at": "2024-01-29T05:30:33Z",
+  "pushed_at": "2026-12-31T01:27:37Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 54.6,
+  "first_seen": "2027-01-01",
+  "last_updated": "2027-01-01",
+  "stars_history": [
+    {
+      "date": "2026-12-31",
+      "stars": 27992
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 28221
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

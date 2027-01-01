@@ -1,0 +1,67 @@
+{
+  "id": "ogentoai/bloodstat",
+  "url": "https://github.com/ogentoai/bloodstat",
+  "owner": "ogentoai",
+  "name": "bloodstat",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/315944893?v=4",
+  "title": "Bloodstat",
+  "description": "The PostHog alternative that is one program and a 2 MB download. Keep your PostHog SDK, change 2 lines. Written in Blood.",
+  "summary": "A lightweight, single-process PostHog alternative designed for product analytics, error tracking, and feature flags.",
+  "why_trending": "Gained attention for offering a compact, drop-in replacement for PostHog that runs as a single lightweight binary.",
+  "highlights": [
+    "Compatible with PostHog SDKs and API endpoints",
+    "Supports session replays, heatmaps, and error tracking",
+    "Includes feature flags, experiments, and surveys"
+  ],
+  "category": "self-hosted",
+  "tags": [
+    "analytics",
+    "error-tracking",
+    "feature-flags",
+    "posthog",
+    "self-hosted",
+    "session-replay"
+  ],
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "analytics",
+    "blood-lang",
+    "error-tracking",
+    "feature-flags",
+    "posthog",
+    "product-analytics",
+    "self-hosted",
+    "session-replay",
+    "surveys"
+  ],
+  "homepage": "https://ogentoai.github.io/bloodstat/",
+  "install_command": "",
+  "alternatives": [
+    "PostHog/posthog",
+    "umami-software/umami",
+    "Openpanel-dev/openpanel"
+  ],
+  "stars": 335,
+  "stars_7d": 335,
+  "forks": 18,
+  "created_at": "2026-12-31T01:14:06Z",
+  "pushed_at": "2026-12-31T22:15:14Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 76.1,
+  "first_seen": "2027-01-01",
+  "last_updated": "2027-01-01",
+  "stars_history": [
+    {
+      "date": "2027-01-01",
+      "stars": 335
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -50,8 +50,8 @@
   "alternatives": [
     "ggml-org/llama.cpp"
   ],
-  "stars": 13816,
-  "stars_7d": 136,
+  "stars": 13821,
+  "stars_7d": 141,
   "forks": 2087,
   "created_at": "2026-08-01T09:29:38Z",
   "pushed_at": "2026-11-16T10:23:21Z",
@@ -105,7 +105,7 @@
     },
     {
       "date": "2027-01-01",
-      "stars": 13816
+      "stars": 13821
     }
   ],
   "kind": "directory",

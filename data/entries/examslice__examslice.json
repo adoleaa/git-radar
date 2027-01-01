@@ -1,0 +1,70 @@
+{
+  "id": "examslice/examslice",
+  "url": "https://github.com/examslice/examslice",
+  "owner": "examslice",
+  "name": "examslice",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/375439979?v=4",
+  "title": "ExamSlice",
+  "description": "Local-first WebGPU/CPU (WASM) exam splitting & nesting engine in the browser · 零后端浏览器本地试卷切题与多级嵌套引擎（支持双栏/三栏/65-35 教辅）",
+  "summary": "A local-first browser engine using WebGPU and WASM to split and nest exam papers into structured questions and figures.",
+  "why_trending": "Gaining attention for providing an on-device layout graph transformer that segments complex multi-column exam layouts entirely within the browser.",
+  "highlights": [
+    "Runs fully locally in a browser Web Worker via WebGPU and WASM",
+    "Outputs structured multi-level nesting trees from exam pages",
+    "Handles diverse layouts like multi-column and asymmetric workbooks"
+  ],
+  "category": "learning",
+  "tags": [
+    "computer-vision",
+    "document-layout",
+    "edtech",
+    "wasm",
+    "webgpu",
+    "typescript"
+  ],
+  "language": "TypeScript",
+  "license": "NOASSERTION",
+  "topics": [
+    "computer-vision",
+    "document-layout",
+    "edtech",
+    "exam-splitting",
+    "layout-analysis",
+    "local-first",
+    "ocr",
+    "onnx",
+    "onnxruntime-web",
+    "pdf",
+    "question-segmentation",
+    "transformer",
+    "typescript",
+    "wasm",
+    "webassembly",
+    "webgpu"
+  ],
+  "homepage": "https://examslice.cc",
+  "install_command": "pnpm add examslice",
+  "alternatives": [],
+  "stars": 108,
+  "stars_7d": 108,
+  "forks": 13,
+  "created_at": "2026-12-30T10:37:09Z",
+  "pushed_at": "2027-01-01T11:47:59Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 64.5,
+  "first_seen": "2027-01-01",
+  "last_updated": "2027-01-01",
+  "stars_history": [
+    {
+      "date": "2027-01-01",
+      "stars": 108
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

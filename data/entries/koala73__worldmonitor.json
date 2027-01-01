@@ -1,0 +1,86 @@
+{
+  "id": "koala73/worldmonitor",
+  "url": "https://github.com/koala73/worldmonitor",
+  "owner": "koala73",
+  "name": "worldmonitor",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/996596?v=4",
+  "title": "World Monitor",
+  "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+  "summary": "An open-source real-time global intelligence dashboard and REST API for geopolitical monitoring, news aggregation, and infrastructure tracking.",
+  "why_trending": "Developers are exploring the repository for its comprehensive OSINT mapping capabilities and self-hosted situational awareness interface.",
+  "highlights": [
+    "Unified situational awareness map with live layers",
+    "REST API and MCP server integration",
+    "AI-powered news aggregation and monitoring"
+  ],
+  "category": "web-frontend",
+  "tags": [
+    "dashboard",
+    "geopolitics",
+    "osint",
+    "monitoring",
+    "ai"
+  ],
+  "language": "TypeScript",
+  "license": "AGPL-3.0",
+  "topics": [
+    "ai",
+    "dashboard",
+    "geopolitics",
+    "monitoring",
+    "news",
+    "osint",
+    "opensource",
+    "palantir",
+    "situation",
+    "agent",
+    "mcp",
+    "mcp-server",
+    "gemini-cli-extension"
+  ],
+  "homepage": "https://www.worldmonitor.app",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 96718,
+  "stars_7d": 470,
+  "forks": 14826,
+  "created_at": "2026-01-08T17:26:06Z",
+  "pushed_at": "2027-01-01T13:31:17Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 52.7,
+  "first_seen": "2027-01-01",
+  "last_updated": "2027-01-01",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 95724
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 95865
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 95888
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 96560
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 96603
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 96718
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "hokindeng/code-vision-bench",
+  "url": "https://github.com/hokindeng/code-vision-bench",
+  "owner": "hokindeng",
+  "name": "code-vision-bench",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/178676749?v=4",
+  "title": "Code Vision Bench",
+  "description": "Test your coding agent on Code Vision Bench. ",
+  "summary": "A benchmarking suite for testing coding agents on computer vision and video understanding tasks.",
+  "why_trending": "New and rising in the computer vision space, drawing attention for evaluating how coding agents handle visual reasoning tasks.",
+  "highlights": [
+    "Supports multiple agent execution backends including Codex and Claude Code",
+    "Includes tasks ranging from object tracking to depth and camera trajectory",
+    "Provides sample and full evaluation runs via a simple command line interface"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "benchmark",
+    "coding-agents",
+    "computer-vision",
+    "video-understanding",
+    "python"
+  ],
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "benchmark",
+    "coding-agents",
+    "computer-vision",
+    "harbor",
+    "video-understanding"
+  ],
+  "homepage": "https://code-vision-model.com/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 56,
+  "stars_7d": 56,
+  "forks": 6,
+  "created_at": "2026-12-27T11:31:11Z",
+  "pushed_at": "2026-12-31T18:12:25Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 65.7,
+  "first_seen": "2027-01-01",
+  "last_updated": "2027-01-01",
+  "stars_history": [
+    {
+      "date": "2027-01-01",
+      "stars": 56
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

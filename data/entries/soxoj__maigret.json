@@ -1,0 +1,79 @@
+{
+  "id": "soxoj/maigret",
+  "url": "https://github.com/soxoj/maigret",
+  "owner": "soxoj",
+  "name": "maigret",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/31013580?u=ed346e140e288d6b57bad1121b9ec7e5791c4cc5&v=4",
+  "title": "Maigret",
+  "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+  "summary": "Collects a dossier on a person by username across thousands of websites without requiring API keys.",
+  "why_trending": "Gained thousands of stars over the past week as developers utilized its extensive OSINT reconnaissance and account enumeration capabilities.",
+  "highlights": [
+    "Supports checking thousands of sites with recursive searching",
+    "Extracts personal profile details and account links from pages",
+    "Includes a web interface for graphing and downloading reports"
+  ],
+  "category": "security",
+  "tags": [
+    "osint",
+    "reconnaissance",
+    "investigation",
+    "python",
+    "security"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "osint",
+    "social-network",
+    "identification",
+    "socmint",
+    "sherlock",
+    "investigation",
+    "python",
+    "python3",
+    "open-source",
+    "cybersecurity",
+    "scraping",
+    "osint-python",
+    "redteam",
+    "osint-framework",
+    "cli",
+    "reconnaissance",
+    "infosec",
+    "pentesting",
+    "information-gathering",
+    "username"
+  ],
+  "homepage": "https://maigret.app/gh",
+  "install_command": "pip install maigret",
+  "alternatives": [
+    "sherlock-project/sherlock"
+  ],
+  "stars": 43356,
+  "stars_7d": 3415,
+  "forks": 3606,
+  "created_at": "2020-06-27T14:16:42Z",
+  "pushed_at": "2027-01-01T13:22:30Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 57.2,
+  "first_seen": "2027-01-01",
+  "last_updated": "2027-01-01",
+  "stars_history": [
+    {
+      "date": "2026-12-31",
+      "stars": 42841
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 43356
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

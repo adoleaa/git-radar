@@ -1,0 +1,60 @@
+{
+  "id": "exoharness/firecracker-macos",
+  "url": "https://github.com/exoharness/firecracker-macos",
+  "owner": "exoharness",
+  "name": "firecracker-macos",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/301075686?v=4",
+  "title": "Firecracker macOS",
+  "description": "Firecracker as a native macOS process on Apple Silicon, for development",
+  "summary": "Adapts Firecracker to run directly on Apple Silicon via Hypervisor.framework for local development.",
+  "why_trending": "Featured on Hacker News as developers explore running production-grade Firecracker microVMs natively on macOS without a Linux layer.",
+  "highlights": [
+    "Runs Firecracker microVMs directly on Apple Silicon",
+    "Replaces KVM calls with macOS Hypervisor.framework",
+    "Includes an integrated userspace network stack for macOS"
+  ],
+  "category": "systems",
+  "tags": [
+    "firecracker",
+    "macos",
+    "virtualization",
+    "rust",
+    "apple-silicon"
+  ],
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [
+    "firecracker-microvm/firecracker"
+  ],
+  "stars": 121,
+  "stars_7d": 121,
+  "forks": 9,
+  "created_at": "2026-12-31T19:46:44Z",
+  "pushed_at": "2027-01-01T00:14:06Z",
+  "sources": [
+    "hackernews"
+  ],
+  "discussions": [
+    {
+      "source": "hackernews",
+      "title": "Firecracker for macOS",
+      "url": "https://news.ycombinator.com/item?id=51140099"
+    }
+  ],
+  "score": 71.2,
+  "first_seen": "2027-01-01",
+  "last_updated": "2027-01-01",
+  "stars_history": [
+    {
+      "date": "2027-01-01",
+      "stars": 121
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

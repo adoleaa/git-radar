@@ -1,0 +1,118 @@
+{
+  "id": "marselnenaj/tachyon",
+  "url": "https://github.com/marselnenaj/tachyon",
+  "owner": "marselnenaj",
+  "name": "tachyon",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/201385099?v=4",
+  "title": "Tachyon",
+  "description": "A world geocoder in a single Rust binary. Nearly 10x smaller than Photon, 3,250 req/s on 8 GB RAM, 625 req/s on 2 GB RAM, drop-in Photon API.",
+  "summary": "A high-performance world geocoder in a single Rust binary with a drop-in Photon API.",
+  "why_trending": "Developers are exploring Tachyon for its drastically smaller disk footprint and higher request throughput compared to traditional geocoding setups.",
+  "highlights": [
+    "Drop-in Photon API compatibility",
+    "Compiled into a single read-only memory-mapped file per country",
+    "Low memory footprint with a strict RAM cap"
+  ],
+  "category": "self-hosted",
+  "tags": [
+    "rust",
+    "geocoding",
+    "openstreetmap",
+    "autocomplete",
+    "self-hosted"
+  ],
+  "language": "Rust",
+  "license": "MIT",
+  "topics": [
+    "autocomplete",
+    "geocoder",
+    "geocoding",
+    "gis",
+    "openstreetmap",
+    "photon",
+    "rust",
+    "search",
+    "self-hosted"
+  ],
+  "homepage": "",
+  "install_command": "brew install marselnenaj/tap/tachyon",
+  "alternatives": [
+    "komoot/photon",
+    "osm-search/Nominatim",
+    "pelias/pelias"
+  ],
+  "stars": 484,
+  "stars_7d": 25,
+  "forks": 47,
+  "created_at": "2026-12-09T12:31:06Z",
+  "pushed_at": "2027-01-01T00:01:42Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 53.9,
+  "first_seen": "2027-01-01",
+  "last_updated": "2027-01-01",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 434
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 441
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 446
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 451
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 456
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 458
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 459
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 465
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 468
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 469
+    },
+    {
+      "date": "2026-12-29",
+      "stars": 470
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 471
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 481
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 484
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "NVIDIA/SkillEvaluator",
+  "url": "https://github.com/NVIDIA/SkillEvaluator",
+  "owner": "NVIDIA",
+  "name": "SkillEvaluator",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/1728152?v=4",
+  "title": "NVIDIA SkillEvaluator",
+  "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+  "summary": "A multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, and harness compatibility checks.",
+  "why_trending": "Developers are using it to validate agent skills and measure how they impact task performance through automated checks.",
+  "highlights": [
+    "Static quality and security scanning with over 500 rules",
+    "Harness compatibility checks for different agent loaders",
+    "Reusable CI templates for automated repository checks"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "evaluation",
+    "security",
+    "ci",
+    "plugins"
+  ],
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "agentic-ai",
+    "evaluation",
+    "agent-evaluation",
+    "agent-security",
+    "skills",
+    "agent-skills",
+    "benchmark",
+    "claude-code",
+    "codex",
+    "security-scanner",
+    "skill-evaluation",
+    "skill-evaluator",
+    "agent-plugins",
+    "plugin",
+    "plugin-evaluation",
+    "ci-templates",
+    "harness",
+    "ai-agents",
+    "github-actions",
+    "harbor-framework"
+  ],
+  "homepage": "https://docs.nvidia.com/skills/skillevaluator/",
+  "install_command": "pip install skillevaluator",
+  "alternatives": [],
+  "stars": 5477,
+  "stars_7d": 765,
+  "forks": 491,
+  "created_at": "2026-06-24T02:32:26Z",
+  "pushed_at": "2027-01-01T13:10:01Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 56.6,
+  "first_seen": "2027-01-01",
+  "last_updated": "2027-01-01",
+  "stars_history": [
+    {
+      "date": "2027-01-01",
+      "stars": 5477
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

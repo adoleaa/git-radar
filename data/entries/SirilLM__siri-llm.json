@@ -1,0 +1,80 @@
+{
+  "id": "SirilLM/siri-llm",
+  "url": "https://github.com/SirilLM/siri-llm",
+  "owner": "SirilLM",
+  "name": "siri-llm",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/369719020?v=4",
+  "title": "SirilLM",
+  "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+  "summary": "Connect custom language and image models to Siri and iOS writing tools without needing a dedicated server.",
+  "why_trending": "Developers are exploring this project for its ability to integrate custom LLMs and image generation models into iOS assistive tools using network proxy clients.",
+  "highlights": [
+    "Supports multiple providers including OpenAI, Claude, Gemini, and DeepSeek",
+    "Compatible with network utilities like Surge, Loon, Stash, and Quantumult X",
+    "Handles image generation and visual intelligence features natively"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "siri",
+    "ios",
+    "llm",
+    "javascript",
+    "proxy"
+  ],
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [],
+  "homepage": "https://github.com/SirilLM/siri-llm",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 2973,
+  "stars_7d": 173,
+  "forks": 335,
+  "created_at": "2026-12-16T14:01:50Z",
+  "pushed_at": "2026-12-20T03:08:52Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 56.9,
+  "first_seen": "2027-01-01",
+  "last_updated": "2027-01-01",
+  "stars_history": [
+    {
+      "date": "2026-12-25",
+      "stars": 2800
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 2840
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 2874
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 2907
+    },
+    {
+      "date": "2026-12-29",
+      "stars": 2931
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 2944
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 2958
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 2973
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "unicodef1wn/aiskilltree",
+  "url": "https://github.com/unicodef1wn/aiskilltree",
+  "owner": "unicodef1wn",
+  "name": "aiskilltree",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/257170713?v=4",
+  "title": "AI Skill Tree",
+  "description": "AI learning roadmap with 53,584 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI.",
+  "summary": "A curated learning roadmap and resource collection for artificial intelligence, covering agents, local models, and generative tools.",
+  "why_trending": "Gained traction as a newly released structured directory for developers seeking tutorials, research papers, and open-source projects.",
+  "highlights": [
+    "Organized into 17 topics and 76 distinct skills",
+    "Browse tutorials, courses, research papers, and repositories",
+    "Interactive online roadmap with difficulty levels"
+  ],
+  "category": "learning",
+  "tags": [
+    "learning-roadmap",
+    "artificial-intelligence",
+    "ai-agents",
+    "generative-ai",
+    "machine-learning"
+  ],
+  "language": "Python",
+  "license": "NOASSERTION",
+  "topics": [
+    "ai-agents",
+    "ai-resources",
+    "artificial-intelligence",
+    "generative-ai",
+    "learning-roadmap",
+    "llm",
+    "machine-learning",
+    "prompt-engineering"
+  ],
+  "homepage": "https://aiskilltree.xyz",
+  "install_command": "",
+  "alternatives": [
+    "nilbuild/developer-roadmap",
+    "EbookFoundation/free-programming-books"
+  ],
+  "stars": 139,
+  "stars_7d": 139,
+  "forks": 32,
+  "created_at": "2026-12-30T19:40:55Z",
+  "pushed_at": "2026-12-31T23:43:57Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 66.0,
+  "first_seen": "2027-01-01",
+  "last_updated": "2027-01-01",
+  "stars_history": [
+    {
+      "date": "2026-12-31",
+      "stars": 66
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 139
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

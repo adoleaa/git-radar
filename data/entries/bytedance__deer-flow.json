@@ -1,0 +1,86 @@
+{
+  "id": "bytedance/deer-flow",
+  "url": "https://github.com/bytedance/deer-flow",
+  "owner": "bytedance",
+  "name": "deer-flow",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/4158466?v=4",
+  "title": "DeerFlow",
+  "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+  "summary": "An open-source super agent harness built on LangGraph for orchestrating sub-agents, memory, and sandboxes to handle complex long-horizon tasks.",
+  "why_trending": "Developers are exploring the newly released version 2.0, which was rebuilt from the ground up to support extensible skills, sandboxed execution, and multi-agent workflows.",
+  "highlights": [
+    "Orchestrates sub-agents, memory, and sandboxes for complex tasks",
+    "Built on LangGraph and LangChain with extensible skills",
+    "Provides Docker and local development setup scripts"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "langgraph",
+    "python",
+    "agentic-workflow",
+    "typescript"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "agent",
+    "agentic",
+    "agentic-framework",
+    "agentic-workflow",
+    "ai",
+    "ai-agents",
+    "deep-research",
+    "langchain",
+    "langgraph",
+    "llm",
+    "multi-agent",
+    "nodejs",
+    "podcast",
+    "python",
+    "langmanus",
+    "typescript",
+    "harness",
+    "superagent"
+  ],
+  "homepage": "https://deerflow.tech",
+  "install_command": "",
+  "alternatives": [
+    "langchain-ai/langgraph",
+    "Significant-Gravitas/AutoGPT"
+  ],
+  "stars": 88506,
+  "stars_7d": 1368,
+  "forks": 12683,
+  "created_at": "2025-05-07T02:50:19Z",
+  "pushed_at": "2027-01-01T13:13:08Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 52.7,
+  "first_seen": "2027-01-01",
+  "last_updated": "2027-01-01",
+  "stars_history": [
+    {
+      "date": "2026-12-29",
+      "stars": 87448
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 87792
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 88198
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 88506
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

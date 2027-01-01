@@ -1,0 +1,77 @@
+{
+  "id": "DuarteSantos8/openGym",
+  "url": "https://github.com/DuarteSantos8/openGym",
+  "owner": "DuarteSantos8",
+  "name": "openGym",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/171949022?u=70d274eb6ce641a51c3bb8ce6d78fcf822b8af76&v=4",
+  "title": "openGym",
+  "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.",
+  "summary": "An open-source, self-hosted gym and body-weight tracker with a built-in exercise library and companion mobile apps.",
+  "why_trending": "Gained developer attention for providing a privacy-focused alternative to commercial fitness apps with a self-hosted backend and modern web interface.",
+  "highlights": [
+    "Library of over 5,600 exercises with muscle maps and animated demos",
+    "Supports routine planning, progression rules, and live workout logging",
+    "Self-hostable via Docker with passkey sign-in and offline support"
+  ],
+  "category": "self-hosted",
+  "tags": [
+    "fitness",
+    "self-hosted",
+    "docker",
+    "workout-tracker",
+    "health"
+  ],
+  "language": "JavaScript",
+  "license": "AGPL-3.0",
+  "topics": [
+    "bodyweight",
+    "docker",
+    "fitness",
+    "fitness-tracker",
+    "gym",
+    "health",
+    "nodejs",
+    "passkeys",
+    "progressive-web-applications",
+    "pwa",
+    "react",
+    "self-hosted",
+    "self-hosting",
+    "vite",
+    "webauthn",
+    "weightlifting",
+    "workout-tracker",
+    "mcp",
+    "apple-watch",
+    "ios"
+  ],
+  "homepage": "https://opengym.ch",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 28426,
+  "stars_7d": 885,
+  "forks": 3943,
+  "created_at": "2026-07-18T20:41:24Z",
+  "pushed_at": "2027-01-01T02:00:10Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 55.4,
+  "first_seen": "2027-01-01",
+  "last_updated": "2027-01-01",
+  "stars_history": [
+    {
+      "date": "2026-12-24",
+      "stars": 27541
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 28426
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}
