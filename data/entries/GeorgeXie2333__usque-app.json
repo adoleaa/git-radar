@@ -49,8 +49,8 @@
   "homepage": "https://github.com/GeorgeXie2333/usque-app/wiki",
   "install_command": "",
   "alternatives": [],
-  "stars": 2490,
-  "stars_7d": 380,
+  "stars": 2537,
+  "stars_7d": 396,
   "forks": 312,
   "created_at": "2026-07-30T02:47:06Z",
   "pushed_at": "2026-12-20T12:01:08Z",
@@ -60,7 +60,7 @@
   "discussions": [],
   "score": 61.3,
   "first_seen": "2026-12-20",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -113,6 +113,10 @@
     {
       "date": "2026-12-31",
       "stars": 2490
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 2537
     }
   ],
   "written_by": {

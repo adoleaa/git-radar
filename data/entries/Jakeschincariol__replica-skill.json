@@ -37,8 +37,8 @@
   "homepage": "https://opusjake.ai",
   "install_command": "",
   "alternatives": [],
-  "stars": 13398,
-  "stars_7d": 505,
+  "stars": 13422,
+  "stars_7d": 469,
   "forks": 2331,
   "created_at": "2026-10-03T12:07:49Z",
   "pushed_at": "2026-10-03T12:07:53Z",
@@ -48,7 +48,7 @@
   "discussions": [],
   "score": 27.0,
   "first_seen": "2026-12-22",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "stars_history": [
     {
       "date": "2026-12-23",
@@ -85,6 +85,10 @@
     {
       "date": "2026-12-31",
       "stars": 13398
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 13422
     }
   ],
   "kind": "directory",

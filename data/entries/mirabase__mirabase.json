@@ -51,8 +51,8 @@
   "alternatives": [
     "mem0ai/mem0"
   ],
-  "stars": 2204,
-  "stars_7d": 784,
+  "stars": 2239,
+  "stars_7d": 616,
   "forks": 111,
   "created_at": "2026-12-07T09:34:39Z",
   "pushed_at": "2026-12-26T09:57:46Z",
@@ -62,7 +62,7 @@
   "discussions": [],
   "score": 72.6,
   "first_seen": "2026-12-26",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -115,6 +115,10 @@
     {
       "date": "2026-12-31",
       "stars": 2204
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 2239
     }
   ],
   "written_by": {

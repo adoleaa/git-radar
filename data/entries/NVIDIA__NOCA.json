@@ -27,8 +27,8 @@
   "homepage": "https://docs.nvidia.com/noca/docs/overview",
   "install_command": "",
   "alternatives": [],
-  "stars": 15234,
-  "stars_7d": 3127,
+  "stars": 15299,
+  "stars_7d": 2758,
   "forks": 1181,
   "created_at": "2026-07-21T22:04:12Z",
   "pushed_at": "2026-12-23T04:48:08Z",
@@ -38,7 +38,7 @@
   "discussions": [],
   "score": 31.0,
   "first_seen": "2026-12-27",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "stars_history": [
     {
       "date": "2026-12-21",
@@ -79,6 +79,10 @@
     {
       "date": "2026-12-31",
       "stars": 15234
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 15299
     }
   ],
   "kind": "directory",

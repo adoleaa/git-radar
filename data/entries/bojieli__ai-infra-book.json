@@ -43,8 +43,8 @@
   "homepage": "https://bojieli.github.io/ai-infra-book/",
   "install_command": "",
   "alternatives": [],
-  "stars": 9155,
-  "stars_7d": 0,
+  "stars": 9157,
+  "stars_7d": 100,
   "forks": 769,
   "created_at": "2026-08-22T15:30:41Z",
   "pushed_at": "2026-12-04T13:31:23Z",
@@ -54,7 +54,7 @@
   "discussions": [],
   "score": 27.0,
   "first_seen": "2026-12-24",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "stars_history": [
     {
       "date": "2026-12-25",
@@ -83,6 +83,10 @@
     {
       "date": "2026-12-31",
       "stars": 9155
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 9157
     }
   ],
   "kind": "directory",

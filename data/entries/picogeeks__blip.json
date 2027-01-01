@@ -40,7 +40,7 @@
     "librespeed/speedtest-cli"
   ],
   "stars": 550,
-  "stars_7d": 94,
+  "stars_7d": 59,
   "forks": 20,
   "created_at": "2026-12-02T23:22:33Z",
   "pushed_at": "2026-12-26T11:30:11Z",
@@ -50,7 +50,7 @@
   "discussions": [],
   "score": 67.6,
   "first_seen": "2026-12-26",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -102,6 +102,10 @@
     },
     {
       "date": "2026-12-31",
+      "stars": 550
+    },
+    {
+      "date": "2027-01-01",
       "stars": 550
     }
   ],

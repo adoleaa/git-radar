@@ -41,8 +41,8 @@
     "FreeCAD/FreeCAD",
     "openscad/openscad"
   ],
-  "stars": 23832,
-  "stars_7d": 981,
+  "stars": 23863,
+  "stars_7d": 899,
   "forks": 3247,
   "created_at": "2026-10-07T18:57:48Z",
   "pushed_at": "2026-12-20T12:32:55Z",
@@ -52,7 +52,7 @@
   "discussions": [],
   "score": 37.0,
   "first_seen": "2026-12-20",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "stars_history": [
     {
       "date": "2026-12-20",
@@ -101,6 +101,10 @@
     {
       "date": "2026-12-31",
       "stars": 23832
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 23863
     }
   ],
   "kind": "directory",

@@ -51,8 +51,8 @@
   "alternatives": [
     "chatwoot/chatwoot"
   ],
-  "stars": 1011,
-  "stars_7d": 234,
+  "stars": 1022,
+  "stars_7d": 150,
   "forks": 265,
   "created_at": "2026-12-02T01:45:35Z",
   "pushed_at": "2026-12-17T00:30:44Z",
@@ -62,7 +62,7 @@
   "discussions": [],
   "score": 63.9,
   "first_seen": "2026-12-27",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -115,6 +115,10 @@
     {
       "date": "2026-12-31",
       "stars": 1011
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 1022
     }
   ],
   "written_by": {

@@ -32,8 +32,8 @@
   "homepage": "https://labs.ycombinator.com/qm",
   "install_command": "",
   "alternatives": [],
-  "stars": 16754,
-  "stars_7d": 47,
+  "stars": 16756,
+  "stars_7d": 42,
   "forks": 2068,
   "created_at": "2026-07-29T20:03:08Z",
   "pushed_at": "2026-12-21T15:51:59Z",
@@ -43,7 +43,7 @@
   "discussions": [],
   "score": 31.0,
   "first_seen": "2026-12-21",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "stars_history": [
     {
       "date": "2026-12-21",
@@ -88,6 +88,10 @@
     {
       "date": "2026-12-31",
       "stars": 16754
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 16756
     }
   ],
   "kind": "directory",

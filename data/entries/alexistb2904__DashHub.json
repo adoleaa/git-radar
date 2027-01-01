@@ -51,8 +51,8 @@
     "home-assistant/core",
     "bitfocus/companion"
   ],
-  "stars": 473,
-  "stars_7d": 158,
+  "stars": 476,
+  "stars_7d": 126,
   "forks": 22,
   "created_at": "2026-12-03T02:02:56Z",
   "pushed_at": "2026-12-26T03:45:40Z",
@@ -62,7 +62,7 @@
   "discussions": [],
   "score": 67.5,
   "first_seen": "2026-12-26",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -115,6 +115,10 @@
     {
       "date": "2026-12-31",
       "stars": 473
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 476
     }
   ],
   "written_by": {

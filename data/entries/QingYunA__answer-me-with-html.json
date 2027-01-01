@@ -41,7 +41,7 @@
   "homepage": "https://answer-me-with-html.com/",
   "install_command": "npx skills add QingYunA/answer-me-with-html",
   "alternatives": [],
-  "stars": 7238,
+  "stars": 7241,
   "stars_7d": 0,
   "forks": 490,
   "created_at": "2026-10-02T09:57:40Z",
@@ -52,7 +52,7 @@
   "discussions": [],
   "score": 37.0,
   "first_seen": "2026-12-27",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "stars_history": [
     {
       "date": "2026-12-28",
@@ -69,6 +69,10 @@
     {
       "date": "2026-12-31",
       "stars": 7238
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 7241
     }
   ],
   "kind": "directory",

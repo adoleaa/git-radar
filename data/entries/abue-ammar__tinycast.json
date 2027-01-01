@@ -39,8 +39,8 @@
   "alternatives": [
     "raycast/extensions"
   ],
-  "stars": 11268,
-  "stars_7d": 325,
+  "stars": 11273,
+  "stars_7d": 242,
   "forks": 718,
   "created_at": "2026-06-29T15:18:26Z",
   "pushed_at": "2026-12-23T19:24:51Z",
@@ -50,7 +50,7 @@
   "discussions": [],
   "score": 26.0,
   "first_seen": "2026-12-24",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "stars_history": [
     {
       "date": "2026-12-24",
@@ -83,6 +83,10 @@
     {
       "date": "2026-12-31",
       "stars": 11268
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 11273
     }
   ],
   "kind": "directory",

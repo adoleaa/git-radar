@@ -43,8 +43,8 @@
     "ml-explore/mlx",
     "ggml-org/llama.cpp"
   ],
-  "stars": 1156,
-  "stars_7d": 518,
+  "stars": 1165,
+  "stars_7d": 380,
   "forks": 28,
   "created_at": "2026-12-22T23:17:36Z",
   "pushed_at": "2026-12-23T19:35:01Z",
@@ -66,7 +66,7 @@
   ],
   "score": 92.7,
   "first_seen": "2026-12-24",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "stars_history": [
     {
       "date": "2026-12-23",
@@ -103,6 +103,10 @@
     {
       "date": "2026-12-31",
       "stars": 1156
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 1165
     }
   ],
   "written_by": {

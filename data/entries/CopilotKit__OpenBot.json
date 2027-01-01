@@ -34,8 +34,8 @@
   "homepage": "https://open.bot",
   "install_command": "",
   "alternatives": [],
-  "stars": 17196,
-  "stars_7d": 408,
+  "stars": 17206,
+  "stars_7d": 369,
   "forks": 2124,
   "created_at": "2026-08-17T00:44:59Z",
   "pushed_at": "2026-12-21T15:53:01Z",
@@ -45,7 +45,7 @@
   "discussions": [],
   "score": 31.0,
   "first_seen": "2026-12-21",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "stars_history": [
     {
       "date": "2026-12-21",
@@ -90,6 +90,10 @@
     {
       "date": "2026-12-31",
       "stars": 17196
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 17206
     }
   ],
   "kind": "directory",

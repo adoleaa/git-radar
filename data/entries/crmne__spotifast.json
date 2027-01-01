@@ -46,8 +46,8 @@
   "alternatives": [
     "librespot-org/librespot"
   ],
-  "stars": 13029,
-  "stars_7d": 484,
+  "stars": 13050,
+  "stars_7d": 466,
   "forks": 819,
   "created_at": "2026-08-27T12:46:32Z",
   "pushed_at": "2026-12-22T12:03:06Z",
@@ -57,7 +57,7 @@
   "discussions": [],
   "score": 31.0,
   "first_seen": "2026-12-22",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "stars_history": [
     {
       "date": "2026-12-23",
@@ -94,6 +94,10 @@
     {
       "date": "2026-12-31",
       "stars": 13029
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 13050
     }
   ],
   "kind": "directory",

@@ -37,8 +37,8 @@
     "rust-lang/rust",
     "ziglang/zig"
   ],
-  "stars": 32058,
-  "stars_7d": 22710,
+  "stars": 33171,
+  "stars_7d": 21946,
   "forks": 468,
   "created_at": "2026-12-12T01:26:58Z",
   "pushed_at": "2026-12-26T11:37:09Z",
@@ -48,7 +48,7 @@
   "discussions": [],
   "score": 82.0,
   "first_seen": "2026-12-26",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -101,6 +101,10 @@
     {
       "date": "2026-12-31",
       "stars": 32058
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 33171
     }
   ],
   "written_by": {

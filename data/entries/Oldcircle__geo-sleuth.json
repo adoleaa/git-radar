@@ -46,8 +46,8 @@
   "homepage": "",
   "install_command": "npx skills add Oldcircle/geo-sleuth",
   "alternatives": [],
-  "stars": 9331,
-  "stars_7d": 0,
+  "stars": 9342,
+  "stars_7d": 351,
   "forks": 1056,
   "created_at": "2026-09-18T08:51:34Z",
   "pushed_at": "2026-12-02T10:45:00Z",
@@ -57,7 +57,7 @@
   "discussions": [],
   "score": 27.0,
   "first_seen": "2026-12-25",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "stars_history": [
     {
       "date": "2026-12-25",
@@ -86,6 +86,10 @@
     {
       "date": "2026-12-31",
       "stars": 9331
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 9342
     }
   ],
   "kind": "directory",

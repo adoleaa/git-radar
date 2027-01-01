@@ -44,8 +44,8 @@
   "alternatives": [
     "seedds/nxnative"
   ],
-  "stars": 11270,
-  "stars_7d": 365,
+  "stars": 11278,
+  "stars_7d": 313,
   "forks": 1272,
   "created_at": "2026-10-20T18:16:07Z",
   "pushed_at": "2026-12-22T02:54:42Z",
@@ -55,7 +55,7 @@
   "discussions": [],
   "score": 37.0,
   "first_seen": "2026-12-24",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "stars_history": [
     {
       "date": "2026-12-24",
@@ -88,6 +88,10 @@
     {
       "date": "2026-12-31",
       "stars": 11270
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 11278
     }
   ],
   "kind": "directory",

@@ -27,8 +27,8 @@
   "homepage": "https://openhiggsfield.ai",
   "install_command": "",
   "alternatives": [],
-  "stars": 13572,
-  "stars_7d": 824,
+  "stars": 13579,
+  "stars_7d": 575,
   "forks": 1877,
   "created_at": "2026-08-26T06:09:58Z",
   "pushed_at": "2026-09-17T01:53:26Z",
@@ -38,7 +38,7 @@
   "discussions": [],
   "score": 16.0,
   "first_seen": "2026-12-23",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "stars_history": [
     {
       "date": "2026-12-23",
@@ -75,6 +75,10 @@
     {
       "date": "2026-12-31",
       "stars": 13572
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 13579
     }
   ],
   "kind": "directory",

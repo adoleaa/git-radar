@@ -46,8 +46,8 @@
   "homepage": "",
   "install_command": "",
   "alternatives": [],
-  "stars": 229,
-  "stars_7d": 165,
+  "stars": 254,
+  "stars_7d": 182,
   "forks": 22,
   "created_at": "2026-12-06T21:55:55Z",
   "pushed_at": "2026-12-30T08:20:18Z",
@@ -57,7 +57,7 @@
   "discussions": [],
   "score": 67.1,
   "first_seen": "2026-12-30",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -110,6 +110,10 @@
     {
       "date": "2026-12-31",
       "stars": 229
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 254
     }
   ],
   "written_by": {

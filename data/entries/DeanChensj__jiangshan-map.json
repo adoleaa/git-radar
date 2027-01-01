@@ -38,8 +38,8 @@
   "homepage": "https://deanchen.me/jiangshan-map/",
   "install_command": "",
   "alternatives": [],
-  "stars": 11470,
-  "stars_7d": 297,
+  "stars": 11478,
+  "stars_7d": 268,
   "forks": 1327,
   "created_at": "2026-07-23T22:44:35Z",
   "pushed_at": "2026-12-23T22:18:09Z",
@@ -49,7 +49,7 @@
   "discussions": [],
   "score": 31.0,
   "first_seen": "2026-12-23",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "stars_history": [
     {
       "date": "2026-12-24",
@@ -82,6 +82,10 @@
     {
       "date": "2026-12-31",
       "stars": 11470
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 11478
     }
   ],
   "kind": "directory",

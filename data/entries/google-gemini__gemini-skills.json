@@ -31,8 +31,8 @@
   "homepage": "https://ai.google.dev/gemini-api/docs",
   "install_command": "npx skills add google-gemini/gemini-skills --list",
   "alternatives": [],
-  "stars": 8865,
-  "stars_7d": 833,
+  "stars": 8910,
+  "stars_7d": 723,
   "forks": 733,
   "created_at": "2026-02-06T04:17:28Z",
   "pushed_at": "2026-12-18T16:38:38Z",
@@ -42,7 +42,7 @@
   "discussions": [],
   "score": 60.3,
   "first_seen": "2026-12-20",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -95,6 +95,10 @@
     {
       "date": "2026-12-31",
       "stars": 8865
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 8910
     }
   ],
   "written_by": {

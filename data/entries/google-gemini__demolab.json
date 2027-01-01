@@ -29,8 +29,8 @@
   "alternatives": [
     "google-gemini/gemini-skills"
   ],
-  "stars": 12258,
-  "stars_7d": 3006,
+  "stars": 12322,
+  "stars_7d": 2265,
   "forks": 569,
   "created_at": "2026-10-20T10:05:59Z",
   "pushed_at": "2026-12-21T08:51:44Z",
@@ -40,7 +40,7 @@
   "discussions": [],
   "score": 70.6,
   "first_seen": "2026-12-24",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "stars_history": [
     {
       "date": "2026-12-24",
@@ -73,6 +73,10 @@
     {
       "date": "2026-12-31",
       "stars": 12258
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 12322
     }
   ],
   "written_by": {

@@ -43,7 +43,7 @@
     "microsoft/playwright",
     "SeleniumHQ/selenium"
   ],
-  "stars": 5856,
+  "stars": 5999,
   "stars_7d": 1099,
   "forks": 62,
   "created_at": "2026-12-25T22:36:33Z",
@@ -54,7 +54,7 @@
   "discussions": [],
   "score": 82.0,
   "first_seen": "2026-12-26",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "stars_history": [
     {
       "date": "2026-12-26",
@@ -79,6 +79,10 @@
     {
       "date": "2026-12-31",
       "stars": 5856
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 5999
     }
   ],
   "written_by": {

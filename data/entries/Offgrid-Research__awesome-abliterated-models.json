@@ -47,8 +47,8 @@
   "homepage": "https://offgrid-research.github.io/awesome-abliterated-models/",
   "install_command": "",
   "alternatives": [],
-  "stars": 456,
-  "stars_7d": 157,
+  "stars": 463,
+  "stars_7d": 122,
   "forks": 8,
   "created_at": "2026-12-02T13:29:40Z",
   "pushed_at": "2026-12-24T21:07:12Z",
@@ -58,7 +58,7 @@
   "discussions": [],
   "score": 65.6,
   "first_seen": "2026-12-27",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -111,6 +111,10 @@
     {
       "date": "2026-12-31",
       "stars": 456
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 463
     }
   ],
   "written_by": {

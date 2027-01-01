@@ -48,8 +48,8 @@
   "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
   "install_command": "npx ffmpeg-skill",
   "alternatives": [],
-  "stars": 19729,
-  "stars_7d": 1058,
+  "stars": 19883,
+  "stars_7d": 1162,
   "forks": 1382,
   "created_at": "2026-09-03T14:33:38Z",
   "pushed_at": "2026-12-19T14:31:18Z",
@@ -59,7 +59,7 @@
   "discussions": [],
   "score": 31.0,
   "first_seen": "2026-12-21",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "stars_history": [
     {
       "date": "2026-12-21",
@@ -104,6 +104,10 @@
     {
       "date": "2026-12-31",
       "stars": 19729
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 19883
     }
   ],
   "kind": "directory",

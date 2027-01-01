@@ -30,8 +30,8 @@
     "ggml-org/llama.cpp",
     "mlc-ai/mlc-llm"
   ],
-  "stars": 1491,
-  "stars_7d": 401,
+  "stars": 1509,
+  "stars_7d": 361,
   "forks": 74,
   "created_at": "2026-10-15T04:30:02Z",
   "pushed_at": "2026-12-21T10:29:36Z",
@@ -41,7 +41,7 @@
   "discussions": [],
   "score": 77.0,
   "first_seen": "2026-12-21",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "stars_history": [
     {
       "date": "2026-12-21",
@@ -86,6 +86,10 @@
     {
       "date": "2026-12-31",
       "stars": 1491
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 1509
     }
   ],
   "written_by": {

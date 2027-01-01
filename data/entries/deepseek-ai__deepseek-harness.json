@@ -35,8 +35,8 @@
     "langchain-ai/langgraph",
     "yoheinakajima/babyagi"
   ],
-  "stars": 303359,
-  "stars_7d": 3566,
+  "stars": 303490,
+  "stars_7d": 3203,
   "forks": 37463,
   "created_at": "2026-08-13T11:56:32Z",
   "pushed_at": "2026-12-17T11:51:47Z",
@@ -46,7 +46,7 @@
   "discussions": [],
   "score": 31.0,
   "first_seen": "2026-12-19",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -99,6 +99,10 @@
     {
       "date": "2026-12-31",
       "stars": 303359
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 303490
     }
   ],
   "kind": "directory",

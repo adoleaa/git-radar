@@ -38,8 +38,8 @@
   "alternatives": [
     "walidboulanouar/freefall"
   ],
-  "stars": 223,
-  "stars_7d": 65,
+  "stars": 226,
+  "stars_7d": 55,
   "forks": 10,
   "created_at": "2026-12-22T10:15:14Z",
   "pushed_at": "2026-12-24T11:55:53Z",
@@ -55,7 +55,7 @@
   ],
   "score": 72.9,
   "first_seen": "2026-12-24",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "stars_history": [
     {
       "date": "2026-12-23",
@@ -92,6 +92,10 @@
     {
       "date": "2026-12-31",
       "stars": 223
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 226
     }
   ],
   "written_by": {
