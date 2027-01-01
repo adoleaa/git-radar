@@ -34,8 +34,8 @@
   "homepage": "https://quant-trading-math.fullist.dev",
   "install_command": "pip install git+https://github.com/51bodila/quant-trading-math",
   "alternatives": [],
-  "stars": 4239,
-  "stars_7d": 56,
+  "stars": 4252,
+  "stars_7d": 69,
   "forks": 913,
   "created_at": "2026-12-09T22:03:13Z",
   "pushed_at": "2026-12-10T17:31:23Z",
@@ -101,7 +101,7 @@
     },
     {
       "date": "2027-01-01",
-      "stars": 4239
+      "stars": 4252
     }
   ],
   "written_by": {

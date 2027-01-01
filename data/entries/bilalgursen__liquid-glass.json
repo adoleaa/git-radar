@@ -32,7 +32,7 @@
   "homepage": "https://liquidglass.onemorethink.dev",
   "install_command": "npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/liquid-glass.json",
   "alternatives": [],
-  "stars": 8549,
+  "stars": 8563,
   "stars_7d": 0,
   "forks": 462,
   "created_at": "2026-10-29T23:55:02Z",
@@ -67,7 +67,7 @@
     },
     {
       "date": "2027-01-01",
-      "stars": 8549
+      "stars": 8563
     }
   ],
   "kind": "directory",

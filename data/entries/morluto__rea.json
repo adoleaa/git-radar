@@ -48,7 +48,7 @@
   "homepage": "https://rea.tools",
   "install_command": "npx rea-agents setup",
   "alternatives": [],
-  "stars": 518911,
+  "stars": 519146,
   "stars_7d": 8075,
   "forks": 122158,
   "created_at": "2026-04-14T00:51:32Z",
@@ -79,7 +79,7 @@
     },
     {
       "date": "2027-01-01",
-      "stars": 518911
+      "stars": 519146
     }
   ],
   "written_by": {
