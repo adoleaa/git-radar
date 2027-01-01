@@ -1,0 +1,60 @@
+{
+  "date": "2027-01-01",
+  "mode": "review",
+  "posts": [
+    [
+      "Git Radar, Fri 01 Jan 2027. Three projects from today's edition of the open-source repos developers are starting to use.\n\nThe full edition: ",
+      {
+        "link": "git-radar.com/edition/2027-01-01",
+        "url": "https://git-radar.com/edition/2027-01-01/?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2027-01-01"
+      },
+      "\n\n#opensource"
+    ],
+    [
+      "1/3 abedelez/assemblium · Assembly",
+      "\n\n",
+      "A modern web and AI-agent browser written entirely in x86-64 assembly, packaged in a single binary under 1 MB.",
+      "\n\n",
+      {
+        "link": "git-radar.com/repo/abedelez/assemblium",
+        "url": "https://git-radar.com/repo/abedelez/assemblium?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2027-01-01"
+      }
+    ],
+    [
+      "2/3 lusor-ai/blood-phone · Shell",
+      "\n\n",
+      "A single-binary mobile phone CLI and MCP server for controlling Android and iOS devices from the terminal.",
+      "\n\n",
+      {
+        "link": "git-radar.com/repo/lusor-ai/blood-phone",
+        "url": "https://git-radar.com/repo/lusor-ai/blood-phone?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2027-01-01"
+      }
+    ],
+    [
+      "3/3 ogentoai/bloodstat · JavaScript",
+      "\n\n",
+      "A lightweight, single-process PostHog alternative designed for product analytics, error tracking, and feature flags.",
+      "\n\n",
+      {
+        "link": "git-radar.com/repo/ogentoai/bloodstat",
+        "url": "https://git-radar.com/repo/ogentoai/bloodstat?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2027-01-01"
+      }
+    ],
+    [
+      "Each summary is written by an AI model and checked against the project's README and GitHub data before it is published. One email a morning: ",
+      {
+        "link": "git-radar.com/newsletter",
+        "url": "https://git-radar.com/newsletter?utm_source=__platform__&utm_medium=social&utm_campaign=daily-2027-01-01"
+      }
+    ]
+  ],
+  "ids": [
+    "abedelez/assemblium",
+    "lusor-ai/blood-phone",
+    "ogentoai/bloodstat"
+  ],
+  "warnings": [],
+  "review": {
+    "issue": 25
+  }
+}
