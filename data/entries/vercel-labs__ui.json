@@ -45,8 +45,8 @@
   "homepage": "https://ui-sdk.dev",
   "install_command": "npm install @ui-sdk/react @ui-sdk/core",
   "alternatives": [],
-  "stars": 9389,
-  "stars_7d": 116,
+  "stars": 9392,
+  "stars_7d": 119,
   "forks": 357,
   "created_at": "2026-10-26T17:39:27Z",
   "pushed_at": "2026-12-24T21:12:42Z",
@@ -88,7 +88,7 @@
     },
     {
       "date": "2027-01-01",
-      "stars": 9389
+      "stars": 9392
     }
   ],
   "kind": "directory",

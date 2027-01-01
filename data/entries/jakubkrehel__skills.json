@@ -26,8 +26,8 @@
   "homepage": "https://interfaces.dev/magazine/skills",
   "install_command": "npx skills add jakubkrehel/skills",
   "alternatives": [],
-  "stars": 14853,
-  "stars_7d": 250,
+  "stars": 14860,
+  "stars_7d": 257,
   "forks": 576,
   "created_at": "2026-07-10T08:58:36Z",
   "pushed_at": "2026-12-19T15:30:32Z",
@@ -81,7 +81,7 @@
     },
     {
       "date": "2027-01-01",
-      "stars": 14853
+      "stars": 14860
     }
   ],
   "kind": "directory",

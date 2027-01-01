@@ -48,8 +48,8 @@
   "homepage": "https://keygraph.io/",
   "install_command": "npx @keygraph/shannon@latest",
   "alternatives": [],
-  "stars": 56292,
-  "stars_7d": 1223,
+  "stars": 56366,
+  "stars_7d": 1297,
   "forks": 6630,
   "created_at": "2025-09-27T01:51:47Z",
   "pushed_at": "2026-12-30T20:22:47Z",
@@ -83,7 +83,7 @@
     },
     {
       "date": "2027-01-01",
-      "stars": 56292
+      "stars": 56366
     }
   ],
   "written_by": {

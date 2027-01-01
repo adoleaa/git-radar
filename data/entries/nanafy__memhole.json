@@ -48,8 +48,8 @@
   "homepage": "https://memhole.dev",
   "install_command": "npm i -g memhole",
   "alternatives": [],
-  "stars": 202,
-  "stars_7d": 65,
+  "stars": 203,
+  "stars_7d": 66,
   "forks": 18,
   "created_at": "2026-12-03T13:17:10Z",
   "pushed_at": "2026-12-25T02:27:40Z",
@@ -99,7 +99,7 @@
     },
     {
       "date": "2027-01-01",
-      "stars": 202
+      "stars": 203
     }
   ],
   "written_by": {
