@@ -29,8 +29,8 @@
     "llvm/llvm-project",
     "gcc-mirror/gcc"
   ],
-  "stars": 2324,
-  "stars_7d": 301,
+  "stars": 2351,
+  "stars_7d": 1585,
   "forks": 25,
   "created_at": "2026-12-25T16:00:50Z",
   "pushed_at": "2026-12-26T04:57:51Z",
@@ -46,7 +46,7 @@
   ],
   "score": 71.6,
   "first_seen": "2026-12-26",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2026-12-26",
@@ -75,6 +75,10 @@
     {
       "date": "2027-01-01",
       "stars": 2324
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 2351
     }
   ],
   "written_by": {

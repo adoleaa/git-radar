@@ -36,8 +36,8 @@
   "alternatives": [
     "darktable-org/darktable"
   ],
-  "stars": 17566,
-  "stars_7d": 327,
+  "stars": 17577,
+  "stars_7d": 297,
   "forks": 6383,
   "created_at": "2026-09-30T14:09:27Z",
   "pushed_at": "2026-12-21T06:19:44Z",
@@ -47,7 +47,7 @@
   "discussions": [],
   "score": 37.0,
   "first_seen": "2026-12-21",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2026-12-21",
@@ -96,6 +96,10 @@
     {
       "date": "2027-01-01",
       "stars": 17566
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 17577
     }
   ],
   "kind": "directory",

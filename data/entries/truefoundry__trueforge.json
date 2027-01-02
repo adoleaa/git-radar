@@ -34,7 +34,7 @@
   "homepage": "https://trueforge.dev",
   "install_command": "npx @truefoundry/trueforge@latest",
   "alternatives": [],
-  "stars": 7373,
+  "stars": 7375,
   "stars_7d": 0,
   "forks": 637,
   "created_at": "2026-07-23T09:16:13Z",
@@ -45,7 +45,7 @@
   "discussions": [],
   "score": 31.0,
   "first_seen": "2026-12-26",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2026-12-27",
@@ -70,6 +70,10 @@
     {
       "date": "2027-01-01",
       "stars": 7373
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 7375
     }
   ],
   "kind": "directory",

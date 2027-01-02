@@ -51,8 +51,8 @@
     "BerriAI/litellm",
     "vllm-project/vllm"
   ],
-  "stars": 98787,
-  "stars_7d": 2420,
+  "stars": 98948,
+  "stars_7d": 2230,
   "forks": 15417,
   "created_at": "2026-02-13T12:38:31Z",
   "pushed_at": "2026-12-25T06:44:27Z",
@@ -62,7 +62,7 @@
   "discussions": [],
   "score": 56.6,
   "first_seen": "2026-12-25",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2026-12-25",
@@ -95,6 +95,10 @@
     {
       "date": "2027-01-01",
       "stars": 98787
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 98948
     }
   ],
   "written_by": {

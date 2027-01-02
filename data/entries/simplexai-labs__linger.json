@@ -46,7 +46,7 @@
     "lm-sys/FastChat",
     "ggml-org/llama.cpp"
   ],
-  "stars": 7645,
+  "stars": 7681,
   "stars_7d": 0,
   "forks": 639,
   "created_at": "2026-11-10T03:50:38Z",
@@ -57,7 +57,7 @@
   "discussions": [],
   "score": 32.0,
   "first_seen": "2026-12-27",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2026-12-27",
@@ -82,6 +82,10 @@
     {
       "date": "2027-01-01",
       "stars": 7645
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 7681
     }
   ],
   "kind": "directory",

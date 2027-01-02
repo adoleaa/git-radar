@@ -51,7 +51,7 @@
     "appium/appium",
     "lusor-ai/phone-cli"
   ],
-  "stars": 530,
+  "stars": 579,
   "stars_7d": 473,
   "forks": 36,
   "created_at": "2026-12-26T14:32:09Z",
@@ -62,7 +62,7 @@
   "discussions": [],
   "score": 78.2,
   "first_seen": "2027-01-01",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2026-12-31",
@@ -71,6 +71,10 @@
     {
       "date": "2027-01-01",
       "stars": 530
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 579
     }
   ],
   "written_by": {

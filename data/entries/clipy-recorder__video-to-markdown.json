@@ -49,8 +49,8 @@
   "homepage": "https://clipy.online/youtube-to-agent-context",
   "install_command": "",
   "alternatives": [],
-  "stars": 1216,
-  "stars_7d": 254,
+  "stars": 1215,
+  "stars_7d": 192,
   "forks": 813,
   "created_at": "2026-12-06T09:09:07Z",
   "pushed_at": "2026-12-25T05:28:34Z",
@@ -60,7 +60,7 @@
   "discussions": [],
   "score": 70.9,
   "first_seen": "2026-12-26",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -117,6 +117,10 @@
     {
       "date": "2027-01-01",
       "stars": 1216
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 1215
     }
   ],
   "written_by": {

@@ -42,7 +42,7 @@
     "umami-software/umami",
     "Openpanel-dev/openpanel"
   ],
-  "stars": 414,
+  "stars": 456,
   "stars_7d": 335,
   "forks": 18,
   "created_at": "2026-12-31T01:14:06Z",
@@ -53,11 +53,15 @@
   "discussions": [],
   "score": 76.1,
   "first_seen": "2027-01-01",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2027-01-01",
       "stars": 414
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 456
     }
   ],
   "written_by": {

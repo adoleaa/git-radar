@@ -48,8 +48,8 @@
   "homepage": "https://opengym.ch",
   "install_command": "",
   "alternatives": [],
-  "stars": 28483,
-  "stars_7d": 942,
+  "stars": 28544,
+  "stars_7d": 1003,
   "forks": 3943,
   "created_at": "2026-07-18T20:41:24Z",
   "pushed_at": "2027-01-01T02:00:10Z",
@@ -59,7 +59,7 @@
   "discussions": [],
   "score": 55.4,
   "first_seen": "2027-01-01",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2026-12-24",
@@ -68,6 +68,10 @@
     {
       "date": "2027-01-01",
       "stars": 28483
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 28544
     }
   ],
   "written_by": {

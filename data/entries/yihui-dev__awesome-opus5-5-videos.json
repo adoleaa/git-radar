@@ -38,8 +38,8 @@
   "homepage": "https://skillry.dev/ai-videos/opus-5-5",
   "install_command": "",
   "alternatives": [],
-  "stars": 18344,
-  "stars_7d": 181,
+  "stars": 18353,
+  "stars_7d": 166,
   "forks": 1957,
   "created_at": "2026-09-27T06:19:36Z",
   "pushed_at": "2026-12-19T14:09:20Z",
@@ -49,7 +49,7 @@
   "discussions": [],
   "score": 37.0,
   "first_seen": "2026-12-21",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2026-12-21",
@@ -98,6 +98,10 @@
     {
       "date": "2027-01-01",
       "stars": 18344
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 18353
     }
   ],
   "kind": "directory",

@@ -39,8 +39,8 @@
   "homepage": "https://www.mausbot.com/",
   "install_command": "",
   "alternatives": [],
-  "stars": 33874,
-  "stars_7d": 578,
+  "stars": 33912,
+  "stars_7d": 541,
   "forks": 4765,
   "created_at": "2026-08-11T18:58:55Z",
   "pushed_at": "2026-12-19T19:22:10Z",
@@ -50,7 +50,7 @@
   "discussions": [],
   "score": 31.0,
   "first_seen": "2026-12-19",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -107,6 +107,10 @@
     {
       "date": "2027-01-01",
       "stars": 33874
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 33912
     }
   ],
   "kind": "directory",

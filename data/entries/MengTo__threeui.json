@@ -35,8 +35,8 @@
   "alternatives": [
     "mrdoob/three.js"
   ],
-  "stars": 7985,
-  "stars_7d": 0,
+  "stars": 7987,
+  "stars_7d": 65,
   "forks": 735,
   "created_at": "2026-08-21T11:56:39Z",
   "pushed_at": "2026-11-17T11:42:22Z",
@@ -46,7 +46,7 @@
   "discussions": [],
   "score": 21.0,
   "first_seen": "2026-12-26",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2026-12-26",
@@ -75,6 +75,10 @@
     {
       "date": "2027-01-01",
       "stars": 7985
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 7987
     }
   ],
   "kind": "directory",

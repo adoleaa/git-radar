@@ -42,8 +42,8 @@
   "homepage": "https://resarytrew.github.io/bookworm/",
   "install_command": "",
   "alternatives": [],
-  "stars": 285,
-  "stars_7d": 114,
+  "stars": 288,
+  "stars_7d": 189,
   "forks": 4,
   "created_at": "2026-12-26T03:27:41Z",
   "pushed_at": "2026-12-27T09:14:54Z",
@@ -59,7 +59,7 @@
   ],
   "score": 71.9,
   "first_seen": "2026-12-27",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2026-12-26",
@@ -88,6 +88,10 @@
     {
       "date": "2027-01-01",
       "stars": 285
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 288
     }
   ],
   "written_by": {

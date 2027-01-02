@@ -40,8 +40,8 @@
   "homepage": "https://rustanything.ai/docs/guides/rustify",
   "install_command": "",
   "alternatives": [],
-  "stars": 260,
-  "stars_7d": 14,
+  "stars": 261,
+  "stars_7d": 12,
   "forks": 25,
   "created_at": "2026-12-17T19:13:27Z",
   "pushed_at": "2026-12-21T19:24:20Z",
@@ -51,7 +51,7 @@
   "discussions": [],
   "score": 73.9,
   "first_seen": "2026-12-23",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2026-12-23",
@@ -92,6 +92,10 @@
     {
       "date": "2027-01-01",
       "stars": 260
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 261
     }
   ],
   "written_by": {

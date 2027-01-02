@@ -48,7 +48,7 @@
     "rustdesk/rustdesk",
     "LibVNC/libvncserver"
   ],
-  "stars": 403,
+  "stars": 415,
   "stars_7d": 365,
   "forks": 45,
   "created_at": "2026-12-23T04:54:36Z",
@@ -59,7 +59,7 @@
   "discussions": [],
   "score": 76.7,
   "first_seen": "2026-12-30",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2026-12-30",
@@ -72,6 +72,10 @@
     {
       "date": "2027-01-01",
       "stars": 403
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 415
     }
   ],
   "written_by": {

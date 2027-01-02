@@ -36,8 +36,8 @@
   "homepage": "https://github.com/yushui2022/Moltskin-Browser/releases",
   "install_command": "",
   "alternatives": [],
-  "stars": 3341,
-  "stars_7d": 1375,
+  "stars": 3368,
+  "stars_7d": 2555,
   "forks": 152,
   "created_at": "2026-10-25T15:39:06Z",
   "pushed_at": "2026-12-26T10:44:46Z",
@@ -47,7 +47,7 @@
   "discussions": [],
   "score": 77.0,
   "first_seen": "2026-12-26",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2026-12-26",
@@ -76,6 +76,10 @@
     {
       "date": "2027-01-01",
       "stars": 3341
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 3368
     }
   ],
   "written_by": {

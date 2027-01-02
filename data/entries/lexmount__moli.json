@@ -48,8 +48,8 @@
     "puppeteer/puppeteer",
     "microsoft/playwright"
   ],
-  "stars": 25782,
-  "stars_7d": 210,
+  "stars": 25785,
+  "stars_7d": 176,
   "forks": 747,
   "created_at": "2026-08-10T13:20:30Z",
   "pushed_at": "2026-12-20T05:19:00Z",
@@ -59,7 +59,7 @@
   "discussions": [],
   "score": 31.0,
   "first_seen": "2026-12-20",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2026-12-20",
@@ -112,6 +112,10 @@
     {
       "date": "2027-01-01",
       "stars": 25782
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 25785
     }
   ],
   "kind": "directory",

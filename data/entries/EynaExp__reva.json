@@ -40,8 +40,8 @@
     "radareorg/radare2",
     "NationalSecurityAgency/ghidra"
   ],
-  "stars": 243,
-  "stars_7d": 167,
+  "stars": 244,
+  "stars_7d": 153,
   "forks": 24,
   "created_at": "2026-12-24T22:15:15Z",
   "pushed_at": "2026-12-26T22:49:44Z",
@@ -51,7 +51,7 @@
   "discussions": [],
   "score": 72.1,
   "first_seen": "2026-12-27",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2026-12-26",
@@ -80,6 +80,10 @@
     {
       "date": "2027-01-01",
       "stars": 243
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 244
     }
   ],
   "written_by": {

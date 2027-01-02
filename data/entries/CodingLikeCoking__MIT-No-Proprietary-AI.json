@@ -35,8 +35,8 @@
   "alternatives": [
     "the-shop/mitnc"
   ],
-  "stars": 93,
-  "stars_7d": 57,
+  "stars": 101,
+  "stars_7d": 58,
   "forks": 0,
   "created_at": "2026-12-21T09:05:56Z",
   "pushed_at": "2026-12-21T10:02:46Z",
@@ -46,7 +46,7 @@
   "discussions": [],
   "score": 60.8,
   "first_seen": "2026-12-28",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2026-12-26",
@@ -75,6 +75,10 @@
     {
       "date": "2027-01-01",
       "stars": 93
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 101
     }
   ],
   "written_by": {

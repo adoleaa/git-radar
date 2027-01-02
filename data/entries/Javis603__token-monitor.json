@@ -48,8 +48,8 @@
   "homepage": "http://javis-ai.com/token-monitor/",
   "install_command": "",
   "alternatives": [],
-  "stars": 5219,
-  "stars_7d": 258,
+  "stars": 5228,
+  "stars_7d": 228,
   "forks": 475,
   "created_at": "2026-05-19T09:33:54Z",
   "pushed_at": "2026-12-24T12:20:05Z",
@@ -59,7 +59,7 @@
   "discussions": [],
   "score": 54.4,
   "first_seen": "2026-12-24",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -116,6 +116,10 @@
     {
       "date": "2027-01-01",
       "stars": 5219
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 5228
     }
   ],
   "written_by": {

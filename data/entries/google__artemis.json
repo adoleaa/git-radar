@@ -34,8 +34,8 @@
   "alternatives": [
     "google-research/android_world"
   ],
-  "stars": 19974,
-  "stars_7d": 334,
+  "stars": 19981,
+  "stars_7d": 232,
   "forks": 2195,
   "created_at": "2026-08-13T17:59:37Z",
   "pushed_at": "2026-10-01T21:37:15Z",
@@ -45,7 +45,7 @@
   "discussions": [],
   "score": 21.0,
   "first_seen": "2026-12-20",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2026-12-21",
@@ -94,6 +94,10 @@
     {
       "date": "2027-01-01",
       "stars": 19974
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 19981
     }
   ],
   "kind": "directory",

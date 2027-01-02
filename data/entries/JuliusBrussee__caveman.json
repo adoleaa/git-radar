@@ -38,8 +38,8 @@
   "homepage": "https://docs.caveman.so/caveman",
   "install_command": "npx @caveman-ai/cli@latest",
   "alternatives": [],
-  "stars": 129871,
-  "stars_7d": 1721,
+  "stars": 129934,
+  "stars_7d": 1784,
   "forks": 7598,
   "created_at": "2026-04-04T10:03:00Z",
   "pushed_at": "2026-12-29T21:35:16Z",
@@ -49,7 +49,7 @@
   "discussions": [],
   "score": 56.7,
   "first_seen": "2026-12-30",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -78,6 +78,10 @@
     {
       "date": "2027-01-01",
       "stars": 129871
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 129934
     }
   ],
   "written_by": {

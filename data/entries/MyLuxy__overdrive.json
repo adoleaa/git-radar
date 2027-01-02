@@ -36,8 +36,8 @@
   "homepage": "overdriveps5.dev",
   "install_command": "",
   "alternatives": [],
-  "stars": 1939,
-  "stars_7d": 307,
+  "stars": 1947,
+  "stars_7d": 183,
   "forks": 340,
   "created_at": "2026-10-14T00:07:08Z",
   "pushed_at": "2026-12-30T22:51:21Z",
@@ -47,7 +47,7 @@
   "discussions": [],
   "score": 54.3,
   "first_seen": "2026-12-31",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2026-12-26",
@@ -72,6 +72,10 @@
     {
       "date": "2027-01-01",
       "stars": 1939
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 1947
     }
   ],
   "written_by": {

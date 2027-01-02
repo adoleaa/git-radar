@@ -52,8 +52,8 @@
     "outline/outline",
     "localsend/localsend"
   ],
-  "stars": 5072,
-  "stars_7d": 729,
+  "stars": 5094,
+  "stars_7d": 644,
   "forks": 273,
   "created_at": "2026-12-02T12:46:30Z",
   "pushed_at": "2026-12-20T16:28:04Z",
@@ -63,7 +63,7 @@
   "discussions": [],
   "score": 67.4,
   "first_seen": "2026-12-27",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -120,6 +120,10 @@
     {
       "date": "2027-01-01",
       "stars": 5072
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 5094
     }
   ],
   "written_by": {

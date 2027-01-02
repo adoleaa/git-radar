@@ -30,8 +30,8 @@
     "gitleaks/gitleaks",
     "trufflesecurity/trufflehog"
   ],
-  "stars": 3808,
-  "stars_7d": 107,
+  "stars": 3818,
+  "stars_7d": 101,
   "forks": 287,
   "created_at": "2026-02-03T18:21:41Z",
   "pushed_at": "2026-12-24T15:11:45Z",
@@ -41,7 +41,7 @@
   "discussions": [],
   "score": 52.5,
   "first_seen": "2026-12-25",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -98,6 +98,10 @@
     {
       "date": "2027-01-01",
       "stars": 3808
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 3818
     }
   ],
   "written_by": {

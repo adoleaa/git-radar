@@ -27,8 +27,8 @@
   "homepage": "https://trycrm.ai",
   "install_command": "",
   "alternatives": [],
-  "stars": 12557,
-  "stars_7d": 37,
+  "stars": 12559,
+  "stars_7d": 31,
   "forks": 1866,
   "created_at": "2026-07-31T21:38:51Z",
   "pushed_at": "2026-11-01T22:51:10Z",
@@ -38,7 +38,7 @@
   "discussions": [],
   "score": 21.0,
   "first_seen": "2026-12-22",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2026-12-23",
@@ -79,6 +79,10 @@
     {
       "date": "2027-01-01",
       "stars": 12557
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 12559
     }
   ],
   "kind": "directory",

@@ -26,8 +26,8 @@
   "homepage": "https://openresearch.sh/",
   "install_command": "",
   "alternatives": [],
-  "stars": 9927,
-  "stars_7d": 938,
+  "stars": 9956,
+  "stars_7d": 641,
   "forks": 726,
   "created_at": "2026-06-07T01:51:39Z",
   "pushed_at": "2026-12-31T09:07:05Z",
@@ -37,7 +37,7 @@
   "discussions": [],
   "score": 55.9,
   "first_seen": "2026-12-31",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2026-12-24",
@@ -62,6 +62,10 @@
     {
       "date": "2027-01-01",
       "stars": 9927
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 9956
     }
   ],
   "written_by": {

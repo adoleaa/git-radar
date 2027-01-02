@@ -45,7 +45,7 @@
   "homepage": "https://examslice.cc",
   "install_command": "pnpm add examslice",
   "alternatives": [],
-  "stars": 108,
+  "stars": 225,
   "stars_7d": 108,
   "forks": 13,
   "created_at": "2026-12-30T10:37:09Z",
@@ -56,11 +56,15 @@
   "discussions": [],
   "score": 64.5,
   "first_seen": "2027-01-01",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2027-01-01",
       "stars": 108
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 225
     }
   ],
   "written_by": {

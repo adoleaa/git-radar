@@ -41,7 +41,7 @@
     "umami-software/umami",
     "openreplay/openreplay"
   ],
-  "stars": 713,
+  "stars": 725,
   "stars_7d": 560,
   "forks": 33,
   "created_at": "2026-12-28T18:16:03Z",
@@ -52,7 +52,7 @@
   "discussions": [],
   "score": 79.2,
   "first_seen": "2026-12-30",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2026-12-29",
@@ -69,6 +69,10 @@
     {
       "date": "2027-01-01",
       "stars": 713
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 725
     }
   ],
   "written_by": {

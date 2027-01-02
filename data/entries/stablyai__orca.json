@@ -48,8 +48,8 @@
   "homepage": "https://orca.dev",
   "install_command": "",
   "alternatives": [],
-  "stars": 229721,
-  "stars_7d": 16574,
+  "stars": 230364,
+  "stars_7d": 15200,
   "forks": 12812,
   "created_at": "2026-03-17T03:28:57Z",
   "pushed_at": "2026-12-20T12:23:21Z",
@@ -59,7 +59,7 @@
   "discussions": [],
   "score": 62.9,
   "first_seen": "2026-12-20",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -116,6 +116,10 @@
     {
       "date": "2027-01-01",
       "stars": 229721
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 230364
     }
   ],
   "written_by": {

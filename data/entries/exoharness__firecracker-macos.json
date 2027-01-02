@@ -29,7 +29,7 @@
   "alternatives": [
     "firecracker-microvm/firecracker"
   ],
-  "stars": 155,
+  "stars": 172,
   "stars_7d": 121,
   "forks": 9,
   "created_at": "2026-12-31T19:46:44Z",
@@ -46,11 +46,15 @@
   ],
   "score": 71.2,
   "first_seen": "2027-01-01",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2027-01-01",
       "stars": 155
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 172
     }
   ],
   "written_by": {

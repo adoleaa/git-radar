@@ -39,8 +39,8 @@
   "homepage": "",
   "install_command": "pip install .",
   "alternatives": [],
-  "stars": 932,
-  "stars_7d": 246,
+  "stars": 940,
+  "stars_7d": 214,
   "forks": 96,
   "created_at": "2026-12-10T06:37:54Z",
   "pushed_at": "2026-12-18T08:02:06Z",
@@ -50,7 +50,7 @@
   "discussions": [],
   "score": 59.5,
   "first_seen": "2026-12-28",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2026-12-19",
@@ -107,6 +107,10 @@
     {
       "date": "2027-01-01",
       "stars": 932
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 940
     }
   ],
   "written_by": {

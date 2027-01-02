@@ -36,8 +36,8 @@
   "homepage": "https://www.trip.com",
   "install_command": "",
   "alternatives": [],
-  "stars": 653,
-  "stars_7d": 75,
+  "stars": 655,
+  "stars_7d": 69,
   "forks": 28,
   "created_at": "2026-12-07T11:34:12Z",
   "pushed_at": "2026-12-23T12:38:12Z",
@@ -47,7 +47,7 @@
   "discussions": [],
   "score": 62.9,
   "first_seen": "2026-12-30",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2026-12-23",
@@ -88,6 +88,10 @@
     {
       "date": "2027-01-01",
       "stars": 653
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 655
     }
   ],
   "written_by": {

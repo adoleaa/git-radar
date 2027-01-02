@@ -49,7 +49,7 @@
     "langchain-ai/langgraph",
     "Significant-Gravitas/AutoGPT"
   ],
-  "stars": 88580,
+  "stars": 88673,
   "stars_7d": 1368,
   "forks": 12683,
   "created_at": "2025-05-07T02:50:19Z",
@@ -60,7 +60,7 @@
   "discussions": [],
   "score": 52.7,
   "first_seen": "2027-01-01",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "stars_history": [
     {
       "date": "2026-12-29",
@@ -77,6 +77,10 @@
     {
       "date": "2027-01-01",
       "stars": 88580
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 88673
     }
   ],
   "written_by": {
