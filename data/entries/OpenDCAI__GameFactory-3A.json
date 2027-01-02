@@ -1,0 +1,65 @@
+{
+  "id": "OpenDCAI/GameFactory-3A",
+  "url": "https://github.com/OpenDCAI/GameFactory-3A",
+  "owner": "OpenDCAI",
+  "name": "GameFactory-3A",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/177615276?v=4",
+  "title": "GameFactory-3A",
+  "description": "A comprehensive open-source 3A game-generation skill and asset framework.",
+  "summary": "An open-source skill and asset framework for generating game code and production assets using coding agents.",
+  "why_trending": "Developers are looking at its multi-engine support and agentic pipelines for generating 3D assets, animations, and gameplay code.",
+  "highlights": [
+    "Supports Unreal Engine, Unity, Godot, Blender, and three.js",
+    "Generates image, 3D asset, motion, audio, and CG-video assets",
+    "Driven by coding agents via modular skills and pipelines"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "game-dev",
+    "3d-generation",
+    "unreal-engine",
+    "unity3d",
+    "python"
+  ],
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "3d-generation",
+    "audio-generation",
+    "blender",
+    "image-generation",
+    "motion-generation",
+    "three-js",
+    "unity3d",
+    "unreal-engine",
+    "3a-game",
+    "3a-game-generation",
+    "cg-video-generation"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 2206,
+  "stars_7d": 225,
+  "forks": 257,
+  "created_at": "2026-07-06T08:21:41Z",
+  "pushed_at": "2027-01-01T05:04:57Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 51.4,
+  "first_seen": "2027-01-02",
+  "last_updated": "2027-01-02",
+  "stars_history": [
+    {
+      "date": "2027-01-02",
+      "stars": 2206
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

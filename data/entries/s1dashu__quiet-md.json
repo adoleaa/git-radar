@@ -1,0 +1,58 @@
+{
+  "id": "s1dashu/quiet-md",
+  "url": "https://github.com/s1dashu/quiet-md",
+  "owner": "s1dashu",
+  "name": "quiet-md",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/129982137?u=a4d809378adbae2f581fe7b2bf1ac6458a174646&v=4",
+  "title": "Quiet",
+  "description": "Quiet — beautiful, lightweight, high-performance local notes, built in Rust. Made for people and agents to work together. Native Rust + GPUI for macOS, Windows and Linux; your notes are plain files you own, with optional self-hostable sync.",
+  "summary": "A lightweight, high-performance local markdown notes application built in Rust and GPUI.",
+  "why_trending": "Developers are exploring Quiet for its high-performance native Rust implementation and local-first architecture designed for both people and AI agents.",
+  "highlights": [
+    "Native Rust and GPUI interface rendering on the GPU",
+    "Plain local files stored directly on your computer",
+    "Built-in support for whiteboards and Markdown formatting"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "rust",
+    "markdown",
+    "notes",
+    "gpui",
+    "local-first"
+  ],
+  "language": "Rust",
+  "license": "MIT",
+  "topics": [],
+  "homepage": "https://quiet.md",
+  "install_command": "",
+  "alternatives": [
+    "obsidianmd/obsidian-releases"
+  ],
+  "stars": 5495,
+  "stars_7d": 955,
+  "forks": 455,
+  "created_at": "2026-11-01T14:22:53Z",
+  "pushed_at": "2027-01-02T11:38:44Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 64.0,
+  "first_seen": "2027-01-02",
+  "last_updated": "2027-01-02",
+  "stars_history": [
+    {
+      "date": "2027-01-01",
+      "stars": 5416
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 5495
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

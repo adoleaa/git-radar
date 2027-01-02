@@ -1,0 +1,52 @@
+[
+  {
+    "id": "marcohildebrandmh-ops/booca-all-sports",
+    "by": "checks",
+    "reason": "text states a number that the data does not support"
+  },
+  {
+    "id": "saadkamal/opensky",
+    "by": "fact-checker",
+    "reason": "The entry claims support for 'Gemini Live', but the README does not mention Gemini Live integration."
+  },
+  {
+    "id": "lymvista/DeskDive",
+    "by": "fact-checker",
+    "reason": "The claim in \"why_trending\" that developers are exploring DeskDive as a lightweight alternative is not supported by the README, metadata, or SIGNALS data."
+  },
+  {
+    "id": "ohernandezdev/pdfblood",
+    "by": "fact-checker",
+    "reason": "The claim in why_trending that the project is \"gaining attention for its high-speed PDF parsing and conversion capabilities designed for developers and AI agents\" is not supported by the provided metadata or SIGNALS block; the SIGNALS only show star count and repo age, not specific attention for speed or AI focus."
+  },
+  {
+    "id": "storytold/craft-launcher",
+    "by": "fact-checker",
+    "reason": "The entry claims the project is built using the egui framework, but the README does not explicitly state this (it mentions 'Native egui' in the features section, but the entry's phrasing is slightly redundant/copied).; The entry claims 'Includes font management and extension browsing capabilities', which is supported by the README, but the summary claims it is 'built in Rust using the egui framewo"
+  },
+  {
+    "id": "Piwqust/BoltTorrent",
+    "by": "fact-checker",
+    "reason": "The entry claims a \"native GPU-accelerated window\" but the README only mentions a native window with no GPU acceleration, so this claim is unsupported.; The entry states \"Docker support for home servers\" which is not mentioned in the README, metadata, or SIGNALS, making it unsupported."
+  },
+  {
+    "id": "storytold/loopcraft",
+    "by": "fact-checker",
+    "reason": "The entry claims the project is gaining traction following discussion on Hacker News, but there is no supporting evidence in the README, metadata, or SIGNALS block."
+  },
+  {
+    "id": "Exploit-Garbage/Plumb",
+    "by": "editor",
+    "reason": "Tool whose main purpose involves exploit development and vulnerability research tooling associated with 0-day attacks."
+  },
+  {
+    "id": "CloakHQ/CloakBrowser",
+    "by": "checks",
+    "reason": "text states a number that the data does not support"
+  },
+  {
+    "id": "Generated-Computers/GCPU",
+    "by": "fact-checker",
+    "reason": "The claim in \"why_trending\" that the project is gaining attention for rethinking agent infrastructure is not supported by the README, metadata, or SIGNALS data."
+  }
+]

@@ -1,0 +1,78 @@
+{
+  "id": "google-gemini/gemini-api-cli",
+  "url": "https://github.com/google-gemini/gemini-api-cli",
+  "owner": "google-gemini",
+  "name": "gemini-api-cli",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/161781182?v=4",
+  "title": "Gemini API CLI",
+  "description": "An (experimental) CLI for the Gemini API",
+  "summary": "A stateless command-line interface for the Gemini API designed for coding agents, shell scripts, and CI pipelines.",
+  "why_trending": "Gaining attention for providing a single binary that lets developers run text generation, media tasks, and managed agents directly from the command line.",
+  "highlights": [
+    "Supports text, image, video, audio, and transcription commands",
+    "Stateless and headless operation with local file output",
+    "Built-in offline request validation and dry-run capabilities"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "gemini",
+    "cli",
+    "ai",
+    "go",
+    "developer-tools"
+  ],
+  "language": "Go",
+  "license": "Apache-2.0",
+  "topics": [
+    "gemini",
+    "gemini-api"
+  ],
+  "homepage": "https://ai.google.dev/gemini-api/docs",
+  "install_command": "go install github.com/google-gemini/gemini-api-cli/cmd/gemini-api@latest",
+  "alternatives": [
+    "openai/openai-cli",
+    "anthropics/anthropic-cli"
+  ],
+  "stars": 6500,
+  "stars_7d": 661,
+  "forks": 485,
+  "created_at": "2026-04-29T14:54:25Z",
+  "pushed_at": "2026-12-23T20:38:21Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 51.4,
+  "first_seen": "2027-01-02",
+  "last_updated": "2027-01-02",
+  "stars_history": [
+    {
+      "date": "2026-12-20",
+      "stars": 5520
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 5581
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 5589
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 6293
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 6432
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 6500
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

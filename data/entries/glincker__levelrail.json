@@ -1,0 +1,76 @@
+{
+  "id": "glincker/levelrail",
+  "url": "https://github.com/glincker/levelrail",
+  "owner": "glincker",
+  "name": "levelrail",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/126224820?v=4",
+  "title": "Levelrail",
+  "description": "Open source self-hosted PaaS: a Vercel, Heroku and Coolify alternative for your own servers. git push deploys, previews, rollbacks, free HTTPS, databases, backups and a built-in MCP server. About 288 MiB RAM at idle.",
+  "summary": "An open source, self-hosted Platform as a Service that lets you deploy applications and manage databases on your own servers.",
+  "why_trending": "Gaining attention on GitHub for offering a lightweight, single-binary alternative to traditional cloud hosting platforms with built-in MCP server support.",
+  "highlights": [
+    "Deploy applications directly via git push",
+    "Managed database engines with backup and restore tools",
+    "Automatic HTTPS provisioning with Let's Encrypt"
+  ],
+  "category": "devops-cloud",
+  "tags": [
+    "self-hosted",
+    "paas",
+    "deployment",
+    "docker",
+    "golang"
+  ],
+  "language": "Go",
+  "license": "Apache-2.0",
+  "topics": [
+    "coolify-alternative",
+    "self-hosted-paas",
+    "heroku-alternative",
+    "railway-alternative",
+    "vercel-alternative",
+    "preview-environments",
+    "dokku-alternative",
+    "docker-deployment",
+    "platform-as-a-service",
+    "self-hosting",
+    "zero-downtime-deployment",
+    "application-platform",
+    "blue-green-deployment",
+    "caprover-alternative",
+    "deployment-platform",
+    "devops-platform",
+    "dokploy-alternative",
+    "multi-server",
+    "netlify-alternative",
+    "go"
+  ],
+  "homepage": "https://levelrail.com",
+  "install_command": "",
+  "alternatives": [
+    "dokku/dokku",
+    "caprover/caprover"
+  ],
+  "stars": 677,
+  "stars_7d": 235,
+  "forks": 54,
+  "created_at": "2026-08-14T19:10:45Z",
+  "pushed_at": "2027-01-02T12:09:07Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 54.7,
+  "first_seen": "2027-01-02",
+  "last_updated": "2027-01-02",
+  "stars_history": [
+    {
+      "date": "2027-01-02",
+      "stars": 677
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

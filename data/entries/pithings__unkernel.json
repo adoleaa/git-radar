@@ -27,8 +27,8 @@
   "homepage": "https://unkernel.dev",
   "install_command": "",
   "alternatives": [],
-  "stars": 8198,
-  "stars_7d": 392,
+  "stars": 8223,
+  "stars_7d": 417,
   "forks": 637,
   "created_at": "2026-11-12T22:06:00Z",
   "pushed_at": "2026-12-26T12:59:37Z",
@@ -70,7 +70,7 @@
     },
     {
       "date": "2027-01-02",
-      "stars": 8198
+      "stars": 8223
     }
   ],
   "kind": "directory",

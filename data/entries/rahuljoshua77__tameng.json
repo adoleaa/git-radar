@@ -1,0 +1,69 @@
+{
+  "id": "rahuljoshua77/tameng",
+  "url": "https://github.com/rahuljoshua77/tameng",
+  "owner": "rahuljoshua77",
+  "name": "tameng",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/73378179?v=4",
+  "title": "Tameng",
+  "description": "Self-hosted threat detection and response in one Go binary: SIEM server, host agent and web application gateway, with Sigma rules and blocks that end by themselves.",
+  "summary": "A self-hosted threat detection and incident response platform packaged in a single Go binary.",
+  "why_trending": "Gained traction on GitHub for combining a SIEM server, host agent, and web application gateway into a single self-contained program with no external database required.",
+  "highlights": [],
+  "category": "security",
+  "tags": [
+    "security",
+    "siem",
+    "incident-response",
+    "golang",
+    "threat-detection"
+  ],
+  "language": "Go",
+  "license": "Apache-2.0",
+  "topics": [
+    "blue-team",
+    "golang",
+    "incident-response",
+    "intrusion-detection",
+    "mitre-attack",
+    "security",
+    "self-hosted",
+    "siem",
+    "sigma-rules",
+    "soc",
+    "threat-detection",
+    "waf"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [
+    "elastic/kibana",
+    "wazuh/wazuh",
+    "falcosecurity/falco"
+  ],
+  "stars": 188,
+  "stars_7d": 188,
+  "forks": 49,
+  "created_at": "2026-12-27T13:15:14Z",
+  "pushed_at": "2027-01-02T12:07:56Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 72.8,
+  "first_seen": "2027-01-02",
+  "last_updated": "2027-01-02",
+  "stars_history": [
+    {
+      "date": "2027-01-01",
+      "stars": 141
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 188
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

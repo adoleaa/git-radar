@@ -1,0 +1,67 @@
+{
+  "id": "ianchitdas/Cadence",
+  "url": "https://github.com/ianchitdas/Cadence",
+  "owner": "ianchitdas",
+  "name": "Cadence",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/63797818?u=dbf7c9a6ce034e0c50ce123d49d5074d36623e1d&v=4",
+  "title": "Cadence",
+  "description": "Cadence is a local Windows year planner. January through December share one continuous, 31-column wall grid that fits the window without scrolling.",
+  "summary": "A local Windows year planner featuring a continuous, 31-column wall grid that fits all twelve months on one screen without scrolling.",
+  "why_trending": "Featured on Hacker News for its single-screen, no-scroll design approach to yearly desktop planning.",
+  "highlights": [
+    "Continuous 31-column wall grid for all twelve months",
+    "Local-first SQLite storage with no cloud dependency",
+    "Drag-and-drop event creation across date ranges"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "windows",
+    "tauri",
+    "react",
+    "typescript",
+    "sqlite"
+  ],
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 93,
+  "stars_7d": 93,
+  "forks": 6,
+  "created_at": "2026-12-30T14:46:58Z",
+  "pushed_at": "2026-12-30T15:56:41Z",
+  "sources": [
+    "hackernews"
+  ],
+  "discussions": [
+    {
+      "source": "hackernews",
+      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+      "url": "https://news.ycombinator.com/item?id=51145206"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+      "url": "https://news.ycombinator.com/item?id=51145206"
+    }
+  ],
+  "score": 71.0,
+  "first_seen": "2027-01-02",
+  "last_updated": "2027-01-02",
+  "stars_history": [
+    {
+      "date": "2027-01-01",
+      "stars": 75
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 93
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

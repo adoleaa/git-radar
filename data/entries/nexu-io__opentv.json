@@ -1,0 +1,129 @@
+{
+  "id": "nexu-io/opentv",
+  "url": "https://github.com/nexu-io/opentv",
+  "owner": "nexu-io",
+  "name": "opentv",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/263625318?v=4",
+  "title": "OpenTV",
+  "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+  "summary": "Open-source local-first video generation platform for creating short dramas and motion comics using multimodal AI models.",
+  "why_trending": "Developers are exploring OpenTV for its support of multiple coding agents and headless MCP tools to streamline video creation workflows.",
+  "highlights": [
+    "Over 200 built-in short drama and motion comic templates",
+    "Native integration with coding agents via Model Context Protocol",
+    "Local-first architecture with bring-your-own-key support"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "ai-video",
+    "mcp",
+    "ai-agents",
+    "video-generation",
+    "typescript"
+  ],
+  "language": "TypeScript",
+  "license": "Apache-2.0",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "ai-video",
+    "claude-code",
+    "codex",
+    "deepseek",
+    "deepseek-harness",
+    "dramabox",
+    "dsh",
+    "dsh-plugin",
+    "ffmpeg",
+    "higgsfield-alternative",
+    "libtv-alternative",
+    "local-first",
+    "mcp",
+    "minimax",
+    "motion-comic",
+    "reelshort",
+    "short-drama",
+    "video-generation"
+  ],
+  "homepage": "https://open-design.ai/studio/short-drama",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 3039,
+  "stars_7d": 396,
+  "forks": 627,
+  "created_at": "2026-12-14T16:35:31Z",
+  "pushed_at": "2027-01-02T07:49:00Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 64.9,
+  "first_seen": "2027-01-02",
+  "last_updated": "2027-01-02",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 1612
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 1762
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 1991
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 2208
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 2340
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 2450
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 2541
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 2643
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 2697
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 2779
+    },
+    {
+      "date": "2026-12-29",
+      "stars": 2862
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 2924
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 2975
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 3012
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 3039
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "aicodedecode/awesome-muse-skills",
+  "url": "https://github.com/aicodedecode/awesome-muse-skills",
+  "owner": "aicodedecode",
+  "name": "awesome-muse-skills",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/199326508?v=4",
+  "title": "Awesome Muse Skills",
+  "description": "3,485 agent awesome skills for Muse & other AI agents — 950 originals + 2,535 curated in SKILL.md. Works with Muse, Claude, ChatGPT, Grok, Antigravity. Safety-reviewed & free, by Abhit Tomar · museaicodes.com",
+  "summary": "A large catalog of portable SKILL.md files for AI agents like Muse, Claude, and ChatGPT.",
+  "why_trending": "Gained hundreds of stars over the past week as developers sought ready-to-use markdown workflows for AI agents.",
+  "highlights": [
+    "Contains thousands of original and curated agent skills",
+    "Portable SKILL.md format compatible with multiple AI assistants",
+    "Organized catalog across dozens of categories"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "ai-agents",
+    "prompt-engineering",
+    "productivity",
+    "claude",
+    "chatgpt"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "ai-agents-automation",
+    "ai-skills",
+    "awesome",
+    "awesome-list",
+    "chatgpt",
+    "claude-skills",
+    "meta-ai",
+    "muse-ai",
+    "muse-skill",
+    "muse-ui",
+    "productivity",
+    "prompt-engineering",
+    "prompt-toolkit",
+    "hermes-agent",
+    "hermes-skill",
+    "paperclip",
+    "skill-md",
+    "museaicodes"
+  ],
+  "homepage": "https://aicodedecode.github.io/awesome-muse-skills/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 1409,
+  "stars_7d": 440,
+  "forks": 280,
+  "created_at": "2026-09-26T07:41:13Z",
+  "pushed_at": "2027-01-02T04:20:55Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 56.9,
+  "first_seen": "2027-01-02",
+  "last_updated": "2027-01-02",
+  "stars_history": [
+    {
+      "date": "2027-01-02",
+      "stars": 1409
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

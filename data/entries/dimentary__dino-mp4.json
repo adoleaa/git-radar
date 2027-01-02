@@ -1,0 +1,62 @@
+{
+  "id": "dimentary/dino-mp4",
+  "url": "https://github.com/dimentary/dino-mp4",
+  "owner": "dimentary",
+  "name": "dino-mp4",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/13711526?u=26ca65e24a6507e75b13b0436772ec8baa3b65e2&v=4",
+  "title": "DINO.mp4",
+  "description": "A tiny vision model compiled to H.264. Stock FFmpeg runs segmentation, depth and a tracker that learns from frame one.",
+  "summary": "A tiny vision model compiled into an H.264 video file, allowing standard FFmpeg decoders to execute tasks like segmentation and depth estimation.",
+  "why_trending": "Gained attention after being discussed on Hacker News for its creative execution of running neural network operations through video decoding instructions.",
+  "highlights": [
+    "Executes segmentation, relative depth, and object tracking via FFmpeg",
+    "Includes precompiled model examples and Python inference scripts",
+    "Supports optional hardware acceleration via VA-API, Quick Sync, and NVDEC"
+  ],
+  "category": "ai-apps",
+  "tags": [
+    "computer-vision",
+    "video-decoding",
+    "neural-networks",
+    "ffmpeg",
+    "python"
+  ],
+  "language": "Python",
+  "license": "NOASSERTION",
+  "topics": [],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 144,
+  "stars_7d": 144,
+  "forks": 10,
+  "created_at": "2027-01-01T00:43:24Z",
+  "pushed_at": "2027-01-02T03:46:10Z",
+  "sources": [
+    "hackernews"
+  ],
+  "discussions": [
+    {
+      "source": "hackernews",
+      "title": "DINO.mp4: A tiny vision model compiled to H.264",
+      "url": "https://news.ycombinator.com/item?id=51147777"
+    }
+  ],
+  "score": 68.0,
+  "first_seen": "2027-01-02",
+  "last_updated": "2027-01-02",
+  "stars_history": [
+    {
+      "date": "2027-01-01",
+      "stars": 94
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 144
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

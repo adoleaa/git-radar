@@ -1,0 +1,94 @@
+{
+  "id": "yassinsolim/caldera",
+  "url": "https://github.com/yassinsolim/caldera",
+  "owner": "yassinsolim",
+  "name": "caldera",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/108886216?v=4",
+  "title": "Caldera",
+  "description": "High-performance local LLM inference engine for AMD Radeon (RDNA 2 / RDNA 3 / RDNA 3.5 / RDNA 4) via native HIP/ROCm, ported from Basalt",
+  "summary": "High-performance local LLM inference engine and OpenAI-compatible server for AMD Radeon GPUs using native HIP and ROCm.",
+  "why_trending": "Gaining traction following releases highlighting multi-architecture RDNA support and optimizations for running large language models on consumer AMD hardware.",
+  "highlights": [
+    "Native AMD ROCm and HIP support across RDNA 2, 3, 3.5, and 4 architectures",
+    "OpenAI-compatible local server with an embedded web chat interface",
+    "Optimized memory usage for running large models on 16 GB VRAM cards"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "amd",
+    "hip",
+    "llm-inference",
+    "local-llm",
+    "radeon",
+    "rocm"
+  ],
+  "language": "C++",
+  "license": "MIT",
+  "topics": [
+    "amd",
+    "hip",
+    "llm-inference",
+    "local-llm",
+    "moe",
+    "radeon",
+    "rdna2",
+    "rdna3",
+    "rdna4",
+    "rocm"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [
+    "ggml-org/llama.cpp"
+  ],
+  "stars": 250,
+  "stars_7d": 172,
+  "forks": 49,
+  "created_at": "2026-12-14T14:05:07Z",
+  "pushed_at": "2027-01-02T11:32:34Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 68.5,
+  "first_seen": "2027-01-02",
+  "last_updated": "2027-01-02",
+  "stars_history": [
+    {
+      "date": "2026-12-26",
+      "stars": 78
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 114
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 130
+    },
+    {
+      "date": "2026-12-29",
+      "stars": 163
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 193
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 215
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 240
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 250
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

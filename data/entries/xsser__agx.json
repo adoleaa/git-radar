@@ -1,0 +1,118 @@
+{
+  "id": "xsser/agx",
+  "url": "https://github.com/xsser/agx",
+  "owner": "xsser",
+  "name": "agx",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/1850771?v=4",
+  "title": "agx",
+  "description": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+  "summary": "Bridge your Gemini Web Agent quota into local MCP servers, Tailscale HTTPS, and IDE model selectors.",
+  "why_trending": "Developers are exploring agx to access their Gemini Web Agent quota across CLI tools, subagents, and IDE model pickers.",
+  "highlights": [
+    "Bridges Gemini Web Agent pools into local MCP servers",
+    "Exposes a tri-protocol gateway for OpenAI, Anthropic, and Gemini endpoints",
+    "Supports Tailscale Funnel for secure remote MCP access"
+  ],
+  "category": "ai-agents",
+  "tags": [
+    "cli",
+    "gemini",
+    "mcp-server",
+    "tailscale",
+    "tui",
+    "vertex-ai"
+  ],
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "antigravity",
+    "cli",
+    "gemini",
+    "mcp-server",
+    "subagents",
+    "tailscale",
+    "tui",
+    "vertex-ai"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 861,
+  "stars_7d": 40,
+  "forks": 92,
+  "created_at": "2026-12-12T09:11:12Z",
+  "pushed_at": "2026-12-17T06:05:49Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 51.5,
+  "first_seen": "2027-01-02",
+  "last_updated": "2027-01-02",
+  "stars_history": [
+    {
+      "date": "2026-12-19",
+      "stars": 768
+    },
+    {
+      "date": "2026-12-20",
+      "stars": 778
+    },
+    {
+      "date": "2026-12-21",
+      "stars": 790
+    },
+    {
+      "date": "2026-12-22",
+      "stars": 804
+    },
+    {
+      "date": "2026-12-23",
+      "stars": 808
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 813
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 812
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 821
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 827
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 834
+    },
+    {
+      "date": "2026-12-29",
+      "stars": 841
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 846
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 855
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 860
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 861
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

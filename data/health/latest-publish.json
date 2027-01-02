@@ -1,132 +1,157 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "published": [
     {
-      "id": "abedelez/assemblium",
-      "score": 79.2
+      "id": "LibreYOLO/libreyolo26",
+      "score": 76.5
     },
     {
-      "id": "lusor-ai/blood-phone",
-      "score": 78.2
+      "id": "KrisWuli006/k-graph-saas",
+      "score": 74.7
     },
     {
-      "id": "ogentoai/bloodstat",
-      "score": 76.1
+      "id": "rahuljoshua77/tameng",
+      "score": 72.8
     },
     {
-      "id": "forgoneops/blood-craft-anything",
-      "score": 71.6
+      "id": "ianchitdas/Cadence",
+      "score": 71.0
     },
     {
-      "id": "exoharness/firecracker-macos",
-      "score": 71.2
+      "id": "yassinsolim/caldera",
+      "score": 68.5
     },
     {
-      "id": "openai/codex",
-      "score": 66.0
+      "id": "dimentary/dino-mp4",
+      "score": 68.0
     },
     {
-      "id": "unicodef1wn/aiskilltree",
-      "score": 66.0
+      "id": "nexu-io/opentv",
+      "score": 64.9
     },
     {
-      "id": "hokindeng/code-vision-bench",
-      "score": 65.7
+      "id": "s1dashu/quiet-md",
+      "score": 64.0
     },
     {
-      "id": "examslice/examslice",
-      "score": 64.5
+      "id": "AshishBora/awesome-remote-instruments",
+      "score": 61.5
     },
     {
-      "id": "ssesweb/local-mcp",
-      "score": 58.9
+      "id": "siriwiz/wizza-engine",
+      "score": 60.1
     },
     {
-      "id": "soxoj/maigret",
-      "score": 57.2
+      "id": "AlexsJones/llmfit",
+      "score": 58.4
     },
     {
-      "id": "SirilLM/siri-llm",
+      "id": "hindsightai/hindsight",
+      "score": 57.1
+    },
+    {
+      "id": "aicodedecode/awesome-muse-skills",
       "score": 56.9
     },
     {
-      "id": "NVIDIA/SkillEvaluator",
-      "score": 56.6
+      "id": "glincker/levelrail",
+      "score": 54.7
     },
     {
-      "id": "DuarteSantos8/openGym",
-      "score": 55.4
+      "id": "sudoingX/qwen4-35b-mtp",
+      "score": 54.5
     },
     {
-      "id": "KeygraphHQ/shannon",
-      "score": 54.9
+      "id": "SakanaAI/SakanaCode",
+      "score": 53.3
     },
     {
-      "id": "OpenBMB/MiniCPM-o",
-      "score": 54.6
+      "id": "Andrea010725/tokendiet",
+      "score": 53.1
     },
     {
-      "id": "marselnenaj/tachyon",
-      "score": 53.9
+      "id": "ThinkOffApp/tensorfold-iphone",
+      "score": 52.6
     },
     {
-      "id": "dmtrKovalenko/fframes",
-      "score": 53.4
+      "id": "matheusmongarde/pulse",
+      "score": 52.5
     },
     {
-      "id": "infiniflow/ragflow",
-      "score": 53.4
-    },
-    {
-      "id": "rorygallagher2024/glasshouse",
-      "score": 52.8
-    },
-    {
-      "id": "koala73/worldmonitor",
-      "score": 52.7
-    },
-    {
-      "id": "bytedance/deer-flow",
-      "score": 52.7
-    },
-    {
-      "id": "51bodila/quant-trading-math",
-      "score": 52.4
-    },
-    {
-      "id": "nostrface/nostrface",
+      "id": "antithesishq/bombadil",
       "score": 52.3
     },
     {
-      "id": "AprilNEA/OpenLogi",
-      "score": 52.2
+      "id": "pmndrs/postprocessing",
+      "score": 52.0
+    },
+    {
+      "id": "mrdoob/three.js",
+      "score": 51.9
+    },
+    {
+      "id": "xsser/agx",
+      "score": 51.5
+    },
+    {
+      "id": "OpenDCAI/GameFactory-3A",
+      "score": 51.4
+    },
+    {
+      "id": "google-gemini/gemini-api-cli",
+      "score": 51.4
     }
   ],
   "rejected": [
     {
-      "id": "saschb2b/The-Legend-of-Zelda-Dungeons-of-Infinity-and-Beyond",
-      "by": "fact-checker",
-      "reason": "The 'why_trending' field claims the project gained visibility on Hacker News, but the SIGNALS block only mentions GitHub trending data and does not support this claim."
+      "id": "marcohildebrandmh-ops/booca-all-sports",
+      "by": "checks",
+      "reason": "text states a number that the data does not support"
     },
     {
-      "id": "zjmdong/studypal",
+      "id": "saadkamal/opensky",
       "by": "fact-checker",
-      "reason": "The claim that the project was \"Featured on Hacker News\" is not supported by the README, metadata, or SIGNALS data."
+      "reason": "The entry claims support for 'Gemini Live', but the README does not mention Gemini Live integration."
     },
     {
-      "id": "unslothai/unsloth",
+      "id": "lymvista/DeskDive",
       "by": "fact-checker",
-      "reason": "The reason given for trending (community discussion and adoption of its desktop app and agent integrations) is not supported by the README, metadata, or SIGNALS data"
+      "reason": "The claim in \"why_trending\" that developers are exploring DeskDive as a lightweight alternative is not supported by the README, metadata, or SIGNALS data."
     },
     {
-      "id": "iptv-org/iptv",
+      "id": "ohernandezdev/pdfblood",
       "by": "fact-checker",
-      "reason": "The claim in 'why_trending' is not supported by the README, metadata, or SIGNALS data"
+      "reason": "The claim in why_trending that the project is \"gaining attention for its high-speed PDF parsing and conversion capabilities designed for developers and AI agents\" is not supported by the provided metadata or SIGNALS block; the SIGNALS only show star count and repo age, not specific attention for speed or AI focus."
     },
     {
-      "id": "opendatalab/MinerU",
+      "id": "storytold/craft-launcher",
       "by": "fact-checker",
-      "reason": "The entry claims the repository has 90,887 stars, but the provided SIGNALS block indicates this is the total count, which is highly suspicious for a repository that is only 1037 days old and trending at rank 3 weekly; this likely indicates a data error or misrepresentation in the provided signals.; The entry claims the repository is 'category: ml-data', but the README and signals do not provide su"
+      "reason": "The entry claims the project is built using the egui framework, but the README does not explicitly state this (it mentions 'Native egui' in the features section, but the entry's phrasing is slightly redundant/copied).; The entry claims 'Includes font management and extension browsing capabilities', which is supported by the README, but the summary claims it is 'built in Rust using the egui framewo"
+    },
+    {
+      "id": "Piwqust/BoltTorrent",
+      "by": "fact-checker",
+      "reason": "The entry claims a \"native GPU-accelerated window\" but the README only mentions a native window with no GPU acceleration, so this claim is unsupported.; The entry states \"Docker support for home servers\" which is not mentioned in the README, metadata, or SIGNALS, making it unsupported."
+    },
+    {
+      "id": "storytold/loopcraft",
+      "by": "fact-checker",
+      "reason": "The entry claims the project is gaining traction following discussion on Hacker News, but there is no supporting evidence in the README, metadata, or SIGNALS block."
+    },
+    {
+      "id": "Exploit-Garbage/Plumb",
+      "by": "editor",
+      "reason": "Tool whose main purpose involves exploit development and vulnerability research tooling associated with 0-day attacks."
+    },
+    {
+      "id": "CloakHQ/CloakBrowser",
+      "by": "checks",
+      "reason": "text states a number that the data does not support"
+    },
+    {
+      "id": "Generated-Computers/GCPU",
+      "by": "fact-checker",
+      "reason": "The claim in \"why_trending\" that the project is gaining attention for rethinking agent infrastructure is not supported by the README, metadata, or SIGNALS data."
     }
   ],
   "errors": [],

@@ -1,0 +1,63 @@
+{
+  "id": "AshishBora/awesome-remote-instruments",
+  "url": "https://github.com/AshishBora/awesome-remote-instruments",
+  "owner": "AshishBora",
+  "name": "awesome-remote-instruments",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/4586769?v=4",
+  "title": "Awesome Remote Instruments",
+  "description": "Curated catalog of 179 free remote-access real physical scientific instruments & hardware testbeds (telescopes, QPUs, tokamaks, synchrotrons, robotics, IoT, ocean observatories)",
+  "summary": "A curated directory of free remote-access real physical scientific instruments and hardware testbeds.",
+  "why_trending": "Gained attention on GitHub as a new resource listing 179 physical hardware facilities across multiple scientific disciplines.",
+  "highlights": [
+    "Covers 179 physical scientific instruments across 11 disciplines",
+    "Includes self-serve, academic, and open-science proposal tiers",
+    "Features telescopes, quantum computers, robotics, and iot testbeds"
+  ],
+  "category": "science-robotics",
+  "tags": [
+    "hardware",
+    "open-science",
+    "astronomy",
+    "quantum-computing",
+    "iot",
+    "robotics"
+  ],
+  "language": "Python",
+  "license": "NOASSERTION",
+  "topics": [
+    "astronomy",
+    "awesome-list",
+    "hardware",
+    "iot",
+    "open-science",
+    "physics",
+    "quantum-computing",
+    "robotics",
+    "scientific-instruments"
+  ],
+  "homepage": "https://ashishbora.github.io/miscellaneous/",
+  "install_command": "",
+  "alternatives": [],
+  "stars": 64,
+  "stars_7d": 64,
+  "forks": 8,
+  "created_at": "2026-12-28T11:27:43Z",
+  "pushed_at": "2027-01-02T01:21:43Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 61.5,
+  "first_seen": "2027-01-02",
+  "last_updated": "2027-01-02",
+  "stars_history": [
+    {
+      "date": "2027-01-02",
+      "stars": 64
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}

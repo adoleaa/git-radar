@@ -1,0 +1,66 @@
+{
+  "id": "antithesishq/bombadil",
+  "url": "https://github.com/antithesishq/bombadil",
+  "owner": "antithesishq",
+  "name": "bombadil",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/128631861?v=4",
+  "title": "Bombadil",
+  "description": "Property-based testing for web and terminal UIs",
+  "summary": "Property-based testing tool for web and terminal user interfaces, designed to autonomously explore and validate correctness properties.",
+  "why_trending": "Developers are exploring Bombadil as a new option for automated user interface testing, gaining attention across developer communities for its approach to finding hard-to-reach bugs.",
+  "highlights": [
+    "Performs property-based testing for web and terminal UIs",
+    "Autonomously explores and validates correctness properties",
+    "Runs locally, in continuous integration, and inside Antithesis"
+  ],
+  "category": "dev-tools",
+  "tags": [
+    "property-based-testing",
+    "testing",
+    "rust",
+    "ui",
+    "automation"
+  ],
+  "language": "Rust",
+  "license": "MIT",
+  "topics": [
+    "antithesis",
+    "pbt",
+    "playwright",
+    "property-based-testing",
+    "testing",
+    "ui",
+    "web"
+  ],
+  "homepage": "https://antithesishq.github.io/bombadil/",
+  "install_command": "",
+  "alternatives": [
+    "microsoft/playwright"
+  ],
+  "stars": 5077,
+  "stars_7d": 708,
+  "forks": 174,
+  "created_at": "2025-12-17T14:47:29Z",
+  "pushed_at": "2026-12-30T20:49:51Z",
+  "sources": [
+    "github-trending"
+  ],
+  "discussions": [],
+  "score": 52.3,
+  "first_seen": "2027-01-02",
+  "last_updated": "2027-01-02",
+  "stars_history": [
+    {
+      "date": "2027-01-01",
+      "stars": 4894
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 5077
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "groq/openai/gpt-oss-120b"
+  }
+}

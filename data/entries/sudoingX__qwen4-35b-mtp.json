@@ -1,0 +1,98 @@
+{
+  "id": "sudoingX/qwen4-35b-mtp",
+  "url": "https://github.com/sudoingX/qwen4-35b-mtp",
+  "owner": "sudoingX",
+  "name": "qwen4-35b-mtp",
+  "owner_avatar": "https://avatars.githubusercontent.com/u/200180104?v=4",
+  "title": "Qwen4-35B-A3B MTP",
+  "description": "Qwen4-35B-A3B's MTP head already ships inside the GGUF, and two llama.cpp flags turn it on: 1.45-1.71x decode in one chat and about 2x deep in the window, measured on an RTX 3090, an RTX 5090 laptop and an AMD Strix Halo with the whole 1M window on its GPU. Serve, probe and depth scripts, paired A/B numbers, rows from every card welcome.",
+  "summary": "Tools and configurations to enable multi-token prediction heads in llama.cpp for Qwen4-35B-A3B GGUF models.",
+  "why_trending": "Trending on GitHub for providing scripts and benchmarks that enable speculative decoding speeds up to two times faster using llama.cpp flags.",
+  "highlights": [
+    "Enables multi-token prediction heads in llama.cpp",
+    "Includes scripts to serve, probe, and test model depth performance",
+    "Supports CUDA, Vulkan, and ROCm hardware backends"
+  ],
+  "category": "llm-infra",
+  "tags": [
+    "llama-cpp",
+    "llm-inference",
+    "speculative-decoding",
+    "gguf",
+    "qwen"
+  ],
+  "language": "Shell",
+  "license": "Apache-2.0",
+  "topics": [
+    "amd",
+    "benchmark",
+    "cuda",
+    "gguf",
+    "llama-cpp",
+    "llm-inference",
+    "local-llm",
+    "mtp",
+    "qwen",
+    "qwen4",
+    "rocm",
+    "speculative-decoding",
+    "strix-halo",
+    "vulkan"
+  ],
+  "homepage": "",
+  "install_command": "",
+  "alternatives": [
+    "ggml-org/llama.cpp",
+    "vllm-project/vllm"
+  ],
+  "stars": 122,
+  "stars_7d": 43,
+  "forks": 24,
+  "created_at": "2026-12-06T11:02:31Z",
+  "pushed_at": "2026-12-25T18:37:59Z",
+  "sources": [
+    "github-search"
+  ],
+  "discussions": [],
+  "score": 54.5,
+  "first_seen": "2027-01-02",
+  "last_updated": "2027-01-02",
+  "stars_history": [
+    {
+      "date": "2026-12-26",
+      "stars": 79
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 107
+    },
+    {
+      "date": "2026-12-28",
+      "stars": 117
+    },
+    {
+      "date": "2026-12-29",
+      "stars": 121
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 122
+    },
+    {
+      "date": "2026-12-31",
+      "stars": 122
+    },
+    {
+      "date": "2027-01-01",
+      "stars": 122
+    },
+    {
+      "date": "2027-01-02",
+      "stars": 122
+    }
+  ],
+  "written_by": {
+    "editor": "gemini/gemini-3.5-flash-lite",
+    "checker": "gemini/gemini-3.1-flash-lite"
+  }
+}
